@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#b5452a">
+<title>Unser Kochbuch</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <a href="#" class="logo">Unser Kochbuch</a>
+  <nav>
+    <a href="#einkauf" id="navEinkauf">Einkaufsliste <span id="einkaufZahl"></span></a>
+    <a href="kochbuch.pdf" target="_blank" rel="noopener">PDF</a>
+  </nav>
+</header>
+<main id="app"><p class="lade">Kochbuch wird geladen …</p></main>
+<div id="kochmodus" class="kochmodus" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

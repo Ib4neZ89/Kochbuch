@@ -1,0 +1,41 @@
+{
+  "id": "gefluegelfond",
+  "titel": "Heller Geflügelfond",
+  "kapitel": "Saucen & Fonds",
+  "beschreibung": "Die Basis für Suppen, Risotto und helle Saucen: klar, gelatinereich und mild.",
+  "portionen": 2,
+  "einheitPortion": "Liter",
+  "zeiten": {"vorbereitung": 20, "garen": 180, "ruhen": 0},
+  "schwierigkeit": "leicht",
+  "tags": ["Grundrezept", "Fond", "Geflügel", "Grundlagen"],
+  "zutaten": [
+    {"gruppe": "", "items": [
+      {"menge": 1.5, "einheit": "kg", "zutat": "Hühnerkarkassen und -flügel", "hinweis": "roh"},
+      {"menge": 3, "einheit": "l", "zutat": "Wasser", "hinweis": "kalt"},
+      {"menge": 1, "einheit": "", "zutat": "Zwiebel", "hinweis": "halbiert"},
+      {"menge": 1, "einheit": "", "zutat": "Karotte", "hinweis": "grob geschnitten"},
+      {"menge": 0.25, "einheit": "", "zutat": "Knollensellerie", "hinweis": "grob geschnitten"},
+      {"menge": 1, "einheit": "", "zutat": "Lauch", "hinweis": "nur das Weiße"},
+      {"menge": 2, "einheit": "", "zutat": "Lorbeerblätter", "hinweis": ""},
+      {"menge": 5, "einheit": "", "zutat": "Pfefferkörner", "hinweis": "weiß oder schwarz"},
+      {"menge": null, "einheit": "", "zutat": "Petersilienstiele und Thymian", "hinweis": "ein kleiner Bund"}
+    ]}
+  ],
+  "schritte": [
+    "Karkassen kalt abspülen, in einen hohen Topf legen und mit dem kalten Wasser bedecken.",
+    "Langsam aufheizen. Den aufsteigenden grauen Schaum mit einer Kelle abschöpfen, bis er weiß wird.",
+    "Gemüse, Kräuter und Gewürze zugeben, nicht salzen.",
+    "2½–3 Stunden knapp unter dem Siedepunkt ziehen lassen; die Oberfläche soll sich nur gelegentlich bewegen.",
+    "Durch ein mit einem Tuch ausgelegtes Sieb passieren, ohne die Knochen auszudrücken.",
+    "Abkühlen lassen und das erstarrte Fett abheben. Gekühlt 4 Tage haltbar, eingefroren 3 Monate."
+  ],
+  "warum": "Kalt aufgesetzt gerinnen die Eiweiße langsam, steigen als Schaum auf und lassen sich abschöpfen; der Fond bleibt klar. Sprudelndes Kochen emulgiert Fett und Trübstoffe in die Flüssigkeit. Gesalzen wird erst beim Verwenden, weil der Fond oft noch reduziert wird.",
+  "tipps": [
+    "Fertiger Fond geliert im Kühlschrank: ein Zeichen für viel Gelatine und damit guten Körper.",
+    "Portionsweise in Eiswürfelformen einfrieren."
+  ],
+  "varianten": [
+    "Brauner Geflügelfond: Karkassen und Gemüse vorher bei 220 °C im Ofen rösten, 1 EL Tomatenmark mitrösten."
+  ],
+  "quelle": "Startbeispiel aus der Einrichtung (Claude)"
+}

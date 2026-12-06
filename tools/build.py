@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""Baut aus rezepte/*.json und wissen/*.json:
+   docs/kochbuch.json  (Daten der Web-App)
+   docs/druck.html     (Druckfassung)
+   docs/kochbuch.pdf   (über tools/pdf.js mit Chromium; mit --ohne-pdf überspringen)"""
+import json, glob, os, sys, html, subprocess, datetime
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+KAPITEL = ["Grundlagen", "Vorspeisen & Salate", "Suppen", "Fleisch", "Geflügel", "Fisch", "Vegetarisch",
+           "Beilagen", "Saucen & Fonds", "Grill", "Brot & Teige", "Gebäck & Torten", "Desserts", "Anhang"]
+
+def lade(ordner, art):
+    out = []
+    for f in sorted(glob.glob(os.path.join(ROOT, ordner, "*.json"))):
+        d = json.load(open(f, encoding="utf-8"))
+        d["art"] = art
+        if d.get("kapitel") not in KAPITEL:
+            sys.exit(f"{f}: unbekanntes Kapitel {d.get('kapitel')!r}; erlaubt: {', '.join(KAPITEL)}")
+        out.append(d)
+    return out
+
+def e(s): return html.escape(str(s), quote=True)
+
+def menge(m):
+    if m is None: return ""
+    if abs(m - round(m)) < 1e-9: return str(int(round(m)))
+    brueche = {0.25: "¼", 0.5: "½", 0.75: "¾"}
+    ganz, rest = int(m), round(m - int(m), 2)
+    if rest in brueche: return (str(ganz) if ganz else "") + brueche[rest]
+    return str(m).replace(".", ",")
+
+def dauer(minuten):
+    if not minuten: return ""
+    h, m = divmod(int(minuten), 60)
+    return (f"{h} h " if h else "") + (f"{m} min" if m else "").strip() if h or m else ""
+
+def zeitleiste(r):
+    z = r.get("zeiten", {})
+    teile = [("Portionen", f"{r.get('portionen','')} {r.get('einheitPortion','')}".strip())]
+    for k, t in [("vorbereitung", "Vorbereitung"), ("garen", "Garen/Backen"), ("ruhen", "Ruhen/Gehen")]:
+        if z.get(k): teile.append((t, dauer(z[k])))
+    teile.append(("Schwierigkeit", r.get("schwierigkeit", "")))
+    return "".join(f"<div><span>{e(a)}</span><b>{e(b)}</b></div>" for a, b in teile)
+
+def rezept_html(r):
+    zut = ""
+    for g in r["zutaten"]:
+        if g.get("gruppe"): zut += f"<h4>{e(g['gruppe'])}</h4>"
+        zut += "<ul>" + "".join(
+            f"<li><span class=m>{e(menge(i.get('menge')))} {e(i.get('einheit',''))}</span> {e(i['zutat'])}"
+            + (f" <i>{e(i['hinweis'])}</i>" if i.get("hinweis") else "") + "</li>" for i in g["items"]) + "</ul>"
+    schritte = "".join(f"<li>{e(s)}</li>" for s in r["schritte"])
+    box = ""
+    if r.get("warum"): box += f"<div class=box><h4>Warum es funktioniert</h4><p>{e(r['warum'])}</p></div>"
+    if r.get("tipps"): box += "<div class=box><h4>Tipps</h4><ul>" + "".join(f"<li>{e(t)}</li>" for t in r["tipps"]) + "</ul></div>"
+    if r.get("varianten"): box += "<div class=box><h4>Varianten</h4><ul>" + "".join(f"<li>{e(t)}</li>" for t in r["varianten"]) + "</ul></div>"
+    quelle = f"<p class=quelle>Quelle: {e(r['quelle'])}</p>" if r.get("quelle") else ""
+    return f"""<section class=rezept id="{e(r['id'])}"><h2>{e(r['titel'])}</h2><p class=intro>{e(r.get('beschreibung',''))}</p>
+<div class=leiste>{zeitleiste(r)}</div><div class=spalten><aside class=zutaten><h3>Zutaten</h3>{zut}</aside>
+<div class=zubereitung><h3>Zubereitung</h3><ol>{schritte}</ol>{box}</div></div>{quelle}</section>"""
+
+def wissen_html(w):
+    teile = ""
+    for a in w["abschnitte"]:
+        teile += f"<h3>{e(a['titel'])}</h3>"
+        if a.get("text"): teile += f"<p>{e(a['text'])}</p>"
+        if a.get("tabelle"):
+            kopf, *zeilen = a["tabelle"]
+            teile += "<table><thead><tr>" + "".join(f"<th>{e(c)}</th>" for c in kopf) + "</tr></thead><tbody>" + "".join(
+                "<tr>" + "".join(f"<td>{e(c)}</td>" for c in z) + "</tr>" for z in zeilen) + "</tbody></table>"
+    return f"<section class=wissen id=\"{e(w['id'])}\"><h2>{e(w['titel'])}</h2><p class=intro>{e(w.get('beschreibung',''))}</p>{teile}</section>"
+
+def druck(eintraege, stand):
+    nach_kap = {k: [x for x in eintraege if x["kapitel"] == k] for k in KAPITEL}
+    inhalt, toc, kapnr = "", "", 0
+    for k in KAPITEL:
+        if not nach_kap[k]: continue
+        kapnr += 1
+        inhalt += f"<section class=kapitel id=kap{kapnr}><p class=nr>Kapitel {kapnr}</p><h1>{e(k)}</h1></section>"
+        toc += f"<li class=k><a href='#kap{kapnr}'>{kapnr}. {e(k)}</a></li>"
+        for x in sorted(nach_kap[k], key=lambda x: x["titel"]):
+            inhalt += rezept_html(x) if x["art"] == "rezept" else wissen_html(x)
+            toc += f"<li><a href='#{e(x['id'])}'>{e(x['titel'])}</a></li>"
+    # Register nach Zutaten
+    reg = {}
+    for r in eintraege:
+        if r["art"] != "rezept": continue
+        for g in r["zutaten"]:
+            for i in g["items"]:
+                reg.setdefault(i["zutat"], set()).add((r["titel"], r["id"]))
+    register = "".join(f"<li><b>{e(z)}</b>: " + ", ".join(f"<a href='#{e(i)}'>{e(t)}</a>" for t, i in sorted(v)) + "</li>"
+                       for z, v in sorted(reg.items(), key=lambda kv: kv[0].lower()))
+    css = open(os.path.join(ROOT, "tools", "druck.css"), encoding="utf-8").read()
+    return f"""<!DOCTYPE html><html lang=de><head><meta charset=utf-8><title>Unser Kochbuch</title><style>{css}</style></head><body>
+<section class=titel><p class=ober>Rezepte · Grundlagen · Handwerk</p><h1>Unser Kochbuch</h1><p class=unter>Kochen, Grillen, Fleischerhandwerk, Backen und Konditorei</p><p class=stand>Stand {e(stand)}</p></section>
+<section class=toc><h1>Inhalt</h1><ol>{toc}<li class=k><a href='#register'>Register nach Zutaten</a></li></ol></section>
+<section class=vorwort><h1>So ist dieses Buch aufgebaut</h1><p>Jedes Rezept beginnt mit einer kurzen Beschreibung und einer Leiste mit Portionen, Zeiten und Schwierigkeit. Links stehen die Zutaten in der Reihenfolge, in der sie gebraucht werden, rechts die nummerierten Arbeitsschritte. Darunter erklärt „Warum es funktioniert“ die Technik dahinter: Wer das Warum kennt, kann ein Rezept sicher abwandeln.</p><p>Vor dem Kochen einmal ganz durchlesen, alle Zutaten abwiegen und bereitstellen (Mise en place). Temperaturen gelten für Ober-/Unterhitze, wenn nicht anders angegeben. Die Kapitel Grundlagen und Anhang sammeln Wissen, das für viele Rezepte gilt.</p></section>
+{inhalt}<section class=register id=register><h1>Register nach Zutaten</h1><ul>{register}</ul></section></body></html>"""
+
+def main():
+    eintraege = lade("rezepte", "rezept") + lade("wissen", "wissen")
+    stand = datetime.date.today().strftime("%d.%m.%Y")
+    os.makedirs(os.path.join(ROOT, "docs"), exist_ok=True)
+    json.dump({"stand": stand, "kapitel": KAPITEL, "eintraege": eintraege},
+              open(os.path.join(ROOT, "docs", "kochbuch.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    open(os.path.join(ROOT, "docs", "druck.html"), "w", encoding="utf-8").write(druck(eintraege, stand))
+    print(f"{sum(x['art']=='rezept' for x in eintraege)} Rezepte, {sum(x['art']=='wissen' for x in eintraege)} Wissensseiten")
+    if "--ohne-pdf" not in sys.argv:
+        subprocess.run(["node", os.path.join(ROOT, "tools", "pdf.js")], check=True)
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,13 @@
+{
+  "id": "kerntemperaturen",
+  "titel": "Kerntemperaturen",
+  "kapitel": "Grundlagen",
+  "beschreibung": "Temperatur im dicksten Teil des Garguts. Das Fleisch steigt beim Ruhen noch um 2–5 °C nach, bei großen Stücken mehr: entsprechend früher herausnehmen.",
+  "abschnitte": [
+    {"titel": "Rind", "tabelle": [["Stück", "Garstufe", "°C"], ["Filet, Rumpsteak, Entrecôte", "rare / englisch", "48–52"], ["", "medium rare", "54–56"], ["", "medium / rosa", "56–58"], ["", "well done", "ab 62"], ["Roastbeef", "rosa", "54–56"], ["Brisket, Schmorbraten", "zart", "90–95"]]},
+    {"titel": "Schwein", "tabelle": [["Stück", "Garstufe", "°C"], ["Filet, Kotelett", "leicht rosa", "58–62"], ["Braten (Nacken, Schulter)", "durch", "75–80"], ["Pulled Pork", "zupfzart", "92–95"], ["Spareribs", "zart", "ca. 93"]]},
+    {"titel": "Geflügel", "tabelle": [["Stück", "Garstufe", "°C"], ["Hähnchenbrust", "saftig, durch", "72–74"], ["Hähnchenschenkel, ganzes Hähnchen", "durch", "80–85"], ["Entenbrust", "rosa", "56–58"], ["Pute", "durch", "75–80"]]},
+    {"titel": "Lamm, Wild, Fisch", "tabelle": [["Stück", "Garstufe", "°C"], ["Lammrücken, Lammkrone", "rosa", "56–60"], ["Lammkeule", "rosa / durch", "60–65 / 75"], ["Rehrücken", "rosa", "54–58"], ["Lachs", "glasig", "45–50"], ["Weißfisch (Kabeljau, Zander)", "saftig", "52–56"]]},
+    {"titel": "Sicherheit", "text": "Geflügel, Hackfleisch und Wurstbrät immer vollständig durchgaren (mindestens 70 °C für 2 Minuten im Kern). Thermometer vor dem Messen in der dicksten Stelle platzieren, ohne Knochenkontakt."}
+  ]
+}

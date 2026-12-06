@@ -1,0 +1,11 @@
+{
+  "id": "masse-und-gewichte",
+  "titel": "Maße und Gewichte",
+  "kapitel": "Anhang",
+  "beschreibung": "Löffel- und Tassenmaße sind Näherungen. Für Teige und Backwaren immer wiegen.",
+  "abschnitte": [
+    {"titel": "Volumen", "tabelle": [["Maß", "Abkürzung", "ml"], ["Teelöffel", "TL", "5"], ["Esslöffel", "EL", "15"], ["Tasse", "", "ca. 250"], ["Prise", "Pr.", "was zwischen zwei Finger passt (ca. 0,5 g)"], ["Messerspitze", "Msp.", "ca. 1 g"]]},
+    {"titel": "Gewicht je Esslöffel", "tabelle": [["Zutat", "g je EL"], ["Mehl", "10"], ["Zucker", "15"], ["Salz", "15–18"], ["Öl", "12"], ["Butter", "15"], ["Honig", "20"]]},
+    {"titel": "Backofen", "tabelle": [["Ober-/Unterhitze", "Umluft", "Gas (Stufe)"], ["160 °C", "140 °C", "1–2"], ["180 °C", "160 °C", "2–3"], ["200 °C", "180 °C", "3–4"], ["220 °C", "200 °C", "4–5"], ["250 °C", "230 °C", "6–7"]]}
+  ]
+}

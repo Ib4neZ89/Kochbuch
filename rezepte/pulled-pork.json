@@ -1,0 +1,51 @@
+{
+  "id": "pulled-pork",
+  "titel": "Pulled Pork vom Grill",
+  "kapitel": "Grill",
+  "beschreibung": "Schweinenacken, über viele Stunden indirekt bei niedriger Temperatur mit Rauch gegart, bis er von selbst zerfällt.",
+  "portionen": 8,
+  "einheitPortion": "Portionen",
+  "zeiten": {"vorbereitung": 20, "garen": 780, "ruhen": 60},
+  "schwierigkeit": "mittel",
+  "tags": ["Low & Slow", "Smoken", "Schwein", "Grillmeister"],
+  "zutaten": [
+    {"gruppe": "Fleisch", "items": [
+      {"menge": 2.5, "einheit": "kg", "zutat": "Schweinenacken", "hinweis": "am Stück, mit Knochen (Boston Butt)"},
+      {"menge": 2, "einheit": "EL", "zutat": "mittelscharfer Senf", "hinweis": "als Haftgrund für den Rub"}
+    ]},
+    {"gruppe": "Rub", "items": [
+      {"menge": 2, "einheit": "EL", "zutat": "brauner Zucker", "hinweis": ""},
+      {"menge": 2, "einheit": "EL", "zutat": "Paprika edelsüß", "hinweis": ""},
+      {"menge": 1, "einheit": "EL", "zutat": "Paprika geräuchert", "hinweis": ""},
+      {"menge": 1, "einheit": "EL", "zutat": "Salz", "hinweis": ""},
+      {"menge": 1, "einheit": "TL", "zutat": "schwarzer Pfeffer", "hinweis": "grob gemahlen"},
+      {"menge": 1, "einheit": "TL", "zutat": "Knoblauchpulver", "hinweis": ""},
+      {"menge": 1, "einheit": "TL", "zutat": "Zwiebelpulver", "hinweis": ""},
+      {"menge": 0.5, "einheit": "TL", "zutat": "Cayennepfeffer", "hinweis": "nach Geschmack"}
+    ]},
+    {"gruppe": "Zum Garen", "items": [
+      {"menge": null, "einheit": "", "zutat": "Räucherholz", "hinweis": "Hickory, Buche oder Obstholz, 3–4 Stücke"},
+      {"menge": 200, "einheit": "ml", "zutat": "Apfelsaft", "hinweis": "zum Besprühen, optional"}
+    ]}
+  ],
+  "schritte": [
+    "Am Vorabend: Nacken trockentupfen, dünn mit Senf einstreichen und rundum kräftig mit dem Rub einreiben. Abgedeckt über Nacht kühl stellen.",
+    "Grill für indirekte Hitze auf 110–120 °C einregeln (Kohle seitlich, Fleisch auf der anderen Seite, Wasserschale unter dem Rost).",
+    "Fleisch mit Kerntemperaturfühler auflegen, Räucherholz zugeben. Die ersten 2–3 Stunden Rauch geben, dünner bläulicher Rauch statt dicker weißer Wolken.",
+    "Garraum stabil halten, ab der dritten Stunde jede Stunde mit Apfelsaft besprühen.",
+    "Bei etwa 70 °C Kerntemperatur stagniert die Temperatur oft stundenlang (Plateau). Geduld, oder das Fleisch in Alufolie oder Metzgerpapier wickeln.",
+    "Bei 92–95 °C Kerntemperatur vom Grill nehmen; eingewickelt mindestens 1 Stunde ruhen lassen (Kühlbox mit Handtüchern).",
+    "Knochen herausziehen, Fleisch mit zwei Gabeln zerrupfen, Fett und Sehnen aussortieren, mit dem Fleischsaft mischen."
+  ],
+  "warum": "Nacken ist reich an Kollagen. Erst über Stunden oberhalb von etwa 70 °C wandelt es sich in Gelatine um: Das Fleisch wird saftig und zerfällt. Das Plateau entsteht durch Verdunstungskälte an der Oberfläche; Einwickeln stoppt die Verdunstung und verkürzt die Garzeit.",
+  "tipps": [
+    "Faustregel: 1,5–2 Stunden je Kilo bei 110–120 °C; mit 12–14 Stunden plus Ruhezeit planen.",
+    "Lieber zu früh fertig als zu spät: In der Kühlbox bleibt das Fleisch 3–4 Stunden heiß.",
+    "Dazu: Brioche-Buns, Coleslaw und BBQ-Sauce."
+  ],
+  "varianten": [
+    "Im Backofen: 120 °C, ohne Rauch, geräuchertes Paprikapulver im Rub erhöhen.",
+    "Carolina-Style: mit einer Essig-Chili-Sauce statt BBQ-Sauce servieren."
+  ],
+  "quelle": "Startbeispiel aus der Einrichtung (Claude)"
+}

@@ -1,0 +1,36 @@
+@page{size:A4}
+*{box-sizing:border-box}
+body{font:10.5pt/1.5 "Charter","Bitstream Charter","DejaVu Serif",Georgia,serif;color:#2b2420;margin:0}
+h1,h2,h3,h4,.leiste,.nr,.ober,.toc,.m,table{font-family:Inter,"DejaVu Sans",sans-serif}
+a{color:inherit;text-decoration:none}
+.titel{height:250mm;display:flex;flex-direction:column;justify-content:center;border-left:6mm solid #b5452a;padding-left:14mm;page-break-after:always}
+.titel h1{font-size:46pt;line-height:1.05;margin:4mm 0;color:#2b2420}
+.ober{text-transform:none;color:#b5452a;font-weight:600;letter-spacing:.02em}
+.unter{font-size:14pt;color:#5d5148}.stand{margin-top:20mm;color:#8a7d70}
+.toc,.vorwort{page-break-after:always}
+.toc ol{list-style:none;padding:0;columns:1}.toc li{padding:1.2mm 0 1.2mm 6mm;border-bottom:.2mm dotted #cbbfb2}
+.toc li.k{padding-left:0;font-weight:700;margin-top:4mm;border-bottom:.3mm solid #2b2420}
+.kapitel{height:240mm;display:flex;flex-direction:column;justify-content:flex-end;page-break-before:always;page-break-after:always;border-bottom:2mm solid #b5452a;padding-bottom:12mm}
+.kapitel h1{font-size:40pt;margin:0}.nr{color:#b5452a;font-weight:600;margin:0}
+.rezept,.wissen{page-break-before:always}
+h2{font-size:22pt;line-height:1.1;margin:0 0 2mm}
+.intro{font-style:italic;color:#5d5148;margin:0 0 4mm;max-width:150mm}
+.leiste{display:flex;flex-wrap:wrap;gap:0;border-top:.4mm solid #2b2420;border-bottom:.4mm solid #2b2420;margin-bottom:6mm}
+.leiste div{flex:1;padding:2mm 3mm;border-right:.2mm solid #cbbfb2}.leiste div:last-child{border:0}
+.leiste span{display:block;font-size:7.5pt;color:#8a7d70}.leiste b{font-size:9.5pt}
+.spalten{display:grid;grid-template-columns:58mm 1fr;gap:8mm}
+.zutaten{background:#f6efe6;padding:4mm;align-self:start;break-inside:avoid}
+.zutaten h3,.zubereitung h3{font-size:11pt;margin:0 0 2mm;color:#b5452a}
+.zutaten h4{font-size:9pt;margin:3mm 0 1mm}
+.zutaten ul{list-style:none;padding:0;margin:0}.zutaten li{padding:1mm 0;border-bottom:.2mm solid #e3d6c6;font-size:9.5pt}
+.zutaten .m{font-weight:600;display:inline-block;min-width:16mm}.zutaten i{color:#8a7d70;font-size:8.5pt;display:block}
+.zubereitung ol{padding-left:6mm;margin:0}.zubereitung li{margin-bottom:2mm}
+.box{border-left:1mm solid #b5452a;padding:1mm 0 1mm 4mm;margin-top:5mm;break-inside:avoid}
+.box h4{margin:0 0 1mm;font-size:9.5pt}.box p,.box ul{margin:0;font-size:9.5pt}.box ul{padding-left:5mm}
+.quelle{font-size:8pt;color:#8a7d70;margin-top:6mm}
+table{width:100%;border-collapse:collapse;font-size:9pt;margin-bottom:4mm;break-inside:avoid}
+th{text-align:left;border-bottom:.4mm solid #2b2420;padding:1.5mm 2mm}td{border-bottom:.2mm solid #e3d6c6;padding:1.5mm 2mm}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+.wissen h3,h3,h4{break-after:avoid}
+.wissen h3{font-size:12pt;color:#b5452a;margin:5mm 0 2mm}
+.register{page-break-before:always}.register ul{list-style:none;padding:0;columns:2;column-gap:8mm;font-size:9pt}.register li{break-inside:avoid;margin-bottom:1.5mm}

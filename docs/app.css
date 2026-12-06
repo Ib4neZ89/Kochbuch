@@ -1,0 +1,61 @@
+/* VOICE warm, handwerklich, ruhig · IDEA ein aufgeschlagenes Kochbuch mit Zutatenspalte · PICTURE Rezeptkarte mit Leiste und Schritten
+   COLOUR Papier #faf6f0, Tinte #2b2420, Paprika #b5452a · TYPE Serif für Text, Inter für Leisten · LAYOUT Liste nach Kapiteln, Rezept zweispaltig ab 760px */
+:root{color-scheme:light dark;--bg:light-dark(#faf6f0,#1c1815);--card:light-dark(#fff,#26211d);--ink:light-dark(#2b2420,#efe7dd);--mut:light-dark(#7a6d61,#a89a8c);--line:light-dark(#e6dacb,#3a332d);--acc:light-dark(#b5452a,#e07a5c);--soft:light-dark(#f3ebe0,#2e2722)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Charter,"Bitstream Charter",Georgia,serif;overflow-x:clip}
+h1,h2,h3,h4,.top,.chips,.leiste,.btn,input,.meta,table,.zutaten{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(4vw,16px);background:var(--bg);border-bottom:1px solid var(--line)}
+.logo{font-weight:700;font-size:18px;text-decoration:none;color:var(--acc)}
+.top nav{display:flex;gap:16px;font-size:15px}.top nav a{text-decoration:none;padding:10px 0}
+#einkaufZahl:not(:empty){background:var(--acc);color:#fff;border-radius:10px;padding:1px 7px;font-size:12px}
+main{max-width:1100px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+.lade{color:var(--mut)}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:8px 0 6px;text-wrap:balance}
+.sub{color:var(--mut);margin:0 0 18px}
+.suche{width:100%;font-size:17px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.suche:focus,.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:9px 14px;font-size:14px;cursor:pointer;min-height:40px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.kap{margin-top:26px}.kap h2{font-size:15px;color:var(--acc);border-bottom:2px solid var(--acc);padding-bottom:6px;margin:0 0 6px}
+.eintrag{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:14px 4px;border-bottom:1px solid var(--line);text-decoration:none}
+.eintrag b{font-size:18px;font-weight:600;font-family:Inter,system-ui,sans-serif}.eintrag span{color:var(--mut);font-size:14px;white-space:nowrap;font-family:Inter,system-ui,sans-serif}
+.eintrag p{margin:2px 0 0;color:var(--mut);font-size:15px}
+.leer{color:var(--mut);padding:30px 0}
+.zurueck{display:inline-block;padding:10px 0;color:var(--mut);text-decoration:none;font-family:Inter,system-ui,sans-serif;font-size:15px}
+.intro{font-style:italic;color:var(--mut);max-width:65ch;margin:0 0 16px}
+.leiste{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);margin-bottom:18px}
+.leiste div{padding:6px 10px;border-right:1px solid var(--line)}.leiste div:last-child{border:0}
+.leiste span{display:block;font-size:12px;color:var(--mut)}.leiste b{font-size:15px;white-space:nowrap}
+.aktionen{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.btn{border:1px solid var(--ink);background:var(--card);color:var(--ink);border-radius:10px;padding:11px 16px;font-size:15px;cursor:pointer;min-height:44px}
+.btn.haupt{background:var(--acc);border-color:var(--acc);color:#fff}
+.portionen{display:flex;align-items:center;gap:8px;font-family:Inter,system-ui,sans-serif;font-size:15px}
+.portionen .btn{width:44px;padding:0;font-size:20px}
+.spalten{display:grid;gap:24px}
+@media(min-width:760px){.spalten{grid-template-columns:300px minmax(0,1fr)}.zutaten{position:sticky;top:70px;align-self:start}}
+.zutaten{background:var(--soft);border-radius:14px;padding:16px 18px}
+.zutaten h3,.zub h3{margin:0 0 8px;font-size:16px;color:var(--acc)}.zutaten h4{margin:14px 0 4px;font-size:14px}
+.zutaten ul{list-style:none;margin:0;padding:0}
+.zutaten li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.zutaten .m{flex:none;width:78px;font-weight:600;font-variant-numeric:tabular-nums}
+.zutaten i{display:block;color:var(--mut);font-size:13px;font-style:normal}
+.zub ol{padding-left:24px;margin:0}.zub li{margin-bottom:12px;padding-left:4px}
+.box{border-left:4px solid var(--acc);padding:2px 0 2px 14px;margin-top:20px}.box h4{margin:0 0 4px;font-size:15px}.box p,.box ul{margin:0}.box ul{padding-left:20px}
+.quelle{color:var(--mut);font-size:14px;margin-top:24px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 18px}
+th{text-align:left;border-bottom:2px solid var(--ink);padding:8px}td{border-bottom:1px solid var(--line);padding:8px}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+.wissen h3{color:var(--acc);margin:22px 0 4px}
+.einkauf li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.einkauf ul{list-style:none;padding:0}.einkauf input{width:22px;height:22px;accent-color:var(--acc)}
+.einkauf li.erledigt span{text-decoration:line-through;color:var(--mut)}
+.kochmodus[hidden]{display:none}
+.kochmodus{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column;padding:max(16px,env(safe-area-inset-top)) max(5vw,16px) 20px}
+.kochmodus .kopf{display:flex;justify-content:space-between;align-items:center;font-family:Inter,system-ui,sans-serif;color:var(--mut)}
+.kochmodus .schritt{flex:1;display:flex;align-items:center;font-size:clamp(24px,4.4vw,40px);line-height:1.3;max-width:900px;margin:0 auto;overflow-y:auto}
+.kochmodus .nav{display:flex;gap:12px}.kochmodus .nav .btn{flex:1;min-height:64px;font-size:18px}
+@media(max-width:600px){table{font-size:13px}.top nav{gap:12px}}
+@media print{.top,.aktionen,.zurueck{display:none}}

@@ -1,0 +1,40 @@
+{
+  "id": "pizzateig-neapolitanisch",
+  "titel": "Neapolitanischer Pizzateig",
+  "kapitel": "Brot & Teige",
+  "beschreibung": "Lange, kühle Gare mit sehr wenig Hefe: Der Teig wird aromatisch, bekömmlich und bläht im heißen Ofen einen luftigen Rand auf.",
+  "portionen": 6,
+  "einheitPortion": "Teiglinge à ca. 275 g",
+  "zeiten": {"vorbereitung": 25, "garen": 2, "ruhen": 1320},
+  "schwierigkeit": "mittel",
+  "tags": ["Teig", "Pizza", "Ofen", "Bäcker"],
+  "zutaten": [
+    {"gruppe": "", "items": [
+      {"menge": 620, "einheit": "g", "zutat": "Wasser", "hinweis": "kalt, ca. 18 °C"},
+      {"menge": 28, "einheit": "g", "zutat": "Salz", "hinweis": "fein"},
+      {"menge": 1000, "einheit": "g", "zutat": "Weizenmehl Tipo 00", "hinweis": "für Pizza, ca. 12–13 % Eiweiß"},
+      {"menge": 1.5, "einheit": "g", "zutat": "Frischhefe", "hinweis": "bei 24 h Gare; wärmer oder kürzer: bis 3 g"}
+    ]}
+  ],
+  "schritte": [
+    "Salz im Wasser auflösen, dann etwa ein Zehntel des Mehls einrühren.",
+    "Hefe hineinbröseln und auflösen, danach das restliche Mehl nach und nach einarbeiten.",
+    "Den Teig 15 Minuten kneten (Maschine: 10 Minuten langsame Stufe), bis er glatt ist und sich dünn ausziehen lässt, ohne zu reißen.",
+    "Abgedeckt 2 Stunden bei Raumtemperatur gehen lassen (Stockgare).",
+    "In 6 Teiglinge à ca. 275 g teilen und straff zu Kugeln formen: die Oberfläche nach unten einschlagen, bis sie gespannt ist.",
+    "Kugeln in einer geölten, verschlossenen Box 18–22 Stunden im Kühlschrank gehen lassen (Stückgare), 2 Stunden vor dem Backen herausnehmen.",
+    "Teigling in Mehl wenden, von der Mitte nach außen mit den Fingern flach drücken, den Rand nicht berühren, und belegen.",
+    "So heiß wie möglich backen: Pizzaofen 430–480 °C ca. 90 Sekunden, Haushaltsofen mit Pizzastein auf höchster Stufe 6–8 Minuten."
+  ],
+  "warum": "Die geringe Hefemenge und die kühle Gare geben Enzymen Zeit, Stärke in Zucker und Eiweiß in Aromastoffe zu zerlegen. Das Salz kommt zuerst ins Wasser, damit es die Hefe nicht direkt trifft und sich gleichmäßig verteilt. Den Rand nicht flach drücken: Dort bleibt das Gas, das in der Hitze den luftigen Cornicione bildet.",
+  "tipps": [
+    "Teigtemperatur nach dem Kneten: 23–25 °C. Wird er wärmer, kälteres Wasser nehmen.",
+    "Kein Nudelholz: Es drückt die Luft aus dem Teig.",
+    "Im Haushaltsofen den Stein 45 Minuten vorheizen und die Pizza auf oberster Schiene unter dem Grill fertig backen."
+  ],
+  "varianten": [
+    "Gleicher Teig am selben Tag: 3 g Hefe, Stückgare 6–8 Stunden bei Raumtemperatur.",
+    "Für Focaccia: 70 % Wasser und 30 g Olivenöl, im Blech gehen lassen."
+  ],
+  "quelle": "Startbeispiel aus der Einrichtung (Claude)"
+}
