@@ -5,28 +5,106 @@
   "beschreibung": "Schweinenacken, über viele Stunden indirekt bei niedriger Temperatur mit Rauch gegart, bis er von selbst zerfällt.",
   "portionen": 8,
   "einheitPortion": "Portionen",
-  "zeiten": {"vorbereitung": 20, "garen": 780, "ruhen": 60},
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 780,
+    "ruhen": 60
+  },
   "schwierigkeit": "mittel",
-  "tags": ["Low & Slow", "Smoken", "Schwein", "Grillmeister"],
+  "tags": [
+    "Low & Slow",
+    "Smoken",
+    "Schwein",
+    "Grillmeister"
+  ],
   "zutaten": [
-    {"gruppe": "Fleisch", "items": [
-      {"menge": 2.5, "einheit": "kg", "zutat": "Schweinenacken", "hinweis": "am Stück, mit Knochen (Boston Butt)"},
-      {"menge": 2, "einheit": "EL", "zutat": "mittelscharfer Senf", "hinweis": "als Haftgrund für den Rub"}
-    ]},
-    {"gruppe": "Rub", "items": [
-      {"menge": 2, "einheit": "EL", "zutat": "brauner Zucker", "hinweis": ""},
-      {"menge": 2, "einheit": "EL", "zutat": "Paprika edelsüß", "hinweis": ""},
-      {"menge": 1, "einheit": "EL", "zutat": "Paprika geräuchert", "hinweis": ""},
-      {"menge": 1, "einheit": "EL", "zutat": "Salz", "hinweis": ""},
-      {"menge": 1, "einheit": "TL", "zutat": "schwarzer Pfeffer", "hinweis": "grob gemahlen"},
-      {"menge": 1, "einheit": "TL", "zutat": "Knoblauchpulver", "hinweis": ""},
-      {"menge": 1, "einheit": "TL", "zutat": "Zwiebelpulver", "hinweis": ""},
-      {"menge": 0.5, "einheit": "TL", "zutat": "Cayennepfeffer", "hinweis": "nach Geschmack"}
-    ]},
-    {"gruppe": "Zum Garen", "items": [
-      {"menge": null, "einheit": "", "zutat": "Räucherholz", "hinweis": "Hickory, Buche oder Obstholz, 3–4 Stücke"},
-      {"menge": 200, "einheit": "ml", "zutat": "Apfelsaft", "hinweis": "zum Besprühen, optional"}
-    ]}
+    {
+      "gruppe": "Fleisch",
+      "items": [
+        {
+          "menge": 2.5,
+          "einheit": "kg",
+          "zutat": "Schweinenacken",
+          "hinweis": "am Stück, mit Knochen (Boston Butt)"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "mittelscharfer Senf",
+          "hinweis": "als Haftgrund für den Rub"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rub",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "brauner Zucker",
+          "hinweis": ""
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Paprika edelsüß",
+          "hinweis": ""
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Paprika geräuchert",
+          "hinweis": ""
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Salz",
+          "hinweis": ""
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "schwarzer Pfeffer",
+          "hinweis": "grob gemahlen"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Knoblauchpulver",
+          "hinweis": ""
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zwiebelpulver",
+          "hinweis": ""
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Cayennepfeffer",
+          "hinweis": "nach Geschmack"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zum Garen",
+      "items": [
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Räucherholz",
+          "hinweis": "Hickory, Buche oder Obstholz, 3–4 Stücke"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Apfelsaft",
+          "hinweis": "zum Besprühen, optional"
+        }
+      ]
+    }
   ],
   "schritte": [
     "Am Vorabend: Nacken trockentupfen, dünn mit Senf einstreichen und rundum kräftig mit dem Rub einreiben. Abgedeckt über Nacht kühl stellen.",
@@ -47,5 +125,8 @@
     "Im Backofen: 120 °C, ohne Rauch, geräuchertes Paprikapulver im Rub erhöhen.",
     "Carolina-Style: mit einer Essig-Chili-Sauce statt BBQ-Sauce servieren."
   ],
-  "quelle": "Startbeispiel aus der Einrichtung (Claude)"
+  "quelle": "Startbeispiel aus der Einrichtung (Claude)",
+  "allergene": [
+    "Senf"
+  ]
 }

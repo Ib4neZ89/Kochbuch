@@ -114,6 +114,9 @@
     "Brauner Geflügelfond: Karkassen und Gemüse vorher bei 220 °C im Ofen rösten, 1 EL Tomatenmark mitrösten."
    ],
    "quelle": "Startbeispiel aus der Einrichtung (Claude)",
+   "allergene": [
+    "Sellerie"
+   ],
    "art": "rezept"
   },
   {
@@ -187,6 +190,9 @@
     "Für Focaccia: 70 % Wasser und 30 g Olivenöl, im Blech gehen lassen."
    ],
    "quelle": "Startbeispiel aus der Einrichtung (Claude)",
+   "allergene": [
+    "Gluten (Weizen)"
+   ],
    "art": "rezept"
   },
   {
@@ -317,6 +323,9 @@
     "Carolina-Style: mit einer Essig-Chili-Sauce statt BBQ-Sauce servieren."
    ],
    "quelle": "Startbeispiel aus der Einrichtung (Claude)",
+   "allergene": [
+    "Senf"
+   ],
    "art": "rezept"
   },
   {

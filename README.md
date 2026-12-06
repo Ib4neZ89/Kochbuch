@@ -43,3 +43,14 @@ Zeiten in Minuten. `menge` als Zahl (oder `null` für „nach Geschmack“), dam
 ## Web-App
 
 Suche über Titel und Zutaten, Filter nach Kapitel, Portionsrechner, Kochmodus (Schritt für Schritt, Bildschirm bleibt an), Einkaufsliste, offline nutzbar, PDF-Download.
+
+## Funktionen der App
+- Portionsrechner mit küchentauglicher Rundung (Löffel auf Viertel, Stückzahlen auf halbe/ganze)
+- Timer: ⏱ neben jeder Zeitangabe in den Schritten, mehrere parallel, Ton/Vibration, läuft weiter beim Seitenwechsel
+- Kochmodus: großer Schritt, Display bleibt an, Zutaten ausklappbar, „Fertig“ zählt als gekocht
+- „Was kann ich kochen?“: vorhandene Zutaten eingeben, Rezepte nach fehlenden Zutaten sortiert (Grundvorrat zählt nicht)
+- Filter: gemerkt, bis 30/60 min, ohne bestimmte Allergene (nur Rezepte mit hinterlegten Allergenen)
+- Merken (★), eigene Notizen, „gekocht“-Zähler je Rezept (nur im Browser gespeichert)
+- Einkaufsliste nach Kategorien, gleiche Zutaten zusammengefasst; Auftrag an die To-Do-App (nur Zutaten)
+- Teilen per Link, offline nutzbar, Druck/PDF
+- Optionale Rezeptfelder: `untertitel`, `allergene` [..], `naehrwerte` {kcal, eiweiss, fett, kohlenhydrate, quelle}

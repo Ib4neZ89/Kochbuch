@@ -5,21 +5,78 @@
   "beschreibung": "Die Basis für Suppen, Risotto und helle Saucen: klar, gelatinereich und mild.",
   "portionen": 2,
   "einheitPortion": "Liter",
-  "zeiten": {"vorbereitung": 20, "garen": 180, "ruhen": 0},
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 180,
+    "ruhen": 0
+  },
   "schwierigkeit": "leicht",
-  "tags": ["Grundrezept", "Fond", "Geflügel", "Grundlagen"],
+  "tags": [
+    "Grundrezept",
+    "Fond",
+    "Geflügel",
+    "Grundlagen"
+  ],
   "zutaten": [
-    {"gruppe": "", "items": [
-      {"menge": 1.5, "einheit": "kg", "zutat": "Hühnerkarkassen und -flügel", "hinweis": "roh"},
-      {"menge": 3, "einheit": "l", "zutat": "Wasser", "hinweis": "kalt"},
-      {"menge": 1, "einheit": "", "zutat": "Zwiebel", "hinweis": "halbiert"},
-      {"menge": 1, "einheit": "", "zutat": "Karotte", "hinweis": "grob geschnitten"},
-      {"menge": 0.25, "einheit": "", "zutat": "Knollensellerie", "hinweis": "grob geschnitten"},
-      {"menge": 1, "einheit": "", "zutat": "Lauch", "hinweis": "nur das Weiße"},
-      {"menge": 2, "einheit": "", "zutat": "Lorbeerblätter", "hinweis": ""},
-      {"menge": 5, "einheit": "", "zutat": "Pfefferkörner", "hinweis": "weiß oder schwarz"},
-      {"menge": null, "einheit": "", "zutat": "Petersilienstiele und Thymian", "hinweis": "ein kleiner Bund"}
-    ]}
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.5,
+          "einheit": "kg",
+          "zutat": "Hühnerkarkassen und -flügel",
+          "hinweis": "roh"
+        },
+        {
+          "menge": 3,
+          "einheit": "l",
+          "zutat": "Wasser",
+          "hinweis": "kalt"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "halbiert"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Karotte",
+          "hinweis": "grob geschnitten"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "",
+          "zutat": "Knollensellerie",
+          "hinweis": "grob geschnitten"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Lauch",
+          "hinweis": "nur das Weiße"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Lorbeerblätter",
+          "hinweis": ""
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Pfefferkörner",
+          "hinweis": "weiß oder schwarz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Petersilienstiele und Thymian",
+          "hinweis": "ein kleiner Bund"
+        }
+      ]
+    }
   ],
   "schritte": [
     "Karkassen kalt abspülen, in einen hohen Topf legen und mit dem kalten Wasser bedecken.",
@@ -37,5 +94,8 @@
   "varianten": [
     "Brauner Geflügelfond: Karkassen und Gemüse vorher bei 220 °C im Ofen rösten, 1 EL Tomatenmark mitrösten."
   ],
-  "quelle": "Startbeispiel aus der Einrichtung (Claude)"
+  "quelle": "Startbeispiel aus der Einrichtung (Claude)",
+  "allergene": [
+    "Sellerie"
+  ]
 }

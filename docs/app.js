@@ -1,18 +1,77 @@
 {
 const app = document.getElementById('app');
 const km = document.getElementById('kochmodus');
-let daten = null, filter = 'Alle', suche = '';
+let daten = null, filter = 'Alle', suche = '', vorrat = '', nurFav = false, maxZeit = 0;
+const ohne = new Set();
 const lsGet = (k, d) => { try { return JSON.parse(localStorage.getItem('kb-' + k)) ?? d; } catch (e) { return d; } };
 const lsSet = (k, v) => { try { localStorage.setItem('kb-' + k, JSON.stringify(v)); } catch (e) {} };
 let einkauf = lsGet('einkauf', []);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
+// Zählbares (Stück, Zehen, Gläser …) ab 3 auf ganze, darunter auf halbe Stücke runden
+const ZAEHLBAR = ['', 'Stk', 'Zehe', 'Zehen', 'Dose', 'Dosen', 'Glas', 'kl. Glas', 'Bund', 'Pck.', 'Pkt.', 'Scheibe', 'Scheiben', 'Becher', 'Blatt', 'Zweig', 'Zweige'];
+const nimm = id => lsGet(id, []);
+const gemerkt = id => nimm('fav').includes(id);
+
+// ---------- Timer: erkennt Zeitangaben in Arbeitsschritten ----------
+const ZEIT_RE = /(\d+(?:[,.]\d+)?½?|½)(?:\s*(?:–|-|bis)\s*(\d+(?:[,.]\d+)?½?))?\s*(Sekunden|Minuten|Minute|Min\.?|Stunden|Stunde|Std\.?)(?![a-zäöü])/g;
+const zahl = t => t === '½' ? 0.5 : parseFloat(t.replace('½', '').replace(',', '.') || '0') + (t.includes('½') ? 0.5 : 0);
+function mitTimern(text, name) {
+  return esc(text).replace(ZEIT_RE, (m, a, b, u) => {
+    const f = /^Sek/.test(u) ? 1 / 60 : /^St/.test(u) ? 60 : 1;
+    const min = zahl(a) * f;
+    return `${m}<button class="timerbtn" data-min="${min}" data-name="${esc(name)}" aria-label="Timer ${esc(m)} starten">⏱</button>`;
+  });
+}
+let timer = lsGet('timer', []);
+const timerLeiste = document.createElement('div'); timerLeiste.className = 'timerleiste'; document.body.appendChild(timerLeiste);
+function piep() {
+  try { const ac = new (window.AudioContext || window.webkitAudioContext)(); [0, .4, .8].forEach(t => { const o = ac.createOscillator(), g = ac.createGain(); o.frequency.value = 880; o.connect(g); g.connect(ac.destination); g.gain.setValueAtTime(.3, ac.currentTime + t); o.start(ac.currentTime + t); o.stop(ac.currentTime + t + .25); }); } catch (e) {}
+  navigator.vibrate?.([300, 150, 300, 150, 300]);
+}
+function timerStart(min, name) {
+  timer.push({ ende: Date.now() + min * 60000, name, min, gemeldet: false });
+  lsSet('timer', timer); Notification?.permission === 'default' && Notification.requestPermission?.().catch?.(() => {}); timerTick();
+}
+function timerTick() {
+  const jetzt = Date.now();
+  for (const t of timer) if (!t.gemeldet && t.ende <= jetzt) { t.gemeldet = true; lsSet('timer', timer); piep(); try { if (Notification.permission === 'granted') new Notification('Timer abgelaufen', { body: t.name }); } catch (e) {} }
+  timerLeiste.innerHTML = timer.map((t, n) => { const rest = Math.max(0, Math.round((t.ende - jetzt) / 1000)); const h = Math.floor(rest / 3600), m = Math.floor(rest % 3600 / 60), s = rest % 60;
+    return `<div class="${rest ? '' : 'fertig'}"><span>${esc(t.name)}</span><b>${rest ? (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(s).padStart(2, '0') : 'Fertig!'}</b><button data-t="${n}" aria-label="Timer entfernen">✕</button></div>`; }).join('');
+  timerLeiste.hidden = !timer.length;
+}
+timerLeiste.addEventListener('click', e => { const b = e.target.closest('button[data-t]'); if (b) { timer.splice(+b.dataset.t, 1); lsSet('timer', timer); timerTick(); } });
+document.addEventListener('click', e => { const b = e.target.closest('.timerbtn'); if (b) { timerStart(+b.dataset.min, b.dataset.name); b.classList.add('laeuft'); } });
+setInterval(timerTick, 1000);
+
+// ---------- Einkaufsliste: Kategorien ----------
+const KATEGORIEN = [
+  ['Gewürze & Saucen', ['sauce', 'sosse', 'paste', 'essig', 'senf', 'ketchup', 'pulver', 'gewurz', 'salz', 'pfeffer', 'lorbeer', 'paprika edelsu', 'paprika gerauchert']],
+  ['Konserven & Gläser', ['kokosmilch', 'erdnussbutter', 'bambus', 'maiskolbchen', 'tomatenmark', 'passiert', 'dose']],
+  ['Fleisch & Fisch', ['hahnchen', 'huhn', 'huhner', 'pute', 'schwein', 'rind', 'hack', 'fleisch', 'lachs', 'fisch', 'speck', 'wurst', 'nacken', 'karkasse']],
+  ['Getränke', ['saft', 'wein', 'bier']],
+  ['Kühlregal', ['milch', 'sahne', 'butter', 'kase', 'joghurt', 'quark', 'hefe', 'schmand', 'creme', 'mozzarella', 'parmesan']],
+  ['Trockenwaren', ['reis', 'nudel', 'pasta', 'spaghetti', 'mehl', 'zucker', 'gries', 'linse', 'haferflocken', 'semmelbrosel', 'ol']],
+  ['Obst & Gemüse', ['paprika', 'zwiebel', 'knoblauch', 'ingwer', 'tomate', 'kartoffel', 'karotte', 'mohre', 'salat', 'lauch', 'sellerie', 'zitrone', 'limette', 'apfel', 'basilikum', 'petersilie', 'kohl', 'gurke', 'pilz', 'champignon', 'zucchini', 'spinat', 'chili', 'schnittlauch', 'thymian', 'rosmarin', 'krauter', 'zitronengras']],
+];
+function kategorie(z) {
+  const n = norm(z);
+  if (/(^|\s)eier?(\s|$)/.test(n)) return 'Kühlregal';
+  for (const [k, w] of KATEGORIEN) if (w.some(x => x === 'ol' ? /ol$/.test(n) : n.includes(x))) return k;
+  return 'Sonstiges';
+}
+// Grundvorrat wird bei „Was kann ich kochen?“ nicht als fehlend gezählt
+// dazu getrocknete Gewürze (Pulver, Paprika edelsüß/geräuchert, Pfeffer, Lorbeer), damit „Paprika“ nicht Paprikapulver trifft
+const istVorrat = z => { const n = norm(z); return /(^|\s)(salz|wasser|zucker)$/.test(n) || /ol$/.test(n) || /pfeffer|pulver|edelsu|gerauchert|lorbeer|gewurz/.test(n); };
+
 function menge(m, einheit) {
   if (m == null) return '';
   // küchentauglich runden: Löffel, Stück und Liter auf Viertel, Gramm/Milliliter ganzzahlig (ab 100 auf 5), sonst eine Nachkommastelle
   let r;
-  if (['EL', 'TL', '', 'Stk', 'l', 'Prise'].includes(einheit ?? '')) r = Math.max(0.25, Math.round(m * 4) / 4);
+  const e = einheit ?? '';
+  if (['EL', 'TL', 'l', 'Prise'].includes(e)) r = Math.max(0.25, Math.round(m * 4) / 4);
+  else if (ZAEHLBAR.includes(e)) r = m < 1 ? Math.max(0.25, Math.round(m * 4) / 4) : m < 3 ? Math.round(m * 2) / 2 : Math.round(m);
   else if (['g', 'ml'].includes(einheit)) r = m >= 100 ? Math.round(m / 5) * 5 : m >= 10 ? Math.round(m) : Math.round(m * 2) / 2;
   else r = Math.round(m * 10) / 10;
   const g = Math.trunc(r), rest = Math.round((r - g) * 100) / 100;
@@ -29,25 +88,52 @@ function gesamt(r) { const z = r.zeiten || {}; return (z.vorbereitung || 0) + (z
 
 function zaehleEinkauf() { document.getElementById('einkaufZahl').textContent = einkauf.filter(x => !x.erledigt).length || ''; }
 
+function vorratsTreffer(r, begriffe) {
+  const zut = r.zutaten.flatMap(g => g.items.map(i => i.zutat)).filter((z, n, a) => a.indexOf(z) === n);
+  const pruef = zut.filter(z => !istVorrat(z));
+  const da = pruef.filter(z => begriffe.some(t => norm(z).includes(t)));
+  return { da, fehlt: pruef.filter(z => !da.includes(z)) };
+}
 function liste() {
   const q = norm(suche);
-  const treffer = daten.eintraege.filter(x => (filter === 'Alle' || x.kapitel === filter) && (!q || norm(JSON.stringify([x.titel, x.beschreibung, x.tags, x.zutaten])).includes(q)));
+  const begriffe = vorrat.split(/[,;\n]+/).map(t => norm(t.trim())).filter(t => t.length >= 3);
+  const favs = nimm('fav');
+  const alleAllergene = [...new Set(daten.eintraege.flatMap(x => x.allergene || []))].sort();
+  const treffer = daten.eintraege.filter(x => (filter === 'Alle' || x.kapitel === filter)
+    && (!q || norm(JSON.stringify([x.titel, x.untertitel, x.beschreibung, x.tags, x.zutaten])).includes(q))
+    && (!nurFav || favs.includes(x.id))
+    && (!maxZeit || (x.art === 'rezept' && gesamt(x) && gesamt(x) <= maxZeit))
+    && (!ohne.size || (x.art === 'rezept' && x.allergene && !x.allergene.some(a => ohne.has(a)))));
   const kapMit = daten.kapitel.filter(k => daten.eintraege.some(x => x.kapitel === k));
+  const zeile = x => `<a class="eintrag" href="#${esc(x.id)}"><div><b>${favs.includes(x.id) ? '<span class="stern">★</span> ' : ''}${esc(x.titel)}</b><p>${esc(x.beschreibung || '')}</p></div><span>${x.art === 'rezept' ? esc(dauer(gesamt(x))) : 'Wissen'}</span></a>`;
   let html = `<h1>Unser Kochbuch</h1><p class="sub">${daten.eintraege.filter(x => x.art === 'rezept').length} Rezepte · Stand ${esc(daten.stand)}</p>
   <input class="suche" id="suche" type="search" placeholder="Rezept oder Zutat suchen …" value="${esc(suche)}" aria-label="Suche">
-  <div class="chips">${['Alle', ...kapMit].map(k => `<button class="chip" data-k="${esc(k)}" aria-pressed="${k === filter}">${esc(k)}</button>`).join('')}</div>`;
-  if (!treffer.length) html += `<p class="leer">Nichts gefunden. Anderen Begriff versuchen oder Filter auf „Alle“ stellen.</p>`;
+  <div class="chips">${['Alle', ...kapMit].map(k => `<button class="chip" data-k="${esc(k)}" aria-pressed="${k === filter}">${esc(k)}</button>`).join('')}</div>
+  <div class="chips filter"><button class="chip" id="fFav" aria-pressed="${nurFav}">★ Gemerkt</button>${[30, 60].map(m => `<button class="chip" data-z="${m}" aria-pressed="${maxZeit === m}">bis ${m} min</button>`).join('')}${alleAllergene.map(a => `<button class="chip" data-a="${esc(a)}" aria-pressed="${ohne.has(a)}">ohne ${esc(a)}</button>`).join('')}</div>
+  ${ohne.size ? '<p class="hinweis">Rezepte ohne hinterlegte Allergene sind ausgeblendet.</p>' : ''}
+  <details class="vorrat" ${vorrat ? 'open' : ''}><summary>Was kann ich kochen?</summary><label for="vorrat">Was ist da? Zutaten mit Komma trennen. Salz, Pfeffer, Zucker, Öl und Wasser zählen als Vorrat.</label><input class="suche" id="vorrat" placeholder="z. B. Hähnchen, Paprika, Reis" value="${esc(vorrat)}"></details>`;
+  if (begriffe.length) {
+    const rang = daten.eintraege.filter(x => x.art === 'rezept').map(r => ({ r, ...vorratsTreffer(r, begriffe) })).filter(x => x.da.length).sort((a, b) => a.fehlt.length - b.fehlt.length || b.da.length - a.da.length);
+    html += `<section class="kap"><h2>Passt zu deinem Vorrat</h2>${rang.length ? rang.map(x => `<a class="eintrag" href="#${esc(x.r.id)}"><div><b>${esc(x.r.titel)}</b><p>${x.fehlt.length ? 'Es fehlt: ' + esc(x.fehlt.join(', ')) : 'Alles da.'}</p></div><span>${x.da.length} von ${x.da.length + x.fehlt.length}</span></a>`).join('') : '<p class="leer">Kein Rezept enthält diese Zutaten.</p>'}</section>`;
+  }
+  if (!treffer.length) html += `<p class="leer">Nichts gefunden. Anderen Begriff versuchen oder Filter zurücksetzen.</p>`;
   for (const k of daten.kapitel) {
     const t = treffer.filter(x => x.kapitel === k).sort((a, b) => a.titel.localeCompare(b.titel, 'de'));
-    if (!t.length) continue;
-    html += `<section class="kap"><h2>${esc(k)}</h2>${t.map(x => `<a class="eintrag" href="#${esc(x.id)}"><div><b>${esc(x.titel)}</b><p>${esc(x.beschreibung || '')}</p></div><span>${x.art === 'rezept' ? esc(dauer(gesamt(x))) : 'Wissen'}</span></a>`).join('')}</section>`;
+    if (t.length) html += `<section class="kap"><h2>${esc(k)}</h2>${t.map(zeile).join('')}</section>`;
   }
   app.innerHTML = html;
+  const fokus = (id, v) => { const n = document.getElementById(id); n.focus(); n.setSelectionRange(v, v); };
   const s = document.getElementById('suche');
-  s.addEventListener('input', () => { suche = s.value; const pos = s.selectionStart; liste(); const n = document.getElementById('suche'); n.focus(); n.setSelectionRange(pos, pos); });
-  app.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => { filter = c.dataset.k; liste(); }));
+  s.addEventListener('input', () => { suche = s.value; const pos = s.selectionStart; liste(); fokus('suche', pos); });
+  const v = document.getElementById('vorrat');
+  v.addEventListener('input', () => { vorrat = v.value; const pos = v.selectionStart; liste(); fokus('vorrat', pos); });
+  app.querySelectorAll('.chip[data-k]').forEach(c => c.addEventListener('click', () => { filter = c.dataset.k; liste(); }));
+  app.querySelectorAll('.chip[data-z]').forEach(c => c.addEventListener('click', () => { maxZeit = maxZeit === +c.dataset.z ? 0 : +c.dataset.z; liste(); }));
+  app.querySelectorAll('.chip[data-a]').forEach(c => c.addEventListener('click', () => { ohne.has(c.dataset.a) ? ohne.delete(c.dataset.a) : ohne.add(c.dataset.a); liste(); }));
+  document.getElementById('fFav').onclick = () => { nurFav = !nurFav; liste(); };
 }
 
+function gekocht(id) { const g = nimm('gekocht-' + id), heute = new Date().toLocaleDateString('de-DE'); if (g[g.length - 1] !== heute) { g.push(heute); lsSet('gekocht-' + id, g); } }
 function rezept(r) {
   let port = lsGet('port-' + r.id, r.portionen);
   const zeichne = () => {
@@ -60,20 +146,29 @@ function rezept(r) {
     <div class="leiste">${leiste.map(([a, b]) => `<div><span>${esc(a)}</span><b>${esc(b)}</b></div>`).join('')}</div>
     <div class="aktionen">
       <button class="btn haupt" id="kochen">Kochmodus</button><button class="btn" id="liste">Auf die Einkaufsliste</button><a class="btn" id="todo" href="#" target="_blank" rel="noopener">An To-Do-Einkaufsliste</a>
+      <button class="btn" id="merken" aria-pressed="${gemerkt(r.id)}">${gemerkt(r.id) ? '★ Gemerkt' : '☆ Merken'}</button><button class="btn" id="teilen">Teilen</button>
     </div>
     <div class="spalten"><aside class="zutaten"><h3>Zutaten</h3><div class="portionen"><span>Für <b>${port}</b> ${esc(r.einheitPortion || 'Portionen')}</span><button class="btn" id="minus" aria-label="weniger Portionen">−</button><button class="btn" id="plus" aria-label="mehr Portionen">+</button></div>${r.zutaten.map(g => (g.gruppe ? `<h4>${esc(g.gruppe)}</h4>` : '') + `<ul>${g.items.map(i => `<li><span class="m">${esc(menge(i.menge == null ? null : i.menge * f, i.einheit))} ${esc(i.einheit)}</span><span>${esc(i.zutat)}${i.hinweis ? `<i>${esc(i.hinweis)}</i>` : ''}</span></li>`).join('')}</ul>`).join('')}${r.allergene?.length ? `<p class="allergene"><b>Allergene</b> ${r.allergene.map(esc).join(' · ')}</p>` : ''}</aside>
-    <div class="zub"><h3>Zubereitung</h3><ol>${r.schritte.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
+    <div class="zub"><h3>Zubereitung</h3><ol>${r.schritte.map((s, n) => `<li>${mitTimern(s, r.titel + ' · Schritt ' + (n + 1))}</li>`).join('')}</ol>
+    <p class="hinweis">⏱ neben einer Zeitangabe startet einen Timer.</p>
     ${r.warum ? `<div class="box"><h4>Warum es funktioniert</h4><p>${esc(r.warum)}</p></div>` : ''}
     ${r.tipps?.length ? `<div class="box"><h4>Tipps</h4><ul>${r.tipps.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
     ${r.varianten?.length ? `<div class="box"><h4>Varianten</h4><ul>${r.varianten.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
     ${nw ? `<h3 class="nwkopf">Nährwerte pro Portion</h3><div class="naehrwerte">${[['Energie', nw.kcal, 'kcal'], ['Eiweiß', nw.eiweiss, 'g'], ['Fett', nw.fett, 'g'], ['Kohlenhydrate', nw.kohlenhydrate, 'g']].filter(x => x[1] != null).map(([a, b, c]) => `<div><b>${String(b).replace('.', ',')} ${c}</b><span>${a}</span></div>`).join('')}</div>${nw.quelle ? `<p class="quelle">${esc(nw.quelle)}</p>` : ''}` : ''}
+    <div class="box eigen"><h4>Meine Notizen</h4><textarea id="notiz" rows="3" placeholder="z. B. weniger Currypaste, Kinder mochten es">${esc(lsGet('notiz-' + r.id, ''))}</textarea>
+    <p class="gekocht">${(() => { const g = nimm('gekocht-' + r.id); return g.length ? `Gekocht: ${g.length}×, zuletzt am ${esc(g[g.length - 1])}` : 'Noch nicht gekocht.'; })()} <button class="btn klein" id="gekocht">Heute gekocht</button></p></div>
     ${r.quelle ? `<p class="quelle">Quelle: ${esc(r.quelle)}</p>` : ''}</div></div>`;
     document.getElementById('minus').onclick = () => { if (port > 1) { port--; lsSet('port-' + r.id, port); zeichne(); } };
     document.getElementById('plus').onclick = () => { port++; lsSet('port-' + r.id, port); zeichne(); };
-    document.getElementById('kochen').onclick = () => kochmodus(r);
+    document.getElementById('kochen').onclick = () => kochmodus(r, f);
+    document.getElementById('merken').onclick = () => { const l = nimm('fav'); lsSet('fav', l.includes(r.id) ? l.filter(x => x !== r.id) : [...l, r.id]); zeichne(); };
+    document.getElementById('teilen').onclick = e => { const url = location.href.split('#')[0] + '#' + r.id;
+      if (navigator.share) navigator.share({ title: r.titel, url }).catch(() => {}); else navigator.clipboard?.writeText(url).then(() => e.target.textContent = 'Link kopiert ✓', () => {}); };
+    document.getElementById('notiz').oninput = e => lsSet('notiz-' + r.id, e.target.value);
+    document.getElementById('gekocht').onclick = () => { gekocht(r.id); zeichne(); };
     document.getElementById('todo').href = todoLink(r, port, f);
     document.getElementById('liste').onclick = e => {
-      for (const g of r.zutaten) for (const i of g.items) einkauf.push({ text: `${menge(i.menge == null ? null : i.menge * f, i.einheit)} ${i.einheit} ${i.zutat}`.trim(), rezept: r.titel, erledigt: false });
+      for (const g of r.zutaten) for (const i of g.items) einkauf.push({ menge: i.menge == null ? null : i.menge * f, einheit: i.einheit || '', zutat: i.zutat, rezept: r.titel, erledigt: false });
       lsSet('einkauf', einkauf); zaehleEinkauf(); e.target.textContent = 'Hinzugefügt ✓';
     };
   };
@@ -85,14 +180,25 @@ function wissen(w) {
   ${w.abschnitte.map(a => `<h3>${esc(a.titel)}</h3>${a.text ? `<p>${esc(a.text)}</p>` : ''}${a.tabelle ? `<table><thead><tr>${a.tabelle[0].map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${a.tabelle.slice(1).map(z => `<tr>${z.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>` : ''}`).join('')}</div>`;
 }
 
+const einkaufText = x => x.text ?? `${menge(x.menge, x.einheit)} ${x.einheit} ${x.zutat}`.replace(/\s+/g, ' ').trim();
 function einkaufsliste() {
+  // gleiche Zutat mit gleicher Einheit (offen) zusammenfassen, nach Kategorien gruppieren
+  const zeilen = [];
+  einkauf.forEach((x, n) => {
+    const key = x.text ? 't' + n : [x.erledigt, norm(x.zutat), x.einheit].join('|');
+    let z = zeilen.find(z => z.key === key);
+    if (!z) zeilen.push(z = { key, idx: [], menge: x.menge, einheit: x.einheit, zutat: x.zutat, text: x.text, rezepte: new Set(), erledigt: x.erledigt, kat: x.text ? 'Sonstiges' : kategorie(x.zutat) });
+    else if (z.menge != null && x.menge != null) z.menge += x.menge; else if (x.menge != null) z.menge = x.menge;
+    z.idx.push(n); z.rezepte.add(x.rezept);
+  });
+  const kats = [...KATEGORIEN.map(k => k[0]), 'Sonstiges'].filter(k => zeilen.some(z => z.kat === k));
   app.innerHTML = `<a class="zurueck" href="#">← Übersicht</a><div class="einkauf"><h1>Einkaufsliste</h1>
-  ${einkauf.length ? `<ul>${einkauf.map((x, n) => `<li class="${x.erledigt ? 'erledigt' : ''}"><input type="checkbox" data-n="${n}" ${x.erledigt ? 'checked' : ''} aria-label="erledigt"><span>${esc(x.text)} <small style="color:var(--mut)">· ${esc(x.rezept)}</small></span></li>`).join('')}</ul>
+  ${zeilen.length ? kats.map(k => `<h3>${esc(k)}</h3><ul>${zeilen.filter(z => z.kat === k).sort((a, b) => a.erledigt - b.erledigt).map(z => `<li class="${z.erledigt ? 'erledigt' : ''}"><input type="checkbox" data-n="${z.idx.join(',')}" ${z.erledigt ? 'checked' : ''} aria-label="erledigt"><span>${esc(einkaufText(z))} <small>· ${esc([...z.rezepte].join(', '))}</small></span></li>`).join('')}</ul>`).join('') + `
   <div class="aktionen"><button class="btn" id="kopieren">Liste kopieren</button><button class="btn" id="erledigteWeg">Erledigte entfernen</button><button class="btn" id="alleWeg">Alles leeren</button></div>` : '<p class="leer">Noch leer. Im Rezept „Auf die Einkaufsliste“ tippen.</p>'}</div>`;
-  app.querySelectorAll('input[data-n]').forEach(c => c.addEventListener('change', () => { einkauf[c.dataset.n].erledigt = c.checked; lsSet('einkauf', einkauf); zaehleEinkauf(); einkaufsliste(); }));
+  app.querySelectorAll('input[data-n]').forEach(c => c.addEventListener('change', () => { c.dataset.n.split(',').forEach(n => einkauf[n].erledigt = c.checked); lsSet('einkauf', einkauf); zaehleEinkauf(); einkaufsliste(); }));
   const b = id => document.getElementById(id);
   if (b('kopieren')) {
-    b('kopieren').onclick = e => navigator.clipboard.writeText(einkauf.filter(x => !x.erledigt).map(x => '• ' + x.text).join('\n')).then(() => e.target.textContent = 'Kopiert ✓', () => e.target.textContent = 'Kopieren nicht möglich');
+    b('kopieren').onclick = e => navigator.clipboard.writeText(kats.map(k => { const o = zeilen.filter(z => z.kat === k && !z.erledigt); return o.length ? k + ':\n' + o.map(z => '• ' + einkaufText(z)).join('\n') : ''; }).filter(Boolean).join('\n\n')).then(() => e.target.textContent = 'Kopiert ✓', () => e.target.textContent = 'Kopieren nicht möglich');
     b('erledigteWeg').onclick = () => { einkauf = einkauf.filter(x => !x.erledigt); lsSet('einkauf', einkauf); zaehleEinkauf(); einkaufsliste(); };
     b('alleWeg').onclick = () => { einkauf = []; lsSet('einkauf', einkauf); zaehleEinkauf(); einkaufsliste(); };
   }
@@ -111,18 +217,21 @@ function todoLink(r, port, f) {
 }
 
 let wakeLock = null;
-function kochmodus(r) {
+function kochmodus(r, f = 1) {
+  let zutatenAuf = false;
   let n = 0;
   const zu = () => { km.hidden = true; document.removeEventListener('keydown', taste); wakeLock?.release?.(); wakeLock = null; };
   const taste = e => { if (e.key === 'ArrowRight') geh(1); else if (e.key === 'ArrowLeft') geh(-1); else if (e.key === 'Escape') zu(); };
   const geh = d => { n = Math.max(0, Math.min(r.schritte.length - 1, n + d)); zeichne(); };
   const zeichne = () => {
     km.innerHTML = `<div class="kopf"><span>${esc(r.titel)} · Schritt ${n + 1} von ${r.schritte.length}</span><button class="btn" id="kmZu">Schließen</button></div>
-    <div class="schritt"><p>${esc(r.schritte[n])}</p></div>
+    <div class="schritt"><p>${mitTimern(r.schritte[n], r.titel + ' · Schritt ' + (n + 1))}</p></div>
+    <details class="kmzutaten" ${zutatenAuf ? 'open' : ''}><summary>Zutaten</summary><ul>${r.zutaten.flatMap(g => g.items).map(i => `<li><b>${esc(menge(i.menge == null ? null : i.menge * f, i.einheit))} ${esc(i.einheit)}</b> ${esc(i.zutat)}</li>`).join('')}</ul></details>
     <div class="nav"><button class="btn" id="kmZurueck" ${n === 0 ? 'disabled' : ''}>← Zurück</button><button class="btn haupt" id="kmWeiter">${n === r.schritte.length - 1 ? 'Fertig' : 'Weiter →'}</button></div>`;
     km.querySelector('#kmZu').onclick = zu;
     km.querySelector('#kmZurueck').onclick = () => geh(-1);
-    km.querySelector('#kmWeiter').onclick = () => n === r.schritte.length - 1 ? zu() : geh(1);
+    km.querySelector('#kmWeiter').onclick = () => { if (n === r.schritte.length - 1) { gekocht(r.id); zu(); route(); } else geh(1); };
+    km.querySelector('.kmzutaten').ontoggle = e => zutatenAuf = e.target.open;
   };
   km.hidden = false; zeichne(); document.addEventListener('keydown', taste);
   navigator.wakeLock?.request('screen').then(w => wakeLock = w, () => {});
