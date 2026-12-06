@@ -97,7 +97,8 @@ function einkaufsliste() {
   }
 }
 
-// Einkaufsauftrag an die To-Do-App (Format mit der To-Do-Session abgestimmt, 06.12.2026)
+// Einkaufsauftrag an die To-Do-App (Format mit der To-Do-Session abgestimmt, 06.12.2026).
+// Nur Zutaten (Menge, Einheit, Name) – keine Hinweise, Schritte oder Tipps (Anweisung Benutzer).
 const TODO_APP = 'https://ib4nez89.github.io/To-Do-List-App/';
 function todoLink(r, port, f) {
   const o = { rezept: r.titel, id: r.id, portionen: port, zutaten: r.zutaten.flatMap(g => g.items.map(i => {
