@@ -19,7 +19,7 @@ python3 tools/build.py
 
 ## Kapitel
 
-Grundlagen · Vorspeisen & Salate · Suppen · Fleisch · Geflügel · Fisch · Vegetarisch · Beilagen · Saucen & Fonds · Grill · Brot & Teige · Gebäck & Torten · Desserts · Anhang
+Grundlagen · Vorspeisen & Salate · Suppen · Fleisch · Geflügel · Fisch · Vegetarisch · Beilagen · Saucen & Fonds · Gewürze (Rubrik Gewürzmischungen) · Grill · Brot & Teige · Gebäck & Torten · Desserts · Anhang
 
 ## Rezeptformat
 
@@ -53,4 +53,4 @@ Suche über Titel und Zutaten, Filter nach Kapitel, Portionsrechner, Kochmodus (
 - Merken (★), eigene Notizen, „gekocht“-Zähler je Rezept (nur im Browser gespeichert)
 - Einkaufsliste nach Kategorien, gleiche Zutaten zusammengefasst; Auftrag an die To-Do-App (nur Zutaten)
 - Teilen per Link, offline nutzbar, Druck/PDF
-- Optionale Rezeptfelder: `untertitel`, `allergene` [..], `naehrwerte` {kcal, eiweiss, fett, kohlenhydrate, quelle}
+- Optionale Rezeptfelder: `rubrik` (Unterabschnitt im Kapitel, z. B. „Gewürzmischungen“), `untertitel`, `allergene` [..], `naehrwerte` {kcal, eiweiss, fett, kohlenhydrate, quelle}

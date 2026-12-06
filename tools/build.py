@@ -7,7 +7,7 @@ import json, glob, os, sys, html, subprocess, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KAPITEL = ["Grundlagen", "Vorspeisen & Salate", "Suppen", "Fleisch", "Geflügel", "Fisch", "Vegetarisch",
-           "Beilagen", "Saucen & Fonds", "Grill", "Brot & Teige", "Gebäck & Torten", "Desserts", "Anhang"]
+           "Beilagen", "Saucen & Fonds", "Gewürze", "Grill", "Brot & Teige", "Gebäck & Torten", "Desserts", "Anhang"]
 
 def lade(ordner, art):
     out = []
@@ -82,7 +82,10 @@ def druck(eintraege, stand):
         kapnr += 1
         inhalt += f"<section class=kapitel id=kap{kapnr}><p class=nr>Kapitel {kapnr}</p><h1>{e(k)}</h1></section>"
         toc += f"<li class=k><a href='#kap{kapnr}'>{kapnr}. {e(k)}</a></li>"
-        for x in sorted(nach_kap[k], key=lambda x: x["titel"]):
+        rub = None
+        for x in sorted(nach_kap[k], key=lambda x: (x.get("rubrik", ""), x["titel"])):
+            if x.get("rubrik", "") != (rub or ""):
+                rub = x.get("rubrik", ""); toc += f"<li class=r>{e(rub)}</li>"
             inhalt += rezept_html(x) if x["art"] == "rezept" else wissen_html(x)
             toc += f"<li><a href='#{e(x['id'])}'>{e(x['titel'])}</a></li>"
     # Register nach Zutaten

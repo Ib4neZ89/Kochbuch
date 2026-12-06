@@ -1,0 +1,50 @@
+{
+  "id": "studenten-gyros",
+  "titel": "Studenten-Gyros",
+  "untertitel": "Einfach, günstig und mit Glück schneller als der Lieferservice",
+  "kapitel": "Fleisch",
+  "beschreibung": "Minutensteaks mit Kräuterpaste und Zwiebeln geschichtet, im Ofen gegart und danach klein geschnitten. Dazu ein schnelles Tzatziki.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {"vorbereitung": 20, "garen": 30, "ruhen": 0},
+  "schwierigkeit": "simpel",
+  "tags": ["gyros", "griechisch", "ofen", "tzatziki", "günstig"],
+  "allergene": ["Milch"],
+  "naehrwerte": {"kcal": 462, "eiweiss": 43.2, "fett": 26, "kohlenhydrate": 11.7, "quelle": "laut Chefkoch, pro Portion"},
+  "zutaten": [
+    {"gruppe": "Gewürzmischung", "items": [
+      {"menge": 1, "einheit": "EL", "zutat": "Majoran"},
+      {"menge": 1, "einheit": "EL", "zutat": "Paprikapulver rosenscharf"},
+      {"menge": 1, "einheit": "EL", "zutat": "Oregano"},
+      {"menge": 1.5, "einheit": "EL", "zutat": "Thymian"},
+      {"menge": 1, "einheit": "TL", "zutat": "Rosmarin"},
+      {"menge": 0.5, "einheit": "TL", "zutat": "Koriander"},
+      {"menge": 2, "einheit": "TL", "zutat": "Salz"},
+      {"menge": 2, "einheit": "Zehen", "zutat": "Knoblauch"},
+      {"menge": null, "einheit": "", "zutat": "Öl", "hinweis": "ca. 1–2 EL"}
+    ]},
+    {"gruppe": "Fleisch", "items": [
+      {"menge": 400, "einheit": "g", "zutat": "Minutensteaks"},
+      {"menge": 1, "einheit": "", "zutat": "Zwiebel"}
+    ]},
+    {"gruppe": "Tzatziki", "items": [
+      {"menge": 250, "einheit": "g", "zutat": "Quark"},
+      {"menge": 200, "einheit": "g", "zutat": "saure Sahne"},
+      {"menge": 0.5, "einheit": "", "zutat": "Salatgurke"},
+      {"menge": 2, "einheit": "Zehen", "zutat": "Knoblauch"},
+      {"menge": 0.5, "einheit": "TL", "zutat": "Salz"},
+      {"menge": null, "einheit": "", "zutat": "Pfeffer"},
+      {"menge": null, "einheit": "", "zutat": "Zitronensaft", "hinweis": "auch für die Gewürzpaste"}
+    ]}
+  ],
+  "schritte": [
+    "Gewürze und Knoblauch mit etwas Zitronensaft mischen und mit 1–2 EL Öl zu einer Paste rühren. Eine fertige Gyros-Gewürzmischung geht auch.",
+    "Zwiebel in halbe Ringe schneiden. Eine Auflaufform bereitstellen, den Ofen auf 180 °C Ober-/Unterhitze vorheizen.",
+    "Ein Minutensteak mit etwa 1 TL Gewürzpaste bestreichen, einige Zwiebelringe darauflegen, dann das nächste Steak mit Paste und Zwiebeln. Die oberste Scheibe nur mit Öl einreiben, sonst verbrennen die Gewürze. 30–40 Minuten im heißen Ofen garen.",
+    "In der Zwischenzeit Pommes oder Reis als Beilage zubereiten.",
+    "Für das Tzatziki die halbe Gurke grob raspeln und gut ausdrücken, mit Knoblauch, Quark und saurer Sahne verrühren. Mit etwa ½ TL Salz, Zitronensaft und Pfeffer abschmecken.",
+    "Ist das Fleisch durch (nicht mehr rosa), herausnehmen und 5 Minuten ruhen lassen. Dann mit einem scharfen Messer und einer Gabel klein schneiden."
+  ],
+  "tipps": ["Die Menge reicht je nach Hunger für zwei bis vier Personen.", "Die geraspelte Gurke gut ausdrücken, sonst wird das Tzatziki wässrig."],
+  "quelle": "Chefkoch-Sammlung des Benutzers: „Studenten-Gyros“ von Lilly271, chefkoch.de. Schritte in eigenen Worten."
+}

@@ -47,16 +47,17 @@ setInterval(timerTick, 1000);
 
 // ---------- Einkaufsliste: Kategorien ----------
 const KATEGORIEN = [
-  ['Gewürze & Saucen', ['sauce', 'sosse', 'paste', 'essig', 'senf', 'ketchup', 'pulver', 'gewurz', 'salz', 'pfeffer', 'lorbeer', 'paprika edelsu', 'paprika gerauchert']],
-  ['Konserven & Gläser', ['kokosmilch', 'erdnussbutter', 'bambus', 'maiskolbchen', 'tomatenmark', 'passiert', 'dose']],
-  ['Fleisch & Fisch', ['hahnchen', 'huhn', 'huhner', 'pute', 'schwein', 'rind', 'hack', 'fleisch', 'lachs', 'fisch', 'speck', 'wurst', 'nacken', 'karkasse']],
+  ['Gewürze & Saucen', ['majoran', 'oregano', 'kreuzkummel', 'koriander', 'gyros', 'sauce', 'sosse', 'paste', 'essig', 'senf', 'ketchup', 'pulver', 'gewurz', 'salz', 'pfeffer', 'lorbeer', 'paprika edelsu', 'paprika gerauchert']],
+  ['Konserven & Gläser', ['zitronensaft', 'kokosmilch', 'erdnussbutter', 'bambus', 'maiskolbchen', 'tomatenmark', 'passiert', 'dose']],
+  ['Fleisch & Fisch', ['hahnchen', 'huhn', 'huhner', 'pute', 'schwein', 'steak', 'schnitzel', 'rind', 'hack', 'fleisch', 'lachs', 'fisch', 'speck', 'wurst', 'nacken', 'karkasse']],
   ['Getränke', ['saft', 'wein', 'bier']],
   ['Kühlregal', ['milch', 'sahne', 'butter', 'kase', 'joghurt', 'quark', 'hefe', 'schmand', 'creme', 'mozzarella', 'parmesan']],
   ['Trockenwaren', ['reis', 'nudel', 'pasta', 'spaghetti', 'mehl', 'zucker', 'gries', 'linse', 'haferflocken', 'semmelbrosel', 'ol']],
   ['Obst & Gemüse', ['paprika', 'zwiebel', 'knoblauch', 'ingwer', 'tomate', 'kartoffel', 'karotte', 'mohre', 'salat', 'lauch', 'sellerie', 'zitrone', 'limette', 'apfel', 'basilikum', 'petersilie', 'kohl', 'gurke', 'pilz', 'champignon', 'zucchini', 'spinat', 'chili', 'schnittlauch', 'thymian', 'rosmarin', 'krauter', 'zitronengras']],
 ];
-function kategorie(z) {
+function kategorie(z, einheit) {
   const n = norm(z);
+  if (['TL', 'EL', 'Prise'].includes(einheit) && /thymian|rosmarin|petersilie|basilikum|krauter/.test(n) && !/frisch/.test(n)) return 'Gewürze & Saucen';
   if (/(^|\s)eier?(\s|$)/.test(n)) return 'Kühlregal';
   for (const [k, w] of KATEGORIEN) if (w.some(x => x === 'ol' ? /ol$/.test(n) : n.includes(x))) return k;
   return 'Sonstiges';
@@ -81,8 +82,9 @@ function menge(m, einheit) {
 }
 function dauer(min) {
   if (!min) return '';
+  if (min >= 1440) { const t = Math.floor(min / 1440), r = min % 1440; return t + (t === 1 ? ' Tag' : ' Tage') + (r ? ' ' + dauer(r) : ''); }
   const h = Math.floor(min / 60), m = min % 60;
-  return (h ? h + ' h ' : '') + (m ? m + ' min' : '');
+  return ((h ? h + ' h ' : '') + (m ? m + ' min' : '')).trim();
 }
 function gesamt(r) { const z = r.zeiten || {}; return (z.vorbereitung || 0) + (z.garen || 0) + (z.ruhen || 0); }
 
@@ -118,8 +120,8 @@ function liste() {
   }
   if (!treffer.length) html += `<p class="leer">Nichts gefunden. Anderen Begriff versuchen oder Filter zurücksetzen.</p>`;
   for (const k of daten.kapitel) {
-    const t = treffer.filter(x => x.kapitel === k).sort((a, b) => a.titel.localeCompare(b.titel, 'de'));
-    if (t.length) html += `<section class="kap"><h2>${esc(k)}</h2>${t.map(zeile).join('')}</section>`;
+    const t = treffer.filter(x => x.kapitel === k).sort((a, b) => (a.rubrik || '').localeCompare(b.rubrik || '', 'de') || a.titel.localeCompare(b.titel, 'de'));
+    if (t.length) html += `<section class="kap"><h2>${esc(k)}</h2>${t.map((x, n) => (x.rubrik && x.rubrik !== t[n - 1]?.rubrik ? `<h3 class="rubrik">${esc(x.rubrik)}</h3>` : '') + zeile(x)).join('')}</section>`;
   }
   app.innerHTML = html;
   const fokus = (id, v) => { const n = document.getElementById(id); n.focus(); n.setSelectionRange(v, v); };
@@ -185,10 +187,12 @@ function einkaufsliste() {
   // gleiche Zutat mit gleicher Einheit (offen) zusammenfassen, nach Kategorien gruppieren
   const zeilen = [];
   einkauf.forEach((x, n) => {
-    const key = x.text ? 't' + n : [x.erledigt, norm(x.zutat), x.einheit].join('|');
+    const stamm = z => { const n = norm(z); return /[el]n$/.test(n) ? n.slice(0, -1) : n; }; // Zwiebeln = Zwiebel, Tomaten = Tomate
+    const key = x.text ? 't' + n : [x.erledigt, stamm(x.zutat), x.einheit].join('|');
     let z = zeilen.find(z => z.key === key);
-    if (!z) zeilen.push(z = { key, idx: [], menge: x.menge, einheit: x.einheit, zutat: x.zutat, text: x.text, rezepte: new Set(), erledigt: x.erledigt, kat: x.text ? 'Sonstiges' : kategorie(x.zutat) });
+    if (!z) zeilen.push(z = { key, idx: [], menge: x.menge, einheit: x.einheit, zutat: x.zutat, text: x.text, rezepte: new Set(), erledigt: x.erledigt, kat: x.text ? 'Sonstiges' : kategorie(x.zutat, x.einheit) });
     else if (z.menge != null && x.menge != null) z.menge += x.menge; else if (x.menge != null) z.menge = x.menge;
+    if (z.idx.length && x.zutat && x.zutat.length > z.zutat.length) z.zutat = x.zutat; // längere (Plural-)Form anzeigen
     z.idx.push(n); z.rezepte.add(x.rezept);
   });
   const kats = [...KATEGORIEN.map(k => k[0]), 'Sonstiges'].filter(k => zeilen.some(z => z.kat === k));

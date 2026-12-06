@@ -1,0 +1,44 @@
+{
+  "id": "gyros-selber-machen",
+  "titel": "Gyros selber machen",
+  "untertitel": "Würzig mariniertes Pfannengyros wie beim Griechen",
+  "kapitel": "Fleisch",
+  "beschreibung": "Schweineschnitzel in Streifen, mit Kreuzkümmel, Majoran, Thymian, Paprika, Zitrone und Olivenöl mariniert und scharf gebraten. Unkompliziert für den Alltag, gut genug für einen griechischen Abend.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {"vorbereitung": 35, "garen": 25, "ruhen": 0},
+  "schwierigkeit": "simpel",
+  "tags": ["gyros", "griechisch", "schwein", "pfanne"],
+  "allergene": [],
+  "naehrwerte": {"kcal": 315, "eiweiss": 34.6, "fett": 17.4, "kohlenhydrate": 4.8, "quelle": "laut Chefkoch, pro Portion"},
+  "zutaten": [
+    {"gruppe": "", "items": [
+      {"menge": 4, "einheit": "", "zutat": "Schweineschnitzel", "hinweis": "je 150 g"},
+      {"menge": 3, "einheit": "Zehen", "zutat": "Knoblauch"},
+      {"menge": 2, "einheit": "", "zutat": "Zwiebeln"},
+      {"menge": 1, "einheit": "TL", "zutat": "Kreuzkümmelsamen"},
+      {"menge": 3, "einheit": "TL", "zutat": "Majoran"},
+      {"menge": 2, "einheit": "TL", "zutat": "Thymian"},
+      {"menge": 3, "einheit": "TL", "zutat": "Paprikapulver edelsüß"},
+      {"menge": 2, "einheit": "EL", "zutat": "Zitronensaft"},
+      {"menge": 60, "einheit": "ml", "zutat": "Olivenöl", "hinweis": "40–60 ml"},
+      {"menge": null, "einheit": "", "zutat": "Salz und Pfeffer"}
+    ]}
+  ],
+  "schritte": [
+    "Schnitzel kalt abspülen, trockentupfen und in möglichst gleich dünne Streifen schneiden.",
+    "Knoblauch und Zwiebeln schälen. Knoblauch fein schneiden, Zwiebeln halbieren und in Streifen schneiden.",
+    "Kreuzkümmel im Mörser zerstoßen.",
+    "Fleisch, Knoblauch, Zwiebeln, Gewürze, Zitronensaft und Olivenöl in einer verschließbaren Dose gut vermengen. Am besten über Nacht im Kühlschrank ziehen lassen.",
+    "Eine Pfanne stark erhitzen und das Gyros darin rundherum knusprig braten, bei Bedarf in mehreren Portionen. Mit Salz und Pfeffer abschmecken."
+  ],
+  "warum": "Über Nacht zieht die Marinade aus Zitronensaft, Öl, Knoblauch und Gewürzen gleichmäßig ins Fleisch. Beim Braten zählt Hitze: In einer zu vollen oder zu kühlen Pfanne gibt das Fleisch Wasser ab und kocht, statt zu bräunen. Deshalb die Pfanne erst richtig heiß werden lassen und lieber in Portionen braten.",
+  "tipps": [
+    "Gleich dünne Streifen garen gleichzeitig und bräunen gleichmäßig.",
+    "Frisch gemörserter Kreuzkümmel duftet deutlich stärker; gemahlener geht auch.",
+    "Gutes Ergebnis: gebräunte, leicht knusprige Ränder, innen saftig.",
+    "Reste halten luftdicht verpackt etwa 2 Tage im Kühlschrank. Nur kurz in einer heißen Pfanne aufwärmen, sonst wird das Fleisch trocken."
+  ],
+  "varianten": ["Mit Tzatziki, Tomaten und frischer Petersilie als Gyrosteller servieren."],
+  "quelle": "Chefkoch-Sammlung des Benutzers: „Gyros selber machen“ von NatuerlichLecker, chefkoch.de. Schritte und Tipps in eigenen Worten."
+}

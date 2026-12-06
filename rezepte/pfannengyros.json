@@ -1,0 +1,35 @@
+{
+  "id": "pfannengyros",
+  "titel": "Pfannengyros",
+  "kapitel": "Fleisch",
+  "beschreibung": "Hauchdünne Schweinestreifen, ein bis zwei Tage in reichlich Olivenöl, Kräutern, Paprika und etwas scharfem Senf mariniert. Die lange Marinierzeit macht den Geschmack.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {"vorbereitung": 25, "garen": 15, "ruhen": 2880},
+  "schwierigkeit": "simpel",
+  "tags": ["gyros", "griechisch", "schwein", "pfanne", "vorbereiten"],
+  "allergene": ["Senf"],
+  "naehrwerte": {"kcal": 493, "eiweiss": 34.5, "fett": 37.9, "kohlenhydrate": 4.2, "quelle": "laut Chefkoch, pro Portion"},
+  "zutaten": [
+    {"gruppe": "", "items": [
+      {"menge": 600, "einheit": "g", "zutat": "Schweineschnitzel"},
+      {"menge": 2, "einheit": "TL", "zutat": "Oregano"},
+      {"menge": 2, "einheit": "TL", "zutat": "Thymian"},
+      {"menge": 3, "einheit": "TL", "zutat": "Paprikapulver edelsüß"},
+      {"menge": 1, "einheit": "TL", "zutat": "Kreuzkümmelpulver"},
+      {"menge": 2, "einheit": "Zehen", "zutat": "Knoblauch"},
+      {"menge": 2, "einheit": "", "zutat": "Zwiebeln"},
+      {"menge": null, "einheit": "", "zutat": "Salz", "hinweis": "nach Belieben"},
+      {"menge": 150, "einheit": "ml", "zutat": "Olivenöl"},
+      {"menge": 2, "einheit": "Spritzer", "zutat": "Zitronensaft"},
+      {"menge": 1, "einheit": "TL", "zutat": "scharfer Senf"},
+      {"menge": null, "einheit": "", "zutat": "Pfeffer", "hinweis": "frisch gemahlen"}
+    ]}
+  ],
+  "schritte": [
+    "Fleisch abspülen, trockentupfen und in hauchdünne Streifen schneiden. Zwiebeln schälen und in Streifen schneiden, Knoblauch abziehen und pressen. Alles mit Gewürzen, Öl, Zitronensaft und Senf vermengen und 1–2 Tage im Kühlschrank marinieren.",
+    "In einer sehr heißen Pfanne portionsweise braten und warm stellen. Heiß servieren."
+  ],
+  "tipps": ["Dazu passen Krautsalat, Reis und griechische Antipasti."],
+  "quelle": "Chefkoch-Sammlung des Benutzers: „Pfannengyros“ von morfel, chefkoch.de. Schritte in eigenen Worten."
+}

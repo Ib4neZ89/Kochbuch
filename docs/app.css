@@ -86,3 +86,4 @@ td:last-child,th:last-child{text-align:right;white-space:nowrap}
 .einkauf h3{font-family:Inter,system-ui,sans-serif;font-size:14px;color:var(--acc);margin:18px 0 0}.einkauf small{color:var(--mut)}
 .kmzutaten{font-family:Inter,system-ui,sans-serif;max-width:900px;margin:0 auto 12px;width:100%;max-height:35vh;overflow:auto}.kmzutaten summary{cursor:pointer;padding:8px 0}.kmzutaten ul{margin:0;padding-left:18px}
 .kochmodus:not([hidden]) ~ .timerleiste{top:calc(max(16px,env(safe-area-inset-top)) + 52px);bottom:auto}
+.rubrik{font-family:Inter,system-ui,sans-serif;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:14px 0 2px}

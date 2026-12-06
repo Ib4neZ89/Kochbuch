@@ -37,3 +37,4 @@ td:last-child,th:last-child{text-align:right;white-space:nowrap}
 
 .untertitel{font-family:Inter,system-ui,sans-serif;color:#7a6d61;margin:-4px 0 6px}.allergene{font-size:9pt;margin-top:8px}
 .zubereitung ol{list-style:none;padding:0;counter-reset:s}.zubereitung ol>li{counter-increment:s;position:relative;padding-left:26px}.zubereitung ol>li::before{content:counter(s);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:#f3ebe0;color:#b5452a;font:600 9pt/18px Inter,sans-serif;text-align:center}
+.toc li.r{font-style:italic;color:#7a6d61;list-style:none;margin-top:4px}

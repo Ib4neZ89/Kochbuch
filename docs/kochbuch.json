@@ -10,6 +10,7 @@
   "Vegetarisch",
   "Beilagen",
   "Saucen & Fonds",
+  "Gewürze",
   "Grill",
   "Brot & Teige",
   "Gebäck & Torten",
@@ -117,6 +118,222 @@
    "allergene": [
     "Sellerie"
    ],
+   "art": "rezept"
+  },
+  {
+   "id": "gyros-selber-machen",
+   "titel": "Gyros selber machen",
+   "untertitel": "Würzig mariniertes Pfannengyros wie beim Griechen",
+   "kapitel": "Fleisch",
+   "beschreibung": "Schweineschnitzel in Streifen, mit Kreuzkümmel, Majoran, Thymian, Paprika, Zitrone und Olivenöl mariniert und scharf gebraten. Unkompliziert für den Alltag, gut genug für einen griechischen Abend.",
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 35,
+    "garen": 25,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "gyros",
+    "griechisch",
+    "schwein",
+    "pfanne"
+   ],
+   "allergene": [],
+   "naehrwerte": {
+    "kcal": 315,
+    "eiweiss": 34.6,
+    "fett": 17.4,
+    "kohlenhydrate": 4.8,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 4,
+       "einheit": "",
+       "zutat": "Schweineschnitzel",
+       "hinweis": "je 150 g"
+      },
+      {
+       "menge": 3,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Zwiebeln"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Kreuzkümmelsamen"
+      },
+      {
+       "menge": 3,
+       "einheit": "TL",
+       "zutat": "Majoran"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Thymian"
+      },
+      {
+       "menge": 3,
+       "einheit": "TL",
+       "zutat": "Paprikapulver edelsüß"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 60,
+       "einheit": "ml",
+       "zutat": "Olivenöl",
+       "hinweis": "40–60 ml"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz und Pfeffer"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Schnitzel kalt abspülen, trockentupfen und in möglichst gleich dünne Streifen schneiden.",
+    "Knoblauch und Zwiebeln schälen. Knoblauch fein schneiden, Zwiebeln halbieren und in Streifen schneiden.",
+    "Kreuzkümmel im Mörser zerstoßen.",
+    "Fleisch, Knoblauch, Zwiebeln, Gewürze, Zitronensaft und Olivenöl in einer verschließbaren Dose gut vermengen. Am besten über Nacht im Kühlschrank ziehen lassen.",
+    "Eine Pfanne stark erhitzen und das Gyros darin rundherum knusprig braten, bei Bedarf in mehreren Portionen. Mit Salz und Pfeffer abschmecken."
+   ],
+   "warum": "Über Nacht zieht die Marinade aus Zitronensaft, Öl, Knoblauch und Gewürzen gleichmäßig ins Fleisch. Beim Braten zählt Hitze: In einer zu vollen oder zu kühlen Pfanne gibt das Fleisch Wasser ab und kocht, statt zu bräunen. Deshalb die Pfanne erst richtig heiß werden lassen und lieber in Portionen braten.",
+   "tipps": [
+    "Gleich dünne Streifen garen gleichzeitig und bräunen gleichmäßig.",
+    "Frisch gemörserter Kreuzkümmel duftet deutlich stärker; gemahlener geht auch.",
+    "Gutes Ergebnis: gebräunte, leicht knusprige Ränder, innen saftig.",
+    "Reste halten luftdicht verpackt etwa 2 Tage im Kühlschrank. Nur kurz in einer heißen Pfanne aufwärmen, sonst wird das Fleisch trocken."
+   ],
+   "varianten": [
+    "Mit Tzatziki, Tomaten und frischer Petersilie als Gyrosteller servieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers: „Gyros selber machen“ von NatuerlichLecker, chefkoch.de. Schritte und Tipps in eigenen Worten.",
+   "art": "rezept"
+  },
+  {
+   "id": "pfannengyros",
+   "titel": "Pfannengyros",
+   "kapitel": "Fleisch",
+   "beschreibung": "Hauchdünne Schweinestreifen, ein bis zwei Tage in reichlich Olivenöl, Kräutern, Paprika und etwas scharfem Senf mariniert. Die lange Marinierzeit macht den Geschmack.",
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 25,
+    "garen": 15,
+    "ruhen": 2880
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "gyros",
+    "griechisch",
+    "schwein",
+    "pfanne",
+    "vorbereiten"
+   ],
+   "allergene": [
+    "Senf"
+   ],
+   "naehrwerte": {
+    "kcal": 493,
+    "eiweiss": 34.5,
+    "fett": 37.9,
+    "kohlenhydrate": 4.2,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 600,
+       "einheit": "g",
+       "zutat": "Schweineschnitzel"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Oregano"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Thymian"
+      },
+      {
+       "menge": 3,
+       "einheit": "TL",
+       "zutat": "Paprikapulver edelsüß"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Kreuzkümmelpulver"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Zwiebeln"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz",
+       "hinweis": "nach Belieben"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 2,
+       "einheit": "Spritzer",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "scharfer Senf"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Pfeffer",
+       "hinweis": "frisch gemahlen"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Fleisch abspülen, trockentupfen und in hauchdünne Streifen schneiden. Zwiebeln schälen und in Streifen schneiden, Knoblauch abziehen und pressen. Alles mit Gewürzen, Öl, Zitronensaft und Senf vermengen und 1–2 Tage im Kühlschrank marinieren.",
+    "In einer sehr heißen Pfanne portionsweise braten und warm stellen. Heiß servieren."
+   ],
+   "tipps": [
+    "Dazu passen Krautsalat, Reis und griechische Antipasti."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers: „Pfannengyros“ von morfel, chefkoch.de. Schritte in eigenen Worten.",
    "art": "rezept"
   },
   {
@@ -326,6 +543,161 @@
    "allergene": [
     "Senf"
    ],
+   "art": "rezept"
+  },
+  {
+   "id": "studenten-gyros",
+   "titel": "Studenten-Gyros",
+   "untertitel": "Einfach, günstig und mit Glück schneller als der Lieferservice",
+   "kapitel": "Fleisch",
+   "beschreibung": "Minutensteaks mit Kräuterpaste und Zwiebeln geschichtet, im Ofen gegart und danach klein geschnitten. Dazu ein schnelles Tzatziki.",
+   "portionen": 3,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 20,
+    "garen": 30,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "gyros",
+    "griechisch",
+    "ofen",
+    "tzatziki",
+    "günstig"
+   ],
+   "allergene": [
+    "Milch"
+   ],
+   "naehrwerte": {
+    "kcal": 462,
+    "eiweiss": 43.2,
+    "fett": 26,
+    "kohlenhydrate": 11.7,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "zutaten": [
+    {
+     "gruppe": "Gewürzmischung",
+     "items": [
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Majoran"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Paprikapulver rosenscharf"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Oregano"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "EL",
+       "zutat": "Thymian"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Rosmarin"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "Koriander"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Öl",
+       "hinweis": "ca. 1–2 EL"
+      }
+     ]
+    },
+    {
+     "gruppe": "Fleisch",
+     "items": [
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Minutensteaks"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Zwiebel"
+      }
+     ]
+    },
+    {
+     "gruppe": "Tzatziki",
+     "items": [
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Quark"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "saure Sahne"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "",
+       "zutat": "Salatgurke"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Pfeffer"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Zitronensaft",
+       "hinweis": "auch für die Gewürzpaste"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Gewürze und Knoblauch mit etwas Zitronensaft mischen und mit 1–2 EL Öl zu einer Paste rühren. Eine fertige Gyros-Gewürzmischung geht auch.",
+    "Zwiebel in halbe Ringe schneiden. Eine Auflaufform bereitstellen, den Ofen auf 180 °C Ober-/Unterhitze vorheizen.",
+    "Ein Minutensteak mit etwa 1 TL Gewürzpaste bestreichen, einige Zwiebelringe darauflegen, dann das nächste Steak mit Paste und Zwiebeln. Die oberste Scheibe nur mit Öl einreiben, sonst verbrennen die Gewürze. 30–40 Minuten im heißen Ofen garen.",
+    "In der Zwischenzeit Pommes oder Reis als Beilage zubereiten.",
+    "Für das Tzatziki die halbe Gurke grob raspeln und gut ausdrücken, mit Knoblauch, Quark und saurer Sahne verrühren. Mit etwa ½ TL Salz, Zitronensaft und Pfeffer abschmecken.",
+    "Ist das Fleisch durch (nicht mehr rosa), herausnehmen und 5 Minuten ruhen lassen. Dann mit einem scharfen Messer und einer Gabel klein schneiden."
+   ],
+   "tipps": [
+    "Die Menge reicht je nach Hunger für zwei bis vier Personen.",
+    "Die geraspelte Gurke gut ausdrücken, sonst wird das Tzatziki wässrig."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers: „Studenten-Gyros“ von Lilly271, chefkoch.de. Schritte in eigenen Worten.",
    "art": "rezept"
   },
   {
