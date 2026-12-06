@@ -37,7 +37,7 @@ def dauer(minuten):
 def zeitleiste(r):
     z = r.get("zeiten", {})
     teile = [("Portionen", f"{r.get('portionen','')} {r.get('einheitPortion','')}".strip())]
-    for k, t in [("vorbereitung", "Vorbereitung"), ("garen", "Garen/Backen"), ("ruhen", "Ruhen/Gehen")]:
+    for k, t in [("vorbereitung", "Arbeitszeit"), ("garen", "Koch-/Backzeit"), ("ruhen", "Ruhen/Gehen")]:
         if z.get(k): teile.append((t, dauer(z[k])))
     teile.append(("Schwierigkeit", r.get("schwierigkeit", "")))
     return "".join(f"<div><span>{e(a)}</span><b>{e(b)}</b></div>" for a, b in teile)
@@ -54,10 +54,14 @@ def rezept_html(r):
     if r.get("warum"): box += f"<div class=box><h4>Warum es funktioniert</h4><p>{e(r['warum'])}</p></div>"
     if r.get("tipps"): box += "<div class=box><h4>Tipps</h4><ul>" + "".join(f"<li>{e(t)}</li>" for t in r["tipps"]) + "</ul></div>"
     if r.get("varianten"): box += "<div class=box><h4>Varianten</h4><ul>" + "".join(f"<li>{e(t)}</li>" for t in r["varianten"]) + "</ul></div>"
+    allerg = f"<p class=allergene><b>Allergene:</b> {' · '.join(e(a) for a in r['allergene'])}</p>" if r.get("allergene") else ""
+    n = r.get("naehrwerte"); nw = ""
+    if n:
+        nw = "<div class=box><h4>Nährwerte pro Portion</h4><p>" + " · ".join(f"{a} {str(n[k]).replace('.', ',')} {u}" for k, a, u in [("kcal","Energie","kcal"),("eiweiss","Eiweiß","g"),("fett","Fett","g"),("kohlenhydrate","Kohlenhydrate","g")] if n.get(k) is not None) + (f" ({e(n['quelle'])})" if n.get("quelle") else "") + "</p></div>"
     quelle = f"<p class=quelle>Quelle: {e(r['quelle'])}</p>" if r.get("quelle") else ""
-    return f"""<section class=rezept id="{e(r['id'])}"><h2>{e(r['titel'])}</h2><p class=intro>{e(r.get('beschreibung',''))}</p>
-<div class=leiste>{zeitleiste(r)}</div><div class=spalten><aside class=zutaten><h3>Zutaten</h3>{zut}</aside>
-<div class=zubereitung><h3>Zubereitung</h3><ol>{schritte}</ol>{box}</div></div>{quelle}</section>"""
+    return f"""<section class=rezept id="{e(r['id'])}"><h2>{e(r['titel'])}</h2>{f"<p class=untertitel>{e(r['untertitel'])}</p>" if r.get('untertitel') else ''}<p class=intro>{e(r.get('beschreibung',''))}</p>
+<div class=leiste>{zeitleiste(r)}</div><div class=spalten><aside class=zutaten><h3>Zutaten</h3>{zut}{allerg}</aside>
+<div class=zubereitung><h3>Zubereitung</h3><ol>{schritte}</ol>{box}{nw}</div></div>{quelle}</section>"""
 
 def wissen_html(w):
     teile = ""

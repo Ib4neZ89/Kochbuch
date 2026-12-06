@@ -53,19 +53,20 @@ function rezept(r) {
   const zeichne = () => {
     const f = port / r.portionen;
     const z = r.zeiten || {};
-    const leiste = [['Portionen', `${port} ${r.einheitPortion || ''}`], ['Vorbereitung', dauer(z.vorbereitung)], ['Garen/Backen', dauer(z.garen)], ['Ruhen/Gehen', dauer(z.ruhen)], ['Schwierigkeit', r.schwierigkeit]].filter(x => x[1]);
+    const leiste = [['Gesamtzeit', dauer(gesamt(r))], ['Arbeitszeit', dauer(z.vorbereitung)], ['Koch-/Backzeit', dauer(z.garen)], ['Ruhen/Gehen', dauer(z.ruhen)], ['Schwierigkeit', r.schwierigkeit]].filter(x => x[1]);
+    const nw = r.naehrwerte;
     app.innerHTML = `<a class="zurueck" href="#">← Alle Rezepte</a>
-    <h1>${esc(r.titel)}</h1><p class="intro">${esc(r.beschreibung || '')}</p>
+    <h1>${esc(r.titel)}</h1>${r.untertitel ? `<p class="untertitel">${esc(r.untertitel)}</p>` : ''}<p class="intro">${esc(r.beschreibung || '')}</p>
     <div class="leiste">${leiste.map(([a, b]) => `<div><span>${esc(a)}</span><b>${esc(b)}</b></div>`).join('')}</div>
     <div class="aktionen">
-      <div class="portionen"><button class="btn" id="minus" aria-label="weniger Portionen">−</button><b>${port}</b><button class="btn" id="plus" aria-label="mehr Portionen">+</button></div>
       <button class="btn haupt" id="kochen">Kochmodus</button><button class="btn" id="liste">Auf die Einkaufsliste</button><a class="btn" id="todo" href="#" target="_blank" rel="noopener">An To-Do-Einkaufsliste</a>
     </div>
-    <div class="spalten"><aside class="zutaten"><h3>Zutaten</h3>${r.zutaten.map(g => (g.gruppe ? `<h4>${esc(g.gruppe)}</h4>` : '') + `<ul>${g.items.map(i => `<li><span class="m">${esc(menge(i.menge == null ? null : i.menge * f, i.einheit))} ${esc(i.einheit)}</span><span>${esc(i.zutat)}${i.hinweis ? `<i>${esc(i.hinweis)}</i>` : ''}</span></li>`).join('')}</ul>`).join('')}</aside>
+    <div class="spalten"><aside class="zutaten"><h3>Zutaten</h3><div class="portionen"><span>Für <b>${port}</b> ${esc(r.einheitPortion || 'Portionen')}</span><button class="btn" id="minus" aria-label="weniger Portionen">−</button><button class="btn" id="plus" aria-label="mehr Portionen">+</button></div>${r.zutaten.map(g => (g.gruppe ? `<h4>${esc(g.gruppe)}</h4>` : '') + `<ul>${g.items.map(i => `<li><span class="m">${esc(menge(i.menge == null ? null : i.menge * f, i.einheit))} ${esc(i.einheit)}</span><span>${esc(i.zutat)}${i.hinweis ? `<i>${esc(i.hinweis)}</i>` : ''}</span></li>`).join('')}</ul>`).join('')}${r.allergene?.length ? `<p class="allergene"><b>Allergene</b> ${r.allergene.map(esc).join(' · ')}</p>` : ''}</aside>
     <div class="zub"><h3>Zubereitung</h3><ol>${r.schritte.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
     ${r.warum ? `<div class="box"><h4>Warum es funktioniert</h4><p>${esc(r.warum)}</p></div>` : ''}
     ${r.tipps?.length ? `<div class="box"><h4>Tipps</h4><ul>${r.tipps.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
     ${r.varianten?.length ? `<div class="box"><h4>Varianten</h4><ul>${r.varianten.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
+    ${nw ? `<h3 class="nwkopf">Nährwerte pro Portion</h3><div class="naehrwerte">${[['Energie', nw.kcal, 'kcal'], ['Eiweiß', nw.eiweiss, 'g'], ['Fett', nw.fett, 'g'], ['Kohlenhydrate', nw.kohlenhydrate, 'g']].filter(x => x[1] != null).map(([a, b, c]) => `<div><b>${String(b).replace('.', ',')} ${c}</b><span>${a}</span></div>`).join('')}</div>${nw.quelle ? `<p class="quelle">${esc(nw.quelle)}</p>` : ''}` : ''}
     ${r.quelle ? `<p class="quelle">Quelle: ${esc(r.quelle)}</p>` : ''}</div></div>`;
     document.getElementById('minus').onclick = () => { if (port > 1) { port--; lsSet('port-' + r.id, port); zeichne(); } };
     document.getElementById('plus').onclick = () => { port++; lsSet('port-' + r.id, port); zeichne(); };

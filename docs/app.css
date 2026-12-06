@@ -43,7 +43,13 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center}
 .zutaten li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
 .zutaten .m{flex:none;width:78px;font-weight:600;font-variant-numeric:tabular-nums}
 .zutaten i{display:block;color:var(--mut);font-size:13px;font-style:normal}
-.zub ol{padding-left:24px;margin:0}.zub li{margin-bottom:12px;padding-left:4px}
+.zub ol{list-style:none;padding:0;margin:0;counter-reset:s}.zub ol>li{counter-increment:s;position:relative;padding-left:46px;margin-bottom:16px;min-height:32px}
+.zub ol>li::before{content:counter(s);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--soft);color:var(--acc);font:600 15px/32px Inter,system-ui,sans-serif;text-align:center}
+.untertitel{font-family:Inter,system-ui,sans-serif;color:var(--mut);margin:0 0 10px;font-size:17px}
+.zutaten .portionen{justify-content:space-between;margin:0 0 6px;padding:6px 0 10px;border-bottom:2px solid var(--line)}.zutaten .portionen span{flex:1}
+.allergene{font-size:14px;margin:14px 0 0;color:var(--mut)}.allergene b{color:var(--ink);margin-right:6px}
+.nwkopf{margin-top:28px}.naehrwerte{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;font-family:Inter,system-ui,sans-serif}
+.naehrwerte div{background:var(--soft);border-radius:10px;padding:10px 12px}.naehrwerte b{display:block;font-size:16px}.naehrwerte span{font-size:13px;color:var(--mut)}
 .box{border-left:4px solid var(--acc);padding:2px 0 2px 14px;margin-top:20px}.box h4{margin:0 0 4px;font-size:15px}.box p,.box ul{margin:0}.box ul{padding-left:20px}
 .quelle{color:var(--mut);font-size:14px;margin-top:24px}
 table{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 18px}
