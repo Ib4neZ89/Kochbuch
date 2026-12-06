@@ -1,7 +1,12 @@
 /* VOICE warm, handwerklich, ruhig · IDEA ein aufgeschlagenes Kochbuch mit Zutatenspalte · PICTURE Rezeptkarte mit Leiste und Schritten
    COLOUR Papier #faf6f0, Tinte #2b2420, Paprika #b5452a · TYPE Serif für Text, Inter für Leisten · LAYOUT Liste nach Kapiteln, Rezept zweispaltig ab 760px */
 :root{color-scheme:light dark;--bg:light-dark(#faf6f0,#1c1815);--card:light-dark(#fff,#26211d);--ink:light-dark(#2b2420,#efe7dd);--mut:light-dark(#7a6d61,#a89a8c);--line:light-dark(#e6dacb,#3a332d);--acc:light-dark(#b5452a,#e07a5c);--soft:light-dark(#f3ebe0,#2e2722)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Themes: auto folgt dem System, die übrigen sind fest */
+:root[data-theme=papier]{color-scheme:light}
+:root[data-theme=nacht]{color-scheme:dark;--bg:#16130f;--card:#221d18;--ink:#f1e9de;--mut:#a99a89;--line:#3a322a;--acc:#f08a5d;--soft:#2a241e}
+:root[data-theme=olive]{color-scheme:light;--bg:#f4f5ec;--card:#fff;--ink:#23281c;--mut:#6b7160;--line:#dadfcc;--acc:#5e7a2e;--soft:#e8ecda}
+:root[data-theme=meer]{color-scheme:light;--bg:#f3f7fa;--card:#fff;--ink:#14263a;--mut:#5c6f82;--line:#d4e0ea;--acc:#1f6fb2;--soft:#e3eef7}
+:root[data-theme=kontrast]{color-scheme:light;--bg:#fff;--card:#fff;--ink:#000;--mut:#333;--line:#000;--acc:#b00020;--soft:#f0f0f0}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Charter,"Bitstream Charter",Georgia,serif;overflow-x:clip}
 h1,h2,h3,h4,.top,.chips,.leiste,.btn,input,.meta,table,.zutaten{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -87,3 +92,29 @@ td:last-child,th:last-child{text-align:right;white-space:nowrap}
 .kmzutaten{font-family:Inter,system-ui,sans-serif;max-width:900px;margin:0 auto 12px;width:100%;max-height:35vh;overflow:auto}.kmzutaten summary{cursor:pointer;padding:8px 0}.kmzutaten ul{margin:0;padding-left:18px}
 .kochmodus:not([hidden]) ~ .timerleiste{top:calc(max(16px,env(safe-area-inset-top)) + 52px);bottom:auto}
 .rubrik{font-family:Inter,system-ui,sans-serif;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:14px 0 2px}
+
+#theme{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px 8px;min-height:36px}
+.kacheln{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin:14px 0 6px;font-family:Inter,system-ui,sans-serif}
+.kachel{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:14px 14px 12px;min-height:96px;cursor:pointer;box-shadow:0 1px 2px #0001;transition:transform .1s,box-shadow .1s}
+.kachel:hover{transform:translateY(-1px);box-shadow:0 4px 12px #0002}
+.kachel .ic{font-size:26px;line-height:1}.kachel b{font-size:15px;line-height:1.2}.kachel small{color:var(--mut);font-size:12px}
+.kachel[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}.kachel[aria-pressed=true] small{color:#fffc}
+@media(min-width:760px){.kacheln{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}.kachel{min-height:110px}}
+.eintrag{align-items:center}.eintrag .txt{flex:1}
+.mini{flex:none;width:56px;height:56px;border-radius:12px;background:var(--soft) center/cover no-repeat;display:flex;align-items:center;justify-content:center;font-size:24px}.mini.hat{font-size:0}
+.st{color:var(--acc);font-weight:600}
+.hero{position:relative;border-radius:18px;background:var(--soft) center/cover no-repeat;aspect-ratio:16/9;max-height:340px;width:100%;margin:6px 0 14px;display:flex;align-items:flex-end;justify-content:flex-end;gap:8px;padding:10px}
+.hero:not(.hat){aspect-ratio:auto;min-height:0;padding:0;background:none;justify-content:flex-start;margin:4px 0 8px}
+.fotoknopf{font-family:Inter,system-ui,sans-serif;font-size:13px;background:#000a;color:#fff;border:0;border-radius:999px;padding:7px 12px;cursor:pointer;min-height:34px;display:inline-flex;align-items:center;gap:6px}
+.hero:not(.hat) .fotoknopf{background:var(--soft);color:var(--mut)}
+.bewertung{font-family:Inter,system-ui,sans-serif;font-size:15px;margin:0 0 10px;color:var(--mut)}.bewertung .sterne{color:#e8a317;letter-spacing:1px;font-size:17px}.bewertung b{color:var(--ink)}
+.cklink{margin-top:18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.cklink small{color:var(--mut);font-family:Inter,system-ui,sans-serif}
+@media print{#theme,.fotoknopf,.cklink{display:none}}
+.top nav{align-items:center}.top nav a{white-space:nowrap}
+@media(max-width:600px){.logo{font-size:16px;line-height:1.15}.top{padding:8px 12px;gap:8px}.top nav{gap:10px;font-size:14px}#theme{max-width:104px;font-size:13px;padding:4px 6px}}
+.top nav>*{flex:none}.logo{min-width:0}
+@media(max-width:380px){.top nav{gap:8px;font-size:13px}.logo{font-size:15px}#theme{max-width:76px}}
+@media(max-width:340px){#theme{max-width:62px}.top nav{gap:6px}}
+.kachel.leer{opacity:.6}.kachel.leer[aria-pressed=true]{opacity:1}
+.bildnachweis{font-family:Inter,system-ui,sans-serif;font-size:11px;color:var(--mut);margin:-8px 0 12px}.bildnachweis a{color:inherit}
+.fotoknopf[hidden]{display:none}

@@ -2,40 +2,141 @@
   "id": "studenten-gyros",
   "titel": "Studenten-Gyros",
   "untertitel": "Einfach, günstig und mit Glück schneller als der Lieferservice",
-  "kapitel": "Fleisch",
+  "kapitel": "Fleischgerichte",
   "beschreibung": "Minutensteaks mit Kräuterpaste und Zwiebeln geschichtet, im Ofen gegart und danach klein geschnitten. Dazu ein schnelles Tzatziki.",
   "portionen": 3,
   "einheitPortion": "Portionen",
-  "zeiten": {"vorbereitung": 20, "garen": 30, "ruhen": 0},
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 30,
+    "ruhen": 0
+  },
   "schwierigkeit": "simpel",
-  "tags": ["gyros", "griechisch", "ofen", "tzatziki", "günstig"],
-  "allergene": ["Milch"],
-  "naehrwerte": {"kcal": 462, "eiweiss": 43.2, "fett": 26, "kohlenhydrate": 11.7, "quelle": "laut Chefkoch, pro Portion"},
+  "tags": [
+    "gyros",
+    "griechisch",
+    "ofen",
+    "tzatziki",
+    "günstig"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 462,
+    "eiweiss": 43.2,
+    "fett": 26,
+    "kohlenhydrate": 11.7,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
   "zutaten": [
-    {"gruppe": "Gewürzmischung", "items": [
-      {"menge": 1, "einheit": "EL", "zutat": "Majoran"},
-      {"menge": 1, "einheit": "EL", "zutat": "Paprikapulver rosenscharf"},
-      {"menge": 1, "einheit": "EL", "zutat": "Oregano"},
-      {"menge": 1.5, "einheit": "EL", "zutat": "Thymian"},
-      {"menge": 1, "einheit": "TL", "zutat": "Rosmarin"},
-      {"menge": 0.5, "einheit": "TL", "zutat": "Koriander"},
-      {"menge": 2, "einheit": "TL", "zutat": "Salz"},
-      {"menge": 2, "einheit": "Zehen", "zutat": "Knoblauch"},
-      {"menge": null, "einheit": "", "zutat": "Öl", "hinweis": "ca. 1–2 EL"}
-    ]},
-    {"gruppe": "Fleisch", "items": [
-      {"menge": 400, "einheit": "g", "zutat": "Minutensteaks"},
-      {"menge": 1, "einheit": "", "zutat": "Zwiebel"}
-    ]},
-    {"gruppe": "Tzatziki", "items": [
-      {"menge": 250, "einheit": "g", "zutat": "Quark"},
-      {"menge": 200, "einheit": "g", "zutat": "saure Sahne"},
-      {"menge": 0.5, "einheit": "", "zutat": "Salatgurke"},
-      {"menge": 2, "einheit": "Zehen", "zutat": "Knoblauch"},
-      {"menge": 0.5, "einheit": "TL", "zutat": "Salz"},
-      {"menge": null, "einheit": "", "zutat": "Pfeffer"},
-      {"menge": null, "einheit": "", "zutat": "Zitronensaft", "hinweis": "auch für die Gewürzpaste"}
-    ]}
+    {
+      "gruppe": "Gewürzmischung",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Majoran"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Paprikapulver rosenscharf"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Oregano"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "EL",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Rosmarin"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Koriander"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehen",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "ca. 1–2 EL"
+        }
+      ]
+    },
+    {
+      "gruppe": "Fleisch",
+      "items": [
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Minutensteaks"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        }
+      ]
+    },
+    {
+      "gruppe": "Tzatziki",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Quark"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "saure Sahne"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "zutat": "Salatgurke"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehen",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zitronensaft",
+          "hinweis": "auch für die Gewürzpaste"
+        }
+      ]
+    }
   ],
   "schritte": [
     "Gewürze und Knoblauch mit etwas Zitronensaft mischen und mit 1–2 EL Öl zu einer Paste rühren. Eine fertige Gyros-Gewürzmischung geht auch.",
@@ -45,6 +146,25 @@
     "Für das Tzatziki die halbe Gurke grob raspeln und gut ausdrücken, mit Knoblauch, Quark und saurer Sahne verrühren. Mit etwa ½ TL Salz, Zitronensaft und Pfeffer abschmecken.",
     "Ist das Fleisch durch (nicht mehr rosa), herausnehmen und 5 Minuten ruhen lassen. Dann mit einem scharfen Messer und einer Gabel klein schneiden."
   ],
-  "tipps": ["Die Menge reicht je nach Hunger für zwei bis vier Personen.", "Die geraspelte Gurke gut ausdrücken, sonst wird das Tzatziki wässrig."],
-  "quelle": "Chefkoch-Sammlung des Benutzers: „Studenten-Gyros“ von Lilly271, chefkoch.de. Schritte in eigenen Worten."
+  "tipps": [
+    "Die Menge reicht je nach Hunger für zwei bis vier Personen.",
+    "Die geraspelte Gurke gut ausdrücken, sonst wird das Tzatziki wässrig."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers: „Studenten-Gyros“ von Lilly271, chefkoch.de. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 64,
+    "stand": "06.12.2026",
+    "url": "https://www.chefkoch.de/rs/s0/Studenten-Gyros/Rezepte.html",
+    "direktlink": false
+  },
+  "bild": {
+    "datei": "bilder/studenten-gyros.jpg",
+    "titel": "Plate with Gyros Vegetables.jpg",
+    "urheber": "Tamorlan",
+    "lizenz": "CC BY 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Plate_with_Gyros_Vegetables.jpg",
+    "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
+  }
 }

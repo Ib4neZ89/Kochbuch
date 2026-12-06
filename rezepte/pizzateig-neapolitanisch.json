@@ -1,7 +1,7 @@
 {
   "id": "pizzateig-neapolitanisch",
   "titel": "Neapolitanischer Pizzateig",
-  "kapitel": "Brot & Teige",
+  "kapitel": "Pizza",
   "beschreibung": "Lange, kühle Gare mit sehr wenig Hefe: Der Teig wird aromatisch, bekömmlich und bläht im heißen Ofen einen luftigen Rand auf.",
   "portionen": 6,
   "einheitPortion": "Teiglinge à ca. 275 g",
@@ -71,5 +71,14 @@
   "quelle": "Startbeispiel aus der Einrichtung (Claude)",
   "allergene": [
     "Gluten (Weizen)"
-  ]
+  ],
+  "bild": {
+    "datei": "bilder/pizzateig-neapolitanisch.jpg",
+    "titel": "Making pizza dough in kitchen.jpg",
+    "urheber": "Jon Sullivan",
+    "lizenz": "Public domain",
+    "lizenzUrl": "",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Making_pizza_dough_in_kitchen.jpg",
+    "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
+  }
 }

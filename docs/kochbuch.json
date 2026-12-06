@@ -2,26 +2,46 @@
  "stand": "06.12.2026",
  "kapitel": [
   "Grundlagen",
-  "Vorspeisen & Salate",
+  "Salat",
   "Suppen",
-  "Fleisch",
-  "Geflügel",
-  "Fisch",
+  "Eintöpfe",
+  "Fleischgerichte",
+  "Braten",
+  "Asiatisch",
+  "Pasta",
+  "Pizza",
+  "Aufläufe",
   "Vegetarisch",
-  "Beilagen",
-  "Saucen & Fonds",
-  "Gewürze",
-  "Grill",
-  "Brot & Teige",
-  "Gebäck & Torten",
+  "Dips, Dressings und Soßen",
+  "Teig- und Backwaren",
+  "Kuchen und Teilchen",
   "Desserts",
+  "Drinks",
+  "Gewürze",
   "Anhang"
  ],
+ "chefkochAnzahl": {
+  "Asiatisch": 4,
+  "Aufläufe": 12,
+  "Braten": 17,
+  "Desserts": 4,
+  "Dips, Dressings und Soßen": 8,
+  "Drinks": 1,
+  "Eintöpfe": 4,
+  "Fleischgerichte": 23,
+  "Kuchen und Teilchen": 4,
+  "Pasta": 5,
+  "Pizza": 8,
+  "Salat": 4,
+  "Suppen": 10,
+  "Teig- und Backwaren": 1,
+  "Vegetarisch": 1
+ },
  "eintraege": [
   {
    "id": "gefluegelfond",
    "titel": "Heller Geflügelfond",
-   "kapitel": "Saucen & Fonds",
+   "kapitel": "Suppen",
    "beschreibung": "Die Basis für Suppen, Risotto und helle Saucen: klar, gelatinereich und mild.",
    "portionen": 2,
    "einheitPortion": "Liter",
@@ -118,6 +138,15 @@
    "allergene": [
     "Sellerie"
    ],
+   "bild": {
+    "datei": "bilder/gefluegelfond.jpg",
+    "titel": "Pot of chicken broth.jpg",
+    "urheber": "Welches2012",
+    "lizenz": "CC BY 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Pot_of_chicken_broth.jpg",
+    "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
+   },
    "art": "rezept"
   },
   {
@@ -256,7 +285,7 @@
    "id": "gyros-selber-machen",
    "titel": "Gyros selber machen",
    "untertitel": "Würzig mariniertes Pfannengyros wie beim Griechen",
-   "kapitel": "Fleisch",
+   "kapitel": "Fleischgerichte",
    "beschreibung": "Schweineschnitzel in Streifen, mit Kreuzkümmel, Majoran, Thymian, Paprika, Zitrone und Olivenöl mariniert und scharf gebraten. Unkompliziert für den Alltag, gut genug für einen griechischen Abend.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -357,12 +386,29 @@
     "Mit Tzatziki, Tomaten und frischer Petersilie als Gyrosteller servieren."
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers: „Gyros selber machen“ von NatuerlichLecker, chefkoch.de. Schritte und Tipps in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 488,
+    "stand": "06.12.2026",
+    "url": "https://www.chefkoch.de/rs/s0/Gyros+selber+machen/Rezepte.html",
+    "direktlink": false,
+    "topRezept": true
+   },
+   "bild": {
+    "datei": "bilder/gyros-selber-machen.jpg",
+    "titel": "2 πιάτα με γύρο 👀.jpg",
+    "urheber": "Connylikestpn",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "quelle": "https://commons.wikimedia.org/wiki/File:2_%CF%80%CE%B9%CE%AC%CF%84%CE%B1_%CE%BC%CE%B5_%CE%B3%CF%8D%CF%81%CE%BF_%F0%9F%91%80.jpg",
+    "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
+   },
    "art": "rezept"
   },
   {
    "id": "pfannengyros",
    "titel": "Pfannengyros",
-   "kapitel": "Fleisch",
+   "kapitel": "Fleischgerichte",
    "beschreibung": "Hauchdünne Schweinestreifen, ein bis zwei Tage in reichlich Olivenöl, Kräutern, Paprika und etwas scharfem Senf mariniert. Die lange Marinierzeit macht den Geschmack.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -466,12 +512,28 @@
     "Dazu passen Krautsalat, Reis und griechische Antipasti."
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers: „Pfannengyros“ von morfel, chefkoch.de. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 659,
+    "stand": "06.12.2026",
+    "url": "https://www.chefkoch.de/rs/s0/Pfannengyros/Rezepte.html",
+    "direktlink": false
+   },
+   "bild": {
+    "datei": "bilder/pfannengyros.jpg",
+    "titel": "Taxiteller.jpg",
+    "urheber": "DoubleG at German Wikipedia",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Taxiteller.jpg",
+    "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
+   },
    "art": "rezept"
   },
   {
    "id": "pizzateig-neapolitanisch",
    "titel": "Neapolitanischer Pizzateig",
-   "kapitel": "Brot & Teige",
+   "kapitel": "Pizza",
    "beschreibung": "Lange, kühle Gare mit sehr wenig Hefe: Der Teig wird aromatisch, bekömmlich und bläht im heißen Ofen einen luftigen Rand auf.",
    "portionen": 6,
    "einheitPortion": "Teiglinge à ca. 275 g",
@@ -542,12 +604,21 @@
    "allergene": [
     "Gluten (Weizen)"
    ],
+   "bild": {
+    "datei": "bilder/pizzateig-neapolitanisch.jpg",
+    "titel": "Making pizza dough in kitchen.jpg",
+    "urheber": "Jon Sullivan",
+    "lizenz": "Public domain",
+    "lizenzUrl": "",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Making_pizza_dough_in_kitchen.jpg",
+    "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
+   },
    "art": "rezept"
   },
   {
    "id": "pulled-pork",
    "titel": "Pulled Pork vom Grill",
-   "kapitel": "Grill",
+   "kapitel": "Braten",
    "beschreibung": "Schweinenacken, über viele Stunden indirekt bei niedriger Temperatur mit Rauch gegart, bis er von selbst zerfällt.",
    "portionen": 8,
    "einheitPortion": "Portionen",
@@ -681,7 +752,7 @@
    "id": "studenten-gyros",
    "titel": "Studenten-Gyros",
    "untertitel": "Einfach, günstig und mit Glück schneller als der Lieferservice",
-   "kapitel": "Fleisch",
+   "kapitel": "Fleischgerichte",
    "beschreibung": "Minutensteaks mit Kräuterpaste und Zwiebeln geschichtet, im Ofen gegart und danach klein geschnitten. Dazu ein schnelles Tzatziki.",
    "portionen": 3,
    "einheitPortion": "Portionen",
@@ -830,13 +901,29 @@
     "Die geraspelte Gurke gut ausdrücken, sonst wird das Tzatziki wässrig."
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers: „Studenten-Gyros“ von Lilly271, chefkoch.de. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 64,
+    "stand": "06.12.2026",
+    "url": "https://www.chefkoch.de/rs/s0/Studenten-Gyros/Rezepte.html",
+    "direktlink": false
+   },
+   "bild": {
+    "datei": "bilder/studenten-gyros.jpg",
+    "titel": "Plate with Gyros Vegetables.jpg",
+    "urheber": "Tamorlan",
+    "lizenz": "CC BY 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Plate_with_Gyros_Vegetables.jpg",
+    "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
+   },
    "art": "rezept"
   },
   {
    "id": "thai-curry-huhn-erdnuss",
    "titel": "Schnelles Thai-Curry mit Huhn, Paprika und feiner Erdnussnote",
    "untertitel": "In roter Curry-Kokosmilch-Sauce",
-   "kapitel": "Geflügel",
+   "kapitel": "Asiatisch",
    "beschreibung": "Mariniertes Hähnchen, knackiges Gemüse und eine rote Currysauce, die Erdnussbutter rund und sämig macht. Ein Alltagsgericht, das nach mehr Aufwand schmeckt, als es ist.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -997,6 +1084,22 @@
     "Für mehr Biss Wasserkastanien, kleine Brokkoliröschen oder schräg halbierte, kurz blanchierte Zuckerschoten ergänzen."
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Schnelles Thai-Curry mit Huhn, Paprika und feiner Erdnussnote“ von eggsbertchen, chefkoch.de/rezepte/460771139185700. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1426,
+    "stand": "06.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/460771139185700/Schnelles-Thai-Curry-mit-Huhn-Paprika-und-feiner-Erdnussnote.html",
+    "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/thai-curry-huhn-erdnuss.jpg",
+    "titel": "DFC 6120 A steaming bowl of spicy Thai red curry with tender chicken basil bell peppers and bamboo shoots.jpg",
+    "urheber": "PattayaPatrol",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "quelle": "https://commons.wikimedia.org/wiki/File:DFC_6120_A_steaming_bowl_of_spicy_Thai_red_curry_with_tender_chicken_basil_bell_peppers_and_bamboo_shoots.jpg",
+    "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
+   },
    "art": "rezept"
   },
   {

@@ -2,41 +2,149 @@
   "id": "thai-curry-huhn-erdnuss",
   "titel": "Schnelles Thai-Curry mit Huhn, Paprika und feiner Erdnussnote",
   "untertitel": "In roter Curry-Kokosmilch-Sauce",
-  "kapitel": "Geflügel",
+  "kapitel": "Asiatisch",
   "beschreibung": "Mariniertes Hähnchen, knackiges Gemüse und eine rote Currysauce, die Erdnussbutter rund und sämig macht. Ein Alltagsgericht, das nach mehr Aufwand schmeckt, als es ist.",
   "portionen": 4,
   "einheitPortion": "Portionen",
-  "zeiten": {"vorbereitung": 30, "garen": 25, "ruhen": 0},
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 25,
+    "ruhen": 0
+  },
   "schwierigkeit": "normal",
-  "tags": ["asiatisch", "curry", "huhn", "reis"],
-  "allergene": ["Fisch", "Erdnüsse", "Soja"],
-  "naehrwerte": {"kcal": 728, "eiweiss": 42.8, "fett": 12.1, "kohlenhydrate": 109.7, "quelle": "laut Chefkoch, pro Portion inkl. Reis"},
+  "tags": [
+    "asiatisch",
+    "curry",
+    "huhn",
+    "reis"
+  ],
+  "allergene": [
+    "Fisch",
+    "Erdnüsse",
+    "Soja"
+  ],
+  "naehrwerte": {
+    "kcal": 728,
+    "eiweiss": 42.8,
+    "fett": 12.1,
+    "kohlenhydrate": 109.7,
+    "quelle": "laut Chefkoch, pro Portion inkl. Reis"
+  },
   "zutaten": [
-    {"gruppe": "Marinade", "items": [
-      {"menge": 500, "einheit": "g", "zutat": "Hähnchenbrustfilet"},
-      {"menge": 1, "einheit": "EL", "zutat": "Pflanzenöl"},
-      {"menge": 1, "einheit": "EL", "zutat": "Sojasauce"},
-      {"menge": 1, "einheit": "Stk", "zutat": "Ingwer", "hinweis": "etwa daumengroß"}
-    ]},
-    {"gruppe": "Sauce und Gemüse", "items": [
-      {"menge": 1, "einheit": "EL", "zutat": "Pflanzenöl"},
-      {"menge": 1, "einheit": "EL", "zutat": "rote Thai-Currypaste", "hinweis": "oder weniger, je nach Schärfe"},
-      {"menge": 1, "einheit": "EL", "zutat": "Erdnussbutter"},
-      {"menge": 400, "einheit": "ml", "zutat": "Kokosmilch", "hinweis": "cremig, ungesüßt"},
-      {"menge": 2, "einheit": "", "zutat": "rote Paprikaschoten"},
-      {"menge": 3, "einheit": "", "zutat": "Frühlingszwiebeln"},
-      {"menge": 1, "einheit": "kl. Glas", "zutat": "Bambussprossen", "hinweis": "ca. 175 g, gut abgetropft"},
-      {"menge": 10, "einheit": "", "zutat": "Maiskölbchen", "hinweis": "aus dem Glas"}
-    ]},
-    {"gruppe": "Zum Abschmecken", "items": [
-      {"menge": 1, "einheit": "EL", "zutat": "Fischsauce", "hinweis": "notfalls etwas Salz"},
-      {"menge": 1, "einheit": "TL", "zutat": "Palmzucker", "hinweis": "ersatzweise brauner Zucker"},
-      {"menge": 1, "einheit": "TL", "zutat": "Zitronengraspaste", "hinweis": "oder fein gehacktes Zitronengras"},
-      {"menge": 1, "einheit": "EL", "zutat": "Thai-Basilikum"}
-    ]},
-    {"gruppe": "Beilage", "items": [
-      {"menge": 500, "einheit": "g", "zutat": "Jasminreis", "hinweis": "oder Duftreis"}
-    ]}
+    {
+      "gruppe": "Marinade",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Hähnchenbrustfilet"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Pflanzenöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Ingwer",
+          "hinweis": "etwa daumengroß"
+        }
+      ]
+    },
+    {
+      "gruppe": "Sauce und Gemüse",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Pflanzenöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "rote Thai-Currypaste",
+          "hinweis": "oder weniger, je nach Schärfe"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Erdnussbutter"
+        },
+        {
+          "menge": 400,
+          "einheit": "ml",
+          "zutat": "Kokosmilch",
+          "hinweis": "cremig, ungesüßt"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "rote Paprikaschoten"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Frühlingszwiebeln"
+        },
+        {
+          "menge": 1,
+          "einheit": "kl. Glas",
+          "zutat": "Bambussprossen",
+          "hinweis": "ca. 175 g, gut abgetropft"
+        },
+        {
+          "menge": 10,
+          "einheit": "",
+          "zutat": "Maiskölbchen",
+          "hinweis": "aus dem Glas"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zum Abschmecken",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Fischsauce",
+          "hinweis": "notfalls etwas Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Palmzucker",
+          "hinweis": "ersatzweise brauner Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zitronengraspaste",
+          "hinweis": "oder fein gehacktes Zitronengras"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Thai-Basilikum"
+        }
+      ]
+    },
+    {
+      "gruppe": "Beilage",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Jasminreis",
+          "hinweis": "oder Duftreis"
+        }
+      ]
+    }
   ],
   "schritte": [
     "Hähnchen in feine Streifen schneiden, Ingwer schälen und fein hacken. Fleisch mit 1 EL Öl, Sojasauce und Ingwer mischen und etwa 30 Minuten marinieren.",
@@ -54,5 +162,21 @@
   "varianten": [
     "Für mehr Biss Wasserkastanien, kleine Brokkoliröschen oder schräg halbierte, kurz blanchierte Zuckerschoten ergänzen."
   ],
-  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Schnelles Thai-Curry mit Huhn, Paprika und feiner Erdnussnote“ von eggsbertchen, chefkoch.de/rezepte/460771139185700. Schritte in eigenen Worten."
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Schnelles Thai-Curry mit Huhn, Paprika und feiner Erdnussnote“ von eggsbertchen, chefkoch.de/rezepte/460771139185700. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1426,
+    "stand": "06.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/460771139185700/Schnelles-Thai-Curry-mit-Huhn-Paprika-und-feiner-Erdnussnote.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/thai-curry-huhn-erdnuss.jpg",
+    "titel": "DFC 6120 A steaming bowl of spicy Thai red curry with tender chicken basil bell peppers and bamboo shoots.jpg",
+    "urheber": "PattayaPatrol",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "quelle": "https://commons.wikimedia.org/wiki/File:DFC_6120_A_steaming_bowl_of_spicy_Thai_red_curry_with_tender_chicken_basil_bell_peppers_and_bamboo_shoots.jpg",
+    "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
+  }
 }

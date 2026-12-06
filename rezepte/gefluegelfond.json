@@ -1,7 +1,7 @@
 {
   "id": "gefluegelfond",
   "titel": "Heller Geflügelfond",
-  "kapitel": "Saucen & Fonds",
+  "kapitel": "Suppen",
   "beschreibung": "Die Basis für Suppen, Risotto und helle Saucen: klar, gelatinereich und mild.",
   "portionen": 2,
   "einheitPortion": "Liter",
@@ -97,5 +97,14 @@
   "quelle": "Startbeispiel aus der Einrichtung (Claude)",
   "allergene": [
     "Sellerie"
-  ]
+  ],
+  "bild": {
+    "datei": "bilder/gefluegelfond.jpg",
+    "titel": "Pot of chicken broth.jpg",
+    "urheber": "Welches2012",
+    "lizenz": "CC BY 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Pot_of_chicken_broth.jpg",
+    "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
+  }
 }

@@ -19,7 +19,7 @@ python3 tools/build.py
 
 ## Kapitel
 
-Grundlagen · Vorspeisen & Salate · Suppen · Fleisch · Geflügel · Fisch · Vegetarisch · Beilagen · Saucen & Fonds · Gewürze (Rubrik Gewürzmischungen) · Grill · Brot & Teige · Gebäck & Torten · Desserts · Anhang
+Grundlagen · Salat · Suppen · Eintöpfe · Fleischgerichte · Braten · Asiatisch · Pasta · Pizza · Aufläufe · Vegetarisch · Dips, Dressings und Soßen · Teig- und Backwaren · Kuchen und Teilchen · Desserts · Drinks · Gewürze (Rubrik Gewürzmischungen) · Anhang (die Sammlungen aus dem Chefkoch-Kochbuch plus Grundlagen, Gewürze, Anhang)
 
 ## Rezeptformat
 
@@ -54,3 +54,8 @@ Suche über Titel und Zutaten, Filter nach Kapitel, Portionsrechner, Kochmodus (
 - Einkaufsliste nach Kategorien, gleiche Zutaten zusammengefasst; Auftrag an die To-Do-App (nur Zutaten)
 - Teilen per Link, offline nutzbar, Druck/PDF
 - Optionale Rezeptfelder: `rubrik` (Unterabschnitt im Kapitel, z. B. „Gewürzmischungen“), `untertitel`, `allergene` [..], `naehrwerte` {kcal, eiweiss, fett, kohlenhydrate, quelle}
+
+## Bilder
+- Hinterlegte Fotos sind frei lizenzierte Symbolbilder von Wikimedia Commons (`docs/bilder/`, Feld `bild` mit Urheber, Lizenz und Quelle); der Nachweis steht unter dem Bild und im PDF.
+- Keine Fotos von Chefkoch: Das Repo und die Seite sind öffentlich, die Fotos dort sind urheberrechtlich geschützt.
+- Eigene Fotos lassen sich je Rezept hochladen; sie bleiben nur im Browser des Geräts (IndexedDB) und haben Vorrang.

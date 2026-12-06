@@ -14,6 +14,28 @@ const ZAEHLBAR = ['', 'Stk', 'Zehe', 'Zehen', 'Dose', 'Dosen', 'Glas', 'kl. Glas
 const nimm = id => lsGet(id, []);
 const gemerkt = id => nimm('fav').includes(id);
 
+// ---------- Fotos: nur lokal im Browser (IndexedDB), nicht im öffentlichen Repo ----------
+const fotoDB = new Promise((ok, nein) => { try { const r = indexedDB.open('kb-fotos', 1); r.onupgradeneeded = () => r.result.createObjectStore('f'); r.onsuccess = () => ok(r.result); r.onerror = () => nein(r.error); } catch (e) { nein(e); } });
+const fotoTx = (modus, fn) => fotoDB.then(db => new Promise((ok, nein) => { const t = db.transaction('f', modus); const q = fn(t.objectStore('f')); t.oncomplete = () => ok(q?.result); t.onerror = () => nein(t.error); }));
+const fotoUrls = {};
+async function fotoUrl(id) {
+  if (id in fotoUrls) return fotoUrls[id];
+  try { const b = await fotoTx('readonly', st => st.get(id)); return fotoUrls[id] = b ? URL.createObjectURL(b) : null; } catch (e) { return fotoUrls[id] = null; }
+}
+async function fotoSpeichern(id, datei) {
+  const bild = await createImageBitmap(datei); const max = 1400, f = Math.min(1, max / Math.max(bild.width, bild.height));
+  const c = document.createElement('canvas'); c.width = Math.round(bild.width * f); c.height = Math.round(bild.height * f); c.getContext('2d').drawImage(bild, 0, 0, c.width, c.height);
+  const blob = await new Promise(ok => c.toBlob(ok, 'image/jpeg', 0.85));
+  await fotoTx('readwrite', st => st.put(blob, id)); if (fotoUrls[id]) URL.revokeObjectURL(fotoUrls[id]); delete fotoUrls[id];
+}
+async function fotoLoeschen(id) { await fotoTx('readwrite', st => st.delete(id)); if (fotoUrls[id]) URL.revokeObjectURL(fotoUrls[id]); delete fotoUrls[id]; }
+// eigenes Foto (Gerät) hat Vorrang vor dem hinterlegten freien Bild (data-bild)
+function fotosEinsetzen(wurzel) { wurzel.querySelectorAll('[data-foto]').forEach(async el => { const u = (await fotoUrl(el.dataset.foto)) || el.dataset.bild; if (u) { el.style.backgroundImage = `url("${u}")`; el.classList.add('hat'); } }); }
+const bildNachweis = b => b ? `<p class="bildnachweis">${esc(b.hinweis || 'Foto')}: <a href="${esc(b.quelle)}" target="_blank" rel="noopener">${esc(b.urheber || 'unbekannt')}</a>, ${b.lizenzUrl ? `<a href="${esc(b.lizenzUrl)}" target="_blank" rel="noopener">${esc(b.lizenz)}</a>` : esc(b.lizenz)}</p>` : '';
+
+const ICONS = { 'Grundlagen': '📘', 'Salat': '🥗', 'Suppen': '🍲', 'Eintöpfe': '🥘', 'Fleischgerichte': '🥩', 'Braten': '🍖', 'Asiatisch': '🥢', 'Pasta': '🍝', 'Pizza': '🍕', 'Aufläufe': '🧀', 'Vegetarisch': '🥦', 'Dips, Dressings und Soßen': '🥣', 'Teig- und Backwaren': '🥨', 'Kuchen und Teilchen': '🍰', 'Desserts': '🍮', 'Drinks': '🍹', 'Gewürze': '🧂', 'Anhang': '📎', 'Alle': '📖' };
+function sterne(w) { const v = Math.round(w * 2) / 2; return '★'.repeat(Math.floor(v)) + (v % 1 ? '⯪' : '') + '☆'.repeat(5 - Math.ceil(v)); }
+
 // ---------- Timer: erkennt Zeitangaben in Arbeitsschritten ----------
 const ZEIT_RE = /(\d+(?:[,.]\d+)?½?|½)(?:\s*(?:–|-|bis)\s*(\d+(?:[,.]\d+)?½?))?\s*(Sekunden|Minuten|Minute|Min\.?|Stunden|Stunde|Std\.?)(?![a-zäöü])/g;
 const zahl = t => t === '½' ? 0.5 : parseFloat(t.replace('½', '').replace(',', '.') || '0') + (t.includes('½') ? 0.5 : 0);
@@ -106,11 +128,11 @@ function liste() {
     && (!nurFav || favs.includes(x.id))
     && (!maxZeit || (x.art === 'rezept' && gesamt(x) && gesamt(x) <= maxZeit))
     && (!ohne.size || (x.art === 'rezept' && x.allergene && !x.allergene.some(a => ohne.has(a)))));
-  const kapMit = daten.kapitel.filter(k => daten.eintraege.some(x => x.kapitel === k));
-  const zeile = x => `<a class="eintrag" href="#${esc(x.id)}"><div><b>${favs.includes(x.id) ? '<span class="stern">★</span> ' : ''}${esc(x.titel)}</b><p>${esc(x.beschreibung || '')}</p></div><span>${x.art === 'rezept' ? esc(dauer(gesamt(x))) : 'Wissen'}</span></a>`;
+  const zeile = x => `<a class="eintrag" href="#${esc(x.id)}">${x.art === 'rezept' ? `<span class="mini" data-foto="${esc(x.id)}"${x.bild ? ` data-bild="${esc(x.bild.datei)}"` : ''} aria-hidden="true">${ICONS[x.kapitel] || ''}</span>` : ''}<div class="txt"><b>${favs.includes(x.id) ? '<span class="stern">★</span> ' : ''}${esc(x.titel)}</b><p>${x.chefkoch ? `<span class="st">★ ${String(x.chefkoch.bewertung).replace('.', ',')}</span> · ` : ''}${esc(x.beschreibung || '')}</p></div><span>${x.art === 'rezept' ? esc(dauer(gesamt(x))) : 'Wissen'}</span></a>`;
   let html = `<h1>Unser Kochbuch</h1><p class="sub">${daten.eintraege.filter(x => x.art === 'rezept').length} Rezepte · Stand ${esc(daten.stand)}</p>
   <input class="suche" id="suche" type="search" placeholder="Rezept oder Zutat suchen …" value="${esc(suche)}" aria-label="Suche">
-  <div class="chips">${['Alle', ...kapMit].map(k => `<button class="chip" data-k="${esc(k)}" aria-pressed="${k === filter}">${esc(k)}</button>`).join('')}</div>
+  <div class="kacheln">${['Alle', ...daten.kapitel].map(k => { const n = k === 'Alle' ? daten.eintraege.length : daten.eintraege.filter(x => x.kapitel === k).length, ck = (daten.chefkochAnzahl || {})[k];
+    return `<button class="kachel${n ? '' : ' leer'}" data-k="${esc(k)}" aria-pressed="${k === filter}"><span class="ic" aria-hidden="true">${ICONS[k] || '🍽️'}</span><b>${esc(k)}</b><small>${ck ? `${n} hier · ${ck} bei Chefkoch` : n ? n + (n === 1 ? ' Eintrag' : ' Einträge') : 'noch leer'}</small></button>`; }).join('')}</div>
   <div class="chips filter"><button class="chip" id="fFav" aria-pressed="${nurFav}">★ Gemerkt</button>${[30, 60].map(m => `<button class="chip" data-z="${m}" aria-pressed="${maxZeit === m}">bis ${m} min</button>`).join('')}${alleAllergene.map(a => `<button class="chip" data-a="${esc(a)}" aria-pressed="${ohne.has(a)}">ohne ${esc(a)}</button>`).join('')}</div>
   ${ohne.size ? '<p class="hinweis">Rezepte ohne hinterlegte Allergene sind ausgeblendet.</p>' : ''}
   <details class="vorrat" ${vorrat ? 'open' : ''}><summary>Was kann ich kochen?</summary><label for="vorrat">Was ist da? Zutaten mit Komma trennen. Salz, Pfeffer, Zucker, Öl und Wasser zählen als Vorrat.</label><input class="suche" id="vorrat" placeholder="z. B. Hähnchen, Paprika, Reis" value="${esc(vorrat)}"></details>`;
@@ -129,7 +151,8 @@ function liste() {
   s.addEventListener('input', () => { suche = s.value; const pos = s.selectionStart; liste(); fokus('suche', pos); });
   const v = document.getElementById('vorrat');
   v.addEventListener('input', () => { vorrat = v.value; const pos = v.selectionStart; liste(); fokus('vorrat', pos); });
-  app.querySelectorAll('.chip[data-k]').forEach(c => c.addEventListener('click', () => { filter = c.dataset.k; liste(); }));
+  app.querySelectorAll('.kachel[data-k]').forEach(c => c.addEventListener('click', () => { filter = c.dataset.k; liste(); document.querySelector('.kap')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
+  fotosEinsetzen(app);
   app.querySelectorAll('.chip[data-z]').forEach(c => c.addEventListener('click', () => { maxZeit = maxZeit === +c.dataset.z ? 0 : +c.dataset.z; liste(); }));
   app.querySelectorAll('.chip[data-a]').forEach(c => c.addEventListener('click', () => { ohne.has(c.dataset.a) ? ohne.delete(c.dataset.a) : ohne.add(c.dataset.a); liste(); }));
   document.getElementById('fFav').onclick = () => { nurFav = !nurFav; liste(); };
@@ -144,7 +167,9 @@ function rezept(r) {
     const leiste = [['Gesamtzeit', dauer(gesamt(r))], ['Arbeitszeit', dauer(z.vorbereitung)], ['Koch-/Backzeit', dauer(z.garen)], ['Ruhen/Gehen', dauer(z.ruhen)], ['Schwierigkeit', r.schwierigkeit]].filter(x => x[1]);
     const nw = r.naehrwerte;
     app.innerHTML = `<a class="zurueck" href="#">← Alle Rezepte</a>
-    <h1>${esc(r.titel)}</h1>${r.untertitel ? `<p class="untertitel">${esc(r.untertitel)}</p>` : ''}<p class="intro">${esc(r.beschreibung || '')}</p>
+    <div class="hero" data-foto="${esc(r.id)}"><label class="fotoknopf">📷 <span>Foto hinzufügen</span><input type="file" accept="image/*" id="fotoWahl" hidden></label><button class="fotoknopf weg" id="fotoWeg" hidden>Eigenes Foto entfernen</button></div><div id="nachweis">${bildNachweis(r.bild)}</div>
+    <h1>${esc(r.titel)}</h1>${r.untertitel ? `<p class="untertitel">${esc(r.untertitel)}</p>` : ''}
+    ${r.chefkoch ? `<p class="bewertung"><span class="sterne" aria-label="${String(r.chefkoch.bewertung).replace('.', ',')} von 5 Sternen">${sterne(r.chefkoch.bewertung)}</span> <b>${String(r.chefkoch.bewertung).replace('.', ',')}</b> <span>(${r.chefkoch.stimmen.toLocaleString('de-DE')} Stimmen bei Chefkoch${r.chefkoch.topRezept ? ' · Top-Rezept' : ''})</span></p>` : ''}<p class="intro">${esc(r.beschreibung || '')}</p>
     <div class="leiste">${leiste.map(([a, b]) => `<div><span>${esc(a)}</span><b>${esc(b)}</b></div>`).join('')}</div>
     <div class="aktionen">
       <button class="btn haupt" id="kochen">Kochmodus</button><button class="btn" id="liste">Auf die Einkaufsliste</button><a class="btn" id="todo" href="#" target="_blank" rel="noopener">An To-Do-Einkaufsliste</a>
@@ -159,10 +184,18 @@ function rezept(r) {
     ${nw ? `<h3 class="nwkopf">Nährwerte pro Portion</h3><div class="naehrwerte">${[['Energie', nw.kcal, 'kcal'], ['Eiweiß', nw.eiweiss, 'g'], ['Fett', nw.fett, 'g'], ['Kohlenhydrate', nw.kohlenhydrate, 'g']].filter(x => x[1] != null).map(([a, b, c]) => `<div><b>${String(b).replace('.', ',')} ${c}</b><span>${a}</span></div>`).join('')}</div>${nw.quelle ? `<p class="quelle">${esc(nw.quelle)}</p>` : ''}` : ''}
     <div class="box eigen"><h4>Meine Notizen</h4><textarea id="notiz" rows="3" placeholder="z. B. weniger Currypaste, Kinder mochten es">${esc(lsGet('notiz-' + r.id, ''))}</textarea>
     <p class="gekocht">${(() => { const g = nimm('gekocht-' + r.id); return g.length ? `Gekocht: ${g.length}×, zuletzt am ${esc(g[g.length - 1])}` : 'Noch nicht gekocht.'; })()} <button class="btn klein" id="gekocht">Heute gekocht</button></p></div>
-    ${r.quelle ? `<p class="quelle">Quelle: ${esc(r.quelle)}</p>` : ''}</div></div>`;
+    ${r.quelle ? `<p class="quelle">Quelle: ${esc(r.quelle)}</p>` : ''}
+    ${r.chefkoch?.url ? `<p class="cklink"><a class="btn" href="${esc(r.chefkoch.url)}" target="_blank" rel="noopener">${r.chefkoch.direktlink ? 'Rezept auf Chefkoch öffnen ↗' : 'Auf Chefkoch suchen ↗'}</a>${r.chefkoch.direktlink ? '' : '<small>Direktlink noch nicht hinterlegt</small>'}</p>` : ''}</div></div>`;
     document.getElementById('minus').onclick = () => { if (port > 1) { port--; lsSet('port-' + r.id, port); zeichne(); } };
     document.getElementById('plus').onclick = () => { port++; lsSet('port-' + r.id, port); zeichne(); };
     document.getElementById('kochen').onclick = () => kochmodus(r, f);
+    const hero = app.querySelector('.hero');
+    fotoUrl(r.id).then(u => {
+      if (u) { hero.style.backgroundImage = `url("${u}")`; hero.classList.add('hat'); hero.querySelector('span').textContent = 'Eigenes Foto ändern'; document.getElementById('fotoWeg').hidden = false; document.getElementById('nachweis').innerHTML = '<p class="bildnachweis">Eigenes Foto, nur auf diesem Gerät gespeichert</p>'; }
+      else if (r.bild) { hero.style.backgroundImage = `url("${r.bild.datei}")`; hero.classList.add('hat'); hero.querySelector('span').textContent = 'Eigenes Foto'; }
+    });
+    document.getElementById('fotoWahl').onchange = async e => { const d = e.target.files[0]; if (!d) return; try { await fotoSpeichern(r.id, d); zeichne(); } catch (x) { alert('Das Foto konnte nicht gespeichert werden.'); } };
+    document.getElementById('fotoWeg').onclick = async () => { if (confirm('Foto von diesem Gerät entfernen?')) { await fotoLoeschen(r.id); zeichne(); } };
     document.getElementById('merken').onclick = () => { const l = nimm('fav'); lsSet('fav', l.includes(r.id) ? l.filter(x => x !== r.id) : [...l, r.id]); zeichne(); };
     document.getElementById('teilen').onclick = e => { const url = location.href.split('#')[0] + '#' + r.id;
       if (navigator.share) navigator.share({ title: r.titel, url }).catch(() => {}); else navigator.clipboard?.writeText(url).then(() => e.target.textContent = 'Link kopiert ✓', () => {}); };
@@ -252,6 +285,13 @@ function route() {
   document.title = x.titel + ' · Unser Kochbuch';
   x.art === 'rezept' ? rezept(x) : wissen(x);
 }
+
+// ---------- Themes ----------
+const THEMES = { auto: 'Auto', papier: 'Papier', nacht: 'Nacht', olive: 'Olive', meer: 'Mittelmeer', kontrast: 'Kontrast' };
+function themeSetzen(t) { document.documentElement.dataset.theme = t; lsSet('theme', t); document.querySelector('meta[name=theme-color]')?.setAttribute('content', getComputedStyle(document.documentElement).getPropertyValue('--acc').trim().replace(/^light-dark.*/, '') || '#b5452a'); }
+const themeWahl = document.getElementById('theme');
+if (themeWahl) { themeWahl.innerHTML = Object.entries(THEMES).map(([k, v]) => `<option value="${k}">${v}</option>`).join(''); themeWahl.value = lsGet('theme', 'auto'); themeWahl.onchange = () => themeSetzen(themeWahl.value); }
+themeSetzen(lsGet('theme', 'auto'));
 
 window.addEventListener('hashchange', route);
 fetch('kochbuch.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { daten = d; zaehleEinkauf(); route(); })

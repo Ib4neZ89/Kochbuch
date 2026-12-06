@@ -6,8 +6,12 @@
 import json, glob, os, sys, html, subprocess, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-KAPITEL = ["Grundlagen", "Vorspeisen & Salate", "Suppen", "Fleisch", "Geflügel", "Fisch", "Vegetarisch",
-           "Beilagen", "Saucen & Fonds", "Gewürze", "Grill", "Brot & Teige", "Gebäck & Torten", "Desserts", "Anhang"]
+KAPITEL = ["Grundlagen", "Salat", "Suppen", "Eintöpfe", "Fleischgerichte", "Braten", "Asiatisch", "Pasta", "Pizza", "Aufläufe",
+           "Vegetarisch", "Dips, Dressings und Soßen", "Teig- und Backwaren", "Kuchen und Teilchen", "Desserts", "Drinks", "Gewürze", "Anhang"]
+# Kapitel = Sammlungen des Chefkoch-Kochbuchs des Benutzers (bestand/chefkoch.md) plus Grundlagen, Gewürze, Anhang
+CHEFKOCH_ANZAHL = {"Asiatisch": 4, "Aufläufe": 12, "Braten": 17, "Desserts": 4, "Dips, Dressings und Soßen": 8, "Drinks": 1,
+    "Eintöpfe": 4, "Fleischgerichte": 23, "Kuchen und Teilchen": 4, "Pasta": 5, "Pizza": 8, "Salat": 4, "Suppen": 10,
+    "Teig- und Backwaren": 1, "Vegetarisch": 1}
 
 def lade(ordner, art):
     out = []
@@ -58,8 +62,13 @@ def rezept_html(r):
     n = r.get("naehrwerte"); nw = ""
     if n:
         nw = "<div class=box><h4>Nährwerte pro Portion</h4><p>" + " · ".join(f"{a} {str(n[k]).replace('.', ',')} {u}" for k, a, u in [("kcal","Energie","kcal"),("eiweiss","Eiweiß","g"),("fett","Fett","g"),("kohlenhydrate","Kohlenhydrate","g")] if n.get(k) is not None) + (f" ({e(n['quelle'])})" if n.get("quelle") else "") + "</p></div>"
-    quelle = f"<p class=quelle>Quelle: {e(r['quelle'])}</p>" if r.get("quelle") else ""
-    return f"""<section class=rezept id="{e(r['id'])}"><h2>{e(r['titel'])}</h2>{f"<p class=untertitel>{e(r['untertitel'])}</p>" if r.get('untertitel') else ''}<p class=intro>{e(r.get('beschreibung',''))}</p>
+    ck = r.get("chefkoch")
+    bew = f"<p class=bewertung>★ {str(ck['bewertung']).replace('.', ',')} von 5 ({ck['stimmen']:,} Stimmen bei Chefkoch, Stand {e(ck['stand'])})</p>".replace(f"{ck['stimmen']:,}", f"{ck['stimmen']:,}".replace(",", ".")) if ck else ""
+    link = f" · Chefkoch: {e(ck['url'])}" if ck and ck.get("direktlink") else ""
+    quelle = f"<p class=quelle>Quelle: {e(r['quelle'])}{link}</p>" if r.get("quelle") else ""
+    bi = r.get("bild")
+    bild = (f"<figure class=bild><img src='{e(bi['datei'])}' alt=''><figcaption>{e(bi.get('hinweis','Foto'))}: {e(bi.get('urheber',''))}, {e(bi.get('lizenz',''))}</figcaption></figure>") if bi else ""
+    return f"""<section class=rezept id="{e(r['id'])}">{bild}<h2>{e(r['titel'])}</h2>{f"<p class=untertitel>{e(r['untertitel'])}</p>" if r.get('untertitel') else ''}{bew}<p class=intro>{e(r.get('beschreibung',''))}</p>
 <div class=leiste>{zeitleiste(r)}</div><div class=spalten><aside class=zutaten><h3>Zutaten</h3>{zut}{allerg}</aside>
 <div class=zubereitung><h3>Zubereitung</h3><ol>{schritte}</ol>{box}{nw}</div></div>{quelle}</section>"""
 
@@ -108,7 +117,7 @@ def main():
     eintraege = lade("rezepte", "rezept") + lade("wissen", "wissen")
     stand = datetime.date.today().strftime("%d.%m.%Y")
     os.makedirs(os.path.join(ROOT, "docs"), exist_ok=True)
-    json.dump({"stand": stand, "kapitel": KAPITEL, "eintraege": eintraege},
+    json.dump({"stand": stand, "kapitel": KAPITEL, "chefkochAnzahl": CHEFKOCH_ANZAHL, "eintraege": eintraege},
               open(os.path.join(ROOT, "docs", "kochbuch.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(os.path.join(ROOT, "docs", "druck.html"), "w", encoding="utf-8").write(druck(eintraege, stand))
     print(f"{sum(x['art']=='rezept' for x in eintraege)} Rezepte, {sum(x['art']=='wissen' for x in eintraege)} Wissensseiten")

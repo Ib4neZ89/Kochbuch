@@ -2,28 +2,88 @@
   "id": "gyros-selber-machen",
   "titel": "Gyros selber machen",
   "untertitel": "Würzig mariniertes Pfannengyros wie beim Griechen",
-  "kapitel": "Fleisch",
+  "kapitel": "Fleischgerichte",
   "beschreibung": "Schweineschnitzel in Streifen, mit Kreuzkümmel, Majoran, Thymian, Paprika, Zitrone und Olivenöl mariniert und scharf gebraten. Unkompliziert für den Alltag, gut genug für einen griechischen Abend.",
   "portionen": 4,
   "einheitPortion": "Portionen",
-  "zeiten": {"vorbereitung": 35, "garen": 25, "ruhen": 0},
+  "zeiten": {
+    "vorbereitung": 35,
+    "garen": 25,
+    "ruhen": 0
+  },
   "schwierigkeit": "simpel",
-  "tags": ["gyros", "griechisch", "schwein", "pfanne"],
+  "tags": [
+    "gyros",
+    "griechisch",
+    "schwein",
+    "pfanne"
+  ],
   "allergene": [],
-  "naehrwerte": {"kcal": 315, "eiweiss": 34.6, "fett": 17.4, "kohlenhydrate": 4.8, "quelle": "laut Chefkoch, pro Portion"},
+  "naehrwerte": {
+    "kcal": 315,
+    "eiweiss": 34.6,
+    "fett": 17.4,
+    "kohlenhydrate": 4.8,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
   "zutaten": [
-    {"gruppe": "", "items": [
-      {"menge": 4, "einheit": "", "zutat": "Schweineschnitzel", "hinweis": "je 150 g"},
-      {"menge": 3, "einheit": "Zehen", "zutat": "Knoblauch"},
-      {"menge": 2, "einheit": "", "zutat": "Zwiebeln"},
-      {"menge": 1, "einheit": "TL", "zutat": "Kreuzkümmelsamen"},
-      {"menge": 3, "einheit": "TL", "zutat": "Majoran"},
-      {"menge": 2, "einheit": "TL", "zutat": "Thymian"},
-      {"menge": 3, "einheit": "TL", "zutat": "Paprikapulver edelsüß"},
-      {"menge": 2, "einheit": "EL", "zutat": "Zitronensaft"},
-      {"menge": 60, "einheit": "ml", "zutat": "Olivenöl", "hinweis": "40–60 ml"},
-      {"menge": null, "einheit": "", "zutat": "Salz und Pfeffer"}
-    ]}
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Schweineschnitzel",
+          "hinweis": "je 150 g"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zehen",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebeln"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Kreuzkümmelsamen"
+        },
+        {
+          "menge": 3,
+          "einheit": "TL",
+          "zutat": "Majoran"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": 3,
+          "einheit": "TL",
+          "zutat": "Paprikapulver edelsüß"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 60,
+          "einheit": "ml",
+          "zutat": "Olivenöl",
+          "hinweis": "40–60 ml"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
   ],
   "schritte": [
     "Schnitzel kalt abspülen, trockentupfen und in möglichst gleich dünne Streifen schneiden.",
@@ -39,6 +99,25 @@
     "Gutes Ergebnis: gebräunte, leicht knusprige Ränder, innen saftig.",
     "Reste halten luftdicht verpackt etwa 2 Tage im Kühlschrank. Nur kurz in einer heißen Pfanne aufwärmen, sonst wird das Fleisch trocken."
   ],
-  "varianten": ["Mit Tzatziki, Tomaten und frischer Petersilie als Gyrosteller servieren."],
-  "quelle": "Chefkoch-Sammlung des Benutzers: „Gyros selber machen“ von NatuerlichLecker, chefkoch.de. Schritte und Tipps in eigenen Worten."
+  "varianten": [
+    "Mit Tzatziki, Tomaten und frischer Petersilie als Gyrosteller servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers: „Gyros selber machen“ von NatuerlichLecker, chefkoch.de. Schritte und Tipps in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 488,
+    "stand": "06.12.2026",
+    "url": "https://www.chefkoch.de/rs/s0/Gyros+selber+machen/Rezepte.html",
+    "direktlink": false,
+    "topRezept": true
+  },
+  "bild": {
+    "datei": "bilder/gyros-selber-machen.jpg",
+    "titel": "2 πιάτα με γύρο 👀.jpg",
+    "urheber": "Connylikestpn",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "quelle": "https://commons.wikimedia.org/wiki/File:2_%CF%80%CE%B9%CE%AC%CF%84%CE%B1_%CE%BC%CE%B5_%CE%B3%CF%8D%CF%81%CE%BF_%F0%9F%91%80.jpg",
+    "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
+  }
 }
