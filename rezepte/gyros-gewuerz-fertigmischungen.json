@@ -1,0 +1,26 @@
+{
+  "id": "gyros-gewuerz-fertigmischungen",
+  "titel": "Gyros-Gewürz: Fertigmischungen",
+  "kapitel": "Gewürze",
+  "rubrik": "Gewürzmischungen",
+  "beschreibung": "Zwei gekaufte Gyros-Gewürze als Alternative zur eigenen Mischung. Die Hersteller nennen keine Mengenanteile, deshalb steht hier nur, was drin ist und wie man sie verwendet.",
+  "portionen": 1,
+  "einheitPortion": "Packung",
+  "zeiten": {"vorbereitung": 0, "garen": 0, "ruhen": 0},
+  "schwierigkeit": "einfach",
+  "tags": ["gewürzmischung", "gyros", "fertigprodukt"],
+  "zutaten": [
+    {"gruppe": "", "items": [
+      {"menge": 1, "einheit": "", "zutat": "Gyros-Fertiggewürz (Ostmann Fleisch & Gyros Gewürzsalz oder Hartkorn Gyros)", "hinweis": "eins von beiden genügt"}
+    ]}
+  ],
+  "schritte": [
+    "Das Gewürz mit etwas Öl verrühren und vor dem Braten oder Grillen auf das Fleisch streichen (Verwendung laut Ostmann-Etikett).",
+    "Bei einem Gewürzsalz wie dem von Ostmann nicht zusätzlich salzen, erst nach dem Braten abschmecken."
+  ],
+  "tipps": [
+    "Ostmann Fleisch & Gyros Gewürzsalz (50 g), Zutaten laut Etikett: Speisesalz, Gyros- und Fleischgewürz (Bohnenkraut, Zwiebeln, Pfeffer, Knoblauch, Paprika, Oregano, Basilikum, Rosmarin, Salbei, Majoran, Muskatnuss, Zitronenmelisse). Salz steht an erster Stelle, ist also der größte Anteil.",
+    "Hartkorn Gyros Gewürzzubereitung, laut Produktbeschreibung unter anderem mit Koriander, Knoblauch, Pfeffer, Paprika, Oregano, Thymian und Majoran; ohne Geschmacksverstärker, Hefeextrakt, Laktose und Zusatzstoffe. Die vollständige Zutatenliste war im Screenshot nicht zu sehen."
+  ],
+  "quelle": "Etikett Ostmann und Produktseite Hartkorn (Screenshots des Benutzers). Angaben ohne Gewähr für spätere Rezepturänderungen der Hersteller."
+}

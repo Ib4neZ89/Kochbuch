@@ -1,0 +1,35 @@
+{
+  "id": "gyros-gewuerz-selber-machen",
+  "titel": "Gyros-Gewürz selber machen",
+  "kapitel": "Gewürze",
+  "rubrik": "Gewürzmischungen",
+  "beschreibung": "Kräftige Mischung aus getrockneten Kräutern, Paprika, Pfeffer und etwas Chili für Gyros und andere Fleischgerichte. Ein Glas reicht für viele Gyros-Abende.",
+  "portionen": 1,
+  "einheitPortion": "Glas (ca. 100 g)",
+  "zeiten": {"vorbereitung": 5, "garen": 0, "ruhen": 0},
+  "schwierigkeit": "einfach",
+  "tags": ["gewürzmischung", "gyros", "griechisch", "grillen", "vorrat"],
+  "allergene": [],
+  "zutaten": [
+    {"gruppe": "", "items": [
+      {"menge": 3, "einheit": "EL", "zutat": "Oregano", "hinweis": "getrocknet"},
+      {"menge": 3, "einheit": "EL", "zutat": "Rosmarin", "hinweis": "getrocknet"},
+      {"menge": 3, "einheit": "EL", "zutat": "Thymian", "hinweis": "getrocknet"},
+      {"menge": 1, "einheit": "EL", "zutat": "Kreuzkümmelsaat"},
+      {"menge": 1, "einheit": "EL", "zutat": "Chiliflocken"},
+      {"menge": 2, "einheit": "EL", "zutat": "Paprikapulver edelsüß"},
+      {"menge": 2, "einheit": "EL", "zutat": "schwarzer Pfeffer", "hinweis": "gemahlen"},
+      {"menge": 1, "einheit": "EL", "zutat": "Salz"},
+      {"menge": 1, "einheit": "TL", "zutat": "Knoblauchpulver"}
+    ]}
+  ],
+  "schritte": [
+    "Alle Zutaten in einer Schüssel gründlich vermischen.",
+    "In eine verschließbare Dose oder ein kleines Einmachglas füllen und trocken und dunkel aufbewahren."
+  ],
+  "tipps": [
+    "Für Gyros die Mischung mit etwas Öl (und nach Geschmack Zitronensaft) zu einer Paste rühren und das Fleisch darin marinieren.",
+    "Die Mischung enthält schon Salz: beim Abschmecken vorsichtig nachsalzen."
+  ],
+  "quelle": "Zutaten nach „Gyros-Gewürz selber machen“, essen-und-trinken.de (Screenshot des Benutzers). Die Zubereitungsschritte waren im Screenshot nicht enthalten; die zwei Schritte und die Tipps hat Claude ergänzt."
+}
