@@ -59,7 +59,7 @@ function rezept(r) {
     <div class="leiste">${leiste.map(([a, b]) => `<div><span>${esc(a)}</span><b>${esc(b)}</b></div>`).join('')}</div>
     <div class="aktionen">
       <div class="portionen"><button class="btn" id="minus" aria-label="weniger Portionen">−</button><b>${port}</b><button class="btn" id="plus" aria-label="mehr Portionen">+</button></div>
-      <button class="btn haupt" id="kochen">Kochmodus</button><button class="btn" id="liste">Auf die Einkaufsliste</button>
+      <button class="btn haupt" id="kochen">Kochmodus</button><button class="btn" id="liste">Auf die Einkaufsliste</button><a class="btn" id="todo" href="#" target="_blank" rel="noopener">An To-Do-Einkaufsliste</a>
     </div>
     <div class="spalten"><aside class="zutaten"><h3>Zutaten</h3>${r.zutaten.map(g => (g.gruppe ? `<h4>${esc(g.gruppe)}</h4>` : '') + `<ul>${g.items.map(i => `<li><span class="m">${esc(menge(i.menge == null ? null : i.menge * f, i.einheit))} ${esc(i.einheit)}</span><span>${esc(i.zutat)}${i.hinweis ? `<i>${esc(i.hinweis)}</i>` : ''}</span></li>`).join('')}</ul>`).join('')}</aside>
     <div class="zub"><h3>Zubereitung</h3><ol>${r.schritte.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
@@ -70,6 +70,7 @@ function rezept(r) {
     document.getElementById('minus').onclick = () => { if (port > 1) { port--; lsSet('port-' + r.id, port); zeichne(); } };
     document.getElementById('plus').onclick = () => { port++; lsSet('port-' + r.id, port); zeichne(); };
     document.getElementById('kochen').onclick = () => kochmodus(r);
+    document.getElementById('todo').href = todoLink(r, port, f);
     document.getElementById('liste').onclick = e => {
       for (const g of r.zutaten) for (const i of g.items) einkauf.push({ text: `${menge(i.menge == null ? null : i.menge * f, i.einheit)} ${i.einheit} ${i.zutat}`.trim(), rezept: r.titel, erledigt: false });
       lsSet('einkauf', einkauf); zaehleEinkauf(); e.target.textContent = 'Hinzugefügt ✓';
@@ -94,6 +95,17 @@ function einkaufsliste() {
     b('erledigteWeg').onclick = () => { einkauf = einkauf.filter(x => !x.erledigt); lsSet('einkauf', einkauf); zaehleEinkauf(); einkaufsliste(); };
     b('alleWeg').onclick = () => { einkauf = []; lsSet('einkauf', einkauf); zaehleEinkauf(); einkaufsliste(); };
   }
+}
+
+// Einkaufsauftrag an die To-Do-App (Format mit der To-Do-Session abgestimmt, 06.12.2026)
+const TODO_APP = 'https://ib4nez89.github.io/To-Do-List-App/';
+function todoLink(r, port, f) {
+  const o = { rezept: r.titel, id: r.id, portionen: port, zutaten: r.zutaten.flatMap(g => g.items.map(i => {
+    const m = i.menge == null ? null : Number(menge(i.menge * f, i.einheit).replace(/^(\d*)([¼½¾])$/, (_, g, b) => String((+g || 0) + {'¼': .25, '½': .5, '¾': .75}[b])).replace(',', '.'));
+    return { menge: m, einheit: i.einheit || '', zutat: i.zutat };
+  })) };
+  const b64 = btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(o)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  return TODO_APP + '#einkauf=' + b64;
 }
 
 let wakeLock = null;
