@@ -1,0 +1,146 @@
+{
+  "id": "zucchini-lasagne",
+  "titel": "Zucchini-Lasagne",
+  "kapitel": "Aufläufe",
+  "beschreibung": "Kohlenhydratarme Lasagne, bei der Zucchinischeiben die Nudelplatten ersetzen, geschichtet mit Tomaten-Hack-Sauce und Frischkäsesauce.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 40,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "zucchini",
+    "lasagne",
+    "low carb",
+    "hackfleisch",
+    "auflauf"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 654,
+    "eiweiss": 47.8,
+    "fett": 45.8,
+    "kohlenhydrate": 12.2,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Zucchini",
+          "hinweis": "große, dicke"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Rinderhackfleisch"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Tomaten",
+          "hinweis": "stückige"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Frischkäse",
+          "hinweis": "200 g"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sauerrahm",
+          "hinweis": "wahlweise, evtl."
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Käse",
+          "hinweis": "gerieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Oregano"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Petersilie",
+          "hinweis": "gehackt"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zucchini in fingerdicke Längsscheiben schneiden und in Olivenöl von beiden Seiten braten; auf Küchenpapier abtropfen.",
+    "In wenig Olivenöl gewürfelte Zwiebel glasig dünsten, Knoblauch dazupressen. Hackfleisch zugeben und krümelig anbraten.",
+    "Salz, Pfeffer und Paprikapulver zugeben, 1 EL Tomatenmark einrühren, 1 Minute anschwitzen. Tomaten und Oregano, Thymian, Salz, Pfeffer, Paprika zugeben und 10 Minuten leise köcheln. Gehackte Petersilie zum Schluss einrühren.",
+    "Frischkäse und Milch verrühren (wahlweise mit Sauerrahm), mit Salz, Pfeffer und Muskat würzen, ca. 50 g Käse zugeben.",
+    "Form mit Zucchini auslegen, darüber Hackfleischsauce und Frischkäsesauce geben, dann wieder Zucchini; so weiter schichten. Oben soll Hackfleischsauce liegen, mit dem Restkäse bestreuen.",
+    "Im heißen Ofen bei 200 °C Ober-/Unterhitze ca. 30 Minuten goldgelb überbacken."
+  ],
+  "tipps": [
+    "Statt zu braten: Zucchinischeiben mit Olivenöl bestreichen, leicht salzen, unter dem Backofengrill auf oberster Schiene bräunen (dauert länger).",
+    "Dazu ein kleiner Salat."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Zucchini-Lasagne“ von blueJay, chefkoch.de/rezepte/1616691268862802. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1743,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1616691268862802/Zucchini-Lasagne.html",
+    "direktlink": true
+  }
+}

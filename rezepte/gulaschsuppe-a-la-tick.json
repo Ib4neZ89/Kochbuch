@@ -1,0 +1,162 @@
+{
+  "id": "gulaschsuppe-a-la-tick",
+  "titel": "Gulaschsuppe à la Tick",
+  "kapitel": "Suppen",
+  "beschreibung": "Kräftige Gulaschsuppe mit Rindfleisch, viel Zwiebeln, Paprika und Kartoffeln, verfeinert mit Rotwein und saurer Sahne.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 100,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "gulasch",
+    "rind",
+    "eintopf",
+    "herzhaft"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 475,
+    "eiweiss": 29.7,
+    "fett": 25.6,
+    "kohlenhydrate": 28.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 700,
+          "einheit": "g",
+          "zutat": "Rindfleisch",
+          "hinweis": "aus der Oberschale"
+        },
+        {
+          "menge": 700,
+          "einheit": "g",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Paprikapulver",
+          "hinweis": "rosenscharf"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Kümmel"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Majoran"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Tomate",
+          "hinweis": "aus der Dose, stückig"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Paprikaschote",
+          "hinweis": "rot"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Paprikaschote",
+          "hinweis": "grün"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Kartoffel",
+          "hinweis": "vorwiegend festkochend"
+        },
+        {
+          "menge": 450,
+          "einheit": "ml",
+          "zutat": "Rinderbrühe"
+        },
+        {
+          "menge": 800,
+          "einheit": "ml",
+          "zutat": "Rinderfond"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "saure Sahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "Glas",
+          "zutat": "Rotwein",
+          "hinweis": "klein"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Lorbeerblatt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butterschmalz"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Fleisch in 1-cm-Würfel schneiden. Zwiebeln, Knoblauch und Paprikastreifen vorbereiten, Kümmel mörsern. Möhren und Kartoffeln schälen und etwas kleiner würfeln als das Fleisch.",
+    "Butterschmalz im Bratentopf erhitzen, Zwiebeln darin goldbraun rösten, dann das Fleisch bei hoher Temperatur 5 Minuten anbraten. Tomatenmark ca. 1 Minute mitrösten, ohne es zu verbrennen.",
+    "Unter Rühren Salz, Majoran, Kümmel und Paprikapulver 1 Minute mitrösten. Mit Rotwein ablöschen und fast ganz verdampfen lassen.",
+    "Lorbeer, Knoblauch, Paprika, Möhren, Brühe, Fond und Tomaten zugeben und bei geringer Hitze ca. 1 Stunde garen. Kartoffeln zufügen und ca. 25 Minuten (gern etwas länger) weitergaren.",
+    "Zum Schluss saure Sahne mit einer Kelle Suppe verquirlen, einrühren und sofort heiß auftragen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen): „Gulaschsuppe à la Tick“ von Tickerix, chefkoch.de/rezepte/1496221254923514. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 448,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1496221254923514/Gulaschsuppe-a-la-Tick.html",
+    "direktlink": true
+  }
+}

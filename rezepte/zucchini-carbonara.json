@@ -1,0 +1,120 @@
+{
+  "id": "zucchini-carbonara",
+  "titel": "Zucchini-Carbonara",
+  "kapitel": "Pasta",
+  "beschreibung": "Schnelle Pasta im Carbonara-Stil mit Zucchini, Speck und Sahne-Ei-Soße.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pasta",
+    "zucchini",
+    "speck",
+    "schnell",
+    "spaghetti"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 1042,
+    "eiweiss": 36.7,
+    "fett": 63.5,
+    "kohlenhydrate": 80.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Speck",
+          "hinweis": "durchwachsen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Zucchini"
+        },
+        {
+          "menge": 4,
+          "einheit": "Stiel",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Ei",
+          "hinweis": "mittelgroß"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "frisch gemahlen"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Spaghetti"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Zitronensaft",
+          "hinweis": "oder 3 TL frisch gepresst"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Parmesan",
+          "hinweis": "gerieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Salzwasser in einem großen Topf zum Kochen bringen. Vorbereiten: Speck in kleine Würfel (½ cm), Zwiebel in feine Würfel, Zucchini in 2-cm-Stücke schneiden, Thymianblättchen abzupfen.",
+    "Sahne mit den Eiern verquirlen und mit Salz (1 Prise) sowie Pfeffer abschmecken.",
+    "Spaghetti nach Packungsangabe garen. Parallel Öl in der Pfanne heiß werden lassen; darin 4 Minuten Zwiebel, Thymian und Speck anbraten.",
+    "Zucchini zufügen, weitere 3 Minuten braten, würzen (Salz, 1 Prise, und Pfeffer), Pfanne vom Herd nehmen.",
+    "Spaghetti abgießen, in die Pfanne zur Speck-Zucchini-Mischung geben und sofort die Eiersahne untermengen. Mit Zitronensaft abschmecken, Parmesan darüberstreuen, servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pasta): „Zucchini-Carbonara“ von Chefkoch-Video, chefkoch.de/rezepte/2520671395239756. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 138,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2520671395239756/Zucchini-Carbonara.html",
+    "direktlink": true
+  }
+}

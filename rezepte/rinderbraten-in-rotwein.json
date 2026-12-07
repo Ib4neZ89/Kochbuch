@@ -1,0 +1,128 @@
+{
+  "id": "rinderbraten-in-rotwein",
+  "titel": "Rinderbraten in Rotwein",
+  "kapitel": "Braten",
+  "beschreibung": "Langsam geschmorter Rinderbraten in Rotweinsauce mit Paprika, Backpflaumen und Knoblauch, der butterweich wird.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 210,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "rind",
+    "braten",
+    "rotwein",
+    "schmoren",
+    "ofen"
+  ],
+  "allergene": [
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 545,
+    "eiweiss": 69.6,
+    "fett": 22.9,
+    "kohlenhydrate": 8.1,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "kg",
+          "zutat": "Rinderbraten",
+          "hinweis": "vom Bug"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 175,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Zwiebel",
+          "hinweis": "rot"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Paprikaschote",
+          "hinweis": "rot, oder gelb"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Rotwein",
+          "hinweis": "trocken"
+        },
+        {
+          "menge": 175,
+          "einheit": "ml",
+          "zutat": "Tomatenpüree",
+          "hinweis": "dünn"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Karotte",
+          "hinweis": "in Scheiben geschnitten"
+        },
+        {
+          "menge": 4,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Pfefferschote",
+          "hinweis": "längs durchgeschnitten, entkernt"
+        },
+        {
+          "menge": 8,
+          "einheit": "Stk",
+          "zutat": "Backpflaume",
+          "hinweis": "entsteint"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Das Öl in einer großen Bratpfanne mit Antihaftbeschichtung stark erhitzen. Den Braten ringsherum scharf anbraten, bis er tiefbraun ist, dann mit einem Stück Folie locker zugedeckt auf einem Teller parken.",
+    "In derselben Pfanne die Zwiebel anbraten, Brühe angießen, Deckel auflegen und 4-5 Minuten kochen lassen. Anschließend Deckel ab, Temperatur herunterregeln, Paprikastreifen (entkernt) einrühren und garen, bis die Brühe völlig verdampft und die Paprika weich ist.",
+    "Parallel Tomatenpüree und Wein in einem weiteren Topf einkochen lassen.",
+    "Pfefferschote, Knoblauch und Karotte zusammen mit dem Zwiebel-Paprika-Gemisch in einen Bräter füllen. Den Braten samt Bratensaft obenauf legen, würzen mit Pfeffer und Salz, mit dem eingekochten Wein begießen und den Deckel auflegen.",
+    "Den Bräter bei 180 °C Ober-/Unterhitze in den vorgeheizten Ofen stellen: 1 Stunde schmoren. Danach die Hitze auf 120 °C drosseln und nochmals 2-2½ Stunden schmoren, bis sich das Fleisch sehr zart anfühlt.",
+    "Den Braten auf eine Platte heben und abdecken. Die Sauce samt Gemüse im Mixer fein pürieren, dann durch ein Sieb passieren und zusammen mit den Backpflaumen kurz aufkochen.",
+    "Den Braten entgegen der Fasern in dünne Streifen schneiden, Sauce dazu servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rinderbraten in Rotwein“ von Callista, chefkoch.de/rezepte/145521062946066. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 87,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/145521062946066/Rinderbraten-in-Rotwein.html",
+    "direktlink": true
+  }
+}

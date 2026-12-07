@@ -1,0 +1,74 @@
+{
+  "id": "die-wohl-schnellste-aioli-der-welt",
+  "titel": "Die wohl schnellste Aioli der Welt",
+  "kapitel": "Dips, Dressings und Soßen",
+  "beschreibung": "Blitzschnelle Aioli aus Milch, Öl und Knoblauch, die mit dem Stabmixer in Sekunden cremig wird.",
+  "portionen": 1,
+  "einheitPortion": "Rezept",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "aioli",
+    "sauce",
+    "dip",
+    "knoblauch",
+    "schnell"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 1702,
+    "eiweiss": 3.8,
+    "fett": 187.7,
+    "kohlenhydrate": 6.5,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Sonnenblumenöl"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Sämtliche Zutaten in einen hohen Becher füllen.",
+    "Den Stabmixer ausgeschaltet bis zum Boden eintauchen, erst dann anschalten und langsam nach oben ziehen.",
+    "Nach 3–4 Wiederholungen ist die Aioli fertig."
+  ],
+  "tipps": [
+    "Den Stabmixer nie schon beim Eintauchen einschalten, sonst bleiben Öl und Milch getrennt."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen): „Die wohl schnellste Aioli der Welt“ von DonValkone, chefkoch.de/rezepte/1572031264751267. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 830,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1572031264751267/Die-wohl-schnellste-Aioli-der-Welt.html",
+    "direktlink": true
+  }
+}

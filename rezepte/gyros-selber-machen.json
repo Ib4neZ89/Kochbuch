@@ -106,10 +106,9 @@
   "chefkoch": {
     "bewertung": 4.8,
     "stimmen": 488,
-    "stand": "06.12.2026",
-    "url": "https://www.chefkoch.de/rs/s0/Gyros+selber+machen/Rezepte.html",
-    "direktlink": false,
-    "topRezept": true
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2826591434709897/Gyros-selber-machen.html",
+    "direktlink": true
   },
   "bild": {
     "datei": "bilder/gyros-selber-machen.jpg",

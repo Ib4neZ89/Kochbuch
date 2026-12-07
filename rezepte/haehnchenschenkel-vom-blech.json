@@ -1,0 +1,101 @@
+{
+  "id": "haehnchenschenkel-vom-blech",
+  "titel": "Hähnchenschenkel vom Blech",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Knusprige Hähnchenschenkel mit Kartoffeln und Karotten, alles zusammen auf einem Blech gebraten.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "hähnchen",
+    "ofen",
+    "blech",
+    "kartoffeln",
+    "einfach"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 503,
+    "eiweiss": 49.0,
+    "fett": 29.5,
+    "kohlenhydrate": 10.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "Stk",
+          "zutat": "Hähnchenschenkel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Kartoffel"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Karotte",
+          "hinweis": "oder weiteres Gemüse nach Wahl"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Rosmarin"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Wasser",
+          "hinweis": "etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ofen auf 220 °C vorwärmen.",
+    "Eine Paste aus gehacktem Knoblauch, Olivenöl, Salz, Pfeffer und Paprikapulver anrühren und die Schenkel damit einreiben. Auf ein mit Alufolie ausgelegtes Blech setzen.",
+    "Kartoffeln und Karotten (oder anderes Gemüse nach Wahl) in kleine Stücke schneiden, zwischen den Schenkeln verteilen. Mit einem Schluck Wasser begießen, Rosmarin darüberstreuen.",
+    "Bei Ober-/Unterhitze auf unterer bis mittlerer Schiene 50 Minuten braten."
+  ],
+  "tipps": [
+    "Baguette oder Salat passen gut dazu."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Hähnchenschenkel vom Blech“ von Anyana, chefkoch.de/rezepte/462291139297376. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 171,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/462291139297376/Haehnchenschenkel-vom-Blech.html",
+    "direktlink": true
+  }
+}

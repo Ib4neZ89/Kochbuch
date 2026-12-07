@@ -1,0 +1,100 @@
+{
+  "id": "vegetarische-frikadellen-bouletten",
+  "titel": "Vegetarische Frikadellen (Bouletten)",
+  "kapitel": "Vegetarisch",
+  "beschreibung": "Fleischlose Frikadellen aus Haferflocken, Kräuterquark und Käse, in der Pfanne gebraten.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 10,
+    "ruhen": 30
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "vegetarisch",
+    "frikadellen",
+    "haferflocken",
+    "pfanne",
+    "käse"
+  ],
+  "allergene": [
+    "Eier",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 449,
+    "eiweiss": 25.0,
+    "fett": 20.1,
+    "kohlenhydrate": 41.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Haferflocken",
+          "hinweis": "kernig"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Kräuterquark"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Zwiebel",
+          "hinweis": "klein"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stk",
+          "zutat": "Ei",
+          "hinweis": "mittelgroß"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Edamer",
+          "hinweis": "gerieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kräuter",
+          "hinweis": "nach Wahl, gehackt, z. B. Petersilie, Koriander"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Haferflocken, Kräuterquark, Zwiebel, Eier und Käse mit einem Holzlöffel in einer großen Schüssel zu einer einheitlichen Masse verrühren. Zugedeckt 30 Minuten kühl stellen, damit die Flocken quellen.",
+    "Danach Pfeffer und Kräuter unterrühren. Mit Salz zurückhaltend sein, denn der Kräuterquark bringt meist genug mit.",
+    "Aus der Masse Frikadellen formen und im heißen Olivenöl bei niedriger Hitze ca. 4–5 Minuten je Seite braten."
+  ],
+  "tipps": [
+    "Bei zu hoher Hitze brennen die Frikadellen schnell an, daher niedrig braten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Vegetarisch): „Vegetarische Frikadellen (Bouletten)“ von Bulconisac, chefkoch.de/rezepte/2039111330296118. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 175,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2039111330296118/Vegetarische-Frikadellen-Bouletten.html",
+    "direktlink": true
+  }
+}

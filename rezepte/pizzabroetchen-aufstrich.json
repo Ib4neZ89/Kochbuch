@@ -1,0 +1,92 @@
+{
+  "id": "pizzabroetchen-aufstrich",
+  "titel": "Pizzabrötchen-Aufstrich",
+  "kapitel": "Pizza",
+  "beschreibung": "Herzhafter Aufstrich aus Sauerrahm, Käse, Salami, Schinken und Paprika, überbacken oder kalt genießen.",
+  "portionen": 1,
+  "einheitPortion": "Rezept",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "aufstrich",
+    "party",
+    "überbacken",
+    "käse",
+    "salami"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 193,
+    "eiweiss": 10.2,
+    "fett": 16.1,
+    "kohlenhydrate": 2.1,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Sauerrahm"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Gouda",
+          "hinweis": "oder Emmentaler, gerieben"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Salami"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Schinken",
+          "hinweis": "Toastschinken"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Paprikaschote",
+          "hinweis": "grüne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Oregano"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Salami, Schinken und Paprika in kleine Stücke teilen. Mit Sauerrahm, Käse, Oregano und Pfeffer vermengen. Auf Salz verzichten: Wurst und Käse bringen genug davon mit.",
+    "Den Aufstrich auf Brotscheiben, Brötchen oder Baguette streichen und diese auf ein Blech legen.",
+    "Im heißen Ofen etwa 10 Minuten überbacken (180 °C, Ober-/Unterhitze)."
+  ],
+  "tipps": [
+    "Ohne Überbacken schmeckt der Aufstrich auch kalt, warm ist er allerdings besser."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pizza): „Pizzabrötchen-Aufstrich“ von atena, chefkoch.de/rezepte/643891165491889. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 172,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/643891165491889/Pizzabroetchen-Aufstrich.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "die-echte-sauce-bolognese",
+  "titel": "Die echte Sauce Bolognese",
+  "kapitel": "Pasta",
+  "beschreibung": "Klassische Bolognese mit langsam gedünstetem Soffritto, Milch und Tomaten, die stundenlang sanft köchelt.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 120,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "bolognese",
+    "pasta",
+    "hackfleisch",
+    "italienisch",
+    "schmoren"
+  ],
+  "allergene": [
+    "Milch",
+    "Sellerie",
+    "Gluten (Weizen)",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 1001,
+    "eiweiss": 52.0,
+    "fett": 50.0,
+    "kohlenhydrate": 84.2,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für das Soffritto:",
+      "items": [
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebeln",
+          "hinweis": "groß, ca. 300–350 g"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Möhren",
+          "hinweis": "ca. 250–300 g"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stange",
+          "zutat": "Staudensellerie",
+          "hinweis": "ca. 150–200 g"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für den Sugo:",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Rinderhackfleisch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Schuss",
+          "zutat": "Weißwein"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Milch",
+          "hinweis": "ca. 250–500 ml, je nach Saucenmenge"
+        },
+        {
+          "menge": 600,
+          "einheit": "ml",
+          "zutat": "Tomaten",
+          "hinweis": "geschält, aus der Dose"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "in Scheiben"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stk",
+          "zutat": "Peperoncini",
+          "hinweis": "zerstampft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Meersalz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "schwarz"
+        }
+      ]
+    },
+    {
+      "gruppe": "Außerdem:",
+      "items": [
+        {
+          "menge": 600,
+          "einheit": "g",
+          "zutat": "Spaghetti"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Soffritto zubereiten: In einer Pfanne Butter (ca. 125 g) mit etwas Olivenöl zerlassen; das Öl verhindert, dass die Butter verbrennt. Zwiebeln, Möhren und Staudensellerie säubern bzw. schälen, sehr fein hacken und bei niedrigster Hitze mindestens 30 Minuten in der Fettmischung dünsten, bis sie glasig und weich sind. Das Gemüse darf nicht anbraten, deshalb nicht zu heiß werden lassen.",
+    "Inzwischen in einer weiteren Pfanne das Rinderhack heiß anbraten, bis es kräftig bräunt. Einen Schuss Weißwein angießen und den angesetzten Bratensatz lösen.",
+    "Je nach Menge der Sauce ca. 1/4 bis 1/2 Liter Milch zugeben; sie umhüllt das Hackfleisch und verleiht ihm einen milden Geschmack. Aufkochen lassen und die Dosentomaten dazugeben.",
+    "Sobald alles wieder kocht, das Soffritto einrühren. Knoblauchscheiben und zerdrückte Peperoncini ebenfalls zugeben, dann Meersalz und schwarzen Pfeffer frisch aus der Mühle zum Würzen verwenden.",
+    "Die Bolognese braucht lange: mindestens 2 Stunden, ideal ca. 5 Stunden köcheln. Falls nötig, zwischendurch einen Schuss Wasser oder leichte Brühe zugießen, damit sie nicht ansetzt.",
+    "Wer möchte, lässt sie abkühlen und wärmt sie ca. 1 Stunde vor dem Essen sanft auf; ebenso gut kann sie sofort auf den Tisch. Spaghetti nach Packungsanweisung bissfest garen und abgießen, auf Tellern anrichten und die heiße Bolognese darüber geben."
+  ],
+  "tipps": [
+    "Etwas frisch gehackte Möhre und Staudensellerie am Ende zugeben, dann hat das Gemüse mehr Biss.",
+    "San-Marzano-Tomaten aus der Dose haben ein süßliches Aroma und eignen sich besonders gut."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pasta): „Die echte Sauce Bolognese“ von tillek, chefkoch.de/rezepte/772011180069862. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 4169,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/772011180069862/Die-echte-Sauce-Bolognese.html",
+    "direktlink": true
+  }
+}

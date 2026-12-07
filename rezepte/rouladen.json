@@ -1,0 +1,123 @@
+{
+  "id": "rouladen",
+  "titel": "Rouladen",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Klassische Rinderrouladen mit Senf, Gurke und Speck, im Ofen geschmort und mit sahniger Sauce.",
+  "portionen": 10,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 120,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "rind",
+    "rouladen",
+    "schmoren",
+    "ofen",
+    "festessen"
+  ],
+  "allergene": [
+    "Milch",
+    "Sellerie",
+    "Senf",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 520,
+    "eiweiss": 49.1,
+    "fett": 35.0,
+    "kohlenhydrate": 2.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 10,
+          "einheit": "Stk",
+          "zutat": "Rinderroulade",
+          "hinweis": "gute Qualität"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "Tube",
+          "zutat": "Senf",
+          "hinweis": "mittelscharf"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Gewürzgurke",
+          "hinweis": "in Streifen, nach Bedarf"
+        },
+        {
+          "menge": 24,
+          "einheit": "Scheibe",
+          "zutat": "Speck",
+          "hinweis": "durchwachsen, geräuchert"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Suppengemüse"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Tomatenmark",
+          "hinweis": "nach Geschmack"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Rotwein",
+          "hinweis": "nach Bedarf"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett",
+          "hinweis": "zum Braten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Das Fleisch abspülen, trockenreiben, mit Pfeffer und Salz würzen und mit Senf bestreichen. Auflage je Roulade: 3–5 Gurkenstreifen und 1–2 Streifen Speck, je nach Größe.",
+    "Aufwickeln und mit Nadeln oder Garn schließen.",
+    "Kasserolle mit Fett oder Butterschmalz erhitzen, Rouladen rundherum scharf bräunen, danach herausnehmen.",
+    "Zwiebel, Möhre, Porree und Sellerie (Suppengemüse) grob schneiden, im Fett vom Anbraten kräftig rösten, Tomatenmark (etwas) untermischen.",
+    "Rouladen wieder hinein; Rotwein und Wasser darübergießen, bis ¾ der Rouladen bedeckt sind.",
+    "Ofen vorheizen (Ober-/Unterhitze, 180 °C), Kasserolle mit Deckel hineinstellen und 2 Stunden schmoren. Wird die Flüssigkeit zu knapp, mit Wein oder Wasser ergänzen. Fleisch aus dem Sud heben, warmhalten.",
+    "Sahne unter die Sauce rühren, mit dem Stabmixer pürieren, würzen."
+  ],
+  "tipps": [
+    "Dazu schmecken Semmelknödel und Rotkohl (süß, mit viel Apfelmus)."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Rouladen“ von Banjo77, chefkoch.de/rezepte/1693561277708713. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 693,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1693561277708713/Rouladen.html",
+    "direktlink": true
+  }
+}

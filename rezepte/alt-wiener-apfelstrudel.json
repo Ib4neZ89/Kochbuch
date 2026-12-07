@@ -1,0 +1,150 @@
+{
+  "id": "alt-wiener-apfelstrudel",
+  "titel": "Alt-Wiener Apfelstrudel",
+  "kapitel": "Desserts",
+  "beschreibung": "Klassischer Apfelstrudel mit hauchdünn ausgezogenem Teig und einer Füllung aus säuerlichen Äpfeln, Rosinen und Zimtbröseln.",
+  "portionen": 1,
+  "einheitPortion": "Strudel",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 35,
+    "ruhen": 60
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "strudel",
+    "apfel",
+    "dessert",
+    "backen",
+    "österreichisch"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 3651,
+    "eiweiss": 51.4,
+    "fett": 68.3,
+    "kohlenhydrate": 673.8,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für den Teig",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Weizenmehl",
+          "hinweis": "Type 550"
+        },
+        {
+          "menge": 2,
+          "einheit": "g",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Wasser",
+          "hinweis": "lauwarm"
+        },
+        {
+          "menge": 20,
+          "einheit": "ml",
+          "zutat": "Öl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mehl",
+          "hinweis": "zum Bearbeiten"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Füllung",
+      "items": [
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Semmelbrösel"
+        },
+        {
+          "menge": 10,
+          "einheit": "g",
+          "zutat": "Zimt"
+        },
+        {
+          "menge": 140,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 170,
+          "einheit": "g",
+          "zutat": "Rosinen"
+        },
+        {
+          "menge": 10,
+          "einheit": "g",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 1100,
+          "einheit": "g",
+          "zutat": "Äpfel",
+          "hinweis": "säuerlich, z. B. Boskoop oder Granny Smith, entkernt und in Scheiben"
+        },
+        {
+          "menge": 1,
+          "einheit": "Schuss",
+          "zutat": "Rum"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butter",
+          "hinweis": "flüssig, zum Bestreichen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Puderzucker",
+          "hinweis": "zum Bestäuben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Alle Teigzutaten kneten, bis der Teig weich ist und weder an den Händen noch am Tisch klebt. Zur Kugel formen und mit Öl bepinseln oder, ideal, ca. 30 Minuten in einer kleinen Schale mit Sonnenblumenöl baden; so wird er sehr elastisch.",
+    "Anschließend in Mehl drehen. Ein Tuch bemehlen, den Teig darauf rechteckig auswellen, mit den Handrücken hauchdünn dehnen und zerlassene Butter daraufstreichen.",
+    "Für die Füllung Butter in einer Pfanne erhitzen und die Semmelbrösel goldbraun darin rösten. Zimt mit Zucker mischen. Brösel, Zimtzucker, Rosinen, Zitronensaft, Äpfel und einen Schuss Rum gründlich vermengen.",
+    "Die Füllung über den dünnen Teig streuen, dicke Ränder abschneiden und den Strudel mithilfe des Tuchs behutsam aufrollen. Auf ein gebuttertes Backblech legen und im vorgeheizten Ofen bei ca. 190 °C Ober-/Unterhitze 30–40 Minuten goldbraun backen. Sofort mit heißer Butter bestreichen.",
+    "Ca. 30 Minuten ruhen lassen, mit Puderzucker bestäuben und erst dann anschneiden."
+  ],
+  "tipps": [
+    "Ausreichend dünn ist der Teig, wenn sich ein daruntergelegtes Rezept noch lesen lässt."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Desserts): „Alt-Wiener Apfelstrudel“ von wabe, chefkoch.de/rezepte/1550611262213964. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 591,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1550611262213964/Alt-Wiener-Apfelstrudel.html",
+    "direktlink": true
+  }
+}

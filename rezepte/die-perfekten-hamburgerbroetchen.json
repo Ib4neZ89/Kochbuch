@@ -1,0 +1,124 @@
+{
+  "id": "die-perfekten-hamburgerbroetchen",
+  "titel": "Die perfekten Hamburgerbrötchen",
+  "kapitel": "Teig- und Backwaren",
+  "beschreibung": "Fluffige Hefebrötchen mit Sesam für Burger, rund 90 g Teig pro Stück.",
+  "portionen": 10,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 20,
+    "ruhen": 125
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "brötchen",
+    "burger",
+    "hefeteig",
+    "backen",
+    "sesam"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch",
+    "Eier",
+    "Sesam"
+  ],
+  "naehrwerte": {
+    "kcal": 345,
+    "eiweiss": 10.6,
+    "fett": 14.5,
+    "kohlenhydrate": 42.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Wasser",
+          "hinweis": "warm"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Würfel",
+          "zutat": "Hefe",
+          "hinweis": "frisch"
+        },
+        {
+          "menge": 35,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 8,
+          "einheit": "g",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 80,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "weich"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Mehl",
+          "hinweis": "Typ 550"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Sesam",
+          "hinweis": "zum Bestreuen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Wasser und Milch lauwarm in einer Schüssel mischen, Zucker einrühren, Hefe hineinkrümeln und 5 Minuten stehen lassen.",
+    "1 Ei, Mehl, Salz und weiche oder flüssige Butter zugeben und mit Händen oder Handmixer kneten, bis ein seidig glänzender, geschmeidiger Teig entsteht. Zugedeckt etwa 1 Stunde an einem warmen Platz aufgehen lassen.",
+    "Je 90 g Teig abstechen; das ergibt 10 Brötchen für Burgerpatties (Ø 11 cm).",
+    "Teigstücke zwischen den Handflächen zu gleichmäßigen Kugeln drehen, aufs Backpapier legen und zu flachen Fladen von 8–9 cm Durchmesser drücken. Wieder 1 Stunde gehen lassen.",
+    "Währenddessen 2 EL Wasser, 2 EL Milch und 1 Ei verquirlen. Gegangene Buns damit einpinseln und Sesam daraufstreuen.",
+    "Bei 200 °C Ober-/Unterhitze (vorgeheizt) 16–20 Minuten goldbraun backen, danach auf einem Gitter auskühlen lassen."
+  ],
+  "tipps": [
+    "Unbedingt frische Hefe verwenden: Trockenhefe lässt den Teig schlechter aufgehen, und die Buns werden weniger fluffig.",
+    "Je gleichmäßiger die Teigscheiben geformt sind, desto schöner werden die Buns."
+  ],
+  "varianten": [
+    "Statt Sesam Oregano, Parmesan und Olivenöl verwenden."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Teig- und Backwaren): „Die perfekten Hamburgerbrötchen“ von Ralle1976, chefkoch.de/rezepte/2642351415194117. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 306,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2642351415194117/Die-perfekten-Hamburgerbroetchen.html",
+    "direktlink": true
+  }
+}

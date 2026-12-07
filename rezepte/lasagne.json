@@ -1,0 +1,175 @@
+{
+  "id": "lasagne",
+  "titel": "Lasagne",
+  "kapitel": "Aufläufe",
+  "beschreibung": "Klassische Lasagne mit Hackfleisch-Tomatensauce und Béchamel, mit Käse überbacken.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 70,
+    "ruhen": 10
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "lasagne",
+    "hackfleisch",
+    "auflauf",
+    "nudeln",
+    "käse"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 1015,
+    "eiweiss": 48.9,
+    "fett": 56.7,
+    "kohlenhydrate": 74.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für die Bolognese",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Petersilie",
+          "hinweis": "oder TK"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Hackfleisch",
+          "hinweis": "gemischtes"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Tomaten",
+          "hinweis": "geschälte, 800 g"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Rotwein",
+          "hinweis": "etwas, und Brühe oder Balsamico, ca. 50–100 ml"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Béchamelsauce",
+      "items": [
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "l",
+          "zutat": "Milch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 1,
+          "einheit": "Msp.",
+          "zutat": "Muskatnuss",
+          "hinweis": "frisch gerieben"
+        }
+      ]
+    },
+    {
+      "gruppe": "Außerdem",
+      "items": [
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett",
+          "hinweis": "für die Form"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Lasagneplatten"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Käse",
+          "hinweis": "gerieben, z. B. Gouda, Emmentaler oder Mozzarella"
+        },
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Butterflöckchen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebel fein würfeln, Knoblauch und Petersilie fein hacken.",
+    "In einem breiten Topf 1 bis 2 EL Olivenöl stark erhitzen. Hackfleisch zugeben und 5 bis 7 Minuten krümelig braten; die ersten 1 bis 2 Minuten nicht rühren, so entstehen Röstaromen.",
+    "Zwiebeln 2 bis 3 Minuten mitbraten, bis sie glasig sind, dann Knoblauch und Petersilie 30 bis 60 Sekunden mitgaren. Tomatenmark einrühren und 1 Minute rösten.",
+    "Geschälte Tomaten zugeben und grob zerdrücken, wahlweise mit Rotwein (oder Brühe bzw. Balsamico) verrühren, salzen und pfeffern. Unbedeckt 30 bis 40 Minuten sanft köcheln, alle 5 bis 10 Minuten umrühren und den Bratensatz mit dem Löffel vom Boden kratzen.",
+    "Für die Béchamel Butter bei mittlerer Hitze zerlassen, Mehl rasch einrühren und 1 bis 2 Minuten unter Rühren hell anschwitzen.",
+    "Die Milch portionsweise (3 bis 4 Mal) mit dem Schneebesen glattrühren. 8 bis 12 Minuten leise köcheln und regelmäßig bis zum Boden rühren. Zum Schluss Zitronensaft, Muskat, Salz und Pfeffer zugeben.",
+    "Ofen auf 180 °C Ober-/Unterhitze vorheizen, Auflaufform einfetten.",
+    "Zuunterst Bolognese verteilen, Lasagneplatten ohne Überlappung auflegen, wieder Bolognese und eine dünne Béchamelschicht darübergeben. So fortfahren, bis alles aufgebraucht ist; obenauf kommt Béchamel.",
+    "Mit Käse bestreuen, Butterflöckchen daraufsetzen. 35 bis 45 Minuten im heißen Ofen (180 °C Ober-/Unterhitze) goldbraun backen. Danach 10 bis 15 Minuten abstehen lassen, bevor man anschneidet."
+  ],
+  "tipps": [
+    "Gibt das Hack viel Flüssigkeit ab und kocht eher, die Hitze erhöhen, bis sie verdampft ist; notfalls in zwei Portionen braten.",
+    "Ist die Sauce sehr dick, 2 bis 4 EL Wasser nur an den Rand der Form gießen, nicht obendrauf."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Lasagne“ von hexe107810, chefkoch.de/rezepte/745721177147257. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 5058,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/745721177147257/Lasagne.html",
+    "direktlink": true
+  }
+}

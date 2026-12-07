@@ -1,0 +1,114 @@
+{
+  "id": "hackbraten-mit-kartoffeln-in-sahne",
+  "titel": "Hackbraten mit Kartoffeln in Sahne",
+  "kapitel": "Braten",
+  "beschreibung": "Saftiger Hackbraten mit Schafskäsefüllung, umgeben von Kartoffelscheiben in Sahne, alles zusammen im Ofen gegart.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 60,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hackbraten",
+    "kartoffeln",
+    "schafskäse",
+    "ofen",
+    "hauptgericht"
+  ],
+  "allergene": [
+    "Eier",
+    "Milch",
+    "Gluten (Weizen)"
+  ],
+  "naehrwerte": {
+    "kcal": 962,
+    "eiweiss": 42.5,
+    "fett": 71.8,
+    "kohlenhydrate": 36.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 700,
+          "einheit": "g",
+          "zutat": "Hackfleisch",
+          "hinweis": "halb und halb"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paniermehl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver"
+        },
+        {
+          "menge": 8,
+          "einheit": "",
+          "zutat": "Kartoffeln"
+        },
+        {
+          "menge": 2,
+          "einheit": "Becher",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Brühe",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Schafskäse"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat",
+          "hinweis": "etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Backofen vorheizen.",
+    "Paniermehl, Ei, Salz, Pfeffer und Paprikapulver mit dem Hackfleisch durchkneten.",
+    "Eine gefettete Auflaufform bereitstellen. Die Hälfte der Hackmasse mittig hineingeben, rundum Platz lassen. Den Schafskäse aufschneiden, auf dem Fleisch ausbreiten und mit der restlichen Hackmasse vollständig umschließen. Alles als Laib formen.",
+    "Kartoffeln schälen, dünn aufschneiden und rings um den Laib legen. Etwas salzen.",
+    "Sahne und etwas Brühe verrühren, bei Bedarf mit Muskat abrunden, und über die Kartoffeln gießen, bis sie komplett bedeckt sind.",
+    "Bei 200 °C ca. 1 Stunde backen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Hackbraten mit Kartoffeln in Sahne“ von Goldbek, chefkoch.de/rezepte/113791047818079. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 403,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/113791047818079/Hackbraten-mit-Kartoffeln-in-Sahne.html",
+    "direktlink": true
+  }
+}

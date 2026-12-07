@@ -1,0 +1,155 @@
+{
+  "id": "kaesekuchen-mit-kirschen-und-streuseln",
+  "titel": "Käsekuchen mit Kirschen und Streuseln",
+  "kapitel": "Kuchen und Teilchen",
+  "beschreibung": "Käsekuchen auf Streuselboden mit Kirschen, Quarkcreme und knusprigen Streuseln obenauf.",
+  "portionen": 1,
+  "einheitPortion": "Springform",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 70,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "kuchen",
+    "käsekuchen",
+    "kirschen",
+    "streusel",
+    "backen"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 5845,
+    "eiweiss": 134.7,
+    "fett": 278.7,
+    "kohlenhydrate": 693.6,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für den Teig",
+      "items": [
+        {
+          "menge": 275,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillinzucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 175,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "weich, oder Margarine"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Eigelb",
+          "hinweis": "Größe L"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Creme",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Ei",
+          "hinweis": "mittelgroß"
+        },
+        {
+          "menge": 75,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "weich, oder Margarine"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillinzucker"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Magerquark"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Puddingpulver",
+          "hinweis": "Vanille, zum Kochen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zitronenschale",
+          "hinweis": "gerieben, von ½ Zitrone"
+        },
+        {
+          "menge": 1,
+          "einheit": "Glas",
+          "zutat": "Kirschen",
+          "hinweis": "Süß-/Sauerkirschen, 720 ml, ODER:"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Kirschen",
+          "hinweis": "frisch"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Glaskirschen abtropfen lassen; frische Kirschen waschen, entstielen und entkernen. Springform (26 cm) am Boden mit Backpapier belegen, Rand einfetten.",
+    "Streuselteig: Butter oder Margarine (175 g), Mehl (275 g), Zucker (150 g), 1 Eigelb, 1 Päckchen Vanillinzucker und 1 Prise Salz mit den Knethaken des Handrührgeräts grob verrühren; mit bemehlten Fingern zu Krümeln verreiben.",
+    "Zwei Drittel der Krümel auf dem Formboden festdrücken, Kirschen darauf legen. Rundum ca. 2 cm Rand aussparen.",
+    "Quarkcreme: 2 Eier in Eiweiß und Eigelb trennen. 75 g weiche Butter oder Margarine, 150 g Zucker und 1 Päckchen Vanillinzucker schaumig rühren. Eigelb und zwei ganze Eier nacheinander einarbeiten.",
+    "Quark, flüssige Sahne, Puddingpulver und Zitronenschale einrühren.",
+    "Eiweiß zu festem Schnee schlagen und locker unterheben.",
+    "Creme auf den Kirschen glätten. Im vorgeheizten Ofen bei 175 °C Ober-/Unterhitze oder 150 °C Umluft ca. 15 Minuten backen.",
+    "Restliche Krümel obenauf verteilen und mit unveränderter Temperatur ca. 55 Minuten fertig backen. Die Form erst nach vollständigem Erkalten öffnen, am besten nach einer Nacht.",
+    "Zum Servieren Puderzucker darübersieben."
+  ],
+  "tipps": [
+    "Zusätzlich lässt sich das beim Trennen übrig gebliebene Eiweiß vom Teig als Schnee unter die Quarkmasse heben."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Kuchen und Teilchen): „Käsekuchen mit Kirschen und Streuseln“ von kleinemama3, chefkoch.de/rezepte/1459701250865109. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 110,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1459701250865109/Kaesekuchen-mit-Kirschen-und-Streuseln.html",
+    "direktlink": true
+  }
+}

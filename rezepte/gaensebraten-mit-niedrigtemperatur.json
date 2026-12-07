@@ -1,0 +1,110 @@
+{
+  "id": "gaensebraten-mit-niedrigtemperatur",
+  "titel": "Gänsebraten mit Niedrigtemperatur",
+  "kapitel": "Braten",
+  "beschreibung": "Zart und saftig gegarte Weihnachtsgans, die nach kurzem Anbraten über viele Stunden bei niedriger Temperatur im Ofen gart.",
+  "portionen": 1,
+  "einheitPortion": "Gans",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 480,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "gans",
+    "braten",
+    "weihnachten",
+    "niedrigtemperatur",
+    "ofen"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 11082,
+    "eiweiss": 476.6,
+    "fett": 874.2,
+    "kohlenhydrate": 334.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Gans",
+          "hinweis": "ca. 4 kg"
+        },
+        {
+          "menge": 6,
+          "einheit": "Stk",
+          "zutat": "Apfel",
+          "hinweis": "groß, geschält und geviertelt"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stk",
+          "zutat": "Zwiebel",
+          "hinweis": "groß, geschält und geviertelt"
+        },
+        {
+          "menge": 5,
+          "einheit": "Stk",
+          "zutat": "Orange",
+          "hinweis": "groß, geschält und geviertelt"
+        },
+        {
+          "menge": 4,
+          "einheit": "Stange",
+          "zutat": "Lauch",
+          "hinweis": "in Ringe geschnitten"
+        },
+        {
+          "menge": 5,
+          "einheit": "Stk",
+          "zutat": "Möhre",
+          "hinweis": "in große Stücke geschnitten"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Beifuß"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Honig",
+          "hinweis": "nach Geschmack"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gans waschen, putzen und restliche Federn mit der Pinzette ziehen. Innen wie außen salzen und in einen Bräter oder auf ein tiefes Blech setzen.",
+    "Äpfel, Zwiebeln, Orangen, Lauch und Möhren in einer großen Schüssel mischen. Die eine Hälfte plus halber Beifuß kommt ins Innere der Gans, die andere Hälfte mit dem übrigen Beifuß rundherum.",
+    "Zum Verschließen links und rechts der Öffnung je einen Schnitt setzen und das gegenüberliegende Bein jeweils durch den Schlitz stecken.",
+    "Bei 220 °C (Ober-/Unterhitze, vorgeheizt) etwa 1 Stunde braten, danach mindestens 7–8 Stunden bei 80 °C fertig garen. Das Fleisch wird butterweich und saftig.",
+    "Wer mag, bestreicht die Gans nach 5–6 Stunden mit Honig. Zum Anrichten die Füllung entfernen, Fett abschöpfen und aus dem Bratenfond Sauce zubereiten."
+  ],
+  "tipps": [
+    "Die Gans lässt sich am Abend in den Ofen stellen und gart über Nacht weiter. Vor dem Essen ca. 30 Minuten bei ca. 180 °C aufwärmen.",
+    "Die Füllung kann mitgegessen oder weggeworfen werden."
+  ],
+  "varianten": [
+    "Der Honig gibt dem Braten eine zusätzliche Geschmacksnote."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Gänsebraten mit Niedrigtemperatur“ von raepchen81, chefkoch.de/rezepte/2289641365082506. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 215,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2289641365082506/Gaensebraten-mit-Niedrigtemperatur.html",
+    "direktlink": true
+  }
+}

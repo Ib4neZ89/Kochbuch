@@ -1,0 +1,139 @@
+{
+  "id": "gulaschsuppe",
+  "titel": "Gulaschsuppe",
+  "kapitel": "Suppen",
+  "beschreibung": "Kräftige Gulaschsuppe mit viel Zwiebel, Rindfleisch, Paprika und Kartoffeln, zum Schluss mit Rotwein abgerundet.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 90,
+    "ruhen": 60
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "gulaschsuppe",
+    "suppe",
+    "rindfleisch",
+    "deftig",
+    "paprika"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 413,
+    "eiweiss": 22.0,
+    "fett": 25.2,
+    "kohlenhydrate": 21.5,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 12,
+          "einheit": "",
+          "zutat": "Zwiebeln"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Rindfleisch"
+        },
+        {
+          "menge": 1,
+          "einheit": "l",
+          "zutat": "Fleischbrühe"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Schweineschmalz"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Paprikapulver",
+          "hinweis": "rosenscharf"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Kümmel",
+          "hinweis": "zerstoßen"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Majoran",
+          "hinweis": "gerebelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Kartoffeln",
+          "hinweis": "geschält, gewürfelt"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Paprikaschoten",
+          "hinweis": "grün, enthäutet, in Streifen"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Tomaten",
+          "hinweis": "geschält, gewürfelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "gepresst"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Rotwein"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Saure Sahne",
+          "hinweis": "zum Servieren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebeln pellen und fein würfeln. Sehnen und Hautreste vom Fleisch lösen, das Fleisch klein schneiden.",
+    "Schmalz im Topf heiß werden lassen, die Zwiebeln rundherum goldbraun anrösten.",
+    "Das Fleisch kommt ebenfalls in den Topf: 5 Minuten rösten, dabei laufend wenden.",
+    "Brühe angießen, Majoran, Kümmel, Salz und Paprikapulver einstreuen und 1 Stunde mit Deckel bei schwacher Hitze garen.",
+    "Knoblauch, Tomaten, Paprika und Kartoffeln (klein geschnitten bzw. in Streifen) unterrühren und noch 25 Minuten garen.",
+    "Topf vom Herd ziehen, Rotwein einrühren und beim Anrichten einen Löffel saure Sahne daraufsetzen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen): „Gulaschsuppe“ von Sofi, chefkoch.de/rezepte/37871012745778. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 656,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/37871012745778/Gulaschsuppe.html",
+    "direktlink": true
+  }
+}

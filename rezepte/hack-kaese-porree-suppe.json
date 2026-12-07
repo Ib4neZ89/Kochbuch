@@ -1,0 +1,106 @@
+{
+  "id": "hack-kaese-porree-suppe",
+  "titel": "Hack-Käse-Porree-Suppe",
+  "kapitel": "Suppen",
+  "beschreibung": "Deftige Suppe mit Hackfleisch, Zwiebeln und Porree, mit Kräuterschmelzkäse cremig gemacht.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 30,
+    "ruhen": 720
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "hackfleisch",
+    "porree",
+    "käse",
+    "deftig"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 665,
+    "eiweiss": 39.9,
+    "fett": 49.7,
+    "kohlenhydrate": 14.5,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Hackfleisch"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Porree"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "l",
+          "zutat": "Rinderbrühe"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Kräuterschmelzkäse"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Rosmarin"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Basilikum"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Cayennepfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebeln und Porree klein schneiden. Das Hack in einem Schuss Öl heiß anbraten, Gemüse zugeben und 20 Minuten unter ständigem Rühren braten.",
+    "Mit Brühe auffüllen und aufkochen. Schmelzkäse einrühren, würzen und noch einmal aufwallen lassen.",
+    "Idealerweise über Nacht erkalten lassen, zum Servieren erwärmen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen): „Hack-Käse-Porree-Suppe“ von ulkig, chefkoch.de/rezepte/289401107788179. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 219,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/289401107788179/Hack-Kaese-Porree-Suppe.html",
+    "direktlink": true
+  }
+}

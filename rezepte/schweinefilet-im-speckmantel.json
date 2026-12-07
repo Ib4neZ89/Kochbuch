@@ -1,0 +1,106 @@
+{
+  "id": "schweinefilet-im-speckmantel",
+  "titel": "Schweinefilet im Speckmantel",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Schweinefiletmedaillons im Frühstücksspeckmantel, im Ofen in einer Sahne-Crème-fraîche-Sauce mit Curry gegart.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "schweinefilet",
+    "speck",
+    "ofen",
+    "sahnesauce",
+    "curry"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 1166,
+    "eiweiss": 77.1,
+    "fett": 92.5,
+    "kohlenhydrate": 8.5,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Schweinefilet"
+        },
+        {
+          "menge": 16,
+          "einheit": "Scheibe",
+          "zutat": "Speck",
+          "hinweis": "geräucherter Frühstücksspeck, ohne Knochen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 2,
+          "einheit": "Becher",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 2,
+          "einheit": "Becher",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Ketchup",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Curry",
+          "hinweis": "oder mehr"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Petersilie",
+          "hinweis": "gehackt, evtl. getrocknet"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Filet in 16 Medaillons schneiden; jedes Stück mit einer Scheibe Speck umwickeln.",
+    "Eine Sauce aus Sahne, Crème fraîche, Ketchup, gehackter Petersilie und den Gewürzen anrühren.",
+    "Die Medaillons nebeneinander in eine eingefettete Form setzen und mit der Sauce bedecken.",
+    "Im Ofen ca. 60-80 Minuten garen; die Temperatur beträgt 175 °C, je nach Gerät anpassen."
+  ],
+  "tipps": [
+    "Lummerfleisch ist eine Alternative zum Filet.",
+    "Passende Beilagen: gemischter Blattsalat, gefüllte Rösties, Kroketten oder Pommes frites."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Schweinefilet im Speckmantel“ von Coco1970, chefkoch.de/rezepte/585741157724044. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 229,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/585741157724044/Schweinefilet-im-Speckmantel.html",
+    "direktlink": true
+  }
+}

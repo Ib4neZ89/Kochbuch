@@ -1,0 +1,134 @@
+{
+  "id": "thai-red-curry-fuer-mehrere-variationen",
+  "titel": "Thai-Red-Curry für mehrere Variationen",
+  "kapitel": "Asiatisch",
+  "beschreibung": "Cremiges rotes Thai-Curry mit Kokosmilch, das sich beliebig mit Fleisch, Fisch oder Gemüse abwandeln lässt. Es ist ähnlich einer Suppe und passt zu Reis.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "curry",
+    "thai",
+    "asiatisch",
+    "kokosmilch",
+    "reis"
+  ],
+  "allergene": [
+    "Fisch",
+    "Soja"
+  ],
+  "naehrwerte": {
+    "kcal": 317,
+    "eiweiss": 19.2,
+    "fett": 19.9,
+    "kohlenhydrate": 14.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Fleisch",
+          "hinweis": "oder Fisch nach Wahl"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Currypaste",
+          "hinweis": "rote"
+        },
+        {
+          "menge": 1,
+          "einheit": "Glas",
+          "zutat": "Wasser",
+          "hinweis": "kleines"
+        },
+        {
+          "menge": 400,
+          "einheit": "ml",
+          "zutat": "Kokosmilch"
+        },
+        {
+          "menge": 800,
+          "einheit": "g",
+          "zutat": "Gemüse",
+          "hinweis": "nach Wahl"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Fischsauce"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Sojasauce",
+          "hinweis": "helle"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Palmzucker",
+          "hinweis": "oder brauner Rohrzucker"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Peperoni",
+          "hinweis": "rote oder grüne, schräg geschnitten"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "kleine, scharfe, nach Belieben"
+        },
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Thai-Basilikumblatt",
+          "hinweis": "frisch aus dem Asialaden, kein europäisches Basilikum"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Rapskernöl",
+          "hinweis": "oder Erdnussöl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Currypaste im heißen Öl kurz anbraten und mit etwas Wasser ablöschen.",
+    "Kokosmilch nach und nach zugeben und jeweils gut einrühren, bevor mehr folgt; so wird die Farbe schön rot.",
+    "Fleisch, Fisch oder Garnelen in mundgerechte Stücke schneiden, zugeben und ca. 5 Minuten köcheln lassen, bis alles gar ist. Garnelen brauchen deutlich weniger Zeit.",
+    "Gemüse in Streifen schneiden, zugeben und alles wieder aufkochen. Das Gemüse soll bissfest bleiben und seine Farbe behalten; Pak Choi oder Chinakohl erst kurz vor Ende zugeben.",
+    "Mit Fischsauce, Sojasauce und Palmzucker abschmecken. Thai-Basilikum und Peperoni zugeben und 1 Minute weiterkochen.",
+    "Nach Schärfe-Wunsch die in Röllchen geschnittenen Chilis einstreuen und heiß mit Reis servieren."
+  ],
+  "tipps": [
+    "Das Curry gelingt auch in einem breiten Topf statt im Wok.",
+    "Als Reis passen Basmati, Jasmin oder thailändischer Duftreis; roter Reis aus dem Asialaden ist eine Abwechslung."
+  ],
+  "varianten": [
+    "Fleisch: Hühner- oder Putenbrust, Rinderlende, Schweinefilet; alternativ Fischfilet oder Garnelen.",
+    "Gemüse: z. B. Bambussprossen, Sojabohnenkeimlinge, Karotten, Babymais, Zuckerschoten, Thai-Auberginen oder Pak Choi.",
+    "Vegetarisch nur mit Gemüse zubereiten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Thai-Red-Curry für mehrere Variationen“ von katzemurna, chefkoch.de/rezepte/992101204469611. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 714,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/992101204469611/Thai-Red-Curry-fuer-mehrere-Variationen.html",
+    "direktlink": true
+  }
+}

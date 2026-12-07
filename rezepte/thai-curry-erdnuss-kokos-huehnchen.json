@@ -1,0 +1,148 @@
+{
+  "id": "thai-curry-erdnuss-kokos-huehnchen",
+  "titel": "Thai Curry Erdnuss-Kokos-Hühnchen",
+  "kapitel": "Asiatisch",
+  "beschreibung": "Cremiges Thai-Curry mit Hühnerbrust, Erdnussbutter und Kokosmilch, dazu Duftreis. Knackiges Gemüse und Zitronengras sorgen für Frische.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "thai",
+    "curry",
+    "hähnchen",
+    "wok",
+    "reis"
+  ],
+  "allergene": [
+    "Erdnüsse"
+  ],
+  "naehrwerte": {
+    "kcal": 606,
+    "eiweiss": 37.4,
+    "fett": 20.5,
+    "kohlenhydrate": 67.0,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Erdnussöl"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Hühnerbrust"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Currypaste",
+          "hinweis": "gehäuft; rot, grün oder gelb"
+        },
+        {
+          "menge": 400,
+          "einheit": "ml",
+          "zutat": "Kokosmilch"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Erdnussbutter",
+          "hinweis": "gehäuft"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Gemüsebrühepulver",
+          "hinweis": "gehäuft"
+        },
+        {
+          "menge": 2,
+          "einheit": "Handvoll",
+          "zutat": "Zuckerschote",
+          "hinweis": "oder grüne Bohnen"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Karotte"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Bambussprossen"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Speisestärke"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Zitronengraspaste",
+          "hinweis": "gehäuft"
+        },
+        {
+          "menge": 1,
+          "einheit": "Tasse",
+          "zutat": "Duftreis",
+          "hinweis": "ca. 200–250 ml Inhalt"
+        },
+        {
+          "menge": 2,
+          "einheit": "Tasse",
+          "zutat": "Wasser",
+          "hinweis": "für den Reis; ca. 200–250 ml Inhalt je Tasse"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Reis garen: Das Verhältnis ist 1 Teil Reis zu 2 Teilen Wasser. Beides mit Salz im geschlossenen Topf aufkochen, die Hitze auf kleinste Stufe stellen und den Reis ca. 15-20 Minuten quellen lassen, bis die Flüssigkeit verschwunden ist.",
+    "Eine Pfanne heiß werden lassen, 1 EL Erdnussöl hineingeben und die Hühnerbrust scharf anbraten, danach herausnehmen. Ein weiteres EL Erdnussöl in die Pfanne geben, die Currypaste darin kurz anrösten und die Kokosmilch angießen.",
+    "Erdnussbutter einrühren, Knoblauch dazupressen, dann Brühepulver und Zuckerschoten hinzufügen.",
+    "Karotte schälen, nach Dicke der Länge nach halbieren und in Scheiben schneiden, ebenso in die Pfanne geben. Mehrere Minuten köcheln, doch so, dass Zuckerschoten und Karotte bissfest bleiben.",
+    "Anschließend Bambussprossen und Hühnerfleisch wieder zugeben und noch ein paar Minuten garen.",
+    "Speisestärke in 2 EL kaltem Wasser anrühren, in die köchelnde Sauce gießen und etwas eindicken lassen. Zitronengraspaste einrühren, mit Salz abschmecken, den Reis dazu reichen."
+  ],
+  "tipps": [
+    "Es gibt drei Currypasten: grüne ist die schärfste, rote mittelscharf, gelbe die mildeste.",
+    "Die Paste mit einem sauberen Teelöffel aus dem Glas nehmen und das offene Glas im Kühlschrank aufbewahren; so ist sie mehrere Monate haltbar."
+  ],
+  "varianten": [
+    "Statt Zuckerschoten eignen sich auch grüne Bohnen, doch mit Zuckerschoten schmeckt es besser."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Thai Curry Erdnuss-Kokos-Hühnchen“ von Sazoti, chefkoch.de/rezepte/1804951291896974. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 907,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1804951291896974/Thai-Curry-Erdnuss-Kokos-Huehnchen.html",
+    "direktlink": true
+  }
+}

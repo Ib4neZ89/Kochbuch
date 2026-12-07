@@ -1,0 +1,205 @@
+{
+  "id": "koenigsberger-klopse-2",
+  "titel": "Königsberger Klopse",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Zarte Hackfleischklopse in heller Kapernsauce mit Zitrone und Sahne, mit Eigelb legiert.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "klopse",
+    "hackfleisch",
+    "kapern",
+    "klassiker",
+    "sauce"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch",
+    "Fisch"
+  ],
+  "naehrwerte": {
+    "kcal": 610,
+    "eiweiss": 33.3,
+    "fett": 45.6,
+    "kohlenhydrate": 16.7,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für die Klopse",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Brötchen",
+          "hinweis": "altbacken"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Wasser",
+          "hinweis": "oder Milch zum Einweichen"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "groß"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Rinderhackfleisch"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Schweinehackfleisch"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sardellenpaste",
+          "hinweis": "etwas, optional"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Paniermehl",
+          "hinweis": "optional"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Brühe",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "groß"
+        },
+        {
+          "menge": 1,
+          "einheit": "l",
+          "zutat": "Fleischbrühe",
+          "hinweis": "klar"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Lorbeerblatt"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Pimentkörner"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Pfefferkörner"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz",
+          "hinweis": "nach Bedarf"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Sauce",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Glas",
+          "zutat": "Kapern",
+          "hinweis": "klein"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Margarine oder Butter"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 375,
+          "einheit": "ml",
+          "zutat": "Brühe",
+          "hinweis": "vom Kochen der Klopse"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Eigelb"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Petersilie",
+          "hinweis": "klein, zum Garnieren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Brötchenstücke 5 bis 10 Minuten in Milch oder Wasser quellen lassen; die Flüssigkeit muss alles bedecken.",
+    "Zwiebel hacken und mit Hackfleisch und Eiern vermischen. Brötchen fest ausdrücken und zugeben. Mit Salz, Pfeffer und optional Sardellenpaste würzen und gründlich durchkneten; bei zu weicher Masse Paniermehl einarbeiten.",
+    "Portionen von ca. 50 g (tennisballgroß) zu Kugeln rollen und bereitstellen.",
+    "Für den Sud Zwiebel fein hacken, mit Brühe und Gewürzen erhitzen, bei Bedarf nachsalzen. Kurz sprudelnd kochen, Klopse einlegen und leise köcheln.",
+    "Nach 10 Minuten Lorbeerblatt, Piment und Pfefferkörner herausnehmen, weitere 10 Minuten ziehen lassen. Klopse herausheben, zugedeckt warm halten.",
+    "Kapern abgießen. Fett (Margarine oder Butter) im Topf mittelheiß schmelzen, das Mehl mit dem Schneebesen kurz darin erhitzen. Brühe schöpfkellenweise unter Rühren zugeben, bis die Sauce sämig ist.",
+    "Sahne und Kapern zufügen; ab jetzt darf die Sauce nicht mehr kochen. Für die süßsaure Note Zucker, Zitronensaft, Pfeffer und Salz zugeben.",
+    "Eigelb mit 4 bis 5 EL Sauce glattrühren und einrühren (Sauce heiß, aber nicht kochend); das macht sie sämig und glänzend. Klopse in die Sauce geben, gehackte Petersilie darüber, servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Königsberger Klopse“ von Stefan_Lieder, chefkoch.de/rezepte/1998981323763212. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 2090,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1998981323763212/Koenigsberger-Klopse.html",
+    "direktlink": true
+  }
+}

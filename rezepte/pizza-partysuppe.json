@@ -1,0 +1,160 @@
+{
+  "id": "pizza-partysuppe",
+  "titel": "Pizza-Partysuppe",
+  "kapitel": "Suppen",
+  "beschreibung": "Große Partysuppe mit Hackfleisch, bunter Paprika und Sahneschmelzkäse, für 20 Portionen.",
+  "portionen": 20,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "suppe",
+    "party",
+    "hackfleisch",
+    "paprika",
+    "großportion"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 459,
+    "eiweiss": 32.8,
+    "fett": 31.5,
+    "kohlenhydrate": 11.0,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "kg",
+          "zutat": "Rinderhackfleisch"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Schinken",
+          "hinweis": "oder Salami, gewürfelt"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Paprikaschote",
+          "hinweis": "rot"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Paprikaschote",
+          "hinweis": "grün"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Paprikaschote",
+          "hinweis": "gelb"
+        },
+        {
+          "menge": 4,
+          "einheit": "Dose",
+          "zutat": "Champignons"
+        },
+        {
+          "menge": 4,
+          "einheit": "Pkt.",
+          "zutat": "Sahneschmelzkäse",
+          "hinweis": "à ca. 175–200 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Sahne",
+          "hinweis": "oder Kochsahne"
+        },
+        {
+          "menge": 2,
+          "einheit": "Becher",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Kräuter",
+          "hinweis": "italienisch, möglichst frisch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Chilipulver"
+        },
+        {
+          "menge": 1,
+          "einheit": "Flasche",
+          "zutat": "Paprikasauce",
+          "hinweis": "ungarische Art"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Flasche",
+          "zutat": "Barbecuesauce"
+        },
+        {
+          "menge": 2,
+          "einheit": "Pkt.",
+          "zutat": "Tomaten",
+          "hinweis": "passiert"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Rinderhack und Schinken- oder Salamiwürfel anbraten, kräftig würzen (Salz, Pfeffer). Tomatenmark, Zwiebel und Knoblauch dazugeben und anschwitzen. Passierte Tomaten zugießen.",
+    "Paprika in kleine Würfel schneiden und gemeinsam mit den abgegossenen Champignons in den Topf geben. 10–15 Minuten köcheln, bis die Paprika gar ist.",
+    "Alle weiteren Zutaten einrühren; übrige Schaschliksauce aus dem Kühlschrank darf mit hinein. Soll die Suppe flüssiger werden, Wasser in die leeren Saucenflaschen füllen, ausschwenken und zugeben.",
+    "Vor dem Servieren erneut würzen und abschmecken."
+  ],
+  "tipps": [
+    "Frisches Baguette dazu servieren.",
+    "Reste von Schaschliksauce lassen sich in der Suppe verwerten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen): „Pizza-Partysuppe“ von lena1101, chefkoch.de/rezepte/331421115936199. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 232,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/331421115936199/Pizza-Partysuppe.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "schneller-flammkuchen",
+  "titel": "Schneller Flammkuchen",
+  "kapitel": "Pizza",
+  "beschreibung": "Schneller Flammkuchen mit dünnem Knetteig, Schmand-Crème-double-Belag, Zwiebeln und Speck.",
+  "portionen": 1,
+  "einheitPortion": "Flammkuchen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "flammkuchen",
+    "speck",
+    "schnell",
+    "ofen",
+    "herzhaft"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 2020,
+    "eiweiss": 48.8,
+    "fett": 114.9,
+    "kohlenhydrate": 196.6,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für den Teig",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Mehl"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für den Belag",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "in dünnen halben Ringen"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Schmand",
+          "hinweis": "24 % Fett"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Crème double"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz",
+          "hinweis": "oder Fondor und Pfeffer"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Speckwürfel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Schnittlauchröllchen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Knetteig papierdünn auswellen und mit einer gewürzten Mischung aus Schmand und Crème double bestreichen.",
+    "Zwiebelhalbringe mit wenig Wasser in die Mikrowelle (600 Watt) geben und 1 Minute vorgaren, damit sie im Ofen nicht anbrennen. Speck daraufstreuen.",
+    "Untere Schiene, 250 °C Ober-/Unterhitze: Backzeit 20 Minuten. Zum Anrichten Schnittlauchröllchen darüberstreuen."
+  ],
+  "tipps": [
+    "Für 2 bis 3 Personen.",
+    "Kalorienärmer: Crème double durch Magerquark (20 %) ersetzen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pizza): „Schneller Flammkuchen“ von meerjungfrau, chefkoch.de/rezepte/1107291216818673. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 2702,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1107291216818673/Schneller-Flammkuchen.html",
+    "direktlink": true
+  }
+}

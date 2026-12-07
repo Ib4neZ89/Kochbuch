@@ -1,0 +1,99 @@
+{
+  "id": "erdbeer-tiramisu",
+  "titel": "Erdbeer-Tiramisu",
+  "kapitel": "Desserts",
+  "beschreibung": "Fruchtiges Tiramisu mit frischen Erdbeeren, Mascarponecreme und Orangenlikör, geschichtet in einer Schale.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 60
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "dessert",
+    "erdbeeren",
+    "tiramisu",
+    "ohne backen",
+    "sommer"
+  ],
+  "allergene": [
+    "Milch",
+    "Eier",
+    "Gluten (Weizen)"
+  ],
+  "naehrwerte": {
+    "kcal": 931,
+    "eiweiss": 15.1,
+    "fett": 50.8,
+    "kohlenhydrate": 94.6,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Erdbeeren"
+        },
+        {
+          "menge": 160,
+          "einheit": "g",
+          "zutat": "Puderzucker"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Vollmilchjoghurt"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Zitrone",
+          "hinweis": "Saft davon"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Mascarpone"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 6,
+          "einheit": "EL",
+          "zutat": "Orangenlikör"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Löffelbiskuits",
+          "hinweis": "oder Amarettis"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Erdbeeren bei Bedarf waschen und abtupfen. Die Hälfte der Früchte klein schneiden und zusammen mit dem Zitronensaft, 60 g Puderzucker sowie 4 EL Orangenlikör fein pürieren. Die restlichen Erdbeeren in Scheiben schneiden und zur Seite stellen.",
+    "Mascarpone und Joghurt mit dem übrigen Puderzucker und dem Rest Likör cremig aufschlagen. Die Sahne steif schlagen und vorsichtig unter die Creme ziehen.",
+    "Ein Drittel der Löffelbiskuits (oder Amaretti) in einer Glasschüssel zerkrümeln. Anschließend Püree, Mascarponecreme und Erdbeerscheiben lagenweise darüberschichten, bis nichts mehr übrig ist.",
+    "Das Dessert mindestens 1 Stunde kühl stellen und vor dem Servieren mit einigen Erdbeerscheiben verzieren."
+  ],
+  "varianten": [
+    "Je nach Saison lassen sich Himbeeren oder Brombeeren einsetzen; im Winter eignen sich auch tiefgekühlte Beeren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Desserts): „Erdbeer-Tiramisu“ von Bashiba, chefkoch.de/rezepte/1033988711441. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 570,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1033988711441/Erdbeer-Tiramisu.html",
+    "direktlink": true
+  }
+}

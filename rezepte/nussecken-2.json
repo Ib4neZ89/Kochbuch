@@ -1,0 +1,140 @@
+{
+  "id": "nussecken-2",
+  "titel": "Nussecken",
+  "kapitel": "Kuchen und Teilchen",
+  "beschreibung": "Nussecken auf Knetteig mit Aprikosenkonfitüre und Haselnussbelag, mit Schokolade getaucht.",
+  "portionen": 32,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "kuchen",
+    "gebäck",
+    "haselnuss",
+    "backen",
+    "süß"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch",
+    "Schalenfrüchte"
+  ],
+  "naehrwerte": {
+    "kcal": 244,
+    "eiweiss": 3.4,
+    "fett": 16.9,
+    "kohlenhydrate": 19.8,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für den Teig",
+      "items": [
+        {
+          "menge": 130,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "oder Margarine"
+        },
+        {
+          "menge": 130,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Backpulver",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett",
+          "hinweis": "für das Blech"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Aprikosenkonfitüre"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für den Belag",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "oder Margarine"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 2,
+          "einheit": "Pck.",
+          "zutat": "Vanillezucker"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Haselnüsse",
+          "hinweis": "gemahlen"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Haselnüsse",
+          "hinweis": "gehackt"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Schokoglasur",
+          "hinweis": "oder Kuvertüre"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Aus Mehl, Backpulver, Eiern, Butter und Zucker einen Knetteig herstellen. Das Blech fetten, den Teig darauf ausrollen und dünn mit Konfitüre (Aprikose) bestreichen.",
+    "Für die Nussmasse Butter, Vanillezucker und Zucker erhitzen und rühren, bis der Zucker zergangen ist. Haselnüsse und Wasser dazugeben, verrühren und die Masse auf die Konfitüre geben.",
+    "Rund 25 Minuten im vorgeheizten Ofen (175 °C Ober-/Unterhitze) backen.",
+    "Das noch warme Gebäck in Rechtecke und diese diagonal zu Dreiecken teilen. Zum Schluss jeweils die Spitzen in Kuvertüre oder Glasur aus Schokolade tauchen."
+  ],
+  "tipps": [
+    "Das Blech ergibt rund 32 Stück."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Kuchen und Teilchen): „Nussecken“ von Pumuckl alias Heike, chefkoch.de/rezepte/43751014909800. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 2348,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/43751014909800/Nussecken.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "aioli-2",
+  "titel": "Aioli",
+  "kapitel": "Dips, Dressings und Soßen",
+  "beschreibung": "Kräftige Knoblauchcreme, die mit Milch und Pürierstab ohne Ei gelingt.",
+  "portionen": 1,
+  "einheitPortion": "Rezept",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "dip",
+    "soße",
+    "knoblauch",
+    "spanisch",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 3659,
+    "eiweiss": 15.1,
+    "fett": 392.1,
+    "kohlenhydrate": 31.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 0.5,
+          "einheit": "l",
+          "zutat": "Öl",
+          "hinweis": "neutral, z. B. Sonnenblumen- oder Rapsöl"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "l",
+          "zutat": "Milch",
+          "hinweis": "frisch, keine H-Milch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Knoblauchknolle"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Pfeffer",
+          "hinweis": "weiß"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Sämtliche Zutaten im Mixbecher des Pürierstabs zusammen pürieren. Die Masse wird schnell fest. Knoblauchknollen sind unterschiedlich groß, daher erst mit etwa einer halben bis dreiviertel Knolle starten und bei Bedarf mehr zufügen. Zwischendurch auf Salz und Pfeffer prüfen. Die Aioli ist gelungen, wenn sie kräftig im Geschmack und nicht fettig wirkt.",
+    "Im Kühlschrank hält sie sich 2–3 Tage. Passend zu Baguette und milden Oliven, zum Dippen oder Aufstreichen."
+  ],
+  "tipps": [
+    "Unbedingt neutrales Öl nehmen; Olivenöl ist zwar hochwertig, passt geschmacklich aber nicht zur Aioli."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen): „Aioli“ von BarneyG, chefkoch.de/rezepte/812781185518622. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 265,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/812781185518622/Aioli.html",
+    "direktlink": true
+  }
+}

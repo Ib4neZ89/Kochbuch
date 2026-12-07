@@ -1,0 +1,137 @@
+{
+  "id": "gefuellter-putenbraten-mit-kraeuter-kruste",
+  "titel": "Gefüllter Putenbraten mit Kräuter-Kruste",
+  "kapitel": "Braten",
+  "beschreibung": "Saftiger Putenbraten mit Toastbrot-Kräuter-Füllung, der mit Porree und Tomaten im Ofen gart.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 35,
+    "garen": 60,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pute",
+    "braten",
+    "ofen",
+    "gefüllt",
+    "kräuter"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch",
+    "Eier",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 416,
+    "eiweiss": 26.6,
+    "fett": 19.4,
+    "kohlenhydrate": 22.1,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Putenbrust"
+        },
+        {
+          "menge": 5,
+          "einheit": "Scheibe",
+          "zutat": "Toastbrot"
+        },
+        {
+          "menge": 2,
+          "einheit": "Bund",
+          "zutat": "Schnittlauch",
+          "hinweis": "oder Petersilie"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 75,
+          "einheit": "g",
+          "zutat": "Cheddarkäse",
+          "hinweis": "oder Gouda"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Weißwein"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stange",
+          "zutat": "Porree"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Tomate"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "weiß"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "zum Bestreichen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Putenbrust waschen und abtupfen, dann längs eine tiefe Tasche schneiden.",
+    "Käse reiben, Zwiebeln würfeln, Kräuter waschen und hacken, Toastbrot zerkrümeln. Alles mit den Eiern gut vermischen und würzen.",
+    "Zwei Drittel der Füllung in die Tasche geben, Öffnung mit Holzspießchen schließen und den Braten über Kreuz mit Küchengarn binden. Im Bräter mit Öl einstreichen.",
+    "Bei 200 °C Ober-/Unterhitze im vorgeheizten Ofen etwa 1 Stunde garen; Weißwein und Gemüsebrühe schrittweise zugießen.",
+    "Nach 30 Minuten Porree (in Stücken) und Tomaten (in Spalten) zum Braten geben; Gemüse vorher putzen und waschen.",
+    "Die übrige Füllung 20 Minuten vor Garende oben auf den Braten geben und weitergaren. Mit dem Gemüse anrichten."
+  ],
+  "tipps": [
+    "Beilage: Salzkartoffeln oder Reis."
+  ],
+  "varianten": [
+    "Statt Wein und Brühe nur 500 ml Gemüsebrühe angießen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Gefüllter Putenbraten mit Kräuter-Kruste“ von nina2107, chefkoch.de/rezepte/584421157607417. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 60,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/584421157607417/Gefuellter-Putenbraten-mit-Kraeuter-Kruste.html",
+    "direktlink": true
+  }
+}

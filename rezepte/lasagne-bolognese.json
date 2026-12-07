@@ -1,0 +1,170 @@
+{
+  "id": "lasagne-bolognese",
+  "titel": "Lasagne Bolognese",
+  "kapitel": "Aufläufe",
+  "beschreibung": "Klassische Lasagne mit kräftiger Gemüse-Hackfleisch-Bolognese und cremiger Béchamel unter einer Parmesankruste.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 60,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "lasagne",
+    "auflauf",
+    "hackfleisch",
+    "italienisch",
+    "ofen"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch",
+    "Sellerie",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 898,
+    "eiweiss": 44.8,
+    "fett": 55.2,
+    "kohlenhydrate": 46.7,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für die Nudeln:",
+      "items": [
+        {
+          "menge": 8,
+          "einheit": "",
+          "zutat": "Lasagneplatten",
+          "hinweis": "vorgegart, nach Belieben auch mehr je nach Formgröße"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett",
+          "hinweis": "für die Form"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Bolognese:",
+      "items": [
+        {
+          "menge": 600,
+          "einheit": "g",
+          "zutat": "Hackfleisch",
+          "hinweis": "gemischt"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Möhre",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Knollensellerie",
+          "hinweis": "etwa so viel wie die Möhre"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Weißwein"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zucker"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Béchamelsauce:",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Mehl",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Parmesan",
+          "hinweis": "frisch gerieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Knoblauch, Zwiebel, Sellerie und Möhre putzen, klein würfeln und in Öl scharf anbraten, beiseitestellen.",
+    "Hack in 2 Portionen bröselig und kross braten. Mit dem Gemüse zurück in die Pfanne, Wein zugießen und fast ganz verdampfen lassen.",
+    "Tomatenmark kurz anrösten, mit Brühe auffüllen, unter Deckel dicklich einkochen. Pfeffer, Salz und 1 Prise Zucker zugeben.",
+    "Butter im Topf zerlassen, Mehl kurz darin anschwitzen, Milch portionsweise einrühren, Salz und Muskat zugeben, einmal aufwallen lassen (Béchamel).",
+    "In eine gefettete Auflaufform lagenweise Platten, Béchamel, Parmesan und Bolognese schichten, bis alles aufgebraucht ist. Oben liegt Béchamel mit gleichmäßig verteiltem Parmesan.",
+    "Ofen vorheizen (Ober-/Unterhitze 180 °C), ca. 20 Minuten überbacken. Vorm Schneiden einige Minuten stehen lassen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Lasagne Bolognese“ von chefkoch, chefkoch.de/rezepte/1112181217260303. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 766,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1112181217260303/Lasagne-Bolognese.html",
+    "direktlink": true
+  }
+}

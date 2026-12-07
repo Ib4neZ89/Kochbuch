@@ -1,0 +1,114 @@
+{
+  "id": "putenbraten-easy-going",
+  "titel": "Putenbraten easy going",
+  "kapitel": "Braten",
+  "beschreibung": "Saftiger Putenbrustbraten mit Senf-Honig-Kruste und Baconhülle, im Ofen mit Zwiebeln und Brühe gegart.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 90,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pute",
+    "braten",
+    "ofen",
+    "fettarm",
+    "hauptgericht"
+  ],
+  "allergene": [
+    "Senf"
+  ],
+  "naehrwerte": {
+    "kcal": 135,
+    "eiweiss": 4.5,
+    "fett": 9.8,
+    "kohlenhydrate": 7.5,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Putenbraten",
+          "hinweis": "Putenbrust ohne Knochen, ca. 1–1,2 kg"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroß"
+        },
+        {
+          "menge": 4,
+          "einheit": "Scheibe",
+          "zutat": "Bacon"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Senf"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Honig"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Majoran"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Thymian"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Putenbraten waschen, gut trocken tupfen und von allen Seiten salzen. Öl, Honig und Senf glatt verrühren und das Fleisch rundum damit bestreichen.",
+    "Braten in eine geeignete Form legen, Baconscheiben oben auflegen und festdrücken.",
+    "Bei 180 °C ca. 30 Minuten ohne Flüssigkeit garen. Erst dann ca. 200 ml Gemüsebrühe, gewürzt mit Pfeffer, Thymian und Majoran, zugießen und die geschälten, geviertelten Zwiebeln um den Braten legen. Weitere 60 Minuten garen.",
+    "Etwa alle 10–15 Minuten Brühe über den Braten schöpfen, damit der Bacon nicht verbrennt. Er soll vor allem das Fleisch saftig halten; wird er trotzdem zu dunkel (Ofen sind verschieden), nach dem Garen abnehmen. Sonst kann er als Beigabe mitgegessen werden.",
+    "Dazu passen Buttererbsen und Salzkartoffeln. Für die Soße die Bratenbrühe durchs Sieb streichen, abschmecken und binden."
+  ],
+  "tipps": [
+    "Der Bacon hält das Fleisch saftig; ist er zu dunkel geworden, nach dem Braten entfernen oder als Extra essen.",
+    "Soße aus dem Bratenfond: durchsieben, abschmecken und binden."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Putenbraten easy going“ von Turboschlecki, chefkoch.de/rezepte/1658451273913371. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 309,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1658451273913371/Putenbraten-easy-going.html",
+    "direktlink": true
+  }
+}

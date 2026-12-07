@@ -1,0 +1,101 @@
+{
+  "id": "sour-cream",
+  "titel": "Sour Cream",
+  "kapitel": "Dips, Dressings und Soßen",
+  "beschreibung": "Frischer Kräuter-Dip aus Quark und Crème fraîche mit Knoblauch und Zwiebel, ideal zu Kartoffeln und Grillfleisch.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "dip",
+    "sauce",
+    "quark",
+    "vegetarisch",
+    "grillen"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 261,
+    "eiweiss": 19.0,
+    "fett": 14.0,
+    "kohlenhydrate": 13.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Magerquark"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Crème fraîche",
+          "hinweis": "oder Schmand"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Kräuter",
+          "hinweis": "TK, 8-Kräuter"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "fein gehackt oder durchgepresst"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "fein gewürfelt"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Essig"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Sämtliche Bestandteile glatt rühren."
+  ],
+  "tipps": [
+    "Schmeckt zu Pellkartoffeln, Gegrilltem und als Dip."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen): „Sour Cream“ von Viola., chefkoch.de/rezepte/63881023445091. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 568,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/63881023445091/Sour-Cream.html",
+    "direktlink": true
+  }
+}

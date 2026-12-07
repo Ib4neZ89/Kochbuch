@@ -1,0 +1,118 @@
+{
+  "id": "geschmorter-rinderbraten-in-suess-saurer-himbeersosse",
+  "titel": "Geschmorter Rinderbraten in süß - saurer Himbeersoße",
+  "kapitel": "Braten",
+  "beschreibung": "Langsam geschmorter Rinderbraten in einer fruchtig-säuerlichen Soße aus Himbeeressig, Rotwein und Himbeerkonfitüre.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 120,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "braten",
+    "rind",
+    "schmoren",
+    "festlich"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 453,
+    "eiweiss": 34.7,
+    "fett": 19.5,
+    "kohlenhydrate": 27.0,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Rinderbraten",
+          "hinweis": "Bug bzw. Schulter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 75,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Lorbeerblatt"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stk",
+          "zutat": "Nelke"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Pfefferkörner"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Himbeeressig",
+          "hinweis": "ersatzweise Apfelessig oder Weinessig"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Rotwein",
+          "hinweis": "oder Wasser"
+        },
+        {
+          "menge": 225,
+          "einheit": "g",
+          "zutat": "Himbeerkonfitüre"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Butter im Topf schäumen lassen. Fleisch salzen, pfeffern und bei niedriger Hitze ringsum langsam Farbe nehmen lassen.",
+    "Möhre und Zwiebeln putzen, in grobe Stücke teilen, zum Braten legen und 3 Minuten mit anbraten.",
+    "Dann Rotwein (ersatzweise Wasser), Essig und Konfitüre angießen, Lorbeerblätter, Nelken und Pfefferkörner einlegen. Bei schwacher Hitze mit Deckel 1,5-2 Stunden schmoren; in dieser Zeit 2-3-mal umdrehen.",
+    "Braten nach dem Garen tranchieren. Den Bratensud passieren, süßsauer nachwürzen und über die angerichteten Scheiben geben."
+  ],
+  "tipps": [
+    "Rotkraut und Spätzle oder Semmelknödel dazu servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Geschmorter Rinderbraten in süß - saurer Himbeersoße“ von Steffjul, chefkoch.de/rezepte/283141106596939. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 49,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/283141106596939/Geschmorter-Rinderbraten-in-suess-saurer-Himbeersosse.html",
+    "direktlink": true
+  }
+}

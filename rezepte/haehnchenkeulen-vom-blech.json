@@ -1,0 +1,126 @@
+{
+  "id": "haehnchenkeulen-vom-blech",
+  "titel": "Hähnchenkeulen vom Blech",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Hähnchenschenkel mit süß-scharfer Glasur, Kartoffeln, Zwiebeln und Kräutern vom Blech, mit Brühe angegossen.",
+  "portionen": 12,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 50,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hähnchen",
+    "ofen",
+    "blech",
+    "kartoffeln",
+    "party"
+  ],
+  "allergene": [
+    "Soja"
+  ],
+  "naehrwerte": {
+    "kcal": 532,
+    "eiweiss": 39.7,
+    "fett": 28.7,
+    "kohlenhydrate": 28.1,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 12,
+          "einheit": "",
+          "zutat": "Hähnchenschenkel"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Tomatenketchup"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Honig"
+        },
+        {
+          "menge": 6,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Chilisauce",
+          "hinweis": "süß-scharf"
+        },
+        {
+          "menge": 1500,
+          "einheit": "g",
+          "zutat": "Kartoffel"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zweig",
+          "zutat": "Rosmarin"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": 1,
+          "einheit": "Glas",
+          "zutat": "Hühnerbrühe"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Tomate"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ketchup, Honig, Soja- und Chilisauce in einem Topf aufkochen. Keulen salzen, pfeffern, in eine große Form oder einen Bräter legen und mit der Glasur einpinseln.",
+    "Kartoffeln waschen und schälen. Zwiebeln pellen und in Spalten teilen, Knoblauch pellen und in Scheiben schneiden. Von Rosmarin und Thymian die Blättchen abzupfen. Alles mit Öl, Salz und Pfeffer mischen und rund um die Keulen legen.",
+    "Im auf 200 °C vorgeheizten Ofen (zweite Schiene von unten) ca. 50 Minuten braten und währenddessen portionsweise die Hühnerbrühe angießen.",
+    "Tomaten kreuzweise einschneiden und nach 40 Minuten zu den Keulen setzen. Mit Thymian servieren."
+  ],
+  "tipps": [
+    "Brühe im selben Topf erhitzen, in dem die Glasur gekocht wurde; die Reste lösen sich und der Fond wird kräftiger.",
+    "Die Schärfe hängt von der Chilisauce ab (thailändische Sweet Chilisauce)."
+  ],
+  "varianten": [
+    "Tomaten weglassen und stattdessen mehr Kartoffeln nehmen.",
+    "Die Mengen lassen sich nach Bedarf umrechnen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Hähnchenkeulen vom Blech“ von Bono, chefkoch.de/rezepte/61631022410820. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 581,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/61631022410820/Haehnchenkeulen-vom-Blech.html",
+    "direktlink": true
+  }
+}

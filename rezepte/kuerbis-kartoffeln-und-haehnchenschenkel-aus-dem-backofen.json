@@ -1,0 +1,122 @@
+{
+  "id": "kuerbis-kartoffeln-und-haehnchenschenkel-aus-dem-backofen",
+  "titel": "Kürbis, Kartoffeln und Hähnchenschenkel aus dem Backofen",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Ofengericht aus Kürbis, Kartoffeln und würzig bepinselten Hähnchenschenkeln mit Rosmarin und Thymian.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 75,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hähnchen",
+    "kürbis",
+    "kartoffeln",
+    "ofen",
+    "herbst"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 1407,
+    "eiweiss": 109.8,
+    "fett": 80.2,
+    "kohlenhydrate": 60.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Gorgonzolakürbis",
+          "hinweis": "evtl. 2 je nach Größe, oder Hokkaido oder Butternut"
+        },
+        {
+          "menge": 750,
+          "einheit": "g",
+          "zutat": "Kartoffel",
+          "hinweis": "vorwiegend festkochend"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "schwarzer Pfeffer frisch gemahlen, nach Belieben"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Knoblauchpaste",
+          "hinweis": "oder 2 gepresste Knoblauchzehen"
+        },
+        {
+          "menge": 4,
+          "einheit": "Zweig",
+          "zutat": "Rosmarin"
+        },
+        {
+          "menge": 6,
+          "einheit": "Zweig",
+          "zutat": "Thymian",
+          "hinweis": "nur die Blätter"
+        },
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Hähnchenkeule"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß, etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver",
+          "hinweis": "rosenscharf, etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kürbis halbieren, entkernen, schälen und in ziemlich große Würfel schneiden. Kartoffeln schälen und auf dieselbe Größe würfeln. Beides in eine Schüssel geben, großzügig mit Salz und Pfeffer bestreuen und kräftig schütteln, damit sich die Gewürze verteilen.",
+    "Olivenöl und Knoblauchpaste in einer großen Auflaufform mit dem Pinsel verstreichen (oder stattdessen zwei gepresste Knoblauchzehen hineingeben). Kürbis und Kartoffeln einfüllen, Rosmarinzweige hineinstecken und mit Thymianblättchen bestreuen.",
+    "Die Form auf die mittlere Schiene des auf 200 °C (Ober-/Unterhitze) vorgeheizten Ofens schieben. 15 Minuten backen.",
+    "Währenddessen die Hähnchenschenkel unter kaltem Wasser abspülen und mit Küchenpapier abtupfen. Etwas Öl mit Paprikapulver, Salz und Pfeffer anrühren und die Keulen reichlich damit einstreichen.",
+    "Nach Ablauf der 15 Minuten die Schenkel mit der Unterseite nach oben locker auf dem Gemüse verteilen. Nach etwa 30 Minuten umdrehen; nach weiteren ca. 30 Minuten, wenn die Haut schön goldbraun ist, ist das Gericht fertig."
+  ],
+  "tipps": [
+    "Ein kleiner Salat passt als Beilage.",
+    "Andere Kürbisse, vor allem Butternut, werden ohne Vorbacken gleich mit dem Hähnchen eingeschoben."
+  ],
+  "varianten": [
+    "Mit Unterschenkeln statt Keulen insgesamt 12 Stück einplanen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Kürbis, Kartoffeln und Hähnchenschenkel aus dem Backofen“ von jienniasy, chefkoch.de/rezepte/1960641318942082. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 773,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1960641318942082/Kuerbis-Kartoffeln-und-Haehnchenschenkel-aus-dem-Backofen.html",
+    "direktlink": true
+  }
+}

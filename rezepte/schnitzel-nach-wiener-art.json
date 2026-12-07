@@ -1,0 +1,92 @@
+{
+  "id": "schnitzel-nach-wiener-art",
+  "titel": "Schnitzel nach Wiener Art",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Knusprig frittiertes, paniertes Schnitzel, vorher mit Knoblauch gebeizt.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "schnitzel",
+    "schwein",
+    "frittiert",
+    "österreichisch"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier"
+  ],
+  "naehrwerte": {
+    "kcal": 271,
+    "eiweiss": 36.1,
+    "fett": 11.4,
+    "kohlenhydrate": 5.7,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6,
+          "einheit": "Stk",
+          "zutat": "Schweineschnitzel",
+          "hinweis": "Schopfschnitzel ohne Knochen"
+        },
+        {
+          "menge": 4,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Semmelbrösel",
+          "hinweis": "sehr fein gerieben"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "l",
+          "zutat": "Fett",
+          "hinweis": "zum Frittieren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zerdrückten Knoblauch und Salz gründlich ins Fleisch reiben, möglichst morgens. Schnitzel aufeinanderlegen, leicht andrücken, mit Folie überdecken und ca. 3 Stunden marinieren.",
+    "Eier mit Salz und einem Schuss Sodawasser verquirlen. Schnitzel durch Mehl, dann Ei und zuletzt sehr feine Brösel ziehen und gemächlich im heißen Fett ausbacken."
+  ],
+  "tipps": [
+    "Feine Brösel ergeben eine weichere, bessere Panade.",
+    "Beilagen: Erdäpfelsalat oder ein anderer Salat, dazu Petersilkartoffeln oder Erbsenreis."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Schnitzel nach Wiener Art“ von linda33, chefkoch.de/rezepte/348901120046726. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 30,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/348901120046726/Schnitzel-nach-Wiener-Art.html",
+    "direktlink": true
+  }
+}

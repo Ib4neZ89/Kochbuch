@@ -1,0 +1,94 @@
+{
+  "id": "haehnchenkeulen-mit-rosmarinkartoffeln",
+  "titel": "Hähnchenkeulen mit Rosmarinkartoffeln",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Hähnchenkeulen und Gemüse mit Rosmarinkartoffeln, alles zusammen auf einem Blech im Ofen gegart.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hähnchen",
+    "ofen",
+    "kartoffeln",
+    "blech",
+    "rosmarin"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 636,
+    "eiweiss": 55.9,
+    "fett": 32.0,
+    "kohlenhydrate": 30.1,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Hähnchenschenkel"
+        },
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Kartoffel",
+          "hinweis": "mittelgroß"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Paprikaschote"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Rosmarin"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Knoblauch",
+          "hinweis": "optional"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hähnchenschenkel zerteilen: Oberschenkel und Unterschenkel trennen. Fleisch mit Öl einreiben, würzen (Salz, Pfeffer), auf einem geölten Blech anordnen und mit Rosmarin bestreut im Umluftherd vorgaren.",
+    "Ist das Fleisch teilweise gar, Kartoffeln halbieren, Paprika vierteln, Zwiebeln achteln und alles zum Fleisch aufs Blech legen; Olivenöl aufpinseln, genauso würzen.",
+    "Zwischendurch nachsehen; Stellen, die austrocknen, mit dem Saft vom Blech beträufeln. Sind Fleisch und Kartoffeln gar und alles schön gebräunt, direkt vom Blech auftragen."
+  ],
+  "tipps": [
+    "Ofenabhängig: grob 40 Minuten bei 200 °C, am besten selbst testen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Hähnchenkeulen mit Rosmarinkartoffeln“ von iris33, chefkoch.de/rezepte/61941022503309. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 128,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/61941022503309/Haehnchenkeulen-mit-Rosmarinkartoffeln.html",
+    "direktlink": true
+  }
+}

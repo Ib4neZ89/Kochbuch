@@ -1,0 +1,152 @@
+{
+  "id": "deftige-gulaschsuppe",
+  "titel": "Deftige Gulaschsuppe",
+  "kapitel": "Suppen",
+  "beschreibung": "Kräftige Gulaschsuppe mit zartem Rindfleisch, Paprika, Kartoffeln und Karotten.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 90,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "gulasch",
+    "suppe",
+    "rind",
+    "eintopf",
+    "paprika"
+  ],
+  "allergene": [
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 274,
+    "eiweiss": 12.9,
+    "fett": 12.0,
+    "kohlenhydrate": 24.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Rindergulasch"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Butterschmalz"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große, fein gewürfelt"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "fein gewürfelt"
+        },
+        {
+          "menge": 800,
+          "einheit": "ml",
+          "zutat": "Rinderbrühe"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Rotwein",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "nach Bedarf"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 3,
+          "einheit": "TL",
+          "zutat": "Paprikapulver",
+          "hinweis": "rosenscharf"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Lorbeerblatt"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 4,
+          "einheit": "Zweig",
+          "zutat": "Majoran",
+          "hinweis": "Blätter, grob gehackt"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Kartoffeln",
+          "hinweis": "große, gewürfelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Karotte",
+          "hinweis": "große, in Scheiben"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Paprikaschote",
+          "hinweis": "klein gewürfelt"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "zutat": "Petersilie",
+          "hinweis": "fein gehackt"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Butterschmalz erhitzen; Rindfleisch unter Rühren 5 Minuten bräunen, Zwiebeln und Knoblauch zugeben, nochmals 5 Minuten garen.",
+    "Bouillon und Rotwein angießen, mit Tomatenmark, Zucker, Paprikapulver, Majoran, Lorbeerblättern, Salz und Pfeffer abschmecken.",
+    "Mit Deckel bei schwacher Hitze rund eine Stunde schmoren.",
+    "Kartoffeln, Paprika und Karotten zugeben, 20 Minuten köcheln, bis alles weich ist.",
+    "Petersilie unterrühren, heiß servieren."
+  ],
+  "tipps": [
+    "Baguette passt gut dazu."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen): „Deftige Gulaschsuppe“ von badegast1, chefkoch.de/rezepte/2183131350572745. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 1090,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2183131350572745/Deftige-Gulaschsuppe.html",
+    "direktlink": true
+  }
+}

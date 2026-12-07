@@ -1,0 +1,111 @@
+{
+  "id": "marinierter-putenbraten",
+  "titel": "Marinierter Putenbraten",
+  "kapitel": "Braten",
+  "beschreibung": "Über Nacht in Soja-Honig-Marinade eingelegte Putenbrust, im Topf gegart, mit leichter Sahnesoße.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 720
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pute",
+    "geflügel",
+    "marinade",
+    "fettarm",
+    "low carb"
+  ],
+  "allergene": [
+    "Soja",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 183,
+    "eiweiss": 10.5,
+    "fett": 12.5,
+    "kohlenhydrate": 7.6,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Putenbrust"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Honig"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Stk",
+          "zutat": "Chilischote",
+          "hinweis": "rot"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Ingwer",
+          "hinweis": "ca. 1 cm"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Öl",
+          "hinweis": "Rapsöl"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Sahne",
+          "hinweis": "oder Sahneersatz, z. B. Kochen mit Finesse"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Stärkemehl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Chili in dünne Ringe schneiden, Ingwer schälen und klein hacken. Beides mit Sojasauce und Honig zur Marinade verrühren.",
+    "Putenbrust in einen Gefrierbeutel legen, Marinade zugeben und von außen in das Fleisch massieren. Beutel verschließen und im Kühlschrank mindestens 6 Stunden, besser über Nacht, durchziehen lassen.",
+    "Fleisch aus dem Beutel heben und die Marinade samt Chili- und Ingwerresten mit der Rückseite eines Messers abstreifen, damit beim Braten nichts verbrennt. Die abgestreifte Marinade zur Brühe geben. Putenbrust salzen und pfeffern.",
+    "Öl im Topf erhitzen und das Fleisch rundum anbraten. Brühe zugießen und bei niedriger Hitze je nach Dicke 30–40 Minuten garen.",
+    "Fleisch herausnehmen und in Alufolie gewickelt warm stellen. Den Bratfond abseihen, Sahne oder Sahneersatz zugeben und wieder aufkochen. Stärke mit wenig Wasser glatt rühren, in die Sauce einrühren und binden lassen. Falls nötig, nochmals mit Salz und Pfeffer würzen und heiß servieren."
+  ],
+  "tipps": [
+    "Chili- und Ingwerreste vor dem Anbraten abstreifen, da sie sonst verbrennen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Marinierter Putenbraten“ von Kochnudel84, chefkoch.de/rezepte/1237351228661122. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 162,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1237351228661122/Marinierter-Putenbraten.html",
+    "direktlink": true
+  }
+}

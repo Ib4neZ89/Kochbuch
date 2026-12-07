@@ -1,0 +1,128 @@
+{
+  "id": "mediterraner-nudelsalat-mit-rucola",
+  "titel": "Mediterraner Nudelsalat mit Rucola",
+  "kapitel": "Salat",
+  "beschreibung": "Frischer Nudelsalat mit Kirschtomaten, Mozzarella, Oliven und einem Dressing mit gegartem Knoblauch, Rucola zum Schluss.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 10,
+    "ruhen": 20
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "nudelsalat",
+    "salat",
+    "rucola",
+    "mediterran",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 984,
+    "eiweiss": 20.4,
+    "fett": 53.2,
+    "kohlenhydrate": 103.7,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Nudeln",
+          "hinweis": "z. B. Tortiglioni, Rigatoni"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "gepellt"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Kirschtomaten"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Oliven",
+          "hinweis": "schwarz, entsteint"
+        },
+        {
+          "menge": 10,
+          "einheit": "Kugel",
+          "zutat": "Mini-Mozzarella"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Tomaten",
+          "hinweis": "getrocknet, in Öl"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Tomatensaft"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Balsamico",
+          "hinweis": "bianco, weißer Balsamessig"
+        },
+        {
+          "menge": 6,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Rucola"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Zucker"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Reichlich Wasser salzen und zum Kochen bringen. Nudeln und geschälte Knoblauchzehen laut Packungsangabe darin garen und beides in ein Sieb gießen. Der Knoblauch wird später für das Dressing gebraucht.",
+    "Nudeln unter kaltem Wasser abspülen und gut ablaufen lassen. Kirschtomaten säubern und halbieren. Schwarze Oliven und Mini-Mozzarella aus der Flüssigkeit nehmen, die getrockneten Tomaten aus dem Öl heben und alles Eingelegte kurz im Sieb ruhen lassen; die getrockneten Tomaten danach in Stücke schneiden.",
+    "Dressing anrühren: Tomatensaft und weißen Balsamessig mit feinen Zwiebelwürfeln und dem klein gehackten, gekochten Knoblauch vermengen, Zucker (1 Prise), Salz und Pfeffer hinzufügen. Zum Schluss Olivenöl einschlagen und pikant abschmecken.",
+    "Alle vorbereiteten Zutaten (Nudeln, Kirschtomaten, getrocknete Tomaten, Mozzarellakugeln, Oliven) mit dem Dressing mischen und 20 Minuten durchziehen lassen.",
+    "Direkt vor dem Servieren den Rucola, gewaschen, geputzt und trockengeschleudert, untermengen."
+  ],
+  "tipps": [
+    "Rucola ist unverzichtbar: Das nussige Aroma macht den Nudelsalat besonders."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Salat): „Mediterraner Nudelsalat mit Rucola“ von *~Manu~*, chefkoch.de/rezepte/2193241351950873. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 376,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2193241351950873/Mediterraner-Nudelsalat-mit-Rucola.html",
+    "direktlink": true
+  }
+}

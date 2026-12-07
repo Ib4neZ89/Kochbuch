@@ -1,0 +1,158 @@
+{
+  "id": "gefuellter-putenbraten-italienischer-art",
+  "titel": "Gefüllter Putenbraten-italienischer Art",
+  "kapitel": "Braten",
+  "beschreibung": "Aufgeklappte Putenbrust mit Füllung aus Bacon, Tomate, Käse und Basilikum, im Ofen geschmort und mit pürierter Gemüsesauce serviert.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 35,
+    "garen": 75,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pute",
+    "braten",
+    "ofen",
+    "italienisch",
+    "gefüllt"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 328,
+    "eiweiss": 21.8,
+    "fett": 24.3,
+    "kohlenhydrate": 3.7,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Putenbrustfilet",
+          "hinweis": "am Stück"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "m.-große, geviertelt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett",
+          "hinweis": "zum Anbraten, etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Weißwein",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Brühe",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Speisestärke",
+          "hinweis": "evtl."
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sahne",
+          "hinweis": "etwas, evtl."
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Füllung:",
+      "items": [
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Bacon",
+          "hinweis": "in Scheiben"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Tomate",
+          "hinweis": "m.-große, in Scheiben geschnitten"
+        },
+        {
+          "menge": 2,
+          "einheit": "Scheibe",
+          "zutat": "Käse",
+          "hinweis": "z. B. Gouda"
+        },
+        {
+          "menge": 3,
+          "einheit": "TL",
+          "zutat": "Frischkäse"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Frühlingszwiebel",
+          "hinweis": "oder etwas Schnittlauch"
+        },
+        {
+          "menge": 6,
+          "einheit": "Blatt",
+          "zutat": "Basilikum"
+        },
+        {
+          "menge": 2,
+          "einheit": "cm",
+          "zutat": "Tomatenmark",
+          "hinweis": "aus der Tube"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Putenbrust kalt abbrausen und trocken tupfen. Flach hinlegen und von der Mitte aus an beiden Seiten möglichst tief einschneiden, bis sich das Filet wie ein Buch öffnen lässt. Tomatenscheiben schneiden und die Abschnitte aufbewahren; die Frühlingszwiebel in 4-cm-Stücke teilen.",
+    "Innenseite mit Salz, Pfeffer und Paprikapulver würzen, Frischkäse und Tomatenmark daraufstreichen. Bacon so nebeneinanderlegen, dass er oben und unten etwa zur Hälfte übersteht.",
+    "Auf den Bacon der Reihe nach Käse, Frühlingszwiebel, Tomatenscheiben, Basilikum und eine zweite Käsescheibe schichten. Den überstehenden Bacon über die Füllung falten.",
+    "Filet zusammenklappen und mit Rouladennadeln feststecken und/oder kreuzweise mit Küchengarn binden. Außen ebenfalls mit Salz, Pfeffer und Paprikapulver einreiben.",
+    "In einem Topf oder einer Pfanne ringsum kräftig anbraten und mit einem Schuss Weißwein ablöschen. In eine Auflaufform setzen, Tomatenabschnitte, restliche Frühlingszwiebel und geviertelte Zwiebel dazugeben. Im Ofen ca. 1 Stunde 15 Minuten bei 175 °C (Umluft) schmoren.",
+    "Braten herausnehmen, in Alufolie halten. Aus Fond und Gemüse die Soße bereiten: mit Brühe und Weißwein verlängern, mit angerührter Stärke eindicken, kurz einkochen und pürieren. Zum Schluss mit Salz und Pfeffer würzen."
+  ],
+  "tipps": [
+    "Als Beilage eignen sich Knödel und frischer Blattsalat."
+  ],
+  "varianten": [
+    "Wer eine cremigere Sauce möchte, rührt zusätzlich etwas Sahne ein."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Gefüllter Putenbraten-italienischer Art“ von hoschida, chefkoch.de/rezepte/1978201321011604. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 28,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1978201321011604/Gefuellter-Putenbraten-italienischer-Art.html",
+    "direktlink": true
+  }
+}

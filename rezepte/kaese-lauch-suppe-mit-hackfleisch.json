@@ -1,0 +1,123 @@
+{
+  "id": "kaese-lauch-suppe-mit-hackfleisch",
+  "titel": "Käse-Lauch-Suppe mit Hackfleisch",
+  "kapitel": "Suppen",
+  "beschreibung": "Cremige Lauchsuppe mit Hackfleisch, Schmelzkäse und Crème fraîche, dazu aufgebackenes Baguette.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "lauch",
+    "hackfleisch",
+    "käse",
+    "cremig"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 897,
+    "eiweiss": 39.8,
+    "fett": 59.0,
+    "kohlenhydrate": 52.5,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Baguette",
+          "hinweis": "kleine, zum Aufbacken"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Hackfleisch",
+          "hinweis": "gemischt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "aus der Mühle, nach Bedarf"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stange",
+          "zutat": "Lauch",
+          "hinweis": "etwa 750–800 g"
+        },
+        {
+          "menge": 700,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Gemüsebrühwürfel"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Schmelzkäse"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Crème fraîche",
+          "hinweis": "ca. 150 g"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat",
+          "hinweis": "nach Bedarf"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Knoblauchpulver",
+          "hinweis": "nach Bedarf"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zwiebelpulver",
+          "hinweis": "nach Bedarf"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Baguettes ca. 10 Minuten im Backofen aufbacken (175 °C Ober-/Unterhitze, vorgeheizt).",
+    "Inzwischen in einem großen Topf Öl heiß werden lassen und das Hackfleisch rundum scharf braten, bis es krümelt; würzen (Salz, Pfeffer).",
+    "Den Lauch in Ringe geschnitten zum Hack geben, ca. 5 Minuten mitbraten.",
+    "Mit Wasser aufgießen, Brühwürfel hineingeben und etwa 10 Minuten bei geringer Hitze garen.",
+    "Danach Temperatur stark zurückdrehen oder den Topf kurz von der Platte nehmen, erst dann Schmelzkäse und Crème fraîche einrühren. Die Suppe darf nun nicht mehr sprudeln, sonst gerinnt das Eiweiß und sie wird nicht cremig.",
+    "Mit Muskat, Knoblauch- und Zwiebelpulver, Salz und Pfeffer kräftig würzen. Baguette in Scheiben schneiden und dazu servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen): „Käse-Lauch-Suppe mit Hackfleisch“ von Nitseltrik, chefkoch.de/rezepte/982031203667502. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 3939,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/982031203667502/Kaese-Lauch-Suppe-mit-Hackfleisch.html",
+    "direktlink": true
+  }
+}

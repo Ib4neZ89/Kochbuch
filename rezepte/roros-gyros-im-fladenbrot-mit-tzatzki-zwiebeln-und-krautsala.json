@@ -1,0 +1,235 @@
+{
+  "id": "roros-gyros-im-fladenbrot-mit-tzatzki-zwiebeln-und-krautsala",
+  "titel": "Roros Gyros im Fladenbrot mit Tzatzki, Zwiebeln und Krautsalat",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Selbstgemachtes Gyros aus mariniertem Schweinenacken im Fladenbrot mit frischem Tzatziki, Zwiebeln und Krautsalat.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "gyros",
+    "fladenbrot",
+    "tzatziki",
+    "schwein",
+    "griechisch"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 1018,
+    "eiweiss": 44.1,
+    "fett": 55.3,
+    "kohlenhydrate": 84.2,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Zutaten für das Fleisch und für das Brot:",
+      "items": [
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Schweinenacken",
+          "hinweis": "netto, brutto ca. 700 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Fladenbrot"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zutaten für die Gewürzmischung:",
+      "items": [
+        {
+          "menge": 1.5,
+          "einheit": "TL",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": 2.5,
+          "einheit": "TL",
+          "zutat": "Oregano",
+          "hinweis": "getrocknet"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "TL",
+          "zutat": "Thymian",
+          "hinweis": "getrocknet"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "TL",
+          "zutat": "Basilikum",
+          "hinweis": "getrocknet"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Pfeffer",
+          "hinweis": "schwarz, aus der Mühle"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Majoran",
+          "hinweis": "getrocknet"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Rosmarin",
+          "hinweis": "getrocknet"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "TL",
+          "zutat": "Piment",
+          "hinweis": "getrocknet"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "TL",
+          "zutat": "Kreuzkümmel",
+          "hinweis": "gemahlen, auf keinen Fall mehr"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "TL",
+          "zutat": "Koriander",
+          "hinweis": "getrocknet"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "TL",
+          "zutat": "Cayennepfeffer",
+          "hinweis": "gemahlen"
+        },
+        {
+          "menge": 4,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz",
+          "hinweis": "etwas"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zutaten für das Tzatziki:",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Joghurt",
+          "hinweis": "griechisch"
+        },
+        {
+          "menge": 4,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "für das Tzatziki"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Salatgurke",
+          "hinweis": "ca. 10 cm"
+        },
+        {
+          "menge": 2.5,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 3.5,
+          "einheit": "TL",
+          "zutat": "Essig"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "weiß, aus der Mühle, etwas"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Garnitur:",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Tomaten",
+          "hinweis": "in Scheiben"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große, in Ringen, auch etwas für das Gyros"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Krautsalat",
+          "hinweis": "Fertigprodukt"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Marinade ansetzen: Knoblauch pressen, Zwiebel in dünne Ringe hobeln, mit sämtlichen Gewürzen, Zitronensaft und einem Schuss Olivenöl verrühren (Schüssel). Salz bleibt weg.",
+    "Schweinenacken ausbeinen, Sehnen herausschneiden und das Fleisch in dünne Streifen teilen. In der Schüssel gründlich wenden und mehrere Stunden marinieren.",
+    "Tzatziki: Gurke schälen, den weichen Kern auskratzen, das Fruchtfleisch grob raspeln. Knoblauch fein hacken und mit Joghurt, Olivenöl, Essig, Salz und Pfeffer verrühren. Kühl durchziehen lassen.",
+    "Fladenbrot im Ofen aufbacken, abkühlen lassen, in vier Teile schneiden und jedes Stück längs fast ganz durchschneiden, sodass eine Tasche entsteht. Teller anwärmen.",
+    "Die Kräuter verbrennen sonst, daher das Fleisch von der Marinade abstreifen und bei starker Hitze in einer großen Pfanne anbraten. Gesalzen wird erst zum Schluss. Eine weitere Zwiebel in Ringe hobeln.",
+    "Taschen innen mit Tzatziki ausstreichen, Zwiebelringe und Fleisch einlegen. Auf den warmen Tellern mit Krautsalat, Tomatenscheiben und übrigen Zwiebelringen servieren."
+  ],
+  "tipps": [
+    "Warme Teller halten das Gericht länger heiß; das Tzatziki kühlt es sonst rasch ab."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Roros Gyros im Fladenbrot mit Tzatzki, Zwiebeln und Krautsalat“ von Stift1, chefkoch.de/rezepte/1847051299163308. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 39,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1847051299163308/Roros-Gyros-im-Fladenbrot-mit-Tzatzki-Zwiebeln-und-Krautsalat.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "bester-vegetarischer-nudelauflauf",
+  "titel": "Bester vegetarischer Nudelauflauf",
+  "kapitel": "Aufläufe",
+  "beschreibung": "Cremiger Nudelauflauf mit Tomaten-Sahne-Sauce und viel Käse, ganz ohne Fleisch und schnell vorbereitet.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "nudeln",
+    "auflauf",
+    "vegetarisch",
+    "ofen",
+    "käse"
+  ],
+  "allergene": [
+    "Milch",
+    "Gluten (Weizen)"
+  ],
+  "naehrwerte": {
+    "kcal": 1208,
+    "eiweiss": 34.2,
+    "fett": 75.3,
+    "kohlenhydrate": 98.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Penne"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 400,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "Tube",
+          "zutat": "Tomatenmark",
+          "hinweis": "ungewürzt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kräuter",
+          "hinweis": "italienisch, nach Geschmack"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 5,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Gouda",
+          "hinweis": "gerieben, oder Mozzarella"
+        },
+        {
+          "menge": 4,
+          "einheit": "Stk",
+          "zutat": "Tomate"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Die Penne kochen (Salzwasser), bis sie noch recht bissfest sind, und abtropfen lassen.",
+    "Sauce: Olivenöl, Sahne, Tomatenmark (die ganze Tube), Kräuter und Gewürze verrühren, mit Salz und Pfeffer nachwürzen. Knoblauch schälen, klein schneiden und zufügen.",
+    "Penne gut mit der Sauce vermengen, in eine riesige Auflaufform füllen und ein Drittel des Käses unterrühren.",
+    "Die Tomaten in Viertel teilen und auf den Nudeln anordnen. Den übrigen Käse obenauf streuen.",
+    "Auflauf ca. 30 Minuten bei 180 °C Umluft im vorgeheizten Ofen backen, bis der Käse zerlaufen ist. Direkt servieren."
+  ],
+  "tipps": [
+    "Olivenöl und Knoblauch nach eigenem Geschmack mehr oder weniger verwenden."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Bester vegetarischer Nudelauflauf“ von sannella, chefkoch.de/rezepte/802701184066929. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 2158,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/802701184066929/Bester-vegetarischer-Nudelauflauf.html",
+    "direktlink": true
+  }
+}

@@ -1,7 +1,9 @@
 # Bestand: Chefkoch-Kochbuch des Benutzers
 
 Stand 06.12.2026, aus Screenshots der Chefkoch-Übersicht („Alle Rezepte“: 106) und „Meine Sammlungen“.
-Nur Titel, Zeitangabe und Schwierigkeit laut Chefkoch. Inhalte (Zutaten, Schritte) liegen noch nicht vor.
+Nur Titel, Zeitangabe und Schwierigkeit laut Chefkoch.
+
+**Stand 07.12.2026:** Alle 106 Rezepte der 16 Sammlungen sind im Kochbuch (`rezepte/`), ausgelesen über eine lokale Session mit Claude in Chrome. Zutaten, Zeiten, Portionen, Nährwerte und Bewertung stammen von Chefkoch, Beschreibung und Schritte sind in eigenen Worten neu formuliert. Die Rohdaten (Chefkoch-Texte) liegen nicht im Repo.
 ✓ = Zutaten liegen über die To-Do-App vor.
 
 ## Sammlungen (16, zusammen 106)

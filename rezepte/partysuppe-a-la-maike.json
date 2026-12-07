@@ -1,0 +1,178 @@
+{
+  "id": "partysuppe-a-la-maike",
+  "titel": "Partysuppe à la Maike",
+  "kapitel": "Suppen",
+  "beschreibung": "Reichhaltige Hackfleisch-Gemüse-Suppe für viele Gäste, die sich gut am Vortag vorbereiten lässt.",
+  "portionen": 8,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 60,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "party",
+    "hackfleisch",
+    "vorbereiten",
+    "herzhaft"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 803,
+    "eiweiss": 40.6,
+    "fett": 61.6,
+    "kohlenhydrate": 22.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.5,
+          "einheit": "kg",
+          "zutat": "Hackfleisch",
+          "hinweis": "gemischt"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Champignons",
+          "hinweis": "braun, frisch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Paprikaschote",
+          "hinweis": "rot"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Paprikaschote",
+          "hinweis": "gelb"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Paprikaschote",
+          "hinweis": "grün oder orange"
+        },
+        {
+          "menge": 6,
+          "einheit": "Stk",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroß"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stk",
+          "zutat": "Möhre",
+          "hinweis": "groß"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Mais",
+          "hinweis": "ca. 250 g"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Crème fraîche",
+          "hinweis": "mit Kräutern"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Sahne",
+          "hinweis": "süß"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Frischkäse"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "l",
+          "zutat": "Rinderbrühe"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Tomate",
+          "hinweis": "passiert"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Tomatenketchup"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Petersilie",
+          "hinweis": "getrocknet"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Öl",
+          "hinweis": "zum Anbraten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gemüse vorbereiten: Champignons putzen, vierteln; Paprika entkernen und in schmale Streifen schneiden; Möhren putzen, bei Bedarf schälen, grob würfeln. Eine Zwiebel fein würfeln, die übrigen fünf in mitteldicke Ringe schneiden. Mais abtropfen lassen, Brühe abmessen.",
+    "Im Bräter reichlich Öl erhitzen, Hackfleisch darin (bei Bedarf in Portionen) rundum knusprig braten. Die Zwiebelwürfel mitbraten, mit Salz, Pfeffer und Knoblauch kräftig abschmecken, etwa eine halbe Tube Tomatenmark kurz anrösten. Champignons, danach Zwiebelringe zugeben und alles kurz schmoren.",
+    "Mit Brühe aufgießen, Paprika, Möhren und Mais zufügen, aufkochen und mindestens 30 Minuten bei mittlerer Hitze köcheln.",
+    "Passierte Tomaten, Crème fraîche, Sahne und Frischkäse unterrühren, bis alles gut verbunden ist, und weitere 15–20 Minuten köcheln.",
+    "Mit Ketchup, getrockneter Petersilie und Paprikapulver abschmecken. Das Paprikapulver erst jetzt zugeben, weil es beim Anbraten bitter wird."
+  ],
+  "tipps": [
+    "Am nächsten Tag schmeckt die Suppe durchgezogen noch besser, deshalb lässt sie sich gut am Vortag der Feier kochen. Beim Abkühlen wird sie sehr dick, beim Erwärmen wieder dünner; am besten behutsam im Backofen aufwärmen.",
+    "Dazu passt Stangenbrot."
+  ],
+  "varianten": [
+    "Für mehr Schärfe 3–4 rote Chilischoten entkernen, klein schneiden und zusammen mit den Paprika zufügen; nach Wunsch zusätzlich Chilipulver verwenden."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen): „Partysuppe à la Maike“ von Pfoetchen75, chefkoch.de/rezepte/2250411360273296. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 133,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2250411360273296/Partysuppe-a-la-Maike.html",
+    "direktlink": true
+  }
+}

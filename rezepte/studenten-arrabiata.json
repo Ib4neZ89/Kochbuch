@@ -1,0 +1,95 @@
+{
+  "id": "studenten-arrabiata",
+  "titel": "Studenten-Arrabiata",
+  "kapitel": "Pasta",
+  "beschreibung": "Schnelle Pasta mit scharfer Tomatensauce aus Zwiebel, Chili und Dosentomaten.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pasta",
+    "vegan",
+    "schnell",
+    "scharf",
+    "tomaten"
+  ],
+  "allergene": [
+    "Gluten (Weizen)"
+  ],
+  "naehrwerte": {
+    "kcal": 507,
+    "eiweiss": 19.1,
+    "fett": 2.3,
+    "kohlenhydrate": 100.1,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "frische"
+        },
+        {
+          "menge": null,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "nach Geschmack, evtl."
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Tomaten",
+          "hinweis": "geschält, ca. 400 g"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Penne",
+          "hinweis": "oder Spaghetti oder Fusilli"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "In einer Pfanne reichlich Olivenöl (einen guten Schuss) heiß werden lassen und Zwiebelwürfel, kleingeschnittene Chilischote und nach Wunsch gehackten Knoblauch darin braten.",
+    "Dosentomaten zerteilen und dazugeben; nach Geschmack etwas Saft aus der Dose zugießen. Salz und Pfeffer zum Abschmecken.",
+    "Sauce leicht einköcheln lassen; nebenbei Spaghetti oder andere Nudeln bissfest garen.",
+    "Nudeln mit der Sauce übergießen und servieren."
+  ],
+  "tipps": [
+    "Wer es noch schärfer mag, nimmt mehr Chili."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pasta): „Studenten-Arrabiata“ von iffy, chefkoch.de/rezepte/979411203499119. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 88,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/979411203499119/Studenten-Arrabiata.html",
+    "direktlink": true
+  }
+}

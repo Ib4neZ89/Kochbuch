@@ -1,0 +1,122 @@
+{
+  "id": "nudelauflauf-hawaii",
+  "titel": "Nudelauflauf 'Hawaii'",
+  "kapitel": "Aufläufe",
+  "beschreibung": "Überbackene Nudeln mit Schinken, Ananas und Appenzeller in einer würzigen Sahnesauce.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "nudeln",
+    "auflauf",
+    "schinken",
+    "ananas",
+    "ofen"
+  ],
+  "allergene": [
+    "Milch",
+    "Gluten (Weizen)"
+  ],
+  "naehrwerte": {
+    "kcal": 1206,
+    "eiweiss": 79.4,
+    "fett": 53.3,
+    "kohlenhydrate": 100.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Penne",
+          "hinweis": "Rigate oder andere kurze Nudeln"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salzwasser"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Schinken",
+          "hinweis": "roh, gewürfelt"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Appenzeller",
+          "hinweis": "gerieben"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Ananasstücke",
+          "hinweis": "kleine Dose"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Thymian",
+          "hinweis": "getrocknet"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Gemüsebrühepulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Saucenbinder",
+          "hinweis": "hell, etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Penne in Salzwasser bissfest kochen.",
+    "Inzwischen in einem Topf Sahne und Milch bei kleiner Hitze sanft sieden lassen. Mit Thymian, Brühepulver und Pfeffer würzen, dann Tomatenmark und Schinken einrühren. Hellen Saucenbinder sparsam einstreuen. Topf vom Herd ziehen, 2/3 vom Appenzeller darin schmelzen.",
+    "Ananas abtropfen lassen, mit den Nudeln unter die Soße mischen und alles in eine Auflaufform geben. Restlichen Käse darüberstreuen.",
+    "Im vorgeheizten Ofen (mittlere Schiene, 180 °C Umluft) ca. 20 Minuten backen."
+  ],
+  "tipps": [
+    "Kochschinken und Emmentaler sind hier ungeeignet, weil sie zu mild schmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Nudelauflauf 'Hawaii'“ von _flora_, chefkoch.de/rezepte/1777461287662469. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 415,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1777461287662469/Nudelauflauf-Hawaii.html",
+    "direktlink": true
+  }
+}

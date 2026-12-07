@@ -1,0 +1,182 @@
+{
+  "id": "gulaschsuppe-budapester-art",
+  "titel": "Gulaschsuppe Budapester Art",
+  "kapitel": "Suppen",
+  "beschreibung": "Kräftige, würzige Gulaschsuppe mit Rindfleisch, Speck, Gemüse und zweierlei Paprikapulver.",
+  "portionen": 8,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 70,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "gulasch",
+    "rind",
+    "eintopf",
+    "ungarisch"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Sellerie",
+    "Sulfite",
+    "Soja"
+  ],
+  "naehrwerte": {
+    "kcal": 299,
+    "eiweiss": 27.7,
+    "fett": 13.1,
+    "kohlenhydrate": 15.7,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 800,
+          "einheit": "g",
+          "zutat": "Rindfleisch",
+          "hinweis": "in Würfeln"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Speck",
+          "hinweis": "durchwachsen, geräuchert, fein gewürfelt"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Zwiebeln",
+          "hinweis": "evtl. Metzgerzwiebeln, gewürfelt"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "fein gehackt"
+        },
+        {
+          "menge": 2,
+          "einheit": "l",
+          "zutat": "Rinderbrühe",
+          "hinweis": "kräftige Fleischbrühe"
+        },
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Tomaten",
+          "hinweis": "aus der Dose, klein geschnitten"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Tomaten",
+          "hinweis": "passiert"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Kartoffel",
+          "hinweis": "mittelgroß, gewürfelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stange",
+          "zutat": "Lauch",
+          "hinweis": "in feinen Ringen"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Peperoni",
+          "hinweis": "fein gehackt"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Paprikapulver",
+          "hinweis": "rosenscharf"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Thymian",
+          "hinweis": "gefriergetrocknet"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Madeira"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Essig"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "schwarz, aus der Mühle"
+        },
+        {
+          "menge": 1,
+          "einheit": "Spritzer",
+          "zutat": "Maggi"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Speisestärke",
+          "hinweis": "dunkel, optional"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Rindfleischwürfel mehlieren. In einer Kasserolle Speckwürfel auslassen, bis sie goldgelb sind; darin Zwiebeln und Knoblauch glasig schwitzen. Fleisch zugeben und unter häufigem Wenden bräunen.",
+    "300 ml heiße Brühe angießen und 30 Minuten bei geringer Hitze schmoren.",
+    "Kartoffeln, Lauch, Peperoni, Tomatenstücke, Thymian und beide Paprikapulver zugeben, restliche Brühe auffüllen und ca. 40 Minuten köcheln. Die Dosentomaten danach herausnehmen, zerdrücken und zurück in die Suppe geben.",
+    "Wer mag, bindet die Suppe mit etwas dunkler Speisestärke, die auch Farbe gibt. Sehr würzig abschmecken mit Speisewürze, Essig, Zucker, Salz und Pfeffer; zuletzt Madeira zugeben."
+  ],
+  "tipps": [
+    "Frisches, warmes Stangenweißbrot oder Brötchen dazu reichen.",
+    "Aufgewärmt schmeckt die Suppe noch besser, ideal als Mitternachtsimbiss."
+  ],
+  "varianten": [
+    "Statt Lauch und Peperoni eine rote sowie eine grüne Paprika einsetzen und mit Tabasco würzen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen): „Gulaschsuppe Budapester Art“ von pbuggi, chefkoch.de/rezepte/718181174489024. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 141,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/718181174489024/Gulaschsuppe-Budapester-Art.html",
+    "direktlink": true
+  }
+}

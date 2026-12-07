@@ -1,0 +1,108 @@
+{
+  "id": "superschnelle-pizzabroetchen",
+  "titel": "Superschnelle Pizzabrötchen",
+  "kapitel": "Pizza",
+  "beschreibung": "Blitzschneller Belag aus Schinken, Salami, Pilzen, Paprika und Käse auf aufgeschnittenen Brötchen.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pizzabrötchen",
+    "schnell",
+    "überbacken",
+    "party",
+    "einfach"
+  ],
+  "allergene": [
+    "Milch",
+    "Gluten (Weizen)"
+  ],
+  "naehrwerte": {
+    "kcal": 703,
+    "eiweiss": 40.8,
+    "fett": 49.1,
+    "kohlenhydrate": 25.1,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Kochschinken",
+          "hinweis": "gewürfelt"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Salami",
+          "hinweis": "gewürfelt"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Pilze",
+          "hinweis": "geschnitten"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Paprikaschote",
+          "hinweis": "rot, aus dem Glas"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Käse",
+          "hinweis": "gerieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pizzagewürz",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Knoblauch",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 8,
+          "einheit": "",
+          "zutat": "Brötchen",
+          "hinweis": "klein, zum Aufbacken, aufgeschnitten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Brötchen aufschneiden. Alle anderen Zutaten vermengen, die Hälften damit bestreichen.",
+    "15 Minuten im heißen Ofen backen (200 °C Ober-/Unterhitze)."
+  ],
+  "tipps": [
+    "Lässt sich gut vorbereiten.",
+    "Passend: grüner Salat und ein Glas Wein."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pizza): „Superschnelle Pizzabrötchen“ von Kaaskop, chefkoch.de/rezepte/432351134416557. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 386,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/432351134416557/Superschnelle-Pizzabroetchen.html",
+    "direktlink": true
+  }
+}

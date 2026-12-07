@@ -1,0 +1,122 @@
+{
+  "id": "schnelle-calzone",
+  "titel": "Schnelle Calzone",
+  "kapitel": "Pizza",
+  "beschreibung": "Gefüllte Pizzataschen mit Salami, Schinken, Champignons und Käse aus schnellem Hefeteig ohne Gehzeit.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 12,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "calzone",
+    "pizza",
+    "hefeteig",
+    "ofen",
+    "schnell"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 2031,
+    "eiweiss": 101.0,
+    "fett": 94.0,
+    "kohlenhydrate": 193.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für den Teig",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 1,
+          "einheit": "Würfel",
+          "zutat": "Frischhefe"
+        },
+        {
+          "menge": 275,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Füllung",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Tomaten",
+          "hinweis": "stückig oder passiert"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Oregano",
+          "hinweis": "etwas; auch Basilikum, Thymian"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Salami"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Schinken"
+        },
+        {
+          "menge": 1,
+          "einheit": "Glas",
+          "zutat": "Champignons",
+          "hinweis": "abgetropft"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Käse",
+          "hinweis": "gerieben, ca. 200 g, nach Wahl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Aus den Teigzutaten einen glatten Teig kneten (Vorteig unnötig). Halbieren und ohne Ruhezeit je Blech, mit Backpapier belegt, zu einem dünnen Kreis ausrollen.",
+    "Stückige Tomaten mit Salz, Pfeffer, Oregano, Basilikum und Thymian abschmecken. Auf Wunsch schmeckt auch eine Prise Zwiebel- und Knoblauchpulver gut.",
+    "Die Soße auf je eine Hälfte der beiden Teigkreise streichen; 2 EL abnehmen und für die Außenseite aufheben.",
+    "Darauf Salami, Schinken, Champignons und als Letztes den Käse legen. Eine Handvoll Käse für oben zurückhalten.",
+    "Mit dem Backpapier die freie Teighälfte vorsichtig über die Füllung schlagen, Ränder fest zusammendrücken, damit nichts ausläuft. Die Oberseite mit der zurückgelegten Soße bestreichen und mit etwas Käse bestreuen.",
+    "Ofen auf 250 °C Ober-/Unterhitze vorheizen; die Calzone darin ca. 10–12 Minuten goldbraun backen."
+  ],
+  "tipps": [
+    "Das Backpapier leicht bemehlen, dann klappt sich der Teig besser zusammen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pizza): „Schnelle Calzone“ von esther1107, chefkoch.de/rezepte/1074391213109303. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 631,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1074391213109303/Schnelle-Calzone.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "hackbraten-auf-italienische-art",
+  "titel": "Hackbraten auf italienische Art",
+  "kapitel": "Braten",
+  "beschreibung": "Gefüllter Hackbraten mit Oliven, getrockneten Tomaten und Mozzarella, umhüllt von Parmaschinken.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hackbraten",
+    "italienisch",
+    "gefüllt",
+    "ofen",
+    "mozzarella"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 583,
+    "eiweiss": 40.4,
+    "fett": 41.8,
+    "kohlenhydrate": 11.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für den Hackbraten",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Hackfleisch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Brötchen",
+          "hinweis": "altbackenes"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Basilikum",
+          "hinweis": "gerebelt"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Füllung",
+      "items": [
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Oliven",
+          "hinweis": "schwarze, ohne Stein"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Tomaten",
+          "hinweis": "getrocknete, aus dem Glas"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "nach Belieben mehr"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Mozzarella"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Parmaschinken",
+          "hinweis": "in feinen Scheiben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Brötchen in Wasser gründlich aufweichen. Währenddessen Hackfleisch in eine Schüssel geben, Zwiebel fein hacken und mit dem Ei dazugeben. Brötchen ausdrücken, klein zupfen und ebenfalls untermischen. Zu einem formbaren Teig verkneten und kräftig würzen.",
+    "Teig auf Frischhaltefolie zu einer ca. 1 cm dicken Platte von etwa 30 × 20 cm drücken.",
+    "Oliven und getrocknete Tomaten in Streifen schneiden, Knoblauch hacken, Mozzarella würfeln. Alles mischen und als Füllung auf der Platte verteilen, rundum gut 2 cm frei lassen.",
+    "Mit der Folie die Fleischplatte behutsam einrollen, ohne dass sie reißt, aufs Backblech legen und die Enden leicht abrunden.",
+    "Den Braten ringsum mit den Schinkenscheiben vollständig bedecken. Währenddessen schon den Backofen auf 180 °C Ober-/Unterhitze bringen.",
+    "Ca. 30–40 Minuten backen.",
+    "Mit einem Wender auf eine Platte heben und heiß auftragen."
+  ],
+  "tipps": [
+    "Frisches Ciabatta oder Risotto passt gut dazu."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Hackbraten auf italienische Art“ von alina1st, chefkoch.de/rezepte/509691146579678. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 650,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/509691146579678/Hackbraten-auf-italienische-Art.html",
+    "direktlink": true
+  }
+}

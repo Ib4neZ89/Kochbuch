@@ -1,0 +1,88 @@
+{
+  "id": "moehren-untereinander",
+  "titel": "Möhren - Untereinander",
+  "kapitel": "Eintöpfe",
+  "beschreibung": "Einfaches Stampfgericht aus Kartoffeln und Möhren, im Topf gekocht und gestampft.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "kartoffeln",
+    "möhren",
+    "vegetarisch",
+    "beilage",
+    "einfach"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 152,
+    "eiweiss": 4.1,
+    "fett": 0.2,
+    "kohlenhydrate": 32.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Kartoffeln",
+          "hinweis": "geschält, grob geschnitten"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Möhren",
+          "hinweis": "geschält, grob geschnitten"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "klein, geschält, fein geschnitten"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kräuter",
+          "hinweis": "optional"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Alle Zutaten außer den Gewürzen schälen, schneiden und gemeinsam mit Wasser in einem großen Topf aufsetzen. Sobald es kocht, 2 TL Salz und nach Wunsch 1 TL Gartenkräuter einstreuen.",
+    "Je nach Stückgröße 20–40 Minuten garen. Gar sind die Möhren, wenn man leicht mit der Gabel hineinstechen kann.",
+    "Wasser abgießen, Gemüse kräftig stampfen und würzen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Eintöpfe): „Möhren - Untereinander“ von focus666, chefkoch.de/rezepte/818171186324031. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 48,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/818171186324031/Moehren-Untereinander.html",
+    "direktlink": true
+  }
+}

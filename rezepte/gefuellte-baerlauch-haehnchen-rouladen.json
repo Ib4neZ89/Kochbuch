@@ -1,0 +1,163 @@
+{
+  "id": "gefuellte-baerlauch-haehnchen-rouladen",
+  "titel": "Gefüllte Bärlauch-Hähnchen-Rouladen",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Hähnchenbrust-Taschen mit Bärlauch-Käse-Füllung, in Bacon gewickelt und mit cremiger Weißweinsauce serviert.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hähnchen",
+    "bärlauch",
+    "ofen",
+    "bacon",
+    "frühling"
+  ],
+  "allergene": [
+    "Milch",
+    "Gluten (Weizen)"
+  ],
+  "naehrwerte": {
+    "kcal": 606,
+    "eiweiss": 78.1,
+    "fett": 28.3,
+    "kohlenhydrate": 4.7,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für das Fleisch",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "Stk",
+          "zutat": "Hähnchenbrustfilet"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Bärlauch"
+        },
+        {
+          "menge": 80,
+          "einheit": "g",
+          "zutat": "Käse"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Frischkäse"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 8,
+          "einheit": "Scheibe",
+          "zutat": "Bacon"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Sauce",
+      "items": [
+        {
+          "menge": 5,
+          "einheit": "Stk",
+          "zutat": "Bärlauchblatt"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Weißwein"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Frischkäse"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Schmand"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Wasser",
+          "hinweis": "etwas, zum Anrühren des Mehls"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Cayennepfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Currypulver"
+        },
+        {
+          "menge": 2,
+          "einheit": "Spritzer",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Senf"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Bärlauch kurz in kochendem Wasser blanchieren, gut auspressen und fein hacken.",
+    "Filets abspülen und trockentupfen. In jedes seitlich eine Tasche einschneiden und das Fleisch salzen und pfeffern. Frischkäse hineinstreichen, mit Bärlauch und Käse füllen, Tasche schließen. Zwei Baconstreifen um jedes Filet wickeln und bei Bedarf mit einem Zahnstocher sichern.",
+    "Auflaufform leer in den Backofen stellen und mitheizen (Ober-/Unterhitze, 180 °C), damit der Bacon später kross wird.",
+    "Filetrouladen ringsum scharf in der Pfanne bräunen, dann 20 Minuten in den Ofen. In dieser Zeit 5 Bärlauchblätter in feine Streifen schneiden.",
+    "Weißwein in den Bratensud gießen, Rest der Saucenzutaten unterrühren, 10 Minuten leise kochen. Mehl in etwas kaltem Wasser glattrühren und die Sauce damit binden."
+  ],
+  "tipps": [
+    "Passend: Reis oder Baguette."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Gefüllte Bärlauch-Hähnchen-Rouladen“ von SchmackoFatz3, chefkoch.de/rezepte/2139421343796769. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 323,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2139421343796769/Gefuellte-Baerlauch-Haehnchen-Rouladen.html",
+    "direktlink": true
+  }
+}

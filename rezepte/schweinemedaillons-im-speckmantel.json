@@ -1,0 +1,91 @@
+{
+  "id": "schweinemedaillons-im-speckmantel",
+  "titel": "Schweinemedaillons im Speckmantel",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Schweinemedaillons im Speckmantel, im Ofen gegart und mit Sahne serviert.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "schweinelende",
+    "speck",
+    "ofen",
+    "medaillons",
+    "festlich"
+  ],
+  "allergene": [
+    "Senf",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 815,
+    "eiweiss": 54.4,
+    "fett": 65.7,
+    "kohlenhydrate": 3.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 350,
+          "einheit": "g",
+          "zutat": "Schweinelende"
+        },
+        {
+          "menge": 6,
+          "einheit": "Scheibe",
+          "zutat": "Speck",
+          "hinweis": "durchwachsen, dünn"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Senf"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "schwarz, aus der Mühle"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butter",
+          "hinweis": "etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Lende in 6 gleichmäßige Portionen schneiden.",
+    "Speck dünn mit Senf einstreichen, pfeffern und die Fleischstücke so einhüllen, dass die fettarme Seite unten liegt.",
+    "Medaillons nebeneinander in eine mit Butter ausgestrichene Form setzen, auf jedes ein Stück Butter legen.",
+    "Ofen auf 200 °C vorheizen, 20–25 Minuten garen.",
+    "Zuletzt, erst beim Anrichten, Sahne angießen und alles noch einmal kurz erwärmen."
+  ],
+  "tipps": [
+    "Als Beilage: Curryreis, knackiger grüner Salat.",
+    "Gut vorzubereiten; ideal bei vielen Gästen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Schweinemedaillons im Speckmantel“ von Sivi, chefkoch.de/rezepte/110581046354145. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 79,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/110581046354145/Schweinemedaillons-im-Speckmantel.html",
+    "direktlink": true
+  }
+}

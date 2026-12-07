@@ -1,0 +1,133 @@
+{
+  "id": "koenigsberger-klopse",
+  "titel": "Königsberger Klopse",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Klassische Klopse aus Rinderhack in cremiger, süßsaurer Kapernsauce.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 60,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hackfleisch",
+    "klopse",
+    "klassiker",
+    "kapern",
+    "soße"
+  ],
+  "allergene": [
+    "Eier",
+    "Milch",
+    "Gluten (Weizen)"
+  ],
+  "naehrwerte": {
+    "kcal": 1050,
+    "eiweiss": 64.1,
+    "fett": 72.1,
+    "kohlenhydrate": 36.2,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Rinderhackfleisch"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Brötchen",
+          "hinweis": "altbacken"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Zwiebel",
+          "hinweis": "groß"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "oder Margarine, für die Mehlschwitze"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 750,
+          "einheit": "ml",
+          "zutat": "Brühe"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Kapern"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Tasse",
+          "zutat": "Essig"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zucker",
+          "hinweis": "nach Geschmack"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebeln fein würfeln. Brötchen in lauwarmem Wasser quellen lassen und kräftig ausdrücken. Zusammen mit Eiern, Öl, Salz und Pfeffer unter das Hack kneten, bis eine gleichmäßige Masse entsteht.",
+    "Mit einem Esslöffel Portionen abstechen und zu Klopsen drehen; mit feuchten oder geölten Händen geht das am leichtesten. Die Klopse auf einem Teller parken.",
+    "Mehlschwitze: Butter (oder Margarine) im großen Topf zerlassen, Mehl nach und nach einrühren und dabei nur leicht Farbe annehmen lassen. Unter ständigem Rühren erst die Brühe in kleinen Mengen zugießen, dann die Milch, damit keine Klumpen entstehen. Angestrebt ist eine dickliche Sauce. Wird sie zu fest, noch Milch zugeben, ist sie zu dünn, noch Mehl einrühren.",
+    "Mit Essig und Zucker süßsauer würzen, nach Bedarf noch Salz und Pfeffer ergänzen. Zuletzt die Kapern mit ihrem Sud einrühren.",
+    "Sobald die Sauce schwach simmert, die Klopse direkt in die Sauce legen. Deckel schließen; die Klopse bei geringster Hitze ca. 45 Minuten ziehen lassen."
+  ],
+  "tipps": [
+    "Für eine schnelle Brühe genügen 2-3 EL Brühpulver (Gemüse, Rind oder Geflügel), aufgelöst in heißem Wasser (750 ml).",
+    "Kartoffeln passen gut dazu."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Königsberger Klopse“ von Conny67, chefkoch.de/rezepte/133841057646212. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 714,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/133841057646212/Koenigsberger-Klopse.html",
+    "direktlink": true
+  }
+}

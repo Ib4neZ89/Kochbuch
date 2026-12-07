@@ -1,0 +1,123 @@
+{
+  "id": "dornfelder-rouladen-im-roemertopf",
+  "titel": "Dornfelder Rouladen im Römertopf",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Rinderrouladen mit Senf, Schinken und Zwiebeln, die ohne Anbraten im Römertopf in Rotwein und Brühe schonend gegart werden.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 180,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "rouladen",
+    "rind",
+    "römertopf",
+    "rotwein",
+    "schmoren"
+  ],
+  "allergene": [
+    "Senf",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 503,
+    "eiweiss": 43.0,
+    "fett": 19.2,
+    "kohlenhydrate": 10.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Rinderroulade",
+          "hinweis": "gut abgehangen"
+        },
+        {
+          "menge": 4,
+          "einheit": "Scheibe",
+          "zutat": "Rohschinken"
+        },
+        {
+          "menge": 4,
+          "einheit": "TL",
+          "zutat": "Senf",
+          "hinweis": "mittelscharf"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroß"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Schalotte"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Balsamico",
+          "hinweis": "rosso"
+        },
+        {
+          "menge": 1,
+          "einheit": "Flasche",
+          "zutat": "Rotwein",
+          "hinweis": "Dornfelder aus der Pfalz, halbtrocken, 0,7 l"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Rinderbrühe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Speisestärke",
+          "hinweis": "oder Saucenbinder, nach Bedarf"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butter",
+          "hinweis": "kalt, nach Bedarf"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Rouladen mit dem Handballen flach klopfen, salzen, pfeffern und mit Senf bestreichen. Je eine Scheibe Schinken auflegen, geschälte, fein gewürfelte Zwiebeln darauf verteilen, die Seiten einklappen, aufrollen und mit Rouladennadeln feststecken.",
+    "Die Rouladen werden nicht angebraten, sondern direkt Seite an Seite in den gewässerten Römertopf gelegt. Schalotten und Knoblauch schälen, vierteln und dazugeben. Rotwein (ca. 0,5 l), 250 ml Brühe und einen kräftigen Schuss Balsamico zugießen, Deckel schließen und den Topf in den kalten Ofen stellen.",
+    "Auf 200 °C (Umluft 180 °C) schalten. Nach ca. 90 Minuten 250 ml Brühe aufkochen und über die Rouladen gießen, ohne Temperaturschock, danach den Topf nochmals 90 Minuten in den Ofen geben.",
+    "Nach insgesamt 3 Stunden die Rouladen entnehmen. Die Soße pürieren oder passieren und nach Wunsch mit Speisestärke, Saucenbinder und/oder kalter Butter binden. Rouladen wieder in den Topf zurücklegen und servieren."
+  ],
+  "tipps": [
+    "Dazu passen Rotkohl, Kartoffeln und ein Glas Dornfelder."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Dornfelder Rouladen im Römertopf“ von schobber1100r, chefkoch.de/rezepte/780111181115318. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 196,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/780111181115318/Dornfelder-Rouladen-im-Roemertopf.html",
+    "direktlink": true
+  }
+}

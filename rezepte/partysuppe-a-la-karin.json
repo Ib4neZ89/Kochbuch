@@ -1,0 +1,132 @@
+{
+  "id": "partysuppe-a-la-karin",
+  "titel": "Partysuppe à la Karin",
+  "kapitel": "Suppen",
+  "beschreibung": "Herzhafte Partysuppe aus Hackfleisch, Mexikosauce, Tomaten, Mais und Schmelzkäse, ideal für große Runden.",
+  "portionen": 10,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 30,
+    "ruhen": 360
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "partysuppe",
+    "hackfleisch",
+    "suppe",
+    "für gäste",
+    "einfach"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 458,
+    "eiweiss": 26.6,
+    "fett": 32.5,
+    "kohlenhydrate": 14.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Hackfleisch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Paprikaschote",
+          "hinweis": "rot, gewürfelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Mais"
+        },
+        {
+          "menge": 2,
+          "einheit": "Flasche",
+          "zutat": "Mexikosauce"
+        },
+        {
+          "menge": 2,
+          "einheit": "Pck.",
+          "zutat": "Sahneschmelzkäse"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebeln",
+          "hinweis": "groß, gehackt"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Tomaten",
+          "hinweis": "passiert, 500 ml"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Tomaten",
+          "hinweis": "stückig, 500 ml"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pizzagewürz"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Pilze",
+          "hinweis": "große Dose, mit Saft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Brühe",
+          "hinweis": "eventuell zum Verlängern"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Salami",
+          "hinweis": "gewürfelt"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "In der Pfanne das Hackfleisch mit Zwiebelwürfeln rösten, bis es krümelt. Anschließend sämtliche übrigen Zutaten hineingeben, deftig würzen und aufwallen lassen.",
+    "Etliche Stunden durchziehen, dann wenn nötig nochmals abschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen): „Partysuppe à la Karin“ von küchenfee, chefkoch.de/rezepte/18471004448751. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 600,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/18471004448751/Partysuppe-a-la-Karin.html",
+    "direktlink": true
+  }
+}

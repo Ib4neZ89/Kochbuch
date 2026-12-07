@@ -1,0 +1,141 @@
+{
+  "id": "nudelsalat-auf-italienisch",
+  "titel": "Nudelsalat auf italienisch",
+  "kapitel": "Salat",
+  "beschreibung": "Frischer Nudelsalat mit Rucola, getrockneten Tomaten, Mozzarella, Parmaschinken und Pinienkernen in Balsamico-Dressing.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "nudelsalat",
+    "italienisch",
+    "salat",
+    "mozzarella",
+    "kalt"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch",
+    "Schalenfrüchte",
+    "Senf",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 789,
+    "eiweiss": 33.7,
+    "fett": 50.0,
+    "kohlenhydrate": 51.0,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für den Salat",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Penne",
+          "hinweis": "oder andere Nudeln nach Wahl"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Pinienkerne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Rucola"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Tomaten",
+          "hinweis": "getrocknet, in Öl"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Mozzarella"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Parmaschinken"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für das Dressing",
+      "items": [
+        {
+          "menge": 70,
+          "einheit": "ml",
+          "zutat": "Olivenöl",
+          "hinweis": "nativ extra"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Balsamico",
+          "hinweis": "hell oder dunkel, je nach Geschmack"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Pesto"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Senf"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Honig"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zum Garnieren",
+      "items": [
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Parmesan",
+          "hinweis": "frisch gerieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Nudeln nach Packungsangabe garen und kalt abbrausen. Pinienkerne in der trockenen Pfanne bei mittlerer Temperatur anrösten.",
+    "Rucola waschen, trockenschleudern, grob schneiden. Getrocknete Tomaten abtropfen lassen; Tomaten, Mozzarella und Parmaschinken in kleine Stücke teilen.",
+    "Nudeln, Pinienkerne, Rucola, Tomaten, Mozzarella und Schinken in einer Schüssel mischen und mit Salz und Pfeffer würzen.",
+    "Dressing aus Öl, Essig, Pesto, Senf, Honig und fein gehackter oder gepresster Knoblauchzehe anrühren und unmittelbar vor dem Verzehr unterheben. Mit geriebenem Parmesan abschließen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Salat): „Nudelsalat auf italienisch“ von kreinzru, chefkoch.de/rezepte/291451108168834. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 2219,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/291451108168834/Nudelsalat-auf-italienisch.html",
+    "direktlink": true
+  }
+}

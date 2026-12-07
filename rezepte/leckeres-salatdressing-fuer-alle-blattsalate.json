@@ -1,0 +1,103 @@
+{
+  "id": "leckeres-salatdressing-fuer-alle-blattsalate",
+  "titel": "Leckeres Salatdressing für alle Blattsalate",
+  "kapitel": "Dips, Dressings und Soßen",
+  "beschreibung": "Süß-säuerliches Dressing mit Joghurt und Senf, das sich im Kühlschrank mehrere Wochen hält und zu allen Blattsalaten passt.",
+  "portionen": 1,
+  "einheitPortion": "Rezept",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 2,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "dressing",
+    "salat",
+    "vorrat",
+    "joghurt"
+  ],
+  "allergene": [
+    "Milch",
+    "Senf"
+  ],
+  "naehrwerte": {
+    "kcal": 1658,
+    "eiweiss": 12.5,
+    "fett": 140.5,
+    "kohlenhydrate": 83.7,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Essig"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 70,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 15,
+          "einheit": "g",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 10,
+          "einheit": "g",
+          "zutat": "Gemüsebrühepulver"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "saure Sahne"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Naturjoghurt"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Senf"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Rapsöl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Im Topf Essig, Wasser, Brühpulver, Salz und Zucker einmal aufwallen lassen.",
+    "Vom Herd nehmen, kaum abkühlen lassen; in die noch heiße Mischung Öl, Senf, Joghurt und saure Sahne rühren.",
+    "Abfüllen und kühl lagern; bis zu 3 Wochen haltbar."
+  ],
+  "tipps": [
+    "Essig beliebig wählen, z. B. hell und fruchtig mischen.",
+    "Senf in anderen Sorten ausprobieren."
+  ],
+  "varianten": [
+    "Für eine fruchtige Note einige Löffel Chutney (Mango) oder Gelee (Johannisbeere) einrühren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen): „Leckeres Salatdressing für alle Blattsalate“, chefkoch.de/rezepte/1894371308556487. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 300,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1894371308556487/Leckeres-Salatdressing-fuer-alle-Blattsalate.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "bauerntopf-2",
+  "titel": "Bauerntopf",
+  "kapitel": "Eintöpfe",
+  "beschreibung": "Einfacher Eintopf aus angebratenem Hackfleisch, Kartoffeln und Paprika in Tomatenbrühe.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "eintopf",
+    "hackfleisch",
+    "kartoffeln",
+    "schnell",
+    "herzhaft"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 410,
+    "eiweiss": 24.3,
+    "fett": 22.9,
+    "kohlenhydrate": 26.2,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Hackfleisch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Kartoffel"
+        },
+        {
+          "menge": 400,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Paprikaschote"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Kräuter",
+          "hinweis": "gemischt"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Olivenöl erhitzen, Hackfleisch darin anbraten, mit Salz und Pfeffer würzen.",
+    "Geschälte, gewürfelte Kartoffeln zugeben, Deckel auflegen und 5 Minuten garen.",
+    "Brühe angießen, aufkochen, 5 Minuten sieden lassen.",
+    "Tomatenmark und gehackte Paprika einrühren; bei mäßiger Hitze 20 Minuten leise garen.",
+    "Kräutermischung zugeben, abschmecken, auftragen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Eintöpfe): „Bauerntopf“ von John_IV, chefkoch.de/rezepte/792041182582750. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 626,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/792041182582750/Bauerntopf.html",
+    "direktlink": true
+  }
+}

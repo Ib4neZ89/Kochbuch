@@ -1,0 +1,121 @@
+{
+  "id": "strassburger-auflauf",
+  "titel": "Straßburger Auflauf",
+  "kapitel": "Aufläufe",
+  "beschreibung": "Herzhafter Nudelauflauf mit Hackfleisch-Rotwein-Soße, mit Sahne und Käse überbacken.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "auflauf",
+    "nudeln",
+    "hackfleisch",
+    "ofen",
+    "käse"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 1270,
+    "eiweiss": 48.8,
+    "fett": 78.2,
+    "kohlenhydrate": 83.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Bandnudeln",
+          "hinweis": "oder andere Sorte nach Wahl"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Hackfleisch",
+          "hinweis": "gemischt"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Rotwein"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Cayennepfeffer"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett",
+          "hinweis": "für die Form"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Käse",
+          "hinweis": "gerieben, nach Wahl"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Sahne",
+          "hinweis": "ca. 200 g"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Salzwasser aufsetzen, Nudeln bissfest kochen, abschütten.",
+    "Zwiebel würfeln, in Öl anschwitzen, Hack hinzufügen und anbraten.",
+    "Rotwein dazugießen, Salz, Cayennepfeffer, Thymian und Tomatenmark einrühren, Nudeln vorsichtig einarbeiten.",
+    "Auflaufform fetten, Masse einfüllen und mit Käse und Sahne bedecken.",
+    "Umluft 200 °C, Ofen vorheizen: 25 bis 30 Minuten gratinieren; heiß servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Straßburger Auflauf“ von Needoja, chefkoch.de/rezepte/701911172819472. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 1743,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/701911172819472/Strassburger-Auflauf.html",
+    "direktlink": true
+  }
+}

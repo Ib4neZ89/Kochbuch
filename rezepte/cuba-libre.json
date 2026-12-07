@@ -1,0 +1,78 @@
+{
+  "id": "cuba-libre",
+  "titel": "Cuba Libre",
+  "kapitel": "Drinks",
+  "beschreibung": "Klassischer Longdrink aus Rum, Limette und Cola, auf Eis serviert.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "cocktail",
+    "longdrink",
+    "rum",
+    "limette",
+    "cola"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 62,
+    "eiweiss": 0.2,
+    "fett": 0.8,
+    "kohlenhydrate": 0.7,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "cl",
+          "zutat": "Rum",
+          "hinweis": "z. B. Havanna Club"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Limette"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Rohrzucker",
+          "hinweis": "etwas, ca. 1 gehäufter TL pro Glas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Crushed Ice",
+          "hinweis": "oder Eiswürfel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Cola",
+          "hinweis": "zum Auffüllen, nach Bedarf"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Für jedes Glas ca. 1 gehäuften TL Rohrzucker ins Caipirinha-Glas geben.",
+    "Limette vierteln, pro Glas zwei Viertel darüber auspressen und die Schnitze im Glas lassen.",
+    "4 cl Rum je Glas angießen, mit Cola aufgießen, Eis dazugeben und mit dem Strohhalm durchrühren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Cuba Libre“ von Oles, chefkoch.de/rezepte/198201083776458. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 53,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/198201083776458/Cuba-Libre.html",
+    "direktlink": true
+  }
+}

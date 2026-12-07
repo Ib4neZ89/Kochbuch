@@ -1,0 +1,113 @@
+{
+  "id": "moehren-und-kartoffeln-untereinander-rheinische-art",
+  "titel": "Möhren und Kartoffeln untereinander - Rheinische Art",
+  "kapitel": "Eintöpfe",
+  "beschreibung": "Rheinisches Stampfgericht aus Möhren und Kartoffeln mit Zwiebel-Speck-Mischung und Sahne.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "rheinisch",
+    "kartoffeln",
+    "möhren",
+    "speck",
+    "beilage"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 376,
+    "eiweiss": 9.5,
+    "fett": 16.9,
+    "kohlenhydrate": 45.0,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.3,
+          "einheit": "kg",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Kartoffel"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "m.-große"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Bauchspeck",
+          "hinweis": "gewürfelt"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Essig"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Muskat"
+        },
+        {
+          "menge": 7,
+          "einheit": "EL",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Butterschmalz",
+          "hinweis": "zum Braten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kartoffeln schälen und waschen, Möhren putzen, beides in kleine Stücke teilen. In Salzwasser ca. 20 Minuten weich kochen, abgießen und ca. 0,2 l vom Kochwasser auffangen.",
+    "Zwiebeln sehr klein würfeln. Bauchspeck in Würfeln in Butterschmalz kräftig anbraten; Zwiebeln hinzufügen und bei mittlerer Temperatur durchscheinend dünsten.",
+    "Möhren und Kartoffeln stampfen, nicht zu cremig; einzelne Stückchen dürfen bleiben. Essig (3 EL) in die Speck-Zwiebel-Mischung rühren und alles vermengen.",
+    "Zucker, Muskat, Salz und Pfeffer zum Würzen zugeben, abschließend Sahne einrühren."
+  ],
+  "tipps": [
+    "Dazu passen Leberkäse, Bratwurst, Frikadellen, Panhas oder angebratene Blutwurst."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Eintöpfe): „Möhren und Kartoffeln untereinander - Rheinische Art“ von bertino-küche, chefkoch.de/rezepte/3279831487181417. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 12,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3279831487181417/Moehren-und-Kartoffeln-untereinander-Rheinische-Art.html",
+    "direktlink": true
+  }
+}

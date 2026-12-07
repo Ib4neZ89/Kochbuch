@@ -1,0 +1,134 @@
+{
+  "id": "ungarisches-gulasch-poerkoelt",
+  "titel": "Ungarisches Gulasch - Pörkölt",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Ungarisches Pörkölt: Schweinegulasch, das erst kalt mariniert und dann langsam in Paprika-Tomaten-Sauce geschmort wird.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 40,
+    "garen": 105,
+    "ruhen": 60
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "gulasch",
+    "pörkölt",
+    "ungarisch",
+    "schwein",
+    "schmoren"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 612,
+    "eiweiss": 47.3,
+    "fett": 42.1,
+    "kohlenhydrate": 11.2,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 5,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Schweinegulasch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zitronensaftkonzentrat",
+          "hinweis": "einige Tropfen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sonnenblumenöl",
+          "hinweis": "ein guter Schuss"
+        },
+        {
+          "menge": 1,
+          "einheit": "l",
+          "zutat": "Wasser",
+          "hinweis": "aufgeteilt in 2 x 500 ml"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Kümmelpulver"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Brühepulver"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Paprikapulver",
+          "hinweis": "rosenscharf"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Majoran"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Kümmelpulver",
+          "hinweis": "zum Würzen der Tomatensauce"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebeln und Knoblauch klein hacken, in eine Pfanne geben. Gulasch in mundgerechte, eher kleine Stücke schneiden, salzen, dazugeben und mit den Zwiebeln und dem Knoblauch mischen. Einige Tropfen Zitronensaftkonzentrat darüberträufeln, Deckel auflegen und ca. 60 Minuten kalt durchziehen lassen. In diesem Schritt wird nichts erhitzt.",
+    "Danach einen kräftigen Schuss Sonnenblumenöl zugeben (kein Olivenöl, sein Eigengeschmack ist zu stark). Das Fleisch bei höchster Stufe ca. 10 Minuten anbraten, dann bei mittlerer Hitze (Stufe 4 bzw. zwei Drittel der Herdleistung) ca. 15 Minuten weiterbraten.",
+    "500 ml Wasser angießen, 1 Prise Kümmel und 1 TL Brühepulver einrühren. Ohne Deckel bei gleicher Hitze ca. 40 Minuten köcheln, gelegentlich rühren, bis die Flüssigkeit vollständig verdampft ist.",
+    "In einem Messbecher 500 ml Wasser mit Tomatenmark, 1 TL edelsüßem Paprikapulver, 1 Prise rosenscharfem Paprika, Majoran, Salz, Pfeffer und etwas Kümmel verrühren und in die Pfanne gießen. Bei niedriger Hitze (Stufe 2 bzw. ein Drittel der Herdleistung) mit Deckel nochmals ca. 30 Minuten köcheln, ab und zu umrühren."
+  ],
+  "tipps": [
+    "Als Beilage eignen sich Nockerln oder kleine Spiralnudeln."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Ungarisches Gulasch - Pörkölt“ von xXEnricoXx, chefkoch.de/rezepte/736011176204394. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 1059,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/736011176204394/Ungarisches-Gulasch-Poerkoelt.html",
+    "direktlink": true
+  }
+}

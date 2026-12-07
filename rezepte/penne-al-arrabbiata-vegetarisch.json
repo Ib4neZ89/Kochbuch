@@ -1,0 +1,118 @@
+{
+  "id": "penne-al-arrabbiata-vegetarisch",
+  "titel": "Penne al Arrabbiata vegetarisch",
+  "kapitel": "Pasta",
+  "beschreibung": "Scharf-würzige Tomatensauce mit Oliven und Kapern zu Penne, ganz ohne Fleisch.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pasta",
+    "penne",
+    "vegetarisch",
+    "schnell",
+    "scharf"
+  ],
+  "allergene": [
+    "Milch",
+    "Gluten (Weizen)"
+  ],
+  "naehrwerte": {
+    "kcal": 679,
+    "eiweiss": 26.4,
+    "fett": 19.6,
+    "kohlenhydrate": 97.2,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.5,
+          "einheit": "Stk",
+          "zutat": "Zwiebel",
+          "hinweis": "fein gehackt"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Tomate",
+          "hinweis": "Pizzatomaten"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Oliven",
+          "hinweis": "schwarz, entkernt"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Kapern"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Gemüsebrühe",
+          "hinweis": "am besten italienisch"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Sambal Oelek"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Penne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Parmesan",
+          "hinweis": "frisch gerieben"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Olivenöl in einer Pfanne erwärmen, fein gehackte Zwiebeln darin glasig dünsten. Tomaten zugeben, umrühren, die leere Dose zur Hälfte mit Leitungswasser befüllen und ebenfalls zugießen.",
+    "Knoblauch klein hacken, mit ca. ½ TL Salz zerreiben oder pressen und die Hälfte der Masse in die leise kochende Sauce rühren. Entkernte Oliven in dünne Streifen schneiden und ebenfalls zugeben. Nudelwasser aufsetzen.",
+    "Gemüsebrühe, Sambal Oelek und Kapern samt einem Schuss Kapernflüssigkeit untermischen. Sobald das Nudelwasser sprudelt, Salz und einen Spritzer Olivenöl zugeben und die Penne bissfest garen.",
+    "Sauce weiter köcheln, bis sie sämig ist; sie darf nicht anbrennen. Salz und Pfeffer zum Abschmecken, Parmesan auf die angerichteten Portionen reiben."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pasta): „Penne al Arrabbiata vegetarisch“ von lanaturner, chefkoch.de/rezepte/416831132103003. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.3,
+    "stimmen": 18,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/416831132103003/Penne-al-Arrabbiata-vegetarisch.html",
+    "direktlink": true
+  }
+}

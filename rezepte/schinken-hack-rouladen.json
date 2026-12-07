@@ -1,0 +1,125 @@
+{
+  "id": "schinken-hack-rouladen",
+  "titel": "Schinken-Hack-Rouladen",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Hackfleischröllchen mit Kochschinken und Schmelzkäse, im Ofen in einer Tomaten-Sahne-Sauce gebacken.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 60,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hackfleisch",
+    "rouladen",
+    "auflauf",
+    "ofen",
+    "schinken"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 841,
+    "eiweiss": 43.7,
+    "fett": 67.5,
+    "kohlenhydrate": 16.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 375,
+          "einheit": "g",
+          "zutat": "Hackfleisch",
+          "hinweis": "gemischt"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "kleine, klein geschnitten"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Brötchen",
+          "hinweis": "altbacken, eingeweicht"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 7,
+          "einheit": "Scheibe",
+          "zutat": "Kochschinken"
+        },
+        {
+          "menge": 7,
+          "einheit": "Scheibe",
+          "zutat": "Schmelzkäse",
+          "hinweis": "Scheibletten"
+        },
+        {
+          "menge": 2,
+          "einheit": "Becher",
+          "zutat": "Sahne",
+          "hinweis": "à ca. 200 g"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Becher",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 1,
+          "einheit": "Tube",
+          "zutat": "Tomatenmark",
+          "hinweis": "große"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Currypulver",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Thymian",
+          "hinweis": "etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hack, gehackte Zwiebel, eingeweichtes Brötchen, Eier und Gewürze verkneten, abschmecken und zu 7 kleinen Rollen formen.",
+    "Schinken ausbreiten, je eine Scheibe Schmelzkäse darauflegen, Hackrolle daraufsetzen, alles einrollen und mit einem Holzstäbchen fixieren. Die Rouladen nebeneinander in einer flachen Form anordnen.",
+    "Guss aus Sahne, Wasser und Tomatenmark mit etwas Thymian, Salz und Pfeffer anrühren und die Rouladen damit bedecken.",
+    "Im vorgeheizten Ofen 1 Stunde überbacken (200 °C Ober-/Unterhitze)."
+  ],
+  "tipps": [
+    "Reis als Beilage."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Schinken-Hack-Rouladen“ von *~Manu~*, chefkoch.de/rezepte/28301007038522. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 197,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/28301007038522/Schinken-Hack-Rouladen.html",
+    "direktlink": true
+  }
+}

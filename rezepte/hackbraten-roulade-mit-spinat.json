@@ -1,0 +1,116 @@
+{
+  "id": "hackbraten-roulade-mit-spinat",
+  "titel": "Hackbraten-Roulade mit Spinat",
+  "kapitel": "Braten",
+  "beschreibung": "Hackfleischteig, gefüllt mit Spinat und Käse, als Roulade gerollt und mit Ofengemüse gebacken.",
+  "portionen": 5,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 55,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "hackbraten",
+    "roulade",
+    "ofen",
+    "spinat",
+    "gemüse"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 391,
+    "eiweiss": 26.0,
+    "fett": 27.3,
+    "kohlenhydrate": 10.8,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 750,
+          "einheit": "g",
+          "zutat": "Hackfleisch",
+          "hinweis": "gemischt"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Brötchen"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Blattspinat"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Käse",
+          "hinweis": "nach Geschmack, z. B. Schafkäse, Mozzarella, Bergkäse"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kartoffel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Gemüse",
+          "hinweis": "der Saison"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Brötchen in Wasser aufweichen und gut ausdrücken. Mit Hackfleisch, Ei und Zwiebeln verkneten, mit Salz und Pfeffer würzen.",
+    "Hackmasse zwischen zwei Backfolien flach ausrollen. Mit Blattspinat (frisch kurz blanchiert oder TK, aufgetaut) und Käse bedecken, anschließend mithilfe der Folie aufrollen. Die Roulade mittig in ein tiefes Backblech setzen.",
+    "Kartoffeln, Zwiebeln und Saisongemüse wie Paprika oder Zucchini in Spalten schneiden und rund um die Roulade verteilen. Das Gemüse salzen, pfeffern und mit wenig Öl beträufeln.",
+    "Bei 180 °C Ober-/Unterhitze 45–55 Minuten garen."
+  ],
+  "tipps": [
+    "Anstelle von Blattspinat eignen sich auch blanchierte Mangoldblätter."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Hackbraten-Roulade mit Spinat“ von Sivi, chefkoch.de/rezepte/111041046526210. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 554,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/111041046526210/Hackbraten-Roulade-mit-Spinat.html",
+    "direktlink": true
+  }
+}

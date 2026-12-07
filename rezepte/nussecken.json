@@ -1,0 +1,156 @@
+{
+  "id": "nussecken",
+  "titel": "Nussecken",
+  "kapitel": "Kuchen und Teilchen",
+  "beschreibung": "Saftige Nussecken auf Mürbeteig mit Aprikosenkonfitüre, Nuss-Karamell-Belag und Schokoglasur.",
+  "portionen": 24,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 35,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "kuchen",
+    "blech",
+    "nüsse",
+    "schokolade",
+    "backen"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch",
+    "Schalenfrüchte"
+  ],
+  "naehrwerte": {
+    "kcal": 8774,
+    "eiweiss": 129.0,
+    "fett": 580.0,
+    "kohlenhydrate": 767.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für den Mürbeteig:",
+      "items": [
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Mehl",
+          "hinweis": "Type 405"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Backpulver"
+        },
+        {
+          "menge": 130,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillezucker"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei",
+          "hinweis": "Gr. M"
+        },
+        {
+          "menge": 130,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "weich"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett und Mehl",
+          "hinweis": "für das Blech"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zum Bestreichen:",
+      "items": [
+        {
+          "menge": 6,
+          "einheit": "EL",
+          "zutat": "Aprikosenkonfitüre"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für den Belag:",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Wasser",
+          "hinweis": "oder Rum"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Zucker",
+          "hinweis": "brauner"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillezucker"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Haselnüsse",
+          "hinweis": "gemahlen, oder Walnüsse oder Mandeln"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Glasur:",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Schokoglasur"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Teigzutaten zu einem weichen Knetteig verarbeiten, der sich gut aufs Blech streichen lässt.",
+    "Fettfangschale: Boden mit Butter bestreichen, Mehl darüberstäuben; ersatzweise einen Backrahmen einsetzen. Teig mit den Händen gleichmäßig hineinpressen, ein Nudelholz eignet sich weniger.",
+    "Aprikosenkonfitüre dünn aufstreichen.",
+    "Zucker, Vanillezucker, Wasser und Butter im Topf erwärmen (nicht aufkochen), bis alles flüssig ist. Gemahlene Mandeln oder Nüsse einrühren und die Masse glatt auf die Konfitüre geben.",
+    "Ofen: 175 °C Ober-/Unterhitze, vorheizen; mittlere Schiene, 30 bis 35 Minuten.",
+    "Gebäck samt Blech abkühlen lassen, ideal über Nacht. Danach in 24 gleichgroße Stücke teilen, Spitzen oder Seitenränder in Schokoglasur eintauchen und trocknen lassen."
+  ],
+  "tipps": [
+    "Brauner Zucker gibt der Nussmasse einen leichten Karamellton.",
+    "Ergibt 24 Stück."
+  ],
+  "varianten": [
+    "Beliebige Nusssorten mischen, je nach Vorrat."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Kuchen und Teilchen): „Nussecken“ von kuchenzwerg, chefkoch.de/rezepte/1256021231072628. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 792,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1256021231072628/Nussecken.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "italienischer-nudelsalat-mit-getrockneten-tomaten-und-schafs",
+  "titel": "Italienischer Nudelsalat mit getrockneten Tomaten und Schafskäse",
+  "kapitel": "Salat",
+  "beschreibung": "Herzhafter Nudelsalat mit getrockneten Tomaten, Oliven, Schafskäse, Rucola und Pinienkernen, der über Nacht durchzieht.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 10,
+    "ruhen": 1440
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "nudelsalat",
+    "italienisch",
+    "vegetarisch",
+    "party",
+    "salat"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch",
+    "Schalenfrüchte"
+  ],
+  "naehrwerte": {
+    "kcal": 796,
+    "eiweiss": 26.3,
+    "fett": 35.0,
+    "kohlenhydrate": 92.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Nudeln"
+        },
+        {
+          "menge": 1,
+          "einheit": "Glas",
+          "zutat": "Oliven",
+          "hinweis": "schwarz, entsteint, ohne Kräuter"
+        },
+        {
+          "menge": 1,
+          "einheit": "Glas",
+          "zutat": "Tomate",
+          "hinweis": "getrocknet, in Öl"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Öl",
+          "hinweis": "von den Tomaten"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 4,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "durchgepresst"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Schafskäse"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Cayennepfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Rucola"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Pinienkerne"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Die Nudeln gar kochen (Salzwasser), abgießen und abkühlen lassen. Schafskäse zerkrümeln. Von den getrockneten Tomaten das Öl abgießen und davon 4 EL aufbewahren. Tomaten und Oliven können nach Belieben klein geschnitten werden.",
+    "Die noch warmen Nudeln mit Oliven, Tomaten, Öl, Tomatenmark, Knoblauch und Schafskäse vermischen. Würzen mit Salz, Pfeffer und Cayennepfeffer.",
+    "Pinienkerne ohne Fett kurz anrösten. Rucola und Pinienkerne zuletzt, kurz vor dem Anrichten, vorsichtig untermischen."
+  ],
+  "tipps": [
+    "Nach einer Nacht im Kühlschrank hat der Salat am meisten Geschmack."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Salat): „Italienischer Nudelsalat mit getrockneten Tomaten und Schafskäse“ von steffenhensslerfan, chefkoch.de/rezepte/1706171279364205. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 329,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1706171279364205/Italienischer-Nudelsalat-mit-getrockneten-Tomaten-und-Schafskaese.html",
+    "direktlink": true
+  }
+}

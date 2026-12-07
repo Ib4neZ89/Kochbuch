@@ -1,0 +1,148 @@
+{
+  "id": "nutella-kirsch-kaesekuchen",
+  "titel": "Nutella - Kirsch - Käsekuchen",
+  "kapitel": "Kuchen und Teilchen",
+  "beschreibung": "Käsekuchen auf Kakao-Mürbeteig mit marmorierter Quarkcreme aus Kirschen und Nutella.",
+  "portionen": 1,
+  "einheitPortion": "Kuchen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "käsekuchen",
+    "nutella",
+    "kirschen",
+    "kuchen",
+    "backen"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch",
+    "Schalenfrüchte"
+  ],
+  "naehrwerte": {
+    "kcal": 4048,
+    "eiweiss": 142.5,
+    "fett": 169.0,
+    "kohlenhydrate": 467.8,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für den Mürbeteig",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 90,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 25,
+          "einheit": "g",
+          "zutat": "Kakaopulver",
+          "hinweis": "ungesüßt"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Backpulver"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für den Belag",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Quark",
+          "hinweis": "Magerstufe"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillezucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Puddingpulver",
+          "hinweis": "Vanillegeschmack"
+        },
+        {
+          "menge": 1,
+          "einheit": "Spritzer",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Eier"
+        },
+        {
+          "menge": 120,
+          "einheit": "g",
+          "zutat": "Nutella"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Amaretto"
+        },
+        {
+          "menge": 85,
+          "einheit": "g",
+          "zutat": "Zucker",
+          "hinweis": "und 1 EL extra"
+        },
+        {
+          "menge": 1,
+          "einheit": "Glas",
+          "zutat": "Kirschen",
+          "hinweis": "oder Schattenmorellen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Teigzutaten für den Mürbeteig rasch mit den Händen vermengen, Folie darumwickeln und mindestens 30 Minuten im Kühlschrank ruhen lassen.",
+    "Kirschen abtropfen lassen, nach Bedarf trockentupfen. Quark, Puddingpulver, Zitronensaft und Vanillezucker glattrühren, Eier nacheinander einrühren.",
+    "Rund ein Drittel der Masse in eine zweite Schüssel geben, Nutella und 1 EL Zucker einrühren. In den Rest 85 g Zucker, Amaretto und Kirschen rühren.",
+    "Teig ausrollen, in die gefettete Springform (Durchmesser 26 cm) legen und 3 bis 4 cm Rand hochdrücken; Boden mit der Gabel mehrmals anstechen.",
+    "Erst die Kirschmasse einfüllen, dann die Nutellamasse darüber verteilen und mit der Gabel leicht marmorieren.",
+    "Bei 180 °C 50 bis 60 Minuten backen. In der Form abkühlen lassen, danach erst den Rand lösen."
+  ],
+  "tipps": [
+    "Reißt der Teig beim Ausrollen, ihn stattdessen krümelig zerreiben, in der Form andrücken und etwas für den Rand aufheben."
+  ],
+  "varianten": [
+    "Ohne Amaretto für Kinder."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Kuchen und Teilchen): „Nutella - Kirsch - Käsekuchen“, chefkoch.de/rezepte/1702781279004284. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 48,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1702781279004284/Nutella-Kirsch-Kaesekuchen.html",
+    "direktlink": true
+  }
+}

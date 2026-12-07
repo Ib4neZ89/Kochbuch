@@ -1,0 +1,135 @@
+{
+  "id": "cremiger-nudelauflauf-mit-tomaten-und-mozzarella",
+  "titel": "Cremiger Nudelauflauf mit Tomaten und Mozzarella",
+  "kapitel": "Aufläufe",
+  "beschreibung": "Nudelauflauf in cremiger Tomaten-Sahne-Sauce mit frischen Kirschtomaten und einer Mozzarella-Haube.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "nudeln",
+    "auflauf",
+    "vegetarisch",
+    "tomate",
+    "käse"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 806,
+    "eiweiss": 30.2,
+    "fett": 32.6,
+    "kohlenhydrate": 96.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "frische"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Kirschtomaten"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Parmesan"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Mozzarella"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Basilikum"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Rigatoni",
+          "hinweis": "oder Penne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Tomaten",
+          "hinweis": "passierte"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Sahne",
+          "hinweis": "200 ml"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "schwarz, nach Geschmack"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zucker",
+          "hinweis": "nach Geschmack"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Vorbereiten: Zwiebel und Knoblauch fein schneiden, Chili entkernen und hacken, Kirschtomaten halbieren, Mozzarella würfeln, Parmesan raspeln, Basilikum zupfen und trocknen.",
+    "Nudeln in reichlich Salzwasser nach Packungsangabe bissfest garen.",
+    "Parallel Zwiebel, Knoblauch und Chili in erwärmtem Olivenöl andünsten (große Pfanne). Passierte Tomaten zugeben, einige Minuten sanft köcheln, dann Sahne und Parmesan einrühren. Mit einer kräftigen Prise Zucker, Salz und Pfeffer abschmecken.",
+    "Abgetropfte Nudeln in die Sauce geben, Pfanne vom Feuer nehmen. Tomaten, die Hälfte des Mozzarellas und das in Streifen geschnittene Basilikum untermengen.",
+    "Alles in eine Auflaufform füllen, restlichen Mozzarella obenauf verteilen und gratinieren: ca. 20 Minuten, mittlere Schiene, 200 °C Ober-/Unterhitze (180 °C Umluft)."
+  ],
+  "tipps": [
+    "Faustregel fürs Kochwasser: 10 g Salz pro Liter und 100 g Nudeln.",
+    "Beilagenidee: Blattsalat, Knoblauchbaguette."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Cremiger Nudelauflauf mit Tomaten und Mozzarella“ von Katrinili, chefkoch.de/rezepte/2352371374010722. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 3376,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2352371374010722/Cremiger-Nudelauflauf-mit-Tomaten-und-Mozzarella.html",
+    "direktlink": true
+  }
+}

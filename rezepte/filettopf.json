@@ -1,0 +1,149 @@
+{
+  "id": "filettopf",
+  "titel": "Filettopf",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Zartes, rosa gebratenes Schweinefilet in cremiger Champignon-Schinken-Sauce, ideal zum Vorbereiten für Gäste.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 20,
+    "ruhen": 1440
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "schweinefilet",
+    "champignons",
+    "sahnesauce",
+    "vorbereiten",
+    "festlich"
+  ],
+  "allergene": [
+    "Milch",
+    "Senf"
+  ],
+  "naehrwerte": {
+    "kcal": 456,
+    "eiweiss": 45.4,
+    "fett": 27.9,
+    "kohlenhydrate": 6.2,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Schweinefilet"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebeln",
+          "hinweis": "mittelgroß, fein gewürfelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe",
+          "hinweis": "fein gehackt"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Katenschinken",
+          "hinweis": "in sehr kleinen Würfeln"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Champignons"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Fleischbrühe",
+          "hinweis": "oder Gemüsebrühe"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Crème fraîche",
+          "hinweis": "oder Schmand"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark",
+          "hinweis": "3-fach konzentriert"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Senf"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Speisestärke",
+          "hinweis": "etwas, optional"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Petersilie",
+          "hinweis": "gehackt, oder 3 EL TK-Ware"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Silberhaut vom Schweinefilet lösen, weil sie sonst zäh bleibt: Messerspitze (schmales, scharfes Messer) seitlich unter die Haut stechen, Hautende festhalten, Klinge flach darunter vorschieben, kein Fleisch mitschneiden.",
+    "Butter und Öl zusammen mäßig erhitzen. Filet salzen, pfeffern und rundum ca. 10 Minuten anbraten; es soll innen rosa bleiben. Auf einen Teller legen und erkalten lassen, der Fleischsaft wird dabei aufgefangen.",
+    "Im Bratfett Schinken, Zwiebeln und Knoblauch kräftig bräunen, geputzte Champignonscheiben mitbraten. Brühe angießen, Sahne, Crème fraîche (oder Schmand) und den Fleischsaft einrühren.",
+    "Mit Tomatenmark, Senf, Salz und Pfeffer kräftig würzen. Bei zu dünner Konsistenz Speisestärke in kaltem Wasser glattrühren und unter Rühren in die kochende Sauce geben. Danach abkühlen lassen.",
+    "Kaltes Fleisch quer in 1 cm dicke Scheiben, dann in Streifen gleicher Stärke schneiden. Mit der erkalteten Sauce mischen und kühl stellen.",
+    "Tags darauf bei schwacher Hitze erwärmen, nicht aufkochen, sonst verliert das Fleisch das Rosa. Nochmals abschmecken."
+  ],
+  "tipps": [
+    "Der Filettopf wird am Vortag gekocht und eignet sich deshalb gut für große Runden.",
+    "Dazu passen Baguette oder Spätzle und Salat."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Filettopf“ von ingwe, chefkoch.de/rezepte/1342761239096947. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1934,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1342761239096947/Filettopf.html",
+    "direktlink": true
+  }
+}

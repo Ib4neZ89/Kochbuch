@@ -1,0 +1,142 @@
+{
+  "id": "klassisches-jaegerschnitzel",
+  "titel": "Klassisches Jägerschnitzel",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Paniertes Schweineschnitzel mit cremiger Champignon-Speck-Sauce.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "schnitzel",
+    "schwein",
+    "champignons",
+    "sahnesauce",
+    "pfanne"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 349,
+    "eiweiss": 42.6,
+    "fett": 17.5,
+    "kohlenhydrate": 5.1,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Champignons",
+          "hinweis": "frisch"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Speck",
+          "hinweis": "durchwachsen, klein geschnitten"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "klein gehackt"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Sahne",
+          "hinweis": "süße"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Thymian",
+          "hinweis": "getrocknet"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Petersilie"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Milch",
+          "hinweis": "nach Bedarf"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Schweineschnitzel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Eigelb"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Semmelbrösel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butterschmalz"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Schnitzel abbrausen, trockentupfen, dünn klopfen, großzügig salzen und pfeffern.",
+    "Erst in Mehl, dann in verquirltem Eigelb, zuletzt in Paniermehl wälzen.",
+    "Beidseitig in Butterschmalz goldgelb ausbacken, herausnehmen und warm halten.",
+    "Champignons in dicken Scheiben unter Rühren stark anbraten, bis Flüssigkeit austritt (meist nach etwa 2 Minuten); gleich aus der Pfanne nehmen.",
+    "Notfalls etwas Fett nachgeben und fein gehackte Zwiebel und Speckstückchen anschwitzen. Färben sich die Zwiebeln leicht braun, die Pilze wieder hinzufügen, mit Brühe und Sahne auffüllen, salzen, pfeffern und Thymian (getrocknet) dazugeben.",
+    "Unter gelegentlichem Umrühren einkochen lassen, bis die Flüssigkeit stark reduziert ist; je nach Hitze dauert das bis zu 15 Minuten.",
+    "Nach und nach Milch einrühren, bis die Sauce cremig-rahmig und nicht zu dünn ist. Pfanne von der Platte ziehen, drei Viertel der Petersilie (gehackt) unterziehen und eventuell nachwürzen.",
+    "Schnitzel auf Teller legen, Sauce darübergießen, restliche Petersilie darüberstreuen."
+  ],
+  "tipps": [
+    "Pommes frites oder Kartoffelkroketten passen hervorragend dazu."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Klassisches Jägerschnitzel“ von aneub, chefkoch.de/rezepte/787141182064101. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 974,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/787141182064101/Klassisches-Jaegerschnitzel.html",
+    "direktlink": true
+  }
+}

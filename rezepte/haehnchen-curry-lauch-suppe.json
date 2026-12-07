@@ -1,0 +1,152 @@
+{
+  "id": "haehnchen-curry-lauch-suppe",
+  "titel": "Hähnchen-Curry-Lauch-Suppe",
+  "kapitel": "Suppen",
+  "beschreibung": "Cremige Suppe mit Hähnchen, Lauch, Paprika und Champignons, mit Curry und Teriyaki gewürzt.",
+  "portionen": 8,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 45,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "hähnchen",
+    "curry",
+    "lauch",
+    "cremig"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch",
+    "Soja"
+  ],
+  "naehrwerte": {
+    "kcal": 391,
+    "eiweiss": 43.2,
+    "fett": 18.9,
+    "kohlenhydrate": 11.6,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Hähnchenbrust",
+          "hinweis": "bio"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stange",
+          "zutat": "Porree"
+        },
+        {
+          "menge": 600,
+          "einheit": "g",
+          "zutat": "Champignons"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Paprikaschote",
+          "hinweis": "rot"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroß"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Sahneschmelzkäse",
+          "hinweis": "ca. 200 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Kräuterschmelzkäse",
+          "hinweis": "ca. 200 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "l",
+          "zutat": "Geflügelbrühe"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 50,
+          "einheit": "ml",
+          "zutat": "Teriyakisauce"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Currypaste",
+          "hinweis": "rot"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Mehl",
+          "hinweis": "gehäuft"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Currypulver",
+          "hinweis": "gehäuft"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Petersilie",
+          "hinweis": "getrocknet, gehäuft"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Margarine",
+          "hinweis": "oder Butter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "zum Braten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Porree putzen; Wurzelansatz und zwei Drittel des Grüns abschneiden, den Rest in 5-mm-Ringe schneiden, spülen, in leicht gesalzenem Wasser kochen.",
+    "Währenddessen die Hähnchenbrustfilets waschen, in 2-cm-Würfel schneiden und in einer hohen Pfanne portionsweise mit wenig Öl bräunen; zur Seite stellen.",
+    "Paprika waschen, entkernen, in 1-cm-Stücke schneiden; mit geschälten Zwiebeln in wenig Öl dünsten. Nach ca. 5 Minuten geputzte, geschnittene Champignons ergänzen, noch 5 Minuten garen, wegstellen.",
+    "Margarine oder Butter und das Fleisch wieder in die Pfanne geben, erwärmen. Mehl und Currypulver darüberstäuben, kurz rösten, mit Brühe ablöschen.",
+    "Streichkäse einrühren und bei mittlerer Hitze zergehen lassen, dann Sahne zugeben. Gemüse und Lauch einmischen und mit Teriyakisauce, Currypaste und Pfeffer würzen.",
+    "Mit geschlossenem Deckel ca. 5 Minuten bei kleiner Hitze durchziehen lassen, ab und an umrühren. Zum Schluss Petersilie einrühren, Suppe heiß anrichten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen): „Hähnchen-Curry-Lauch-Suppe“ von Critters99, chefkoch.de/rezepte/2997561452604004. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 592,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2997561452604004/Haehnchen-Curry-Lauch-Suppe.html",
+    "direktlink": true
+  }
+}

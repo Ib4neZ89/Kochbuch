@@ -1,0 +1,151 @@
+{
+  "id": "nudelauflauf-bolognese",
+  "titel": "Nudelauflauf Bolognese",
+  "kapitel": "Aufläufe",
+  "beschreibung": "Leichter Nudelauflauf mit Tatar, Kohlrabi und Möhren in einer Tomaten-Frischkäse-Sauce.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 35,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "nudeln",
+    "auflauf",
+    "hackfleisch",
+    "fettarm",
+    "gemüse"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 782,
+    "eiweiss": 48.7,
+    "fett": 19.0,
+    "kohlenhydrate": 101.8,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Pflanzenöl"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Tatar"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pizzagewürz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Majoran"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Petersilie"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Kohlrabi"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Milch",
+          "hinweis": "fettarm, 1,5 % Fett"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 60,
+          "einheit": "g",
+          "zutat": "Frischkäse",
+          "hinweis": "fettarm, bis 1 % Fett"
+        },
+        {
+          "menge": 480,
+          "einheit": "g",
+          "zutat": "Nudeln",
+          "hinweis": "gegart, entspricht ca. 160 g trocken"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Käse",
+          "hinweis": "gerieben, bis 30 % Fett"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Pasta gemäß Herstellerangabe bissfest in sprudelndem Salzwasser kochen.",
+    "Zwiebeln klein schneiden, Knoblauch hacken. Beides in einer Bratpfanne mit Öl andünsten, bis es durchscheinend ist. Dann das Tatar hineinbröseln, anbraten und mit Pizzagewürz, Salz und Pfeffer abschmecken.",
+    "Möhren und Kohlrabi in dünne Streifen teilen, ca. 10 Minuten in siedendem Salzwasser garen, abtropfen lassen und zum Hack geben, kurz mitbraten. Mit Brühe und Milch löschen; bei schwacher Hitze ca. 5 Minuten sanft einkochen lassen.",
+    "Petersilie fein wiegen, mit Frischkäse, Tomatenmark und Majoran unterrühren. Paprikapulver und Muskat geben den letzten Schliff.",
+    "Hackmasse mit den Nudeln vermengen, in eine geräumige Form füllen, mit Käse bedecken und im Backofen auf mittlerer Schiene überbacken: ca. 25 Minuten bei 175 °C Umluft."
+  ],
+  "tipps": [
+    "Beilage: grüner Salat (nicht in der Nährwertberechnung enthalten)."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Nudelauflauf Bolognese“ von Sandy2509, chefkoch.de/rezepte/1522151257432676. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 173,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1522151257432676/Nudelauflauf-Bolognese.html",
+    "direktlink": true
+  }
+}

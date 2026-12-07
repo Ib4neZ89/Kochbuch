@@ -1,0 +1,136 @@
+{
+  "id": "rouladen-in-rotweinsauce",
+  "titel": "Rouladen in Rotweinsauce",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Rinderrouladen mit Speck, Gurke und Senf, lange geschmort in Rotwein-Preiselbeer-Sauce.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 180,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "rind",
+    "roulade",
+    "schmoren",
+    "rotwein",
+    "klassiker"
+  ],
+  "allergene": [
+    "Senf",
+    "Sulfite",
+    "Sellerie"
+  ],
+  "naehrwerte": {
+    "kcal": 597,
+    "eiweiss": 46.6,
+    "fett": 25.0,
+    "kohlenhydrate": 17.0,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Rinderroulade"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Suppengemüse"
+        },
+        {
+          "menge": 1,
+          "einheit": "Flasche",
+          "zutat": "Rotwein",
+          "hinweis": "trocken"
+        },
+        {
+          "menge": 400,
+          "einheit": "ml",
+          "zutat": "Fleischbrühe"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Senf",
+          "hinweis": "mittelscharf"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Preiselbeeren",
+          "hinweis": "aus dem Glas"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroß"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Speck",
+          "hinweis": "fett"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Gewürzgurke",
+          "hinweis": "klein"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Butterschmalz"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Lorbeerblatt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Suppengemüse putzen, waschen und würfeln. Zwei Zwiebeln und beide Knoblauchzehen schälen und fein hacken; die dritte Zwiebel in Streifen schneiden. Den fetten Speck in Würfel, die Gurken längs in Viertel schneiden.",
+    "Rouladen abbrausen, trockentupfen und flach auslegen. Salzen, pfeffern, mit je 1 EL Senf einstreichen und mit Speck, Zwiebelstreifen und je einem Gurkenviertel belegen. Straff einrollen und mit Küchengarn umwickeln.",
+    "In einem großen Topf 2 EL Butterschmalz heiß werden lassen und die Rouladen rundum schön braun anbraten; anschließend herausnehmen.",
+    "Im entstandenen Bratensatz Suppengemüse, Zwiebeln und Knoblauch anbraten, 200 ml Rotwein dazugießen und um ca. die Hälfte einkochen.",
+    "Rouladen zurück in den Topf geben, mit Fleischbrühe aufgießen, Lorbeerblatt zufügen und bei mittlerer Hitze geschlossen ca. 30 Minuten garen.",
+    "Mindestens 2 weitere Stunden bei mittlerer bis geringer Hitze köcheln. In dieser Zeit mehrfach 1 Schluck Rotwein und 1 EL Preiselbeeren zur Sauce geben und einkochen. Rouladen immer wieder wenden, damit sie gleichmäßig von der Sauce benetzt werden.",
+    "Rouladen herausnehmen, Lorbeerblatt entfernen, Sauce mit dem Pürierstab glatt mixen. Vor dem Servieren das Garn entfernen."
+  ],
+  "tipps": [
+    "Rouladen müssen mehrere Stunden köcheln, sonst bleiben sie zäh; für ein Abendessen am frühen Mittag starten.",
+    "Vorkochen ist möglich: vor dem Servieren 20 Minuten aufwärmen.",
+    "Als Beilage Rotkohl und Klöße."
+  ],
+  "varianten": [
+    "Für eine weniger würzige Sauce Wasser statt Brühe nehmen (oder halb und halb) und danach gegebenenfalls mit Salz und Pfeffer nachschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Rouladen in Rotweinsauce“ von Ninja1212, chefkoch.de/rezepte/1788311289063407. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 230,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1788311289063407/Rouladen-in-Rotweinsauce.html",
+    "direktlink": true
+  }
+}

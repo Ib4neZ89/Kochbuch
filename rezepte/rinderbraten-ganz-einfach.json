@@ -1,0 +1,99 @@
+{
+  "id": "rinderbraten-ganz-einfach",
+  "titel": "Rinderbraten, ganz einfach",
+  "kapitel": "Braten",
+  "beschreibung": "Einfacher Schmorbraten mit Senf, Rotwein und Zwiebeln, der im Ofen gart.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 120,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "braten",
+    "rind",
+    "ofen",
+    "schmoren"
+  ],
+  "allergene": [
+    "Senf",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 387,
+    "eiweiss": 51.5,
+    "fett": 17.2,
+    "kohlenhydrate": 3.0,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.5,
+          "einheit": "kg",
+          "zutat": "Rinderbraten"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "gehackt"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroß, gehackt"
+        },
+        {
+          "menge": 0.125,
+          "einheit": "l",
+          "zutat": "Rotwein",
+          "hinweis": "trocken"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "l",
+          "zutat": "Rinderbrühe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Senf"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Öl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Fleisch salzen, pfeffern und mit Senf bestreichen.",
+    "Öl im Bratentopf erhitzen, das Fleisch rundum kräftig bräunen, mit Rotwein ablöschen und fast ganz einkochen.",
+    "Knoblauch und Zwiebeln zugeben, leicht anbräunen, dann Brühe angießen.",
+    "Zugedeckt 2 Stunden im Ofen garen (180 °C, Ober-/Unterhitze); zwischendurch kontrollieren, nach Bedarf Wasser zugeben.",
+    "Zuletzt Senf, Salz und Pfeffer in die Sauce rühren und sie eindicken."
+  ],
+  "tipps": [
+    "Beilagen: Kartoffelklöße, Rotkohl."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rinderbraten, ganz einfach“ von crazylady, chefkoch.de/rezepte/179991078060438. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 669,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/179991078060438/Rinderbraten-ganz-einfach.html",
+    "direktlink": true
+  }
+}

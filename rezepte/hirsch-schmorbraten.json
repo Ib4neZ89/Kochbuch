@@ -1,0 +1,136 @@
+{
+  "id": "hirsch-schmorbraten",
+  "titel": "Hirsch - Schmorbraten",
+  "kapitel": "Braten",
+  "beschreibung": "Würzig geschmorter Hirschbraten aus der Keule mit Rotwein-Wildsauce, Wacholder und Apfelgelee.",
+  "portionen": 5,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "wild",
+    "hirsch",
+    "schmorbraten",
+    "festlich",
+    "ofen"
+  ],
+  "allergene": [
+    "Milch",
+    "Sellerie",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 396,
+    "eiweiss": 46.2,
+    "fett": 14.1,
+    "kohlenhydrate": 12.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Hirschfleisch",
+          "hinweis": "aus der Keule"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Majoran",
+          "hinweis": "gerebelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Rosmarin",
+          "hinweis": "fein gehackte Nadeln"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Wacholderbeere"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Butterschmalz"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Knollensellerie"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Rotwein"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Wildfond"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zweig",
+          "zutat": "Rosmarin"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Gelee",
+          "hinweis": "Apfelgelee"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Speisestärke"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Majoran, Rosmarin, Salz und Pfeffer auf dem ganzen Fleisch verreiben. Die Wacholderbeeren im Mörser zerstoßen und ebenfalls andrücken.",
+    "Zwiebeln, Möhre und Sellerie fein würfeln. Butterschmalz im ofenfesten Topf erhitzen und das Fleisch darin rundum Farbe nehmen lassen. Das Gemüse kurz mitbraten, ebenso das Tomatenmark.",
+    "Den Topf mit Rotwein und Wildfond auffüllen, Apfelgelee und Rosmarinzweige hineingeben. Mit Deckel 80 Minuten bei 180 °C im Ofen garen.",
+    "Zum Schluss den Schmorfond durchpassieren, mit Stärke andicken und mit Salz sowie Pfeffer nachschmecken. Das Fleisch aufschneiden und zusammen mit der Sauce zu Tisch bringen."
+  ],
+  "tipps": [
+    "Beilagen: Pilze, Rotkohl und Klöße."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Hirsch - Schmorbraten“ von andingi, chefkoch.de/rezepte/1210421226822263. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 17,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1210421226822263/Hirsch-Schmorbraten.html",
+    "direktlink": true
+  }
+}

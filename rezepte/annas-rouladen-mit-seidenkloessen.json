@@ -1,0 +1,220 @@
+{
+  "id": "annas-rouladen-mit-seidenkloessen",
+  "titel": "Annas Rouladen mit Seidenklößen",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Gefüllte Rinderrouladen mit Bratwurstbrät, Bacon und Gurke in Rotweinsoße, dazu gefüllte Kartoffelklöße.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 135,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "rouladen",
+    "rind",
+    "klöße",
+    "schmoren",
+    "festlich"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch",
+    "Senf",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 817,
+    "eiweiss": 53.2,
+    "fett": 39.8,
+    "kohlenhydrate": 56.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für das Fleisch",
+      "items": [
+        {
+          "menge": 6,
+          "einheit": "Stk",
+          "zutat": "Rinderroulade",
+          "hinweis": "je ca. 125 g"
+        },
+        {
+          "menge": 3,
+          "einheit": "TL",
+          "zutat": "Senf",
+          "hinweis": "mittelscharf"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Bacon",
+          "hinweis": "in feinen Streifen"
+        },
+        {
+          "menge": 275,
+          "einheit": "g",
+          "zutat": "Bratwurstbrät",
+          "hinweis": "ersatzweise Schweinemett"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Zwiebel",
+          "hinweis": "klein, sehr fein gehackt"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stk",
+          "zutat": "Essiggurke",
+          "hinweis": "klein, sehr fein gehackt"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "zutat": "Petersilie",
+          "hinweis": "frisch, gehackt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Majoran"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "frisch gemahlen"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Sauce",
+      "items": [
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Fleischbrühe"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Rotwein"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Honig"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Preiselbeeren",
+          "hinweis": "oder mehr, nach Geschmack"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "zutat": "Petersilie",
+          "hinweis": "frisch, gehackt"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Bratensaft"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Klöße",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Kartoffeln",
+          "hinweis": "mehligkochend"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "weich"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Kartoffelmehl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat",
+          "hinweis": "frisch gerieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "frisch gemahlen"
+        },
+        {
+          "menge": 2,
+          "einheit": "Scheibe",
+          "zutat": "Toastbrot",
+          "hinweis": "gewürfelt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butterschmalz",
+          "hinweis": "zum Braten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Brät, Zwiebel, Gurkenwürfel und Petersilie vermengen; Paprika und Majoran nach Geschmack zugeben.",
+    "Fleischscheiben flachklopfen; beide Seiten leicht salzen, pfeffern, Senf dünn aufstreichen. 2–3 Baconscheiben (je nach Fleischgröße) auflegen, am unteren Rand rund ein Sechstel der Masse platzieren. Bei Stücken, die zu einer Seite spitz zulaufen, die breite Seite füllen.",
+    "Ränder einschlagen, einrollen, Zahnstocher durchstecken. Butterschmalz in großer Schmorpfanne heiß werden lassen und die Röllchen 10–15 Minuten von allen Seiten kräftig anbraten.",
+    "Brühe und Rotwein angießen, aufkochen, Deckel auflegen und auf niedrigster Stufe ca. 1,5 Stunden schmoren.",
+    "Rouladen aus dem Sud nehmen, die Sauce mit Sahne, Petersilie, Bratensauce, Preiselbeeren, Honig und Tomatenmark verfeinern und mit Salz und Pfeffer abschmecken. Rouladen zurücklegen, weitere 20 Minuten schmoren.",
+    "Klöße: Kartoffeln schälen, in Salzwasser garkochen und durchpressen. Eier, Butter, Kartoffelmehl, Muskat, Salz und Pfeffer unterarbeiten. Dazu Brotwürfel in Butterschmalz goldgelb rösten.",
+    "6–8 Klöße formen und mit je einigen Brotwürfeln füllen (angefeuchtete Hände helfen). In einem großen Topf mit sprudelnd kochendem Salzwasser bei schwacher Hitze 15–20 Minuten gar ziehen lassen."
+  ],
+  "tipps": [
+    "Ein knackiger Blattsalat rundet das Gericht ab.",
+    "Die Klöße lassen sich kochen, während die Rouladen zum Schluss schmoren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Annas Rouladen mit Seidenklößen“ von arthurdent42, chefkoch.de/rezepte/512261146932016. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 163,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/512261146932016/Annas-Rouladen-mit-Seidenkloessen.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "bauerntopf",
+  "titel": "Bauerntopf",
+  "kapitel": "Eintöpfe",
+  "beschreibung": "Deftiger Eintopf aus Hackfleisch, Kartoffeln, Möhren und Paprika in Tomatensud, mit Schmand verfeinert.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "eintopf",
+    "hackfleisch",
+    "kartoffeln",
+    "deftig",
+    "one pot"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 571,
+    "eiweiss": 31.9,
+    "fett": 31.6,
+    "kohlenhydrate": 38.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Kartoffeln"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Möhren",
+          "hinweis": "ca. 150 g"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Paprikaschoten",
+          "hinweis": "bunt, ca. 250 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Hackfleisch"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Tomaten",
+          "hinweis": "stückig, aus der Dose"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 300,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe",
+          "hinweis": "z. B. Instant"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zucker",
+          "hinweis": "gehäuft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Schmand",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Möhren und Kartoffeln schälen und kleinschneiden, Paprika ebenfalls.",
+    "Hack im heißen Öl krümelig anbraten.",
+    "Mit Tomaten aus der Dose, Tomatenmark und Brühe aufgießen, das Gemüse hinzufügen.",
+    "Bei mittlerer Hitze mit Deckel ca. 40 Minuten schmoren, für eine kräftigere Konsistenz bei Bedarf ca. 10 Minuten ohne Deckel.",
+    "Zum Schluss Zucker und Salz einrühren und den Schmand unterheben."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Eintöpfe): „Bauerntopf“ von Lizzbaby, chefkoch.de/rezepte/1385291243604216. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 2062,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1385291243604216/Bauerntopf.html",
+    "direktlink": true
+  }
+}

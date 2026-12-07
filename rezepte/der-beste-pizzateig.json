@@ -1,0 +1,118 @@
+{
+  "id": "der-beste-pizzateig",
+  "titel": "Der beste Pizzateig",
+  "kapitel": "Pizza",
+  "beschreibung": "Pizzateig mit sehr wenig Hefe und langer Ruhezeit, dazu eine einfache kalt pürierte Tomatensauce.",
+  "portionen": 4,
+  "einheitPortion": "Pizzen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 4,
+    "ruhen": 480
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pizza",
+    "teig",
+    "hefeteig",
+    "italienisch",
+    "tomatensauce"
+  ],
+  "allergene": [
+    "Gluten (Weizen)"
+  ],
+  "naehrwerte": {
+    "kcal": 1813,
+    "eiweiss": 56.4,
+    "fett": 6.0,
+    "kohlenhydrate": 376.6,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für den Hefeteig",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Weizenmehl",
+          "hinweis": "Type 405"
+        },
+        {
+          "menge": 300,
+          "einheit": "ml",
+          "zutat": "Wasser",
+          "hinweis": "lauwarm"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 5,
+          "einheit": "g",
+          "zutat": "Frischhefe",
+          "hinweis": "oder 1,5–2 g Trockenhefe"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Sauce",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Pizzatomaten",
+          "hinweis": "oder geschälte Tomaten, ca. 400 g"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 6,
+          "einheit": "Blatt",
+          "zutat": "Basilikum",
+          "hinweis": "frisch"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Oregano",
+          "hinweis": "getrocknet, gerebelt"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mehl und Salz zusammen sieben und in die Schüssel einer Küchenmaschine füllen. Frischhefe im lauwarmen Wasser verrühren und zum Mehl geben; Trockenhefe lässt sich direkt ins Mehl mischen.",
+    "Alles 20 Minuten zu einem geschmeidigen, elastischen Teig kneten, am besten maschinell oder mit den Knethaken eines Handrührgeräts.",
+    "Den gekneteten Teig mit feuchtem Tuch bedecken und 2 Stunden ruhen lassen. Danach vier Portionen à 200 g abteilen, Kugeln formen und zugedeckt weitere 6 Stunden gehen lassen.",
+    "Tomaten für die Sauce mit den restlichen Zutaten ungekocht fein pürieren.",
+    "Ofen auf die höchste Stufe, ca. 250–270 °C, vorheizen. Teig etwa 4 mm dick ausrollen oder von Hand dehnen. Sauce mit einer Kelle in Kreisbewegungen hauchdünn über die ganze Fläche streichen; belegen, wie man mag.",
+    "Jede Pizza benötigt im heißen Ofen 7–12 Minuten."
+  ],
+  "tipps": [
+    "Die kleine Hefemenge von nur 5 g ist kein Druckfehler und gelingt zuverlässig."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pizza): „Der beste Pizzateig“ von Jehuty, chefkoch.de/rezepte/1151011221381450. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 3044,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1151011221381450/Der-beste-Pizzateig.html",
+    "direktlink": true
+  }
+}

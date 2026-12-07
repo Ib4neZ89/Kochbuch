@@ -1,0 +1,146 @@
+{
+  "id": "hackbraten-supersaftig",
+  "titel": "Hackbraten supersaftig",
+  "kapitel": "Braten",
+  "beschreibung": "Saftiger Hackbraten mit Gewürzgurke und Zitronensaft, der mit einer Paprika-Sahne-Sauce überbacken wird.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 40,
+    "garen": 45,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hackbraten",
+    "hackfleisch",
+    "ofen",
+    "klassiker"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 613,
+    "eiweiss": 29.9,
+    "fett": 46.6,
+    "kohlenhydrate": 19.2,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.5,
+          "einheit": "Stk",
+          "zutat": "Semmel",
+          "hinweis": "altbacken"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Gewürzgurke"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Zwiebel",
+          "hinweis": "klein"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Petersilie",
+          "hinweis": "klein"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 600,
+          "einheit": "g",
+          "zutat": "Hackfleisch",
+          "hinweis": "gemischt"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Ei",
+          "hinweis": "klein, Kl. S"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "schwarz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Cayennepfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett",
+          "hinweis": "für die Form"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Fleischbrühe"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Wasser über die in Scheiben geschnittenen Semmeln gießen, 10 Minuten stehen lassen, dann gut auspressen. Gewürzgurken und Zwiebeln winzig würfeln.",
+    "Zwiebeln in 1 EL zerlassener Butter glasig schwitzen, Petersilie unterrühren.",
+    "Die Zwiebeln mit Petersilie, Semmeln, Gurken, Hack, Eier und Zitronensaft zu einer Masse verkneten; kräftig mit Cayennepfeffer, Salz und schwarzem Pfeffer würzen.",
+    "Rest der Butter zerlassen und eine Form damit auspinseln. Masse als Laib in die Form legen und bei Umluft 180 °C, untere Schiene, 30 Minuten garen; dabei wiederholt mit flüssiger Butter einstreichen.",
+    "Paprikapulver, Crème fraîche und Sahne mit erhitzter Brühe verrühren, über den Braten geben, 10–15 Minuten fertig garen."
+  ],
+  "tipps": [
+    "Dazu serviert man Salzkartoffeln.",
+    "Bei Vorliebe für reichlich Sauce die Menge verdoppeln."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Hackbraten supersaftig“ von Delphinella, chefkoch.de/rezepte/1170311223132029. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 1463,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1170311223132029/Hackbraten-supersaftig.html",
+    "direktlink": true
+  }
+}

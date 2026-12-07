@@ -1,0 +1,121 @@
+{
+  "id": "rinderbraten-mit-balsamico-rotwein-sauce",
+  "titel": "Rinderbraten mit Balsamico-Rotwein-Sauce",
+  "kapitel": "Braten",
+  "beschreibung": "Zart geschmorter Rinderbraten, der über Nacht in Rotwein und Balsamico mariniert und sehr langsam gegart wird.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 420,
+    "ruhen": 720
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "rind",
+    "braten",
+    "schmoren",
+    "rotwein",
+    "ofen"
+  ],
+  "allergene": [
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 318,
+    "eiweiss": 41.3,
+    "fett": 10.8,
+    "kohlenhydrate": 6.7,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.2,
+          "einheit": "kg",
+          "zutat": "Rinderbraten"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Rotwein",
+          "hinweis": "trocken"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Aceto Balsamico"
+        },
+        {
+          "menge": 10,
+          "einheit": "",
+          "zutat": "Pfefferkörner",
+          "hinweis": "schwarz"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "rot"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Lorbeerblatt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butterschmalz"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Suppengrün"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Speisestärke"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Rinderbraten kurz abspülen und mit Küchenpapier abtrocknen. Marinade ansetzen: Rotwein mit Essig und den Gewürzen verrühren (Pfefferkörner vorher grob mörsern), Zwiebelringe zufügen. Das Fleisch samt Marinade in einen Gefrierbeutel geben und möglichst luftleer zubinden. Im Kühlschrank mindestens 12 Stunden marinieren; hin und wieder wenden, so verteilt sich die Flüssigkeit gleichmäßig.",
+    "Fleisch dem Beutel entnehmen, abtupfen, salzen und pfeffern. Suppengrün in grobe Stücke schneiden. Beutelinhalt in ein Sieb gießen, dabei den Rotweinsud auffangen; die Gewürze, die im Sieb bleiben, in ein Mullsäckchen packen und zuknoten.",
+    "Butterschmalz erhitzen, das Fleisch darin ringsum scharf bräunen und beiseitelegen. Im Bräter Suppengrün und Zwiebel anrösten, den Rotweinsud angießen und das Fleisch wieder einlegen. Deckel auflegen, in den vorgeheizten Backofen stellen und 6 Stunden bei 80 °C Umluft garen.",
+    "Nach Ablauf der Garzeit das Fleisch aus dem Bräter nehmen, in Alufolie hüllen und zur Seite stellen. Den Fond fein pürieren, durch ein Sieb streichen, in einen Topf geben und zum Kochen bringen. Speisestärke (glatt angerührt) einrühren; mit Pfeffer, Salz und 1 Prise Zucker abschmecken.",
+    "Zum Servieren das Fleisch aufschneiden und mit der Sauce anrichten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rinderbraten mit Balsamico-Rotwein-Sauce“ von curly64, chefkoch.de/rezepte/735451176154623. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.3,
+    "stimmen": 68,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/735451176154623/Rinderbraten-mit-Balsamico-Rotwein-Sauce.html",
+    "direktlink": true
+  }
+}

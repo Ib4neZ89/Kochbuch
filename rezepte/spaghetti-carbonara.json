@@ -1,0 +1,91 @@
+{
+  "id": "spaghetti-carbonara",
+  "titel": "Spaghetti Carbonara",
+  "kapitel": "Pasta",
+  "beschreibung": "Schnelle Spaghetti Carbonara mit rohem Schinken, Eigelb und Parmesan.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pasta",
+    "spaghetti",
+    "schnell",
+    "schinken",
+    "italienisch"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 564,
+    "eiweiss": 26.6,
+    "fett": 18.9,
+    "kohlenhydrate": 71.1,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Spaghetti",
+          "hinweis": "oder Tortellini"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Schinken",
+          "hinweis": "roh"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Eigelb"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Muskat"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Parmesan",
+          "hinweis": "frisch gerieben, nach Geschmack"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Pasta in reichlich Salzwasser al dente garen. Währenddessen Schinkenwürfel in etwas Butter bräunen.",
+    "Muskat, Salz, Pfeffer und Eigelb in einer geräumigen Schüssel verrühren; schaumig geschlagene Butter kräftig unterrühren, danach Schinken und geriebenen Käse dazugeben.",
+    "Nudeln abtropfen lassen, heiß mit der Eimasse vermischen und umgehend auftragen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pasta): „Spaghetti Carbonara“ von Loeckchen87, chefkoch.de/rezepte/1491131254215808. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 818,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1491131254215808/Spaghetti-Carbonara.html",
+    "direktlink": true
+  }
+}

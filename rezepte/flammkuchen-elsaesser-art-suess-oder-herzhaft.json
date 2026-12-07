@@ -1,0 +1,159 @@
+{
+  "id": "flammkuchen-elsaesser-art-suess-oder-herzhaft",
+  "titel": "Flammkuchen Elsässer Art, süß oder herzhaft",
+  "kapitel": "Pizza",
+  "beschreibung": "Dünner Flammkuchen vom Blech, wahlweise herzhaft mit Speck und Zwiebeln oder süß mit Apfel, Zimt und Mandeln.",
+  "portionen": 1,
+  "einheitPortion": "Blech",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "flammkuchen",
+    "blech",
+    "herzhaft",
+    "süß",
+    "elsass"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch",
+    "Schalenfrüchte"
+  ],
+  "naehrwerte": {
+    "kcal": 3724,
+    "eiweiss": 80.3,
+    "fett": 204.1,
+    "kohlenhydrate": 389.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für den Teig",
+      "items": [
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Mineralwasser",
+          "hinweis": "mit Kohlensäure"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Öl",
+          "hinweis": "geschmacksneutral"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett",
+          "hinweis": "für das Blech, eventuell"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für den Belag (salzig)",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Crème fraîche",
+          "hinweis": "oder Schmand"
+        },
+        {
+          "menge": 50,
+          "einheit": "ml",
+          "zutat": "Milch",
+          "hinweis": "oder Sahne"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Speck",
+          "hinweis": "oder Katenschinken"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Zwiebel",
+          "hinweis": "groß"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für den Belag (süß)",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Crème fraîche",
+          "hinweis": "oder Schmand"
+        },
+        {
+          "menge": 50,
+          "einheit": "ml",
+          "zutat": "Milch",
+          "hinweis": "oder Sahne"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Apfel",
+          "hinweis": "z. B. Boskoop"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zitronensaft",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 80,
+          "einheit": "g",
+          "zutat": "Zimtzucker"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Mandelblättchen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mehl, Öl, Mineralwasser und Salz verkneten, bis ein geschmeidiger Teig entsteht, der nicht an den Fingern haftet. Bröselt er, mehr Öl und Wasser einarbeiten; ist er zu feucht, einen Schuss Mehl ergänzen. Den Teig zur Kugel formen, in Folie hüllen und in den Kühlschrank stellen.",
+    "Den Ofen vorwärmen: ca. 220 °C bei Umluft oder 230 °C bei Ober-/Unterhitze. Schmand oder Crème fraîche mit Milch oder Sahne verquirlen und kühl halten.",
+    "Den gekühlten Teig auf Blechgröße 3-5 mm dünn ausrollen und auf ein gefettetes oder mit Backpapier belegtes Blech heben. Darauf mit einem Löffel die Creme verteilen.",
+    "Für die salzige Variante Zwiebeln in Würfel oder Halbringe, Speck in feine gleich große Würfel schneiden und gleichmäßig auf die Creme geben.",
+    "Für die süße Variante Äpfel schälen, in dünne Spalten schneiden und mit etwas Zitronensaft beträufeln. Dachziegelartig auf den Teig schichten, mit Mandelblättchen und zuletzt Zimtzucker bedecken.",
+    "Der belegte Flammkuchen braucht im heißen Ofen ca. 10-15 Minuten, bis der Rand braun ist. Anschließend in Stücke schneiden."
+  ],
+  "tipps": [
+    "Das Sprudelwasser macht den Teig lockerer.",
+    "Katenschinken gibt es schon gewürfelt; er enthält weniger Fett als Speck.",
+    "Beim Backen auf Pizzastein oder im Pizzaofen den Teig erst belegt einschieben.",
+    "Als Getränk passen Federweißer, Weißwein oder Pils.",
+    "Die Mengen reichen für 1 Blech, entweder salzig oder süß."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pizza): „Flammkuchen Elsässer Art, süß oder herzhaft“ von Dork, chefkoch.de/rezepte/1108021216887354. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 422,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1108021216887354/Flammkuchen-Elsaesser-Art-suess-oder-herzhaft.html",
+    "direktlink": true
+  }
+}

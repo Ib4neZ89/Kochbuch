@@ -1,0 +1,128 @@
+{
+  "id": "murmels-nudelsalat",
+  "titel": "Murmels Nudelsalat",
+  "kapitel": "Salat",
+  "beschreibung": "Klassischer Nudelsalat mit Erbsen, Wurst, Käse und Gurken in einer cremigen Marinade, der über Nacht am besten schmeckt.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 10,
+    "ruhen": 180
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "nudelsalat",
+    "party",
+    "kalt",
+    "buffet",
+    "nudeln"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch",
+    "Senf"
+  ],
+  "naehrwerte": {
+    "kcal": 804,
+    "eiweiss": 31.2,
+    "fett": 47.5,
+    "kohlenhydrate": 62.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Zutaten für den Nudelsalat:",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Spirelli"
+        },
+        {
+          "menge": 2,
+          "einheit": "Handvoll",
+          "zutat": "Erbsen",
+          "hinweis": "TK"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Fleischwurst",
+          "hinweis": "oder 4 kleine Wiener Würstchen, klein geschnitten"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Gouda",
+          "hinweis": "oder Edamer, gewürfelt"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Tomate",
+          "hinweis": "feste"
+        },
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Gewürzgurke",
+          "hinweis": "in Scheiben geschnitten"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zutaten für die Marinade:",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Salatcreme",
+          "hinweis": "Miracle Whip Balance"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Ketchup"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Senf"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Gurkenflüssigkeit"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Spirelli bissfest garen und 3 Minuten vor Garende die TK-Erbsen zufügen. Zusammen abgießen und kalt abspülen.",
+    "Salatcreme, Ketchup, Senf, Paprikapulver, Salz und Pfeffer in einer geräumigen Schüssel glatt rühren. So viel Gurkenflüssigkeit einrühren, dass die Marinade wie Buttermilch fließt. Anfangs lieber etwas zu viel Flüssigkeit, da die Nudeln noch einiges aufnehmen.",
+    "Wurst, Käse, Tomaten, Gurken und die erkalteten Nudeln mit den Erbsen unterheben. Zugedeckt mindestens 3 Stunden im Kühlschrank durchziehen lassen."
+  ],
+  "tipps": [
+    "Über Nacht durchgezogen schmeckt der Salat am besten, weil die Flüssigkeit dann aufgesogen und die Konsistenz stimmig ist."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Salat): „Murmels Nudelsalat“ von murmel72, chefkoch.de/rezepte/700651172648139. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 1241,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/700651172648139/Murmels-Nudelsalat.html",
+    "direktlink": true
+  }
+}

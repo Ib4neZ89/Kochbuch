@@ -1,0 +1,110 @@
+{
+  "id": "nudelauflauf-mit-spinat-und-lachs",
+  "titel": "Nudelauflauf mit Spinat und Lachs",
+  "kapitel": "Aufläufe",
+  "beschreibung": "Einfacher Nudelauflauf mit Spinat, Lachs und cremiger Schmandsauce unter einer Käsehaube. Lässt sich gut vorbereiten.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 35,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "auflauf",
+    "nudeln",
+    "lachs",
+    "spinat",
+    "einfach"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Fisch",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 1236,
+    "eiweiss": 37.2,
+    "fett": 78.8,
+    "kohlenhydrate": 93.5,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Nudeln"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Spinat",
+          "hinweis": "TK, ca. 450 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Lachs",
+          "hinweis": "TK, ca. 250 g"
+        },
+        {
+          "menge": 3,
+          "einheit": "Becher",
+          "zutat": "Schmand",
+          "hinweis": "à 200 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Sahne",
+          "hinweis": "süße, ca. 200 g"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Gemüsebrühepulver",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zitronensaft",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Käse",
+          "hinweis": "geraspelt"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Nudeln vorkochen. Die Hälfte davon in eine Auflaufform geben, aufgetauten Spinat darauf verteilen, die übrigen Nudeln darüberschichten. Lachs scheibenweise schneiden und obenauf legen.",
+    "Schmand, Sahne, Brühepulver, Zitronensaft, Salz und Pfeffer zu einer Sauce verrühren, abschmecken und über den Auflauf gießen. Geraspelten Käse darüberstreuen.",
+    "Bei 200 °C Ober-/Unterhitze im heißen Ofen ca. 35 Minuten backen."
+  ],
+  "tipps": [
+    "Lachs lässt sich gefroren am besten schneiden.",
+    "Der Auflauf kann schon am Nachmittag vorbereitet werden."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Nudelauflauf mit Spinat und Lachs“ von queeny, chefkoch.de/rezepte/97851038758685. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 724,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/97851038758685/Nudelauflauf-mit-Spinat-und-Lachs.html",
+    "direktlink": true
+  }
+}

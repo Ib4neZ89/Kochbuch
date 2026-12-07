@@ -1,0 +1,116 @@
+{
+  "id": "die-besten-pizzabroetchen-aller-zeiten",
+  "titel": "Die besten Pizzabrötchen aller Zeiten",
+  "kapitel": "Pizza",
+  "beschreibung": "Halbierte Brötchen mit cremigem Belag aus Champignons, Salami, Schinken und Käse, im Ofen überbacken.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pizzabrötchen",
+    "überbacken",
+    "schinken",
+    "champignons",
+    "party"
+  ],
+  "allergene": [
+    "Milch",
+    "Gluten (Weizen)"
+  ],
+  "naehrwerte": {
+    "kcal": 476,
+    "eiweiss": 30.0,
+    "fett": 30.1,
+    "kohlenhydrate": 21.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Champignons",
+          "hinweis": "frisch, nicht zu groß"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Salami"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Kochschinken"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Peperoni",
+          "hinweis": "klein gehackt, optional"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Käse",
+          "hinweis": "geraspelt, z. B. Gouda"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Oregano"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pizzagewürz",
+          "hinweis": "oder italienische Kräutermischung, eventuell"
+        },
+        {
+          "menge": 8,
+          "einheit": "",
+          "zutat": "Brötchen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Champignons putzen und in feine Scheiben hobeln oder schneiden. Salami und Schinken in kleine Würfel teilen.",
+    "Sahne steif schlagen (das ist wichtig!). Restliche Zutaten samt Käse vorsichtig daruntermischen; Peperoni nach Wunsch.",
+    "Mit Pizzagewürz, Oregano, Salz und Pfeffer pikant abschmecken.",
+    "Ofen auf 200–210 °C (Ober-/Unterhitze) aufheizen.",
+    "Brötchenhälften mit der Masse belegen und ca. 15 Minuten überbacken."
+  ],
+  "tipps": [
+    "Wer es schärfer mag, gibt fein gehackte Peperoni dazu; für Kinder und Senioren besser weglassen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pizza): „Die besten Pizzabrötchen aller Zeiten“ von zwergenmuomi, chefkoch.de/rezepte/740511176724575. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 803,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/740511176724575/Die-besten-Pizzabroetchen-aller-Zeiten.html",
+    "direktlink": true
+  }
+}

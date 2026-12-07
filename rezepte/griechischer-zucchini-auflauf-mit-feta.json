@@ -1,0 +1,124 @@
+{
+  "id": "griechischer-zucchini-auflauf-mit-feta",
+  "titel": "Griechischer Zucchini-Auflauf mit Feta",
+  "kapitel": "Aufläufe",
+  "beschreibung": "Geschichteter Auflauf aus Zucchini, würzigem Hackfleisch und Feta, der im Ofen gart. Low Carb und herzhaft.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 35,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "auflauf",
+    "hackfleisch",
+    "zucchini",
+    "feta",
+    "low carb"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 765,
+    "eiweiss": 62.1,
+    "fett": 53.1,
+    "kohlenhydrate": 9.5,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "m.-große"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zucchini"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Rinderhackfleisch"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Feta",
+          "hinweis": "light"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Stk",
+          "zutat": "Gemüsebrühwürfel"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Oregano"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Basilikum"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ofen mit 150 °C (Ober-/Unterhitze) vorwärmen. Zucchini dünn hobeln, Knoblauch und Zwiebel fein hacken.",
+    "Eine Auflaufform dünn mit Olivenöl auspinseln, den Boden schuppenartig mit Zucchinischeiben bedecken.",
+    "Etwas Olivenöl erhitzen und das Hack darin krümelig braten. Zwiebel und Knoblauch dazu, rühren und braten, bis die Zwiebeln durchsichtig sind. Dann Tomatenmark einrühren und rösten, bis es zu duften beginnt.",
+    "Nach Belieben würzen, Wasser angießen, einen halben Brühwürfel (Gemüse) einrühren. Bei mittlerer Temperatur 5-10 Minuten schmoren; die Sauce soll nicht ganz trocken werden. Salz und Pfeffer nachlegen.",
+    "Schichtfolge: ein Teil der Hackmasse, darüber zerbröselter Feta, dann wieder Zucchini, Hackmasse und als Abschluss Feta.",
+    "20-25 Minuten im Ofen backen."
+  ],
+  "tipps": [
+    "Mit Putenhack klappt das Gericht auch gut; dann großzügiger mit Kräutern würzen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Griechischer Zucchini-Auflauf mit Feta“ von schleckigekatze, chefkoch.de/rezepte/2419101381852132. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 442,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2419101381852132/Griechischer-Zucchini-Auflauf-mit-Feta.html",
+    "direktlink": true
+  }
+}

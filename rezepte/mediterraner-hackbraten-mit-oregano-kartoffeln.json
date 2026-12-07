@@ -1,0 +1,151 @@
+{
+  "id": "mediterraner-hackbraten-mit-oregano-kartoffeln",
+  "titel": "Mediterraner Hackbraten mit Oregano-Kartoffeln",
+  "kapitel": "Braten",
+  "beschreibung": "Gefüllter Hackbraten mit Paprika, Oliven und Schafskäse im Schinkenmantel, im Ofen mit Oregano-Kartoffelspalten gebacken.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 45,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hackbraten",
+    "ofen",
+    "kartoffeln",
+    "mediterran",
+    "schafskäse"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 810,
+    "eiweiss": 43.3,
+    "fett": 51.8,
+    "kohlenhydrate": 41.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "Für den Hackbraten und die Füllung",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Hackfleisch",
+          "hinweis": "gemischtes"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Brötchen",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Parmesan",
+          "hinweis": "gerieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Paprikaschote",
+          "hinweis": "rote"
+        },
+        {
+          "menge": 1,
+          "einheit": "Glas",
+          "zutat": "Oliven",
+          "hinweis": "ohne Stein"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Schafskäse"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Rohschinken"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Kartoffeln",
+      "items": [
+        {
+          "menge": 800,
+          "einheit": "g",
+          "zutat": "Kartoffeln"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Oregano",
+          "hinweis": "gerebelt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butterflöckchen",
+          "hinweis": "einige"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Brötchen wässern. Derweil Hack, Ei, Parmesan und gehackte Zwiebel vermengen. Danach die Brötchen gut ausdrücken, zerzupfen und in die Fleischmasse kneten. Würzen: Paprikapulver, Pfeffer und Salz, ruhig kräftig.",
+    "Füllung: Schafskäse, Paprika und Oliven würfeln und mischen. Fleischmasse auf Frischhaltefolie legen, mit einer zweiten Folie abdecken und zu einer 1,5-2 cm dicken Platte ausrollen. Füllung auf der Platte verteilen; an allen Rändern etwa 2 cm frei lassen.",
+    "Platte mit Hilfe der Folie, an der schmalen Seite beginnend, einrollen: zunächst den Rand umschlagen, dann die Folie anheben, sodass die Rolle fast von selbst entsteht. Beide Enden etwas zusammendrücken.",
+    "Backofen: 200 °C Ober-/Unterhitze, vorheizen. Olivenöl auf das Blech streichen, Rolle mittig daraufsetzen und rundherum lückenlos mit Schinken belegen; die Schinkenränder unter die Rolle schieben.",
+    "Kartoffeln samt Schale waschen und in schmale Spalten (höchstens 1 cm) teilen. Rund um die Rolle verteilen, mit Oregano, Salz und Pfeffer würzen, durchmischen und Butterflöckchen darauf verteilen.",
+    "Im Ofen 35-45 Minuten backen. Zwischendurch Kartoffeln wenden und kontrollieren, ob der Braten zu stark bräunt; dann Alufolie darüberlegen."
+  ],
+  "tipps": [
+    "Frischer Salat passt gut dazu."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Mediterraner Hackbraten mit Oregano-Kartoffeln“ von alina1st, chefkoch.de/rezepte/489351143030325. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 691,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/489351143030325/Mediterraner-Hackbraten-mit-Oregano-Kartoffeln.html",
+    "direktlink": true
+  }
+}

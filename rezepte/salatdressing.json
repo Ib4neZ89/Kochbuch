@@ -1,0 +1,94 @@
+{
+  "id": "salatdressing",
+  "titel": "Salatdressing",
+  "kapitel": "Dips, Dressings und Soßen",
+  "beschreibung": "Schnell angerührtes Joghurt-Dressing mit Kräutern für Blattsalate.",
+  "portionen": 1,
+  "einheitPortion": "Portion",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "dressing",
+    "salat",
+    "schnell",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Milch",
+    "Eier",
+    "Senf"
+  ],
+  "naehrwerte": {
+    "kcal": 384,
+    "eiweiss": 7.9,
+    "fett": 28.3,
+    "kohlenhydrate": 23.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Joghurt",
+          "hinweis": "150 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Salatmayonnaise"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Senf",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Sonnenblumenöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Essig"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Salatkräuter",
+          "hinweis": "getrocknet, frisch oder TK"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zuerst Joghurt mit Salatmayonnaise und Senf verrühren, dann Essig, Öl und die Kräuter einmischen. Alternativ alles im Mixbecher kräftig schütteln.",
+    "Zum Schluss nach Geschmack Zucker, Salz und Pfeffer zugeben."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen): „Salatdressing“ von kresseigel, chefkoch.de/rezepte/1622011269419762. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 704,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1622011269419762/Salatdressing.html",
+    "direktlink": true
+  }
+}

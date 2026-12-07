@@ -1,0 +1,102 @@
+{
+  "id": "sour-cream-nach-steakhaus-art",
+  "titel": "Sour Cream nach Steakhaus Art",
+  "kapitel": "Dips, Dressings und Soßen",
+  "beschreibung": "Cremiger Kräuterdip wie im Steakhaus, vielseitig zu Kartoffeln, Gemüse und Brot.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 60
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "dip",
+    "soße",
+    "kräuter",
+    "kartoffeln",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Eier",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 216,
+    "eiweiss": 3.4,
+    "fett": 21.5,
+    "kohlenhydrate": 2.8,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Mayonnaise"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Magerquark"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "saure Sahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Schnittlauch",
+          "hinweis": "in feine Röllchen geschnitten"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "durchgepresst oder etwas Knoblauchgranulat"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mineralwasser",
+          "hinweis": "nach Bedarf"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Zucker"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zutaten verrühren und vor dem Servieren ca. 1 Stunde kalt durchziehen lassen."
+  ],
+  "tipps": [
+    "Passt zu Pell- und Folienkartoffeln, Kartoffelecken oder Lachs-Reibekuchen.",
+    "Auch als Dip oder Dressing für Rohkost, Tomaten, Gurke und Fladenbrot geeignet."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen): „Sour Cream nach Steakhaus Art“ von mamirah24, chefkoch.de/rezepte/1123911218705089. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 657,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1123911218705089/Sour-Cream-nach-Steakhaus-Art.html",
+    "direktlink": true
+  }
+}

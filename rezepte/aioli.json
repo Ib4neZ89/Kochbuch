@@ -1,0 +1,89 @@
+{
+  "id": "aioli",
+  "titel": "Aioli",
+  "kapitel": "Dips, Dressings und Soßen",
+  "beschreibung": "Klassische Knoblauchmayonnaise, die mit dem Mixstab in wenigen Minuten gelingt.",
+  "portionen": 1,
+  "einheitPortion": "Rezept",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "dip",
+    "sauce",
+    "grillen",
+    "knoblauch",
+    "schnell"
+  ],
+  "allergene": [
+    "Eier",
+    "Senf"
+  ],
+  "naehrwerte": {
+    "kcal": 2139,
+    "eiweiss": 6.8,
+    "fett": 234.9,
+    "kohlenhydrate": 7.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Rapsöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Essig"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Senf"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Alle Zutaten sollten Zimmertemperatur haben, mindestens aber gleich warm sein.",
+    "Knoblauch, Senf, Salz, Zucker, Essig und Ei mit dem Stabmixer pürieren. Unter Rühren mit dem Mixer langsam Rapsöl einlaufen lassen, bis eine feste Creme entsteht."
+  ],
+  "tipps": [
+    "Ergibt ca. 10 Portionen zu 30 g."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen): „Aioli“ von manusch, chefkoch.de/rezepte/372401122971871. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1263,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/372401122971871/Aioli.html",
+    "direktlink": true
+  }
+}

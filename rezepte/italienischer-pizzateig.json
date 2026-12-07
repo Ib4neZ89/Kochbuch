@@ -1,0 +1,90 @@
+{
+  "id": "italienischer-pizzateig",
+  "titel": "Italienischer Pizzateig",
+  "kapitel": "Pizza",
+  "beschreibung": "Einfacher Hefeteig für Pizza, der zwei Tage im Kühlschrank ruht und für 6 runde Pizzen reicht.",
+  "portionen": 6,
+  "einheitPortion": "Pizzen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 2910
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pizza",
+    "teig",
+    "hefeteig",
+    "italienisch",
+    "vorbereiten"
+  ],
+  "allergene": [
+    "Gluten (Weizen)"
+  ],
+  "naehrwerte": {
+    "kcal": 3493,
+    "eiweiss": 107.1,
+    "fett": 32.7,
+    "kohlenhydrate": 682.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Wasser",
+          "hinweis": "lauwarm"
+        },
+        {
+          "menge": 25,
+          "einheit": "ml",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Frischhefe"
+        },
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 925,
+          "einheit": "g",
+          "zutat": "Mehl",
+          "hinweis": "glatt"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hefe mit Salz und Zucker im lauwarmen Wasser mit dem Olivenöl auflösen. Mehl zugeben und zu einem glatten Teig kneten.",
+    "Teig eine halbe Stunde (30 Minuten) an einem warmen Ort gehen lassen, dann zusammenkneten und abgedeckt 2 Tage im Kühlschrank ruhen lassen.",
+    "Anschließend zu Pizzen formen, nach Belieben belegen (Tomatensauce und Käse gehören dazu) und backen. Der Teig reicht für 6 runde Pizzen."
+  ],
+  "tipps": [
+    "Den Ofen sehr gut auf die höchstmögliche Temperatur vorheizen, dann gelingt die Pizza am besten.",
+    "Die Menge lässt sich reduzieren, die Hefemenge von 40 g aber besser beibehalten."
+  ],
+  "varianten": [
+    "Geeignet für Backblech und für runde Pizzaformen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pizza): „Italienischer Pizzateig“ von Katja242, chefkoch.de/rezepte/716331174378295. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 3025,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/716331174378295/Italienischer-Pizzateig.html",
+    "direktlink": true
+  }
+}

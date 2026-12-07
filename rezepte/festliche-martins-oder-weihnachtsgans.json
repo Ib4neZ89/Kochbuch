@@ -1,0 +1,176 @@
+{
+  "id": "festliche-martins-oder-weihnachtsgans",
+  "titel": "Festliche Martins- oder Weihnachtsgans",
+  "kapitel": "Braten",
+  "beschreibung": "Festliche Gans, 12 Stunden in aromatischer Rotweinlake eingelegt, mit Äpfeln und Orange gefüllt und mit Honigglasur gebraten.",
+  "portionen": 8,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 35,
+    "garen": 240,
+    "ruhen": 720
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "gans",
+    "festlich",
+    "weihnachten",
+    "braten",
+    "ofen"
+  ],
+  "allergene": [
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 1479,
+    "eiweiss": 56.4,
+    "fett": 108.9,
+    "kohlenhydrate": 60.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 10,
+          "einheit": "l",
+          "zutat": "Wasser",
+          "hinweis": "für die Lake"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stange",
+          "zutat": "Zimt"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Pfeffer",
+          "hinweis": "gemahlen, schwarz und weiß"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Koriander"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Lorbeerblätter"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zweig",
+          "zutat": "Rosmarin",
+          "hinweis": "für die Lake"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zweig",
+          "zutat": "Thymian",
+          "hinweis": "für die Lake"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zweig",
+          "zutat": "Beifuß",
+          "hinweis": "für die Lake"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "l",
+          "zutat": "Rotwein",
+          "hinweis": "trocken"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Gans",
+          "hinweis": "ca. 4–5 kg"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Äpfel",
+          "hinweis": "sauer"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Orange"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zweig",
+          "zutat": "Thymian",
+          "hinweis": "für die Füllung"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zweig",
+          "zutat": "Rosmarin",
+          "hinweis": "für die Füllung"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zweig",
+          "zutat": "Beifuß",
+          "hinweis": "für die Füllung"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "l",
+          "zutat": "Apfelsaft",
+          "hinweis": "naturtrüb, ungesüßt"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Honig"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Aprikosenkonfitüre",
+          "hinweis": "oder -gelee"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Lake: Wasser, Salz, Zucker, Zimtstange, Pfeffer, Koriander, Lorbeer, Rosmarin, Thymian, Beifuß und Rotwein kurz aufkochen und vollständig erkalten lassen.",
+    "Die Gans so einlegen, dass die Lake sie überall bedeckt, und 12 Stunden darin ruhen lassen.",
+    "Herausheben und gründlich trockentupfen. Mit Apfelvierteln (ungeschält), Zwiebeln, Orange und den Kräutern füllen, die Öffnung mit Rouladennadeln schließen.",
+    "1 Liter Lake und 0,5 Liter Apfelsaft in den Bräter gießen, die Gans (Brust oben) hineinlegen und ohne Deckel bei 180 °C Ober-/Unterhitze 3 bis 3,5 Stunden braten. Alle 30 Minuten wenden und mit Bratensaft begießen, bei Bedarf Flüssigkeit ergänzen.",
+    "Honig mit Aprikosenkonfitüre verrühren, die Gans damit einpinseln und bei 200 °C noch 10 bis 15 Minuten knusprig braten.",
+    "Aus dem Ofen nehmen, kurz ruhen lassen, dann tranchieren."
+  ],
+  "tipps": [
+    "Frische oder tiefgekühlte Gans verwenden; tiefgekühlte vollständig auftauen lassen.",
+    "Für die Sauce eignet sich der Bratensatz als Grundlage."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Festliche Martins- oder Weihnachtsgans“, chefkoch.de/rezepte/480971142175241. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 183,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/480971142175241/Festliche-Martins-oder-Weihnachtsgans.html",
+    "direktlink": true
+  }
+}

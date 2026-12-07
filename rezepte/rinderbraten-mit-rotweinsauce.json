@@ -1,0 +1,128 @@
+{
+  "id": "rinderbraten-mit-rotweinsauce",
+  "titel": "Rinderbraten mit Rotweinsauce",
+  "kapitel": "Braten",
+  "beschreibung": "In Rotwein eingelegter Rinderbraten, im Römertopf mit Gemüse geschmort und mit pürierter Sauce serviert.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 180,
+    "ruhen": 1440
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "rind",
+    "braten",
+    "rotwein",
+    "römertopf",
+    "festlich"
+  ],
+  "allergene": [
+    "Sulfite",
+    "Sellerie"
+  ],
+  "naehrwerte": {
+    "kcal": 493,
+    "eiweiss": 52.5,
+    "fett": 17.2,
+    "kohlenhydrate": 12.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Rinderbraten"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Rotwein",
+          "hinweis": "trocken"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Lorbeerblatt"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zweig",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zweig",
+          "zutat": "Rosmarin"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Pfefferkörner"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Pimentkörner"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stange",
+          "zutat": "Staudensellerie"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Das Fleisch unter kaltem Wasser spülen und in eine Schüssel legen. Mit Rotwein begießen. Dazu 1 geschälte, geviertelte Zwiebel, 1 Lorbeerblatt, je 1 Zweig Rosmarin und Thymian sowie Piment- und Pfefferkörner geben. Abgedeckt 24 Stunden im Kühlschrank marinieren, wenn machbar mehrmals wenden.",
+    "Tags darauf den Römertopf gründlich in Wasser legen. Aus den restlichen 2 Zwiebeln Spalten schneiden, Möhren schälen und würfeln, Sellerie putzen und stückeln.",
+    "Fleisch aus der Marinade heben (Marinade beiseitestellen), trockentupfen, mit Pfeffer und Salz einreiben. Eine Pfanne mit Öl erhitzen und das Fleisch rundum bräunen.",
+    "Braten in den gewässerten Römertopf legen, Zwiebeln, Sellerie und Möhren zugeben, die durchgesiebte Marinade dazugießen.",
+    "Backofen noch nicht vorheizen; Topf mit Deckel hineinstellen und ca. 3 Stunden schmoren: Ober-/Unterhitze 175 °C, Umluft 150 °C oder Gas Stufe 2.",
+    "Fleisch warm stellen. Schmorflüssigkeit samt Gemüse fein mixen, abschmecken (Salz, Pfeffer) und als Sauce zum Braten reichen."
+  ],
+  "tipps": [
+    "Beilagen: Kartoffeln, alternativ Klöße.",
+    "Besser etwas länger schmoren als zu kurz."
+  ],
+  "varianten": [
+    "Wahlweise bei 160 °C (Umluft 130 °C; Gas Stufe 1–2) mit ca. 4 Stunden Garzeit."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rinderbraten mit Rotweinsauce“, chefkoch.de/rezepte/476301141570256. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 87,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/476301141570256/Rinderbraten-mit-Rotweinsauce.html",
+    "direktlink": true
+  }
+}

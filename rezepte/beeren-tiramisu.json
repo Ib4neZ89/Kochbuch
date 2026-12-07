@@ -1,0 +1,128 @@
+{
+  "id": "beeren-tiramisu",
+  "titel": "Beeren Tiramisu",
+  "kapitel": "Desserts",
+  "beschreibung": "Tiramisu mit in Karamell-Rotwein-Sirup gewendeten Brombeeren, Mascarponecreme und Löffelbiskuits, mit karamellisierten Mandeln bestreut.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 40,
+    "garen": 0,
+    "ruhen": 240
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "tiramisu",
+    "dessert",
+    "beeren",
+    "vegetarisch",
+    "ohne backen"
+  ],
+  "allergene": [
+    "Eier",
+    "Milch",
+    "Gluten (Weizen)",
+    "Schalenfrüchte",
+    "Sulfite"
+  ],
+  "naehrwerte": {
+    "kcal": 1110,
+    "eiweiss": 16.8,
+    "fett": 66.1,
+    "kohlenhydrate": 103.0,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 600,
+          "einheit": "g",
+          "zutat": "Brombeeren",
+          "hinweis": "oder Waldbeeren"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Puderzucker"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Rotwein"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Likör",
+          "hinweis": "Kirschlikör"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Crème de Cassis"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Eigelb"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Vanillezucker"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Amaretto"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Mascarpone"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Löffelbiskuits"
+        },
+        {
+          "menge": 60,
+          "einheit": "g",
+          "zutat": "Mandelblättchen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "In einer weiten Pfanne 100 g Puderzucker bei starker Hitze zu goldgelbem Karamell schmelzen. Rotwein angießen, dazu Orangensaft, Kirschlikör und Cassis geben und die Flüssigkeit zu einem klaren Sirup einkochen.",
+    "Brombeeren im Sirup schwenken, Pfanne vom Herd ziehen und die Früchte darin abkühlen lassen.",
+    "Für die Creme das Eigelb mit Vanillezucker, Amaretto und weiteren 100 g Puderzucker schaumig rühren, dann Mascarpone einarbeiten. Sahne steif schlagen und vorsichtig darunterheben.",
+    "Brombeeren aus dem Sirup nehmen. Die Hälfte der Löffelbiskuits kurz im Sirup tränken und als Boden in eine Form legen. Darauf je die Hälfte von Creme und Brombeeren geben. Mit den übrigen getränkten Biskuits, den restlichen Beeren und der restlichen Creme eine zweite Lage aufbauen.",
+    "Mandelblättchen in einer fettfreien Pfanne goldgelb rösten, 1 EL Puderzucker darübergeben und leicht karamellisieren lassen. Das Tiramisu damit bestreuen.",
+    "Mindestens 4 Stunden kühl stellen."
+  ],
+  "tipps": [
+    "Der Puderzucker (250 g) verteilt sich so: 100 g für den Karamell, 100 g für die Creme, 1 EL für die Mandeln."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Desserts): „Beeren Tiramisu“ von Sacklzement, chefkoch.de/rezepte/106951044973410. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 23,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/106951044973410/Beeren-Tiramisu.html",
+    "direktlink": true
+  }
+}

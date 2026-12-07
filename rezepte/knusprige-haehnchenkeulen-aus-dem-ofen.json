@@ -1,0 +1,108 @@
+{
+  "id": "knusprige-haehnchenkeulen-aus-dem-ofen",
+  "titel": "Knusprige Hähnchenkeulen aus dem Ofen",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Hähnchenkeulen mit würziger Paprika-Curry-Paste, im Ofen kross gebacken.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 45,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "hähnchen",
+    "ofen",
+    "knusprig",
+    "keulen",
+    "einfach"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 474,
+    "eiweiss": 34.9,
+    "fett": 35.5,
+    "kohlenhydrate": 4.3,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Hähnchenkeulen"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Sonnenblumenöl"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Paprikapulver",
+          "hinweis": "rosenscharf oder Chilipulver"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Currypulver"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Knoblauchgranulat"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zweig",
+          "zutat": "Rosmarin",
+          "hinweis": "fein gehackt"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Tomatenmark",
+          "hinweis": "oder Ketchup"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Honig"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Öl mit den Gewürzen zu einer sämigen Paste vermengen, die Keulen rundum dick damit bestreichen (nach Belieben einige Stunden durchziehen lassen).",
+    "Ofen mit 200 °C Ober-/Unterhitze vorheizen. Keulen auf ein Blech setzen, 15 Minuten garen.",
+    "Austretendes Fett abgießen, Keulen drehen, erneut dick bestreichen, nochmals 15 Minuten garen.",
+    "Wieder Fett abgießen, bestreichen, drehen und weitere 10 bis 15 Minuten garen (Dicke der Keulen entscheidet), bis die Haut knusprig ist."
+  ],
+  "tipps": [
+    "Dazu Baguette und knackigen Salat reichen.",
+    "Funktioniert auch auf dem Grill."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Knusprige Hähnchenkeulen aus dem Ofen“ von mareikaeferchen, chefkoch.de/rezepte/1190931224943708. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 748,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1190931224943708/Knusprige-Haehnchenkeulen-aus-dem-Ofen.html",
+    "direktlink": true
+  }
+}

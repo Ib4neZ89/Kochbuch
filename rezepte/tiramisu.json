@@ -1,0 +1,90 @@
+{
+  "id": "tiramisu",
+  "titel": "Tiramisu",
+  "kapitel": "Desserts",
+  "beschreibung": "Klassisches Tiramisu mit Mascarpone-Creme, Amaretto und in Kaffee getränkten Löffelbiskuits.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 0,
+    "ruhen": 120
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "dessert",
+    "italienisch",
+    "ohne backen",
+    "mascarpone",
+    "kaffee"
+  ],
+  "allergene": [
+    "Eier",
+    "Milch",
+    "Gluten (Weizen)",
+    "Schalenfrüchte"
+  ],
+  "naehrwerte": {
+    "kcal": 602,
+    "eiweiss": 10.5,
+    "fett": 39.7,
+    "kohlenhydrate": 48.2,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Eigelb"
+        },
+        {
+          "menge": 75,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 40,
+          "einheit": "ml",
+          "zutat": "Amaretto"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Mascarpone"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Kaffee"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Löffelbiskuits"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Kakaopulver"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Eigelb, Zucker und die Hälfte vom Amaretto schaumig schlagen, danach den ganzen Mascarpone untermischen.",
+    "Kaffee mit dem übrigen Amaretto in einer flachen Schale verrühren. Löffelbiskuits einzeln kurz durchziehen und eine Form damit auslegen.",
+    "Ist der Boden bedeckt, die Hälfte der Creme verstreichen, dann eine zweite Lage Biskuits und die restliche Creme folgen lassen.",
+    "Kakao darübersieben, im Kühlschrank durchkühlen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Desserts): „Tiramisu“ von michaellange, chefkoch.de/rezepte/145211062852561. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1163,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/145211062852561/Tiramisu.html",
+    "direktlink": true
+  }
+}

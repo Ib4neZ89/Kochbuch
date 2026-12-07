@@ -1,0 +1,138 @@
+{
+  "id": "thai-curry",
+  "titel": "Thai Curry",
+  "kapitel": "Asiatisch",
+  "beschreibung": "Mariniertes Putenfleisch und buntes Gemüse in einer cremigen Kokos-Curry-Sauce. Dazu passt Basmatireis.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "thai",
+    "curry",
+    "pute",
+    "gemüse",
+    "asiatisch"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Soja"
+  ],
+  "naehrwerte": {
+    "kcal": 120,
+    "eiweiss": 10.5,
+    "fett": 3.6,
+    "kohlenhydrate": 11.2,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Putenbrustfilet"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Paprikaschote",
+          "hinweis": "rote"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zucchini"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Karotte",
+          "hinweis": "große"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Zuckerschote"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Kokosmilch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Currypaste",
+          "hinweis": "rote"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sambal Oelek"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Basmatireis"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Putenfleisch mundgerecht zerteilen. Currypaste (2 TL), Sojasauce (1 EL) und Öl (3 EL) verrühren, Fleisch mindestens 30 Minuten darin marinieren, leicht mehlieren. Inzwischen alles Gemüse kleinschneiden.",
+    "Fleisch in der Pfanne knusprig anbraten und herausnehmen.",
+    "Im Bratfett Zwiebel und Knoblauch glasig anschwitzen, übriges Gemüse zufügen, abdecken und etwa 10 Minuten garen, ab und zu umrühren.",
+    "Etwas Wasser, 2 EL rote Currypaste und Sambal Oelek (reichlich 1 Messerspitze) einrühren, 15 Minuten weiterköcheln, salzen.",
+    "Fleisch zurück in die Pfanne, Kokosmilch einrühren, einmal aufwallen lassen, Pfanne von der Platte ziehen. Dazu Basmatireis."
+  ],
+  "tipps": [
+    "Dominiert der Kokosgeschmack, mit Brühe oder Wasser verlängern."
+  ],
+  "varianten": [
+    "Für mehr Schärfe Sambal Oelek aufstocken oder eine Chilischote ergänzen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Thai Curry“ von Jasmin193, chefkoch.de/rezepte/1310151235807321. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 400,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1310151235807321/Thai-Curry.html",
+    "direktlink": true
+  }
+}

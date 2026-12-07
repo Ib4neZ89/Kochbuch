@@ -1,0 +1,94 @@
+{
+  "id": "ofen-frikadellen",
+  "titel": "Ofen-Frikadellen",
+  "kapitel": "Fleischgerichte",
+  "beschreibung": "Saftige Frikadellen, die im Ofen auf dem Blech gebacken werden, statt in der Pfanne.",
+  "portionen": 8,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 35,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "frikadellen",
+    "hackfleisch",
+    "ofen",
+    "blech"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Senf"
+  ],
+  "naehrwerte": {
+    "kcal": 339,
+    "eiweiss": 30.0,
+    "fett": 20.1,
+    "kohlenhydrate": 9.8,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 5,
+          "einheit": "Scheibe",
+          "zutat": "Toastbrot"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stk",
+          "zutat": "Zwiebel",
+          "hinweis": "fein gehackt"
+        },
+        {
+          "menge": 2,
+          "einheit": "Bund",
+          "zutat": "Petersilie",
+          "hinweis": "glatt, fein gehackt"
+        },
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Rinderhackfleisch",
+          "hinweis": "oder gemischtes Hackfleisch"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stk",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Senf",
+          "hinweis": "körnig"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Die Brotscheiben in Wasser aufweichen, danach kräftig auspressen. Mit Hack, Zwiebeln, Petersilie, Eiern, Senf, Salz und Pfeffer zu einem Hackteig kneten.",
+    "Die Fettpfanne mit Backpapier auslegen. Aus der Masse 18 Frikadellen drehen und mit etwas Abstand daraufsetzen.",
+    "Ofen auf 225 °C Ober-/Unterhitze vorheizen. Die Frikadellen zuerst 15 Minuten backen, wenden, dann noch 10 Minuten fertig garen."
+  ],
+  "tipps": [
+    "Auch unter dem Grill werden sie gut; Dauer und Hitze nach Gefühl wählen, Ziel sind knusprige Frikadellen rundum."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Ofen-Frikadellen“ von Koelkast, chefkoch.de/rezepte/841101189258657. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 910,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/841101189258657/Ofen-Frikadellen.html",
+    "direktlink": true
+  }
+}

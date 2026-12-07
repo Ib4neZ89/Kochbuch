@@ -1,0 +1,158 @@
+{
+  "id": "jaegerschnitzel-auflauf",
+  "titel": "Jägerschnitzel - Auflauf",
+  "kapitel": "Aufläufe",
+  "beschreibung": "Zarte Schweineschnitzel in cremiger Pilz-Sahne-Soße mit Tomaten und Speck, im Ofen überbacken wie ein Jägerschnitzel.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 60,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "auflauf",
+    "schwein",
+    "pilze",
+    "ofen",
+    "sahnesoße"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 579,
+    "eiweiss": 48.9,
+    "fett": 36.3,
+    "kohlenhydrate": 14.6,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 750,
+          "einheit": "g",
+          "zutat": "Champignons",
+          "hinweis": "klein"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stk",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroß"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Kirschtomaten",
+          "hinweis": "oder kleine Tomaten"
+        },
+        {
+          "menge": 4,
+          "einheit": "Stk",
+          "zutat": "Schweineschnitzel",
+          "hinweis": "je ca. 175 g"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "schwarz"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Mehl",
+          "hinweis": "zum Wenden"
+        },
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Mehl",
+          "hinweis": "für die Soße"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 4,
+          "einheit": "Stk",
+          "zutat": "Wacholderbeere"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Lorbeerblatt"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Majoran",
+          "hinweis": "getrocknet"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "TL",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 4,
+          "einheit": "Scheibe",
+          "zutat": "Frühstücksspeck"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett",
+          "hinweis": "für die Form"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zuerst vorbereiten: Champignons putzen, Zwiebeln pellen und klein würfeln, Kirschtomaten je nach Größe in Hälften oder Viertel teilen. Die Schnitzel abspülen und trockentupfen, salzen und pfeffern, dann im Mehl (3 EL) wenden und den Überschuss abschütteln.",
+    "Eine große Pfanne mit Öl heiß werden lassen. Die Schnitzel pro Seite 1-2 Minuten braten und danach aus der Pfanne nehmen.",
+    "Im verbliebenen Fett die Pilze anbraten, dann für kurze Zeit die Zwiebeln. Majoran, Lorbeer, Wacholder, Paprikapulver sowie Salz und Pfeffer einstreuen. Mit Tomatenmark vermengen, 20 g Mehl darüber verteilen und kurz anschwitzen.",
+    "Brühe, Sahne und 300 ml Wasser angießen, zum Kochen bringen und etwa 5 Minuten leise köcheln lassen. Die Tomaten unterrühren und noch einmal kräftig nachwürzen.",
+    "Die Schnitzel nebeneinander in eine gefettete Form legen, mit der Soße übergießen, Speck obenauf legen.",
+    "Backzeit im heißen Ofen: 50-60 Minuten bei 200 °C Ober-/Unterhitze. Etwa nach der Hälfte der Zeit (25-30 Minuten) die Form zudecken."
+  ],
+  "tipps": [
+    "Als Beilage passen Spätzle oder Kartoffeln aus dem Salzwasser."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Jägerschnitzel - Auflauf“ von hilda, chefkoch.de/rezepte/202441085579469. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 212,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/202441085579469/Jaegerschnitzel-Auflauf.html",
+    "direktlink": true
+  }
+}

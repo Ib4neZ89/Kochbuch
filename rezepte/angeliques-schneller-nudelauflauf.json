@@ -1,0 +1,103 @@
+{
+  "id": "angeliques-schneller-nudelauflauf",
+  "titel": "Angeliques schneller Nudelauflauf",
+  "kapitel": "Aufläufe",
+  "beschreibung": "Schneller Nudelauflauf mit Hackfleischsoße und cremiger Käsesauce, mit Emmentaler überbacken.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "nudeln",
+    "auflauf",
+    "hackfleisch",
+    "schnell",
+    "ofen"
+  ],
+  "allergene": [
+    "Gluten (Weizen)",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 1474,
+    "eiweiss": 66.7,
+    "fett": 91.2,
+    "kohlenhydrate": 96.8,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Hackfleisch",
+          "hinweis": "gemischt oder Rind"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Bandnudeln",
+          "hinweis": "oder breite Nudeln"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Sahneschmelzkäse"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Tomaten",
+          "hinweis": "passiert, mit Kräutern, 500 ml"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pizzagewürz"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Emmentaler",
+          "hinweis": "gerieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Packungsanleitung beachten und die Nudeln garen.",
+    "Hack scharf anbraten; Pizzagewürz, Salz, Pfeffer und die passierten Tomaten zugeben.",
+    "Sahne zum Kochen bringen, Schmelzkäse einrühren und schmelzen lassen.",
+    "Auflaufform einfetten; Schichten bilden: Nudeln, Hacksauce, Käsesauce, wiederholen bis alles verbraucht ist.",
+    "Abschließend mit Emmentaler bedecken und bei 200 °C im Backofen gratinieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Angeliques schneller Nudelauflauf“ von Angelique44, chefkoch.de/rezepte/432071134395796. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 327,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/432071134395796/Angeliques-schneller-Nudelauflauf.html",
+    "direktlink": true
+  }
+}

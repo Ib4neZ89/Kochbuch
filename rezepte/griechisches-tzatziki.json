@@ -1,0 +1,93 @@
+{
+  "id": "griechisches-tzatziki",
+  "titel": "Griechisches Tzatziki",
+  "kapitel": "Dips, Dressings und Soßen",
+  "beschreibung": "Kräftiges griechisches Tzatziki aus Joghurt, Gurke und viel Knoblauch.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "tzatziki",
+    "dip",
+    "griechisch",
+    "vegetarisch",
+    "kalt"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 199,
+    "eiweiss": 5.8,
+    "fett": 15.3,
+    "kohlenhydrate": 8.8,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Joghurt",
+          "hinweis": "10 % Fett"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Salatgurke"
+        },
+        {
+          "menge": 5,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Essig",
+          "hinweis": "keine Essigessenz"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Knoblauch pressen und unter den Joghurt rühren.",
+    "Die Gurke schälen, raspeln, mit dem Salz mischen und einige Minuten Wasser ziehen lassen.",
+    "Die Gurkenraspel gut ausdrücken und zum Joghurt geben.",
+    "Mit Pfeffer, Olivenöl und Essig verrühren und gut durchziehen lassen."
+  ],
+  "tipps": [
+    "Die Gurke unbedingt gut ausdrücken, sonst wird das Tzatziki zu flüssig.",
+    "Besonders gut gelingt es mit kräftigem Joghurt, wie ihn türkische Supermärkte führen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen): „Griechisches Tzatziki“ von Whiteangel76, chefkoch.de/rezepte/769981179843344. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 124,
+    "stand": "07.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/769981179843344/Griechisches-Tzatziki.html",
+    "direktlink": true
+  }
+}
