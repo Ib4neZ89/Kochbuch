@@ -1,4 +1,4 @@
-Fortschritt Session „Kochbuch“ (Rezepte, Kochgrundlagen, Grill, Fleischer, Bäcker, Konditor): Skill session-fortschritt, Seite https://claude.ai/artifact/Dvmm9RFdhEy6WK8ZMc3qLp. Den Skill laden, bevor ein Auftrag bearbeitet wird, auch nach Neustart, Wiederaufnahme oder Verdichtung; er regelt, welche Session auf welcher Seite schreibt.
+Fortschritt Session „Kochbuch“ (Rezepte, Kochgrundlagen, Grill, Fleischer, Bäcker, Konditor): Skill session-fortschritt, Seite https://claude.ai/artifact/Dvmm9RFdhEy6WK8ZMc3qLp; Archiv docs/tokens-archiv-kb.json. Den Skill laden, bevor ein Auftrag bearbeitet wird, auch nach Neustart, Wiederaufnahme oder Verdichtung; er regelt, welche Session auf welcher Seite schreibt.
 
 ## Zusammenarbeit mit der Session „To Do List App Development“ (Entscheidung Benutzer, 06.12.2026)
 - Rezepte und ihre Sortierung werden beidseitig angeglichen; bei Unterschieden zwischen beiden Sortierungen erst Rücksprache mit dem Benutzer, dann ändern.
