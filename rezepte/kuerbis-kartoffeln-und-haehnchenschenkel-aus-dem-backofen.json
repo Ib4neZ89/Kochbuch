@@ -118,5 +118,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1960641318942082/Kuerbis-Kartoffeln-und-Haehnchenschenkel-aus-dem-Backofen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/kuerbis-kartoffeln-und-haehnchenschenkel-aus-dem-backofen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

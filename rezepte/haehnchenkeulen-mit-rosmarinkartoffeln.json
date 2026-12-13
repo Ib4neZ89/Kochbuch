@@ -90,5 +90,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/61941022503309/Haehnchenkeulen-mit-Rosmarinkartoffeln.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/haehnchenkeulen-mit-rosmarinkartoffeln.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

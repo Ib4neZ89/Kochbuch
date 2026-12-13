@@ -159,5 +159,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2139421343796769/Gefuellte-Baerlauch-Haehnchen-Rouladen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gefuellte-baerlauch-haehnchen-rouladen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

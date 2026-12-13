@@ -121,5 +121,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/28301007038522/Schinken-Hack-Rouladen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/schinken-hack-rouladen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

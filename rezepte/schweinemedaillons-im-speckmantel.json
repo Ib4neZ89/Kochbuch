@@ -87,5 +87,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/110581046354145/Schweinemedaillons-im-Speckmantel.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/schweinemedaillons-im-speckmantel.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

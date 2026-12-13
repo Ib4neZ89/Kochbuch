@@ -150,5 +150,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/819141186405890/Omas-beste-Frikadellen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/omas-beste-frikadellen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -88,5 +88,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/348901120046726/Schnitzel-nach-Wiener-Art.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/schnitzel-nach-wiener-art.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

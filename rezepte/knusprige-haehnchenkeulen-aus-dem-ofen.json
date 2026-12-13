@@ -104,5 +104,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1190931224943708/Knusprige-Haehnchenkeulen-aus-dem-Ofen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/knusprige-haehnchenkeulen-aus-dem-ofen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

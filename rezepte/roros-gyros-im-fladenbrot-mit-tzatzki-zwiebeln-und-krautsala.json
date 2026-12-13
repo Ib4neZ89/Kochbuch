@@ -231,5 +231,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1847051299163308/Roros-Gyros-im-Fladenbrot-mit-Tzatzki-Zwiebeln-und-Krautsalat.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/roros-gyros-im-fladenbrot-mit-tzatzki-zwiebeln-und-krautsala.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

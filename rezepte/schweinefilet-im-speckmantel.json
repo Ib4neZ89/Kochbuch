@@ -102,5 +102,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/585741157724044/Schweinefilet-im-Speckmantel.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/schweinefilet-im-speckmantel.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

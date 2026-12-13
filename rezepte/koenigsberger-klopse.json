@@ -129,5 +129,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/133841057646212/Koenigsberger-Klopse.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/koenigsberger-klopse.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

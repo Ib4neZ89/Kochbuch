@@ -122,5 +122,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/61631022410820/Haehnchenkeulen-vom-Blech.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/haehnchenkeulen-vom-blech.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }
