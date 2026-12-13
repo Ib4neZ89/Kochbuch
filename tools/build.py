@@ -67,7 +67,7 @@ def rezept_html(r):
     link = f" · Chefkoch: {e(ck['url'])}" if ck and ck.get("direktlink") else ""
     quelle = f"<p class=quelle>Quelle: {e(r['quelle'])}{link}</p>" if r.get("quelle") else ""
     bi = r.get("bild")
-    bild = (f"<figure class=bild><img src='{e(bi['datei'])}' alt=''><figcaption>{e(bi.get('hinweis','Foto'))}: {e(bi.get('urheber',''))}, {e(bi.get('lizenz',''))}</figcaption></figure>") if bi else ""
+    bild = (f"<figure class=bild><img src='{e(bi['datei'])}' alt=''><figcaption>{e(bi.get('hinweis','Foto'))}{(' (' + e(bi.get('urheber','')) + ')') if bi.get('ki') else ': ' + e(bi.get('urheber','')) + ', ' + e(bi.get('lizenz',''))}</figcaption></figure>") if bi else ""
     return f"""<section class=rezept id="{e(r['id'])}">{bild}<h2>{e(r['titel'])}</h2>{f"<p class=untertitel>{e(r['untertitel'])}</p>" if r.get('untertitel') else ''}{bew}<p class=intro>{e(r.get('beschreibung',''))}</p>
 <div class=leiste>{zeitleiste(r)}</div><div class=spalten><aside class=zutaten><h3>Zutaten</h3>{zut}{allerg}</aside>
 <div class=zubereitung><h3>Zubereitung</h3><ol>{schritte}</ol>{box}{nw}</div></div>{quelle}</section>"""

@@ -116,5 +116,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1706171279364205/Italienischer-Nudelsalat-mit-getrockneten-Tomaten-und-Schafskaese.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/italienischer-nudelsalat-mit-getrockneten-tomaten-und-schafs.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -109,5 +109,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3279831487181417/Moehren-und-Kartoffeln-untereinander-Rheinische-Art.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/moehren-und-kartoffeln-untereinander-rheinische-art.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

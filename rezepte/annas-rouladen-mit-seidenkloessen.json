@@ -216,5 +216,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/512261146932016/Annas-Rouladen-mit-Seidenkloessen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/annas-rouladen-mit-seidenkloessen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

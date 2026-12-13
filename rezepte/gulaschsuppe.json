@@ -135,5 +135,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/37871012745778/Gulaschsuppe.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gulaschsuppe.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -102,5 +102,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/289401107788179/Hack-Kaese-Porree-Suppe.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/hack-kaese-porree-suppe.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

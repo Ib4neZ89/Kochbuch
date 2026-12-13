@@ -174,5 +174,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2250411360273296/Partysuppe-a-la-Maike.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/partysuppe-a-la-maike.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

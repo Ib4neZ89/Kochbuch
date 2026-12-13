@@ -31,7 +31,7 @@ async function fotoSpeichern(id, datei) {
 async function fotoLoeschen(id) { await fotoTx('readwrite', st => st.delete(id)); if (fotoUrls[id]) URL.revokeObjectURL(fotoUrls[id]); delete fotoUrls[id]; }
 // eigenes Foto (Gerät) hat Vorrang vor dem hinterlegten freien Bild (data-bild)
 function fotosEinsetzen(wurzel) { wurzel.querySelectorAll('[data-foto]').forEach(async el => { const u = (await fotoUrl(el.dataset.foto)) || el.dataset.bild; if (u) { el.style.backgroundImage = `url("${u}")`; el.classList.add('hat'); } }); }
-const bildNachweis = b => b ? `<p class="bildnachweis">${esc(b.hinweis || 'Foto')}: <a href="${esc(b.quelle)}" target="_blank" rel="noopener">${esc(b.urheber || 'unbekannt')}</a>, ${b.lizenzUrl ? `<a href="${esc(b.lizenzUrl)}" target="_blank" rel="noopener">${esc(b.lizenz)}</a>` : esc(b.lizenz)}</p>` : '';
+const bildNachweis = b => b && b.ki ? `<p class="bildnachweis">${esc(b.hinweis || 'KI-generiertes Symbolbild')} (${esc(b.urheber || 'KI')})</p>` : b ? `<p class="bildnachweis">${esc(b.hinweis || 'Foto')}: <a href="${esc(b.quelle)}" target="_blank" rel="noopener">${esc(b.urheber || 'unbekannt')}</a>, ${b.lizenzUrl ? `<a href="${esc(b.lizenzUrl)}" target="_blank" rel="noopener">${esc(b.lizenz)}</a>` : esc(b.lizenz)}</p>` : '';
 
 const ICONS = { 'Grundlagen': '📘', 'Salat': '🥗', 'Suppen': '🍲', 'Eintöpfe': '🥘', 'Fleischgerichte': '🥩', 'Braten': '🍖', 'Asiatisch': '🥢', 'Pasta': '🍝', 'Pizza': '🍕', 'Aufläufe': '🧀', 'Vegetarisch': '🥦', 'Dips, Dressings und Soßen': '🥣', 'Teig- und Backwaren': '🥨', 'Kuchen und Teilchen': '🍰', 'Desserts': '🍮', 'Drinks': '🍹', 'Gewürze': '🧂', 'Anhang': '📎', 'Alle': '📖' };
 function sterne(w) { const v = Math.round(w * 2) / 2; return '★'.repeat(Math.floor(v)) + (v % 1 ? '⯪' : '') + '☆'.repeat(5 - Math.ceil(v)); }

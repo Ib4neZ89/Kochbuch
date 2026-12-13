@@ -119,5 +119,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/780111181115318/Dornfelder-Rouladen-im-Roemertopf.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/dornfelder-rouladen-im-roemertopf.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

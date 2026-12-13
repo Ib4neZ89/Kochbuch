@@ -58,4 +58,5 @@ Suche über Titel und Zutaten, Filter nach Kapitel, Portionsrechner, Kochmodus (
 ## Bilder
 - Hinterlegte Fotos sind frei lizenzierte Symbolbilder von Wikimedia Commons (`docs/bilder/`, Feld `bild` mit Urheber, Lizenz und Quelle); der Nachweis steht unter dem Bild und im PDF.
 - Keine Fotos von Chefkoch: Das Repo und die Seite sind öffentlich, die Fotos dort sind urheberrechtlich geschützt.
+- KI-generierte Symbolbilder (ChatGPT, über die Session „ChatGPT Prompt Expert“) liegen auf dem Branch `chatgpt-bilder` unter `chatgpt/rezeptbilder/<id>.jpg`; Übernahme mit `git fetch origin chatgpt-bilder && python3 tools/bilder_uebernehmen.py`, danach `python3 tools/build.py`. Sie sind in App und PDF als „KI-generiertes Symbolbild (ChatGPT)“ gekennzeichnet (Feld `bild.ki`).
 - Eigene Fotos lassen sich je Rezept hochladen; sie bleiben nur im Browser des Geräts (IndexedDB) und haben Vorrang.

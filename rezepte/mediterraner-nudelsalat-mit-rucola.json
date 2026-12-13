@@ -124,5 +124,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2193241351950873/Mediterraner-Nudelsalat-mit-Rucola.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/mediterraner-nudelsalat-mit-rucola.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -148,5 +148,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2183131350572745/Deftige-Gulaschsuppe.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/deftige-gulaschsuppe.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

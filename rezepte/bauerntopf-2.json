@@ -93,5 +93,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/792041182582750/Bauerntopf.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/bauerntopf-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

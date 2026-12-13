@@ -84,5 +84,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/818171186324031/Moehren-Untereinander.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/moehren-untereinander.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -158,5 +158,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1496221254923514/Gulaschsuppe-a-la-Tick.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gulaschsuppe-a-la-tick.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

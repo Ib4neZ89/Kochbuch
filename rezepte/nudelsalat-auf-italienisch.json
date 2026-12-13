@@ -137,5 +137,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/291451108168834/Nudelsalat-auf-italienisch.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/nudelsalat-auf-italienisch.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

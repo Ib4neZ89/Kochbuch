@@ -156,5 +156,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/331421115936199/Pizza-Partysuppe.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/pizza-partysuppe.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }
