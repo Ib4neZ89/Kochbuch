@@ -110,5 +110,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/113791047818079/Hackbraten-mit-Kartoffeln-in-Sahne.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/hackbraten-mit-kartoffeln-in-sahne.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -172,5 +172,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/480971142175241/Festliche-Martins-oder-Weihnachtsgans.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/festliche-martins-oder-weihnachtsgans.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

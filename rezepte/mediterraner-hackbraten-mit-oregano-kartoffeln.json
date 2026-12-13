@@ -147,5 +147,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/489351143030325/Mediterraner-Hackbraten-mit-Oregano-Kartoffeln.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/mediterraner-hackbraten-mit-oregano-kartoffeln.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

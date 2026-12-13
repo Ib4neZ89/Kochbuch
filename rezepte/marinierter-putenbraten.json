@@ -107,5 +107,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1237351228661122/Marinierter-Putenbraten.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/marinierter-putenbraten.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

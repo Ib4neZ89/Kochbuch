@@ -117,5 +117,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/735451176154623/Rinderbraten-mit-Balsamico-Rotwein-Sauce.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/rinderbraten-mit-balsamico-rotwein-sauce.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

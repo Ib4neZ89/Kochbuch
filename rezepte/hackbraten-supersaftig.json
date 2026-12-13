@@ -142,5 +142,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1170311223132029/Hackbraten-supersaftig.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/hackbraten-supersaftig.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

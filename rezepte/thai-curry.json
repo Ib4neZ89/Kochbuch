@@ -134,5 +134,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1310151235807321/Thai-Curry.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/thai-curry.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

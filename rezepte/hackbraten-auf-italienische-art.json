@@ -122,5 +122,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/509691146579678/Hackbraten-auf-italienische-Art.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/hackbraten-auf-italienische-art.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

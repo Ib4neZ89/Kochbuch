@@ -154,5 +154,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1978201321011604/Gefuellter-Putenbraten-italienischer-Art.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gefuellter-putenbraten-italienischer-art.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

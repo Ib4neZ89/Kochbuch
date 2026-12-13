@@ -112,5 +112,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/111041046526210/Hackbraten-Roulade-mit-Spinat.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/hackbraten-roulade-mit-spinat.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

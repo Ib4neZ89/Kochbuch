@@ -95,5 +95,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/179991078060438/Rinderbraten-ganz-einfach.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/rinderbraten-ganz-einfach.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

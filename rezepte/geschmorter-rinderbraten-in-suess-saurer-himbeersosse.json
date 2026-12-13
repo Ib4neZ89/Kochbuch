@@ -114,5 +114,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/283141106596939/Geschmorter-Rinderbraten-in-suess-saurer-Himbeersosse.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/geschmorter-rinderbraten-in-suess-saurer-himbeersosse.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -124,5 +124,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/476301141570256/Rinderbraten-mit-Rotweinsauce.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/rinderbraten-mit-rotweinsauce.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

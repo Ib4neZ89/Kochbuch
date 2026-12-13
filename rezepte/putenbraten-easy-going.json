@@ -110,5 +110,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1658451273913371/Putenbraten-easy-going.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/putenbraten-easy-going.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }
