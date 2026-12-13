@@ -85,5 +85,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/372401122971871/Aioli.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/aioli.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

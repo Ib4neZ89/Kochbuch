@@ -90,5 +90,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1622011269419762/Salatdressing.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/salatdressing.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

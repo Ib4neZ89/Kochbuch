@@ -147,5 +147,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1522151257432676/Nudelauflauf-Bolognese.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/nudelauflauf-bolognese.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

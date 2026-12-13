@@ -120,5 +120,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2642351415194117/Die-perfekten-Hamburgerbroetchen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/die-perfekten-hamburgerbroetchen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

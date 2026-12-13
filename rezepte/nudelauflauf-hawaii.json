@@ -118,5 +118,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1777461287662469/Nudelauflauf-Hawaii.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/nudelauflauf-hawaii.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

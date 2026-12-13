@@ -89,5 +89,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/769981179843344/Griechisches-Tzatziki.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/griechisches-tzatziki.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

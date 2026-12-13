@@ -151,5 +151,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1459701250865109/Kaesekuchen-mit-Kirschen-und-Streuseln.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/kaesekuchen-mit-kirschen-und-streuseln.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -152,5 +152,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1256021231072628/Nussecken.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/nussecken.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }
