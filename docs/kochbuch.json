@@ -377,6 +377,12 @@
     "url": "https://www.chefkoch.de/rezepte/1550611262213964/Alt-Wiener-Apfelstrudel.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/alt-wiener-apfelstrudel.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept"
   },
   {
@@ -1068,6 +1074,12 @@
     "url": "https://www.chefkoch.de/rezepte/106951044973410/Beeren-Tiramisu.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/beeren-tiramisu.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept"
   },
   {
@@ -1405,6 +1417,12 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/198201083776458/Cuba-Libre.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/cuba-libre.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept"
   },
@@ -2410,6 +2428,12 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1033988711441/Erdbeer-Tiramisu.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/erdbeer-tiramisu.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept"
   },
@@ -4526,6 +4550,12 @@
     "Hartkorn Gyros Gewürzzubereitung, laut Produktbeschreibung unter anderem mit Koriander, Knoblauch, Pfeffer, Paprika, Oregano, Thymian und Majoran; ohne Geschmacksverstärker, Hefeextrakt, Laktose und Zusatzstoffe. Die vollständige Zutatenliste war im Screenshot nicht zu sehen."
    ],
    "quelle": "Etikett Ostmann und Produktseite Hartkorn (Screenshots des Benutzers). Angaben ohne Gewähr für spätere Rezepturänderungen der Hersteller.",
+   "bild": {
+    "datei": "bilder/gyros-gewuerz-fertigmischungen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept"
   },
   {
@@ -4615,6 +4645,12 @@
     "Die Mischung enthält schon Salz: beim Abschmecken vorsichtig nachsalzen."
    ],
    "quelle": "Zutaten nach „Gyros-Gewürz selber machen“, essen-und-trinken.de (Screenshot des Benutzers). Die Zubereitungsschritte waren im Screenshot nicht enthalten; die zwei Schritte und die Tipps hat Claude ergänzt.",
+   "bild": {
+    "datei": "bilder/gyros-gewuerz-selber-machen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept"
   },
   {
@@ -14502,6 +14538,12 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/145211062852561/Tiramisu.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/tiramisu.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept"
   },

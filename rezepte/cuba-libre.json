@@ -74,5 +74,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/198201083776458/Cuba-Libre.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/cuba-libre.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

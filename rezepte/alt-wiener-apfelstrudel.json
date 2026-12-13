@@ -146,5 +146,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1550611262213964/Alt-Wiener-Apfelstrudel.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/alt-wiener-apfelstrudel.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }
