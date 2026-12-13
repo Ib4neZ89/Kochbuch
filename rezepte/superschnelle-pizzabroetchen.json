@@ -104,5 +104,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/432351134416557/Superschnelle-Pizzabroetchen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/superschnelle-pizzabroetchen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

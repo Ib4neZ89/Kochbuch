@@ -130,5 +130,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/992101204469611/Thai-Red-Curry-fuer-mehrere-Variationen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/thai-red-curry-fuer-mehrere-variationen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

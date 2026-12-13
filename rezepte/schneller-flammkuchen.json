@@ -110,5 +110,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1107291216818673/Schneller-Flammkuchen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/schneller-flammkuchen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -131,5 +131,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2352371374010722/Cremiger-Nudelauflauf-mit-Tomaten-und-Mozzarella.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/cremiger-nudelauflauf-mit-tomaten-und-mozzarella.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

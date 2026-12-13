@@ -116,5 +116,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2520671395239756/Zucchini-Carbonara.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/zucchini-carbonara.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

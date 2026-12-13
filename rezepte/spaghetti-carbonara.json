@@ -87,5 +87,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1491131254215808/Spaghetti-Carbonara.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/spaghetti-carbonara.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

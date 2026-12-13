@@ -120,5 +120,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2419101381852132/Griechischer-Zucchini-Auflauf-mit-Feta.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/griechischer-zucchini-auflauf-mit-feta.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

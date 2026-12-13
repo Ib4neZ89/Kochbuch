@@ -91,5 +91,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/979411203499119/Studenten-Arrabiata.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/studenten-arrabiata.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

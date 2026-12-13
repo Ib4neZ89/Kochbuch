@@ -112,5 +112,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/740511176724575/Die-besten-Pizzabroetchen-aller-Zeiten.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/die-besten-pizzabroetchen-aller-zeiten.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

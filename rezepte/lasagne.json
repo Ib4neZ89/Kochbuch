@@ -171,5 +171,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/745721177147257/Lasagne.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/lasagne.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

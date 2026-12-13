@@ -114,5 +114,11 @@
     "stand": "07.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1151011221381450/Der-beste-Pizzateig.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/der-beste-pizzateig.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }
