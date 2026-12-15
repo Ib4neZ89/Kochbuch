@@ -122,7 +122,22 @@ def main():
     open(os.path.join(ROOT, "docs", "druck.html"), "w", encoding="utf-8").write(druck(eintraege, stand))
     print(f"{sum(x['art']=='rezept' for x in eintraege)} Rezepte, {sum(x['art']=='wissen' for x in eintraege)} Wissensseiten")
     if "--ohne-pdf" not in sys.argv:
-        subprocess.run(["node", os.path.join(ROOT, "tools", "pdf.js")], check=True)
+        pdf_bauen()
+
+def pdf_bauen():
+    """PDF mit verkleinerten Bildkopien (nur fürs PDF, die App behält die großen Bilder)."""
+    import tempfile, shutil
+    from PIL import Image
+    with tempfile.TemporaryDirectory() as tmp:
+        os.makedirs(os.path.join(tmp, "bilder"))
+        for f in os.listdir(os.path.join(ROOT, "docs", "bilder")):
+            im = Image.open(os.path.join(ROOT, "docs", "bilder", f)).convert("RGB")
+            im.thumbnail((PDF_BILD_BREITE, PDF_BILD_BREITE))
+            im.save(os.path.join(tmp, "bilder", f), "JPEG", quality=60, optimize=True, progressive=True)
+        shutil.copy(os.path.join(ROOT, "docs", "druck.html"), os.path.join(tmp, "druck.html"))
+        subprocess.run(["node", os.path.join(ROOT, "tools", "pdf.js"), os.path.join(tmp, "druck.html")], check=True)
+
+PDF_BILD_BREITE = 640  # px; Bild im PDF ist höchstens etwa 17 x 6,5 cm groß
 
 if __name__ == "__main__":
     main()

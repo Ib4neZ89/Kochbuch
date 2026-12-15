@@ -5,7 +5,8 @@ const { chromium } = require('playwright');
   const root = path.resolve(__dirname, '..');
   const browser = await chromium.launch();
   const page = await browser.newPage();
-  await page.goto('file://' + path.join(root, 'docs', 'druck.html'), { waitUntil: 'load' });
+  const quelle = process.argv[2] || path.join(root, 'docs', 'druck.html');
+  await page.goto('file://' + quelle, { waitUntil: 'load' });
   await page.pdf({
     path: path.join(root, 'docs', 'kochbuch.pdf'), format: 'A4', printBackground: true,
     margin: { top: '18mm', bottom: '20mm', left: '18mm', right: '18mm' },
