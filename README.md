@@ -55,6 +55,7 @@ Suche über Titel und Zutaten, Filter nach Kapitel, Portionsrechner, Kochmodus (
 - Teilen per Link, offline nutzbar, Druck/PDF
 - Untergruppen: Feld `gruppe` als Pfad, z. B. `["Wild", "Reh", "Rehkeule"]`; Reihenfolge und bekannte Gruppen in `tools/build.py` (`GRUPPEN`). Fleisch: Tier > Stück (Stück nur ab etwa 3 Rezepten), Asiatisch: Art des Gerichts. Leere Gruppen erscheinen nicht, Rezepte ohne Gruppe stehen unter „Weitere“.
 - Kacheln zeigen die Gesamtzahl der Rezepte; „Details“ unter jeder Kapitelüberschrift zeigt Anzahl je Gruppe, Herkunft (Feld `herkunft`, von `tools/build.py` aus `quelle`/`chefkoch` abgeleitet: Chefkoch, Eigenes Rezept, essen-und-trinken.de, Herstellerangaben …), Bilder und die Zahl der Chefkoch-Sammlung.
+- `docs/rubriken.json`: Struktur (Kapitel › Gruppen) und Zuordnung je Rezept (Kapitel, Gruppe, Schnellfilter, Chefkoch-ID) für die To-Do-App und die Chefkoch-Sammlungen; wird bei jedem Build neu geschrieben.
 - Schnellfilter (Gerichtsart und Küche) über `tags`: Braten, Gulasch, Rouladen, Hack, Wild, Festtag, Party, Beilage, Thai, Chinesisch, Japanisch, Indisch, Vietnamesisch, Koreanisch (Liste `SCHNELL` in `docs/app.js`).
 - Optionale Rezeptfelder:, `untertitel`, `allergene` [..], `naehrwerte` {kcal, eiweiss, fett, kohlenhydrate, quelle}
 

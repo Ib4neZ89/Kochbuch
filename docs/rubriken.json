@@ -1,0 +1,1667 @@
+{
+ "stand": "20.12.2026",
+ "hinweis": "Erzeugt von tools/build.py aus rezepte/*.json. Kapitel > Gruppe > Untergruppe; Gruppe als Pfad. Schnellfilter sind Stichworte quer zu den Kapiteln.",
+ "schnellfilter": [
+  "beilage",
+  "braten",
+  "chinesisch",
+  "festtag",
+  "gulasch",
+  "hack",
+  "indisch",
+  "japanisch",
+  "koreanisch",
+  "party",
+  "rouladen",
+  "thai",
+  "vietnamesisch",
+  "wild"
+ ],
+ "kapitel": [
+  {
+   "kapitel": "Grundlagen",
+   "rezepte": 1,
+   "gruppen": [],
+   "angelegteGruppen": []
+  },
+  {
+   "kapitel": "Salat",
+   "rezepte": 4,
+   "gruppen": [
+    "Nudelsalate"
+   ],
+   "angelegteGruppen": [
+    "Nudelsalate",
+    "Blattsalate"
+   ]
+  },
+  {
+   "kapitel": "Suppen",
+   "rezepte": 10,
+   "gruppen": [
+    "Gulaschsuppen",
+    "Partysuppen"
+   ],
+   "angelegteGruppen": [
+    "Gulaschsuppen",
+    "Partysuppen"
+   ]
+  },
+  {
+   "kapitel": "Eintöpfe",
+   "rezepte": 4,
+   "gruppen": [],
+   "angelegteGruppen": []
+  },
+  {
+   "kapitel": "Fleisch",
+   "rezepte": 49,
+   "gruppen": [
+    "Rind › Braten",
+    "Rind › Rouladen",
+    "Schwein",
+    "Schwein › Filet",
+    "Schwein › Gyros",
+    "Geflügel › Hähnchen",
+    "Geflügel › Hähnchen › Keulen und Schenkel",
+    "Geflügel › Pute",
+    "Geflügel › Gans und Ente",
+    "Hackfleisch",
+    "Hackfleisch › Hackbraten",
+    "Wild › Reh",
+    "Wild › Reh › Rehkeule",
+    "Wild › Hirsch",
+    "Wild › Wildschwein"
+   ],
+   "angelegteGruppen": [
+    "Rind",
+    "Rind/Braten",
+    "Rind/Rouladen",
+    "Schwein",
+    "Schwein/Filet",
+    "Schwein/Gyros",
+    "Geflügel",
+    "Geflügel/Hähnchen",
+    "Geflügel/Hähnchen/Keulen und Schenkel",
+    "Geflügel/Pute",
+    "Geflügel/Gans und Ente",
+    "Hackfleisch",
+    "Hackfleisch/Hackbraten",
+    "Wild",
+    "Wild/Reh",
+    "Wild/Reh/Rehkeule",
+    "Wild/Reh/Rehrücken",
+    "Wild/Hirsch",
+    "Wild/Wildschwein"
+   ]
+  },
+  {
+   "kapitel": "Asiatisch",
+   "rezepte": 16,
+   "gruppen": [
+    "Currys",
+    "Wok und Pfanne",
+    "Nudeln und Reis",
+    "Suppen"
+   ],
+   "angelegteGruppen": [
+    "Currys",
+    "Wok und Pfanne",
+    "Nudeln und Reis",
+    "Suppen",
+    "Teigtaschen und Snacks"
+   ]
+  },
+  {
+   "kapitel": "Pasta",
+   "rezepte": 5,
+   "gruppen": [],
+   "angelegteGruppen": []
+  },
+  {
+   "kapitel": "Pizza",
+   "rezepte": 9,
+   "gruppen": [
+    "Teige",
+    "Pizza und Calzone",
+    "Pizzabrötchen",
+    "Flammkuchen"
+   ],
+   "angelegteGruppen": [
+    "Teige",
+    "Pizza und Calzone",
+    "Pizzabrötchen",
+    "Flammkuchen"
+   ]
+  },
+  {
+   "kapitel": "Aufläufe",
+   "rezepte": 12,
+   "gruppen": [
+    "Nudelaufläufe",
+    "Lasagne",
+    "Gemüse"
+   ],
+   "angelegteGruppen": [
+    "Nudelaufläufe",
+    "Lasagne",
+    "Gemüse"
+   ]
+  },
+  {
+   "kapitel": "Vegetarisch",
+   "rezepte": 1,
+   "gruppen": [],
+   "angelegteGruppen": []
+  },
+  {
+   "kapitel": "Dips, Dressings und Soßen",
+   "rezepte": 8,
+   "gruppen": [],
+   "angelegteGruppen": []
+  },
+  {
+   "kapitel": "Teig- und Backwaren",
+   "rezepte": 1,
+   "gruppen": [],
+   "angelegteGruppen": []
+  },
+  {
+   "kapitel": "Kuchen und Teilchen",
+   "rezepte": 4,
+   "gruppen": [],
+   "angelegteGruppen": []
+  },
+  {
+   "kapitel": "Desserts",
+   "rezepte": 4,
+   "gruppen": [],
+   "angelegteGruppen": []
+  },
+  {
+   "kapitel": "Drinks",
+   "rezepte": 1,
+   "gruppen": [],
+   "angelegteGruppen": []
+  },
+  {
+   "kapitel": "Gewürze",
+   "rezepte": 2,
+   "gruppen": [
+    "Gewürzmischungen"
+   ],
+   "angelegteGruppen": [
+    "Gewürzmischungen"
+   ]
+  },
+  {
+   "kapitel": "Anhang",
+   "rezepte": 0,
+   "gruppen": [],
+   "angelegteGruppen": []
+  }
+ ],
+ "zuordnung": [
+  {
+   "id": "gefluegelfond",
+   "titel": "Heller Geflügelfond",
+   "kapitel": "Grundlagen",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": null
+  },
+  {
+   "id": "italienischer-nudelsalat-mit-getrockneten-tomaten-und-schafs",
+   "titel": "Italienischer Nudelsalat mit getrockneten Tomaten und Schafskäse",
+   "kapitel": "Salat",
+   "gruppe": [
+    "Nudelsalate"
+   ],
+   "schnellfilter": [
+    "party",
+    "beilage"
+   ],
+   "chefkochId": "1706171279364205"
+  },
+  {
+   "id": "mediterraner-nudelsalat-mit-rucola",
+   "titel": "Mediterraner Nudelsalat mit Rucola",
+   "kapitel": "Salat",
+   "gruppe": [
+    "Nudelsalate"
+   ],
+   "schnellfilter": [
+    "beilage",
+    "party"
+   ],
+   "chefkochId": "2193241351950873"
+  },
+  {
+   "id": "murmels-nudelsalat",
+   "titel": "Murmels Nudelsalat",
+   "kapitel": "Salat",
+   "gruppe": [
+    "Nudelsalate"
+   ],
+   "schnellfilter": [
+    "party",
+    "beilage"
+   ],
+   "chefkochId": "700651172648139"
+  },
+  {
+   "id": "nudelsalat-auf-italienisch",
+   "titel": "Nudelsalat auf italienisch",
+   "kapitel": "Salat",
+   "gruppe": [
+    "Nudelsalate"
+   ],
+   "schnellfilter": [
+    "beilage",
+    "party"
+   ],
+   "chefkochId": "291451108168834"
+  },
+  {
+   "id": "deftige-gulaschsuppe",
+   "titel": "Deftige Gulaschsuppe",
+   "kapitel": "Suppen",
+   "gruppe": [
+    "Gulaschsuppen"
+   ],
+   "schnellfilter": [
+    "gulasch"
+   ],
+   "chefkochId": "2183131350572745"
+  },
+  {
+   "id": "gulaschsuppe",
+   "titel": "Gulaschsuppe",
+   "kapitel": "Suppen",
+   "gruppe": [
+    "Gulaschsuppen"
+   ],
+   "schnellfilter": [
+    "gulasch"
+   ],
+   "chefkochId": "37871012745778"
+  },
+  {
+   "id": "gulaschsuppe-budapester-art",
+   "titel": "Gulaschsuppe Budapester Art",
+   "kapitel": "Suppen",
+   "gruppe": [
+    "Gulaschsuppen"
+   ],
+   "schnellfilter": [
+    "gulasch"
+   ],
+   "chefkochId": "718181174489024"
+  },
+  {
+   "id": "gulaschsuppe-a-la-tick",
+   "titel": "Gulaschsuppe à la Tick",
+   "kapitel": "Suppen",
+   "gruppe": [
+    "Gulaschsuppen"
+   ],
+   "schnellfilter": [
+    "gulasch"
+   ],
+   "chefkochId": "1496221254923514"
+  },
+  {
+   "id": "partysuppe-a-la-karin",
+   "titel": "Partysuppe à la Karin",
+   "kapitel": "Suppen",
+   "gruppe": [
+    "Partysuppen"
+   ],
+   "schnellfilter": [
+    "party",
+    "hack"
+   ],
+   "chefkochId": "18471004448751"
+  },
+  {
+   "id": "partysuppe-a-la-maike",
+   "titel": "Partysuppe à la Maike",
+   "kapitel": "Suppen",
+   "gruppe": [
+    "Partysuppen"
+   ],
+   "schnellfilter": [
+    "party",
+    "hack"
+   ],
+   "chefkochId": "2250411360273296"
+  },
+  {
+   "id": "pizza-partysuppe",
+   "titel": "Pizza-Partysuppe",
+   "kapitel": "Suppen",
+   "gruppe": [
+    "Partysuppen"
+   ],
+   "schnellfilter": [
+    "party",
+    "hack"
+   ],
+   "chefkochId": "331421115936199"
+  },
+  {
+   "id": "hack-kaese-porree-suppe",
+   "titel": "Hack-Käse-Porree-Suppe",
+   "kapitel": "Suppen",
+   "gruppe": [],
+   "schnellfilter": [
+    "hack"
+   ],
+   "chefkochId": "289401107788179"
+  },
+  {
+   "id": "haehnchen-curry-lauch-suppe",
+   "titel": "Hähnchen-Curry-Lauch-Suppe",
+   "kapitel": "Suppen",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "2997561452604004"
+  },
+  {
+   "id": "kaese-lauch-suppe-mit-hackfleisch",
+   "titel": "Käse-Lauch-Suppe mit Hackfleisch",
+   "kapitel": "Suppen",
+   "gruppe": [],
+   "schnellfilter": [
+    "hack"
+   ],
+   "chefkochId": "982031203667502"
+  },
+  {
+   "id": "bauerntopf-2",
+   "titel": "Bauerntopf",
+   "kapitel": "Eintöpfe",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "792041182582750"
+  },
+  {
+   "id": "bauerntopf",
+   "titel": "Bauerntopf",
+   "kapitel": "Eintöpfe",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "1385291243604216"
+  },
+  {
+   "id": "moehren-untereinander",
+   "titel": "Möhren - Untereinander",
+   "kapitel": "Eintöpfe",
+   "gruppe": [],
+   "schnellfilter": [
+    "beilage"
+   ],
+   "chefkochId": "818171186324031"
+  },
+  {
+   "id": "moehren-und-kartoffeln-untereinander-rheinische-art",
+   "titel": "Möhren und Kartoffeln untereinander - Rheinische Art",
+   "kapitel": "Eintöpfe",
+   "gruppe": [],
+   "schnellfilter": [
+    "beilage"
+   ],
+   "chefkochId": "3279831487181417"
+  },
+  {
+   "id": "geschmorter-rinderbraten-in-suess-saurer-himbeersosse",
+   "titel": "Geschmorter Rinderbraten in süß - saurer Himbeersoße",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Rind",
+    "Braten"
+   ],
+   "schnellfilter": [
+    "braten"
+   ],
+   "chefkochId": "283141106596939"
+  },
+  {
+   "id": "rinderbraten-in-rotwein",
+   "titel": "Rinderbraten in Rotwein",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Rind",
+    "Braten"
+   ],
+   "schnellfilter": [
+    "braten"
+   ],
+   "chefkochId": "145521062946066"
+  },
+  {
+   "id": "rinderbraten-mit-balsamico-rotwein-sauce",
+   "titel": "Rinderbraten mit Balsamico-Rotwein-Sauce",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Rind",
+    "Braten"
+   ],
+   "schnellfilter": [
+    "braten"
+   ],
+   "chefkochId": "735451176154623"
+  },
+  {
+   "id": "rinderbraten-mit-rotweinsauce",
+   "titel": "Rinderbraten mit Rotweinsauce",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Rind",
+    "Braten"
+   ],
+   "schnellfilter": [
+    "braten"
+   ],
+   "chefkochId": "476301141570256"
+  },
+  {
+   "id": "rinderbraten-ganz-einfach",
+   "titel": "Rinderbraten, ganz einfach",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Rind",
+    "Braten"
+   ],
+   "schnellfilter": [
+    "braten"
+   ],
+   "chefkochId": "179991078060438"
+  },
+  {
+   "id": "annas-rouladen-mit-seidenkloessen",
+   "titel": "Annas Rouladen mit Seidenklößen",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Rind",
+    "Rouladen"
+   ],
+   "schnellfilter": [
+    "rouladen"
+   ],
+   "chefkochId": "512261146932016"
+  },
+  {
+   "id": "dornfelder-rouladen-im-roemertopf",
+   "titel": "Dornfelder Rouladen im Römertopf",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Rind",
+    "Rouladen"
+   ],
+   "schnellfilter": [
+    "rouladen"
+   ],
+   "chefkochId": "780111181115318"
+  },
+  {
+   "id": "rouladen",
+   "titel": "Rouladen",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Rind",
+    "Rouladen"
+   ],
+   "schnellfilter": [
+    "rouladen"
+   ],
+   "chefkochId": "1693561277708713"
+  },
+  {
+   "id": "rouladen-in-rotweinsauce",
+   "titel": "Rouladen in Rotweinsauce",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Rind",
+    "Rouladen"
+   ],
+   "schnellfilter": [
+    "rouladen"
+   ],
+   "chefkochId": "1788311289063407"
+  },
+  {
+   "id": "klassisches-jaegerschnitzel",
+   "titel": "Klassisches Jägerschnitzel",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Schwein"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "787141182064101"
+  },
+  {
+   "id": "pulled-pork",
+   "titel": "Pulled Pork vom Grill",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Schwein"
+   ],
+   "schnellfilter": [
+    "braten"
+   ],
+   "chefkochId": null
+  },
+  {
+   "id": "schnitzel-nach-wiener-art",
+   "titel": "Schnitzel nach Wiener Art",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Schwein"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "348901120046726"
+  },
+  {
+   "id": "ungarisches-gulasch-poerkoelt",
+   "titel": "Ungarisches Gulasch - Pörkölt",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Schwein"
+   ],
+   "schnellfilter": [
+    "gulasch"
+   ],
+   "chefkochId": "736011176204394"
+  },
+  {
+   "id": "filettopf",
+   "titel": "Filettopf",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Schwein",
+    "Filet"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1342761239096947"
+  },
+  {
+   "id": "schweinefilet-im-speckmantel",
+   "titel": "Schweinefilet im Speckmantel",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Schwein",
+    "Filet"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "585741157724044"
+  },
+  {
+   "id": "schweinemedaillons-im-speckmantel",
+   "titel": "Schweinemedaillons im Speckmantel",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Schwein",
+    "Filet"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "110581046354145"
+  },
+  {
+   "id": "gyros-selber-machen",
+   "titel": "Gyros selber machen",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Schwein",
+    "Gyros"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2826591434709897"
+  },
+  {
+   "id": "pfannengyros",
+   "titel": "Pfannengyros",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Schwein",
+    "Gyros"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null
+  },
+  {
+   "id": "roros-gyros-im-fladenbrot-mit-tzatzki-zwiebeln-und-krautsala",
+   "titel": "Roros Gyros im Fladenbrot mit Tzatzki, Zwiebeln und Krautsalat",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Schwein",
+    "Gyros"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1847051299163308"
+  },
+  {
+   "id": "studenten-gyros",
+   "titel": "Studenten-Gyros",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Schwein",
+    "Gyros"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null
+  },
+  {
+   "id": "gefuellte-baerlauch-haehnchen-rouladen",
+   "titel": "Gefüllte Bärlauch-Hähnchen-Rouladen",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Geflügel",
+    "Hähnchen"
+   ],
+   "schnellfilter": [
+    "rouladen"
+   ],
+   "chefkochId": "2139421343796769"
+  },
+  {
+   "id": "haehnchenkeulen-mit-rosmarinkartoffeln",
+   "titel": "Hähnchenkeulen mit Rosmarinkartoffeln",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Keulen und Schenkel"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "61941022503309"
+  },
+  {
+   "id": "haehnchenkeulen-vom-blech",
+   "titel": "Hähnchenkeulen vom Blech",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Keulen und Schenkel"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "61631022410820"
+  },
+  {
+   "id": "haehnchenschenkel-vom-blech",
+   "titel": "Hähnchenschenkel vom Blech",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Keulen und Schenkel"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "462291139297376"
+  },
+  {
+   "id": "knusprige-haehnchenkeulen-aus-dem-ofen",
+   "titel": "Knusprige Hähnchenkeulen aus dem Ofen",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Keulen und Schenkel"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1190931224943708"
+  },
+  {
+   "id": "kuerbis-kartoffeln-und-haehnchenschenkel-aus-dem-backofen",
+   "titel": "Kürbis, Kartoffeln und Hähnchenschenkel aus dem Backofen",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Keulen und Schenkel"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1960641318942082"
+  },
+  {
+   "id": "gefuellter-putenbraten-mit-kraeuter-kruste",
+   "titel": "Gefüllter Putenbraten mit Kräuter-Kruste",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Geflügel",
+    "Pute"
+   ],
+   "schnellfilter": [
+    "braten",
+    "festtag"
+   ],
+   "chefkochId": "584421157607417"
+  },
+  {
+   "id": "gefuellter-putenbraten-italienischer-art",
+   "titel": "Gefüllter Putenbraten-italienischer Art",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Geflügel",
+    "Pute"
+   ],
+   "schnellfilter": [
+    "braten",
+    "festtag"
+   ],
+   "chefkochId": "1978201321011604"
+  },
+  {
+   "id": "marinierter-putenbraten",
+   "titel": "Marinierter Putenbraten",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Geflügel",
+    "Pute"
+   ],
+   "schnellfilter": [
+    "braten"
+   ],
+   "chefkochId": "1237351228661122"
+  },
+  {
+   "id": "putenbraten-easy-going",
+   "titel": "Putenbraten easy going",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Geflügel",
+    "Pute"
+   ],
+   "schnellfilter": [
+    "braten"
+   ],
+   "chefkochId": "1658451273913371"
+  },
+  {
+   "id": "festliche-martins-oder-weihnachtsgans",
+   "titel": "Festliche Martins- oder Weihnachtsgans",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Geflügel",
+    "Gans und Ente"
+   ],
+   "schnellfilter": [
+    "braten",
+    "festtag"
+   ],
+   "chefkochId": "480971142175241"
+  },
+  {
+   "id": "gaensebraten-mit-niedrigtemperatur",
+   "titel": "Gänsebraten mit Niedrigtemperatur",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Geflügel",
+    "Gans und Ente"
+   ],
+   "schnellfilter": [
+    "braten",
+    "festtag"
+   ],
+   "chefkochId": "2289641365082506"
+  },
+  {
+   "id": "koenigsberger-klopse-2",
+   "titel": "Königsberger Klopse",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Hackfleisch"
+   ],
+   "schnellfilter": [
+    "hack"
+   ],
+   "chefkochId": "1998981323763212"
+  },
+  {
+   "id": "koenigsberger-klopse",
+   "titel": "Königsberger Klopse",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Hackfleisch"
+   ],
+   "schnellfilter": [
+    "hack"
+   ],
+   "chefkochId": "133841057646212"
+  },
+  {
+   "id": "meine-koenigsberger-klopse",
+   "titel": "Meine Königsberger Klopse",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Hackfleisch"
+   ],
+   "schnellfilter": [
+    "hack"
+   ],
+   "chefkochId": "27131006360850"
+  },
+  {
+   "id": "ofen-frikadellen",
+   "titel": "Ofen-Frikadellen",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Hackfleisch"
+   ],
+   "schnellfilter": [
+    "hack"
+   ],
+   "chefkochId": "841101189258657"
+  },
+  {
+   "id": "omas-beste-frikadellen",
+   "titel": "Omas beste Frikadellen",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Hackfleisch"
+   ],
+   "schnellfilter": [
+    "hack"
+   ],
+   "chefkochId": "819141186405890"
+  },
+  {
+   "id": "schinken-hack-rouladen",
+   "titel": "Schinken-Hack-Rouladen",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Hackfleisch"
+   ],
+   "schnellfilter": [
+    "rouladen",
+    "hack"
+   ],
+   "chefkochId": "28301007038522"
+  },
+  {
+   "id": "hackbraten-auf-italienische-art",
+   "titel": "Hackbraten auf italienische Art",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Hackfleisch",
+    "Hackbraten"
+   ],
+   "schnellfilter": [
+    "braten",
+    "hack"
+   ],
+   "chefkochId": "509691146579678"
+  },
+  {
+   "id": "hackbraten-mit-kartoffeln-in-sahne",
+   "titel": "Hackbraten mit Kartoffeln in Sahne",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Hackfleisch",
+    "Hackbraten"
+   ],
+   "schnellfilter": [
+    "braten",
+    "hack"
+   ],
+   "chefkochId": "113791047818079"
+  },
+  {
+   "id": "hackbraten-supersaftig",
+   "titel": "Hackbraten supersaftig",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Hackfleisch",
+    "Hackbraten"
+   ],
+   "schnellfilter": [
+    "braten",
+    "hack"
+   ],
+   "chefkochId": "1170311223132029"
+  },
+  {
+   "id": "hackbraten-roulade-mit-spinat",
+   "titel": "Hackbraten-Roulade mit Spinat",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Hackfleisch",
+    "Hackbraten"
+   ],
+   "schnellfilter": [
+    "braten",
+    "hack"
+   ],
+   "chefkochId": "111041046526210"
+  },
+  {
+   "id": "mediterraner-hackbraten-mit-oregano-kartoffeln",
+   "titel": "Mediterraner Hackbraten mit Oregano-Kartoffeln",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Hackfleisch",
+    "Hackbraten"
+   ],
+   "schnellfilter": [
+    "braten",
+    "hack"
+   ],
+   "chefkochId": "489351143030325"
+  },
+  {
+   "id": "rehruecken-ausgeloest",
+   "titel": "Rehrücken ausgelöst",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Wild",
+    "Reh"
+   ],
+   "schnellfilter": [
+    "wild",
+    "braten",
+    "festtag"
+   ],
+   "chefkochId": "485281142608656"
+  },
+  {
+   "id": "rehkeule-aus-dem-gaensebraeter-nach-veras-art",
+   "titel": "Rehkeule aus dem Gänsebräter nach Veras Art",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Wild",
+    "Reh",
+    "Rehkeule"
+   ],
+   "schnellfilter": [
+    "wild",
+    "braten",
+    "festtag"
+   ],
+   "chefkochId": "1828461296416957"
+  },
+  {
+   "id": "rehkeule-in-backpflaumensosse",
+   "titel": "Rehkeule in Backpflaumensoße",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Wild",
+    "Reh",
+    "Rehkeule"
+   ],
+   "schnellfilter": [
+    "wild",
+    "braten",
+    "festtag"
+   ],
+   "chefkochId": "894391194947094"
+  },
+  {
+   "id": "rehkeule-mit-rotweinsauce",
+   "titel": "Rehkeule mit Rotweinsauce",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Wild",
+    "Reh",
+    "Rehkeule"
+   ],
+   "schnellfilter": [
+    "wild",
+    "braten",
+    "festtag"
+   ],
+   "chefkochId": "839211188979028"
+  },
+  {
+   "id": "hirsch-schmorbraten",
+   "titel": "Hirsch - Schmorbraten",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Wild",
+    "Hirsch"
+   ],
+   "schnellfilter": [
+    "wild",
+    "braten",
+    "festtag"
+   ],
+   "chefkochId": "1210421226822263"
+  },
+  {
+   "id": "wildschweingulasch",
+   "titel": "Wildschweingulasch",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Wild",
+    "Wildschwein"
+   ],
+   "schnellfilter": [
+    "wild",
+    "gulasch"
+   ],
+   "chefkochId": "1498571255339854"
+  },
+  {
+   "id": "haehnchen-ananas-curry-mit-reis",
+   "titel": "Hähnchen-Ananas-Curry mit Reis",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Currys"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1069361212490339"
+  },
+  {
+   "id": "thai-curry-huhn-erdnuss",
+   "titel": "Schnelles Thai-Curry mit Huhn, Paprika und feiner Erdnussnote",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Currys"
+   ],
+   "schnellfilter": [
+    "thai"
+   ],
+   "chefkochId": "460771139185700"
+  },
+  {
+   "id": "spitzkohl-curry",
+   "titel": "Spitzkohl-Curry",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Currys"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2033501329494843"
+  },
+  {
+   "id": "thai-curry",
+   "titel": "Thai Curry",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Currys"
+   ],
+   "schnellfilter": [
+    "thai"
+   ],
+   "chefkochId": "1310151235807321"
+  },
+  {
+   "id": "thai-curry-erdnuss-kokos-huehnchen",
+   "titel": "Thai Curry Erdnuss-Kokos-Hühnchen",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Currys"
+   ],
+   "schnellfilter": [
+    "thai"
+   ],
+   "chefkochId": "1804951291896974"
+  },
+  {
+   "id": "thai-red-curry-fuer-mehrere-variationen",
+   "titel": "Thai-Red-Curry für mehrere Variationen",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Currys"
+   ],
+   "schnellfilter": [
+    "thai"
+   ],
+   "chefkochId": "992101204469611"
+  },
+  {
+   "id": "veganes-soja-chicken-korma",
+   "titel": "Veganes Soja-\"Chicken\"-Korma",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Currys"
+   ],
+   "schnellfilter": [
+    "indisch"
+   ],
+   "chefkochId": "3274371486501413"
+  },
+  {
+   "id": "gemuese-nach-gonbao-art",
+   "titel": "Gemüse nach Gonbao-Art",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Wok und Pfanne"
+   ],
+   "schnellfilter": [
+    "chinesisch"
+   ],
+   "chefkochId": "3676711553884546"
+  },
+  {
+   "id": "haehnchen-suesssauer-wie-im-chinarestaurant",
+   "titel": "Hähnchen süßsauer wie im Chinarestaurant",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Wok und Pfanne"
+   ],
+   "schnellfilter": [
+    "chinesisch"
+   ],
+   "chefkochId": "2826671434712499"
+  },
+  {
+   "id": "japanischer-gegrillter-lachs-mit-teriyakisauce",
+   "titel": "Japanischer gegrillter Lachs mit Teriyakisauce",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Wok und Pfanne"
+   ],
+   "schnellfilter": [
+    "japanisch"
+   ],
+   "chefkochId": "322641114240712"
+  },
+  {
+   "id": "schweinefleisch-suesssauer",
+   "titel": "Schweinefleisch süßsauer",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Wok und Pfanne"
+   ],
+   "schnellfilter": [
+    "chinesisch"
+   ],
+   "chefkochId": "44421015087957"
+  },
+  {
+   "id": "bratnudeln-mit-rindfleisch",
+   "titel": "Bratnudeln mit Rindfleisch",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Nudeln und Reis"
+   ],
+   "schnellfilter": [
+    "chinesisch"
+   ],
+   "chefkochId": "959951201595332"
+  },
+  {
+   "id": "gebratene-nudeln",
+   "titel": "Gebratene Nudeln",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Nudeln und Reis"
+   ],
+   "schnellfilter": [
+    "chinesisch"
+   ],
+   "chefkochId": "63051022929691"
+  },
+  {
+   "id": "udon-nudeln-mit-rindfleisch-pak-choi-und-roestzwiebeln",
+   "titel": "Udon Nudeln mit Rindfleisch, Pak Choi und Röstzwiebeln",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Nudeln und Reis"
+   ],
+   "schnellfilter": [
+    "japanisch"
+   ],
+   "chefkochId": "4437081783602919"
+  },
+  {
+   "id": "pikante-thai-suppe-mit-kokos-und-huehnchen",
+   "titel": "Pikante Thai-Suppe mit Kokos und Hühnchen",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Suppen"
+   ],
+   "schnellfilter": [
+    "thai"
+   ],
+   "chefkochId": "1651831272990064"
+  },
+  {
+   "id": "ramen-japanische-nudelsuppe-mit-huehnerbruehe-und-schweinefi",
+   "titel": "Ramen – Japanische Nudelsuppe mit Hühnerbrühe und Schweinefilet",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Suppen"
+   ],
+   "schnellfilter": [
+    "japanisch"
+   ],
+   "chefkochId": "1804511291817891"
+  },
+  {
+   "id": "die-echte-sauce-bolognese",
+   "titel": "Die echte Sauce Bolognese",
+   "kapitel": "Pasta",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "772011180069862"
+  },
+  {
+   "id": "penne-al-arrabbiata-vegetarisch",
+   "titel": "Penne al Arrabbiata vegetarisch",
+   "kapitel": "Pasta",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "416831132103003"
+  },
+  {
+   "id": "spaghetti-carbonara",
+   "titel": "Spaghetti Carbonara",
+   "kapitel": "Pasta",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "1491131254215808"
+  },
+  {
+   "id": "studenten-arrabiata",
+   "titel": "Studenten-Arrabiata",
+   "kapitel": "Pasta",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "979411203499119"
+  },
+  {
+   "id": "zucchini-carbonara",
+   "titel": "Zucchini-Carbonara",
+   "kapitel": "Pasta",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "2520671395239756"
+  },
+  {
+   "id": "der-beste-pizzateig",
+   "titel": "Der beste Pizzateig",
+   "kapitel": "Pizza",
+   "gruppe": [
+    "Teige"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1151011221381450"
+  },
+  {
+   "id": "italienischer-pizzateig",
+   "titel": "Italienischer Pizzateig",
+   "kapitel": "Pizza",
+   "gruppe": [
+    "Teige"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "716331174378295"
+  },
+  {
+   "id": "pizzateig-neapolitanisch",
+   "titel": "Neapolitanischer Pizzateig",
+   "kapitel": "Pizza",
+   "gruppe": [
+    "Teige"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null
+  },
+  {
+   "id": "schnelle-calzone",
+   "titel": "Schnelle Calzone",
+   "kapitel": "Pizza",
+   "gruppe": [
+    "Pizza und Calzone"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1074391213109303"
+  },
+  {
+   "id": "die-besten-pizzabroetchen-aller-zeiten",
+   "titel": "Die besten Pizzabrötchen aller Zeiten",
+   "kapitel": "Pizza",
+   "gruppe": [
+    "Pizzabrötchen"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "740511176724575"
+  },
+  {
+   "id": "pizzabroetchen-aufstrich",
+   "titel": "Pizzabrötchen-Aufstrich",
+   "kapitel": "Pizza",
+   "gruppe": [
+    "Pizzabrötchen"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "643891165491889"
+  },
+  {
+   "id": "superschnelle-pizzabroetchen",
+   "titel": "Superschnelle Pizzabrötchen",
+   "kapitel": "Pizza",
+   "gruppe": [
+    "Pizzabrötchen"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "432351134416557"
+  },
+  {
+   "id": "flammkuchen-elsaesser-art-suess-oder-herzhaft",
+   "titel": "Flammkuchen Elsässer Art, süß oder herzhaft",
+   "kapitel": "Pizza",
+   "gruppe": [
+    "Flammkuchen"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1108021216887354"
+  },
+  {
+   "id": "schneller-flammkuchen",
+   "titel": "Schneller Flammkuchen",
+   "kapitel": "Pizza",
+   "gruppe": [
+    "Flammkuchen"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1107291216818673"
+  },
+  {
+   "id": "angeliques-schneller-nudelauflauf",
+   "titel": "Angeliques schneller Nudelauflauf",
+   "kapitel": "Aufläufe",
+   "gruppe": [
+    "Nudelaufläufe"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "432071134395796"
+  },
+  {
+   "id": "bester-vegetarischer-nudelauflauf",
+   "titel": "Bester vegetarischer Nudelauflauf",
+   "kapitel": "Aufläufe",
+   "gruppe": [
+    "Nudelaufläufe"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "802701184066929"
+  },
+  {
+   "id": "cremiger-nudelauflauf-mit-tomaten-und-mozzarella",
+   "titel": "Cremiger Nudelauflauf mit Tomaten und Mozzarella",
+   "kapitel": "Aufläufe",
+   "gruppe": [
+    "Nudelaufläufe"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2352371374010722"
+  },
+  {
+   "id": "nudelauflauf-hawaii",
+   "titel": "Nudelauflauf 'Hawaii'",
+   "kapitel": "Aufläufe",
+   "gruppe": [
+    "Nudelaufläufe"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1777461287662469"
+  },
+  {
+   "id": "nudelauflauf-bolognese",
+   "titel": "Nudelauflauf Bolognese",
+   "kapitel": "Aufläufe",
+   "gruppe": [
+    "Nudelaufläufe"
+   ],
+   "schnellfilter": [
+    "hack"
+   ],
+   "chefkochId": "1522151257432676"
+  },
+  {
+   "id": "nudelauflauf-mit-spinat-und-lachs",
+   "titel": "Nudelauflauf mit Spinat und Lachs",
+   "kapitel": "Aufläufe",
+   "gruppe": [
+    "Nudelaufläufe"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "97851038758685"
+  },
+  {
+   "id": "strassburger-auflauf",
+   "titel": "Straßburger Auflauf",
+   "kapitel": "Aufläufe",
+   "gruppe": [
+    "Nudelaufläufe"
+   ],
+   "schnellfilter": [
+    "hack"
+   ],
+   "chefkochId": "701911172819472"
+  },
+  {
+   "id": "lasagne",
+   "titel": "Lasagne",
+   "kapitel": "Aufläufe",
+   "gruppe": [
+    "Lasagne"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "745721177147257"
+  },
+  {
+   "id": "lasagne-bolognese",
+   "titel": "Lasagne Bolognese",
+   "kapitel": "Aufläufe",
+   "gruppe": [
+    "Lasagne"
+   ],
+   "schnellfilter": [
+    "hack"
+   ],
+   "chefkochId": "1112181217260303"
+  },
+  {
+   "id": "zucchini-lasagne",
+   "titel": "Zucchini-Lasagne",
+   "kapitel": "Aufläufe",
+   "gruppe": [
+    "Lasagne"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1616691268862802"
+  },
+  {
+   "id": "griechischer-zucchini-auflauf-mit-feta",
+   "titel": "Griechischer Zucchini-Auflauf mit Feta",
+   "kapitel": "Aufläufe",
+   "gruppe": [
+    "Gemüse"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2419101381852132"
+  },
+  {
+   "id": "jaegerschnitzel-auflauf",
+   "titel": "Jägerschnitzel - Auflauf",
+   "kapitel": "Aufläufe",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "202441085579469"
+  },
+  {
+   "id": "vegetarische-frikadellen-bouletten",
+   "titel": "Vegetarische Frikadellen (Bouletten)",
+   "kapitel": "Vegetarisch",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "2039111330296118"
+  },
+  {
+   "id": "aioli-2",
+   "titel": "Aioli",
+   "kapitel": "Dips, Dressings und Soßen",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "812781185518622"
+  },
+  {
+   "id": "aioli",
+   "titel": "Aioli",
+   "kapitel": "Dips, Dressings und Soßen",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "372401122971871"
+  },
+  {
+   "id": "die-wohl-schnellste-aioli-der-welt",
+   "titel": "Die wohl schnellste Aioli der Welt",
+   "kapitel": "Dips, Dressings und Soßen",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "1572031264751267"
+  },
+  {
+   "id": "griechisches-tzatziki",
+   "titel": "Griechisches Tzatziki",
+   "kapitel": "Dips, Dressings und Soßen",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "769981179843344"
+  },
+  {
+   "id": "leckeres-salatdressing-fuer-alle-blattsalate",
+   "titel": "Leckeres Salatdressing für alle Blattsalate",
+   "kapitel": "Dips, Dressings und Soßen",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "1894371308556487"
+  },
+  {
+   "id": "salatdressing",
+   "titel": "Salatdressing",
+   "kapitel": "Dips, Dressings und Soßen",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "1622011269419762"
+  },
+  {
+   "id": "sour-cream",
+   "titel": "Sour Cream",
+   "kapitel": "Dips, Dressings und Soßen",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "63881023445091"
+  },
+  {
+   "id": "sour-cream-nach-steakhaus-art",
+   "titel": "Sour Cream nach Steakhaus Art",
+   "kapitel": "Dips, Dressings und Soßen",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "1123911218705089"
+  },
+  {
+   "id": "die-perfekten-hamburgerbroetchen",
+   "titel": "Die perfekten Hamburgerbrötchen",
+   "kapitel": "Teig- und Backwaren",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "2642351415194117"
+  },
+  {
+   "id": "kaesekuchen-mit-kirschen-und-streuseln",
+   "titel": "Käsekuchen mit Kirschen und Streuseln",
+   "kapitel": "Kuchen und Teilchen",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "1459701250865109"
+  },
+  {
+   "id": "nussecken-2",
+   "titel": "Nussecken",
+   "kapitel": "Kuchen und Teilchen",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "43751014909800"
+  },
+  {
+   "id": "nussecken",
+   "titel": "Nussecken",
+   "kapitel": "Kuchen und Teilchen",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "1256021231072628"
+  },
+  {
+   "id": "nutella-kirsch-kaesekuchen",
+   "titel": "Nutella - Kirsch - Käsekuchen",
+   "kapitel": "Kuchen und Teilchen",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "1702781279004284"
+  },
+  {
+   "id": "alt-wiener-apfelstrudel",
+   "titel": "Alt-Wiener Apfelstrudel",
+   "kapitel": "Desserts",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "1550611262213964"
+  },
+  {
+   "id": "beeren-tiramisu",
+   "titel": "Beeren Tiramisu",
+   "kapitel": "Desserts",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "106951044973410"
+  },
+  {
+   "id": "erdbeer-tiramisu",
+   "titel": "Erdbeer-Tiramisu",
+   "kapitel": "Desserts",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "1033988711441"
+  },
+  {
+   "id": "tiramisu",
+   "titel": "Tiramisu",
+   "kapitel": "Desserts",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "145211062852561"
+  },
+  {
+   "id": "cuba-libre",
+   "titel": "Cuba Libre",
+   "kapitel": "Drinks",
+   "gruppe": [],
+   "schnellfilter": [],
+   "chefkochId": "198201083776458"
+  },
+  {
+   "id": "gyros-gewuerz-selber-machen",
+   "titel": "Gyros-Gewürz selber machen",
+   "kapitel": "Gewürze",
+   "gruppe": [
+    "Gewürzmischungen"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null
+  },
+  {
+   "id": "gyros-gewuerz-fertigmischungen",
+   "titel": "Gyros-Gewürz: Fertigmischungen",
+   "kapitel": "Gewürze",
+   "gruppe": [
+    "Gewürzmischungen"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null
+  }
+ ]
+}

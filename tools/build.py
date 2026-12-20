@@ -144,6 +144,28 @@ def druck(eintraege, stand):
 <section class=vorwort><h1>So ist dieses Buch aufgebaut</h1><p>Jedes Rezept beginnt mit einer kurzen Beschreibung und einer Leiste mit Portionen, Zeiten und Schwierigkeit. Links stehen die Zutaten in der Reihenfolge, in der sie gebraucht werden, rechts die nummerierten Arbeitsschritte. Darunter erklärt „Warum es funktioniert“ die Technik dahinter: Wer das Warum kennt, kann ein Rezept sicher abwandeln.</p><p>Vor dem Kochen einmal ganz durchlesen, alle Zutaten abwiegen und bereitstellen (Mise en place). Temperaturen gelten für Ober-/Unterhitze, wenn nicht anders angegeben. Die Kapitel Grundlagen und Anhang sammeln Wissen, das für viele Rezepte gilt.</p></section>
 {inhalt}<section class=register id=register><h1>Register nach Zutaten</h1><ul>{register}</ul></section></body></html>"""
 
+def rubriken_schreiben(eintraege, stand):
+    """docs/rubriken.json: Struktur (Kapitel > Gruppen) und Zuordnung je Rezept, für andere Apps (To-Do-App, Chefkoch-Sammlungen)."""
+    import re as _re
+    kap = []
+    for k in KAPITEL:
+        rez = sorted([x for x in eintraege if x.get("kapitel") == k and x["art"] == "rezept"], key=lambda x: (x.get("rs", 0), x["titel"]))
+        gruppen = []
+        for x in rez:
+            g = " › ".join(x.get("gruppe") or [])
+            if g and g not in gruppen: gruppen.append(g)
+        kap.append({"kapitel": k, "rezepte": len(rez), "gruppen": gruppen, "angelegteGruppen": GRUPPEN.get(k, [])})
+    zuordnung = []
+    for x in sorted([x for x in eintraege if x["art"] == "rezept"], key=lambda x: (KAPITEL.index(x["kapitel"]), x.get("rs", 0), x["titel"])):
+        m = _re.search(r"/rezepte/(\d+)/", (x.get("chefkoch") or {}).get("url", ""))
+        zuordnung.append({"id": x["id"], "titel": x["titel"], "kapitel": x["kapitel"], "gruppe": x.get("gruppe", []),
+                          "schnellfilter": [t for t in x.get("tags", []) if t.lower() in SCHNELLFILTER], "chefkochId": m.group(1) if m else None})
+    daten = {"stand": stand, "hinweis": "Erzeugt von tools/build.py aus rezepte/*.json. Kapitel > Gruppe > Untergruppe; Gruppe als Pfad. Schnellfilter sind Stichworte quer zu den Kapiteln.",
+             "schnellfilter": sorted(SCHNELLFILTER), "kapitel": kap, "zuordnung": zuordnung}
+    json.dump(daten, open(os.path.join(ROOT, "docs", "rubriken.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+SCHNELLFILTER = {"braten", "gulasch", "rouladen", "hack", "wild", "festtag", "party", "beilage", "thai", "chinesisch", "japanisch", "indisch", "vietnamesisch", "koreanisch"}
+
 def main():
     eintraege = lade("rezepte", "rezept") + lade("wissen", "wissen")
     gruppen_sortieren(eintraege)
@@ -156,6 +178,7 @@ def main():
     json.dump({"stand": stand, "kapitel": KAPITEL, "chefkochAnzahl": CHEFKOCH_ANZAHL, "eintraege": eintraege},
               open(os.path.join(ROOT, "docs", "kochbuch.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(os.path.join(ROOT, "docs", "druck.html"), "w", encoding="utf-8").write(druck(eintraege, stand))
+    rubriken_schreiben(eintraege, stand)
     print(f"{sum(x['art']=='rezept' for x in eintraege)} Rezepte, {sum(x['art']=='wissen' for x in eintraege)} Wissensseiten")
     if "--ohne-pdf" not in sys.argv:
         pdf_bauen()
