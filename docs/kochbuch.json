@@ -129,7 +129,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "aioli",
@@ -226,7 +227,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "alt-wiener-apfelstrudel",
@@ -384,7 +386,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "angeliques-schneller-nudelauflauf",
@@ -499,7 +502,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Nudelaufläufe"
+   "rubrik": "Nudelaufläufe",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "annas-rouladen-mit-seidenkloessen",
@@ -732,7 +736,8 @@
    ],
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Rind › Rouladen"
+   "rubrik": "Rind › Rouladen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "bauerntopf-2",
@@ -837,7 +842,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "bauerntopf",
@@ -959,7 +965,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "beeren-tiramisu",
@@ -1095,7 +1102,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "bester-vegetarischer-nudelauflauf",
@@ -1217,7 +1225,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Nudelaufläufe"
+   "rubrik": "Nudelaufläufe",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "bratnudeln-mit-rindfleisch",
@@ -1341,7 +1350,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Bratnudeln mit Rindfleisch“ von Engelmietz, chefkoch.de/rezepte/959951201595332. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 2,
-   "rubrik": "Nudeln und Reis"
+   "rubrik": "Nudeln und Reis",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "cremiger-nudelauflauf-mit-tomaten-und-mozzarella",
@@ -1488,7 +1498,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Nudelaufläufe"
+   "rubrik": "Nudelaufläufe",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "cuba-libre",
@@ -1574,7 +1585,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "deftige-gulaschsuppe",
@@ -1738,7 +1750,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Gulaschsuppen"
+   "rubrik": "Gulaschsuppen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "der-beste-pizzateig",
@@ -1869,7 +1882,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Teige"
+   "rubrik": "Teige",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "die-besten-pizzabroetchen-aller-zeiten",
@@ -1997,7 +2011,8 @@
    ],
    "art": "rezept",
    "rs": 2,
-   "rubrik": "Pizzabrötchen"
+   "rubrik": "Pizzabrötchen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "die-echte-sauce-bolognese",
@@ -2148,7 +2163,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "die-perfekten-hamburgerbroetchen",
@@ -2280,7 +2296,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "die-wohl-schnellste-aioli-der-welt",
@@ -2362,7 +2379,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "dornfelder-rouladen-im-roemertopf",
@@ -2498,7 +2516,8 @@
    ],
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Rind › Rouladen"
+   "rubrik": "Rind › Rouladen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "erdbeer-tiramisu",
@@ -2605,7 +2624,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "festliche-martins-oder-weihnachtsgans",
@@ -2795,7 +2815,8 @@
    ],
    "art": "rezept",
    "rs": 8,
-   "rubrik": "Geflügel › Gans und Ente"
+   "rubrik": "Geflügel › Gans und Ente",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "filettopf",
@@ -2957,7 +2978,8 @@
    ],
    "art": "rezept",
    "rs": 3,
-   "rubrik": "Schwein › Filet"
+   "rubrik": "Schwein › Filet",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "flammkuchen-elsaesser-art-suess-oder-herzhaft",
@@ -3128,7 +3150,8 @@
    ],
    "art": "rezept",
    "rs": 3,
-   "rubrik": "Flammkuchen"
+   "rubrik": "Flammkuchen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "gaensebraten-mit-niedrigtemperatur",
@@ -3252,7 +3275,8 @@
    ],
    "art": "rezept",
    "rs": 8,
-   "rubrik": "Geflügel › Gans und Ente"
+   "rubrik": "Geflügel › Gans und Ente",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "gebratene-nudeln",
@@ -3374,7 +3398,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Gebratene Nudeln“ von niciha, chefkoch.de/rezepte/63051022929691. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 2,
-   "rubrik": "Nudeln und Reis"
+   "rubrik": "Nudeln und Reis",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "gefluegelfond",
@@ -3486,7 +3511,8 @@
     "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Eigenes Rezept"
   },
   {
    "id": "gefuellte-baerlauch-haehnchen-rouladen",
@@ -3663,7 +3689,8 @@
    ],
    "art": "rezept",
    "rs": 5,
-   "rubrik": "Geflügel › Hähnchen"
+   "rubrik": "Geflügel › Hähnchen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "gefuellter-putenbraten-italienischer-art",
@@ -3835,7 +3862,8 @@
    ],
    "art": "rezept",
    "rs": 7,
-   "rubrik": "Geflügel › Pute"
+   "rubrik": "Geflügel › Pute",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "gefuellter-putenbraten-mit-kraeuter-kruste",
@@ -3986,7 +4014,8 @@
    ],
    "art": "rezept",
    "rs": 7,
-   "rubrik": "Geflügel › Pute"
+   "rubrik": "Geflügel › Pute",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "gemuese-nach-gonbao-art",
@@ -4131,7 +4160,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Gemüse nach Gonbao-Art“ von zuiko, chefkoch.de/rezepte/3676711553884546. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Wok und Pfanne"
+   "rubrik": "Wok und Pfanne",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "geschmorter-rinderbraten-in-suess-saurer-himbeersosse",
@@ -4262,7 +4292,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Rind › Braten"
+   "rubrik": "Rind › Braten",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "griechischer-zucchini-auflauf-mit-feta",
@@ -4398,7 +4429,8 @@
    ],
    "art": "rezept",
    "rs": 2,
-   "rubrik": "Gemüse"
+   "rubrik": "Gemüse",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "griechisches-tzatziki",
@@ -4499,7 +4531,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "gulaschsuppe-a-la-tick",
@@ -4673,7 +4706,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Gulaschsuppen"
+   "rubrik": "Gulaschsuppen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "gulaschsuppe-budapester-art",
@@ -4867,7 +4901,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Gulaschsuppen"
+   "rubrik": "Gulaschsuppen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "gulaschsuppe",
@@ -5019,7 +5054,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Gulaschsuppen"
+   "rubrik": "Gulaschsuppen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "gyros-gewuerz-fertigmischungen",
@@ -5072,7 +5108,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Gewürzmischungen"
+   "rubrik": "Gewürzmischungen",
+   "herkunft": "Herstellerangaben"
   },
   {
    "id": "gyros-gewuerz-selber-machen",
@@ -5171,7 +5208,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Gewürzmischungen"
+   "rubrik": "Gewürzmischungen",
+   "herkunft": "essen-und-trinken.de"
   },
   {
    "id": "gyros-selber-machen",
@@ -5300,7 +5338,8 @@
    ],
    "art": "rezept",
    "rs": 4,
-   "rubrik": "Schwein › Gyros"
+   "rubrik": "Schwein › Gyros",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "hack-kaese-porree-suppe",
@@ -5416,7 +5455,8 @@
    },
    "art": "rezept",
    "rs": 2,
-   "rubrik": "Weitere"
+   "rubrik": "Weitere",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "hackbraten-auf-italienische-art",
@@ -5557,7 +5597,8 @@
    ],
    "art": "rezept",
    "rs": 10,
-   "rubrik": "Hackfleisch › Hackbraten"
+   "rubrik": "Hackfleisch › Hackbraten",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "hackbraten-mit-kartoffeln-in-sahne",
@@ -5686,7 +5727,8 @@
    ],
    "art": "rezept",
    "rs": 10,
-   "rubrik": "Hackfleisch › Hackbraten"
+   "rubrik": "Hackfleisch › Hackbraten",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "hackbraten-roulade-mit-spinat",
@@ -5817,7 +5859,8 @@
    ],
    "art": "rezept",
    "rs": 10,
-   "rubrik": "Hackfleisch › Hackbraten"
+   "rubrik": "Hackfleisch › Hackbraten",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "hackbraten-supersaftig",
@@ -5975,7 +6018,8 @@
    ],
    "art": "rezept",
    "rs": 10,
-   "rubrik": "Hackfleisch › Hackbraten"
+   "rubrik": "Hackfleisch › Hackbraten",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "haehnchen-ananas-curry-mit-reis",
@@ -6107,7 +6151,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Hähnchen-Ananas-Curry mit Reis“ von Hot-as-Hell, chefkoch.de/rezepte/1069361212490339. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Currys"
+   "rubrik": "Currys",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "haehnchen-curry-lauch-suppe",
@@ -6268,7 +6313,8 @@
    },
    "art": "rezept",
    "rs": 2,
-   "rubrik": "Weitere"
+   "rubrik": "Weitere",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "haehnchen-suesssauer-wie-im-chinarestaurant",
@@ -6397,7 +6443,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Hähnchen süßsauer wie im Chinarestaurant“ von NatuerlichLecker, chefkoch.de/rezepte/2826671434712499. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Wok und Pfanne"
+   "rubrik": "Wok und Pfanne",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "haehnchenkeulen-mit-rosmarinkartoffeln",
@@ -6505,7 +6552,8 @@
    ],
    "art": "rezept",
    "rs": 6,
-   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel"
+   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "haehnchenkeulen-vom-blech",
@@ -6645,7 +6693,8 @@
    ],
    "art": "rezept",
    "rs": 6,
-   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel"
+   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "haehnchenschenkel-vom-blech",
@@ -6760,7 +6809,8 @@
    ],
    "art": "rezept",
    "rs": 6,
-   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel"
+   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "hirsch-schmorbraten",
@@ -6911,7 +6961,8 @@
    ],
    "art": "rezept",
    "rs": 13,
-   "rubrik": "Wild › Hirsch"
+   "rubrik": "Wild › Hirsch",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "italienischer-nudelsalat-mit-getrockneten-tomaten-und-schafs",
@@ -7044,7 +7095,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Nudelsalate"
+   "rubrik": "Nudelsalate",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "italienischer-pizzateig",
@@ -7146,7 +7198,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Teige"
+   "rubrik": "Teige",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "jaegerschnitzel-auflauf",
@@ -7313,7 +7366,8 @@
    },
    "art": "rezept",
    "rs": 3,
-   "rubrik": "Weitere"
+   "rubrik": "Weitere",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "japanischer-gegrillter-lachs-mit-teriyakisauce",
@@ -7434,7 +7488,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Japanischer gegrillter Lachs mit Teriyakisauce“ von Shimone, chefkoch.de/rezepte/322641114240712. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Wok und Pfanne"
+   "rubrik": "Wok und Pfanne",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "kaese-lauch-suppe-mit-hackfleisch",
@@ -7566,7 +7621,8 @@
    },
    "art": "rezept",
    "rs": 2,
-   "rubrik": "Weitere"
+   "rubrik": "Weitere",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "kaesekuchen-mit-kirschen-und-streuseln",
@@ -7729,7 +7785,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "klassisches-jaegerschnitzel",
@@ -7883,7 +7940,8 @@
    ],
    "art": "rezept",
    "rs": 2,
-   "rubrik": "Schwein"
+   "rubrik": "Schwein",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "knusprige-haehnchenkeulen-aus-dem-ofen",
@@ -8005,7 +8063,8 @@
    ],
    "art": "rezept",
    "rs": 6,
-   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel"
+   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "koenigsberger-klopse-2",
@@ -8225,7 +8284,8 @@
    ],
    "art": "rezept",
    "rs": 9,
-   "rubrik": "Hackfleisch"
+   "rubrik": "Hackfleisch",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "koenigsberger-klopse",
@@ -8371,7 +8431,8 @@
    ],
    "art": "rezept",
    "rs": 9,
-   "rubrik": "Hackfleisch"
+   "rubrik": "Hackfleisch",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "kuerbis-kartoffeln-und-haehnchenschenkel-aus-dem-backofen",
@@ -8507,7 +8568,8 @@
    ],
    "art": "rezept",
    "rs": 6,
-   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel"
+   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "lasagne-bolognese",
@@ -8690,7 +8752,8 @@
    ],
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Lasagne"
+   "rubrik": "Lasagne",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "lasagne",
@@ -8875,7 +8938,8 @@
    ],
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Lasagne"
+   "rubrik": "Lasagne",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "leckeres-salatdressing-fuer-alle-blattsalate",
@@ -8986,7 +9050,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "marinierter-putenbraten",
@@ -9111,7 +9176,8 @@
    ],
    "art": "rezept",
    "rs": 7,
-   "rubrik": "Geflügel › Pute"
+   "rubrik": "Geflügel › Pute",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "mediterraner-hackbraten-mit-oregano-kartoffeln",
@@ -9277,7 +9343,8 @@
    ],
    "art": "rezept",
    "rs": 10,
-   "rubrik": "Hackfleisch › Hackbraten"
+   "rubrik": "Hackfleisch › Hackbraten",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "mediterraner-nudelsalat-mit-rucola",
@@ -9419,7 +9486,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Nudelsalate"
+   "rubrik": "Nudelsalate",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "meine-koenigsberger-klopse",
@@ -9554,7 +9622,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Meine Königsberger Klopse“ von Dine, chefkoch.de/rezepte/27131006360850. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 9,
-   "rubrik": "Hackfleisch"
+   "rubrik": "Hackfleisch",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "moehren-und-kartoffeln-untereinander-rheinische-art",
@@ -9675,7 +9744,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "moehren-untereinander",
@@ -9771,7 +9841,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "murmels-nudelsalat",
@@ -9912,7 +9983,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Nudelsalate"
+   "rubrik": "Nudelsalate",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "nudelauflauf-bolognese",
@@ -10076,7 +10148,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Nudelaufläufe"
+   "rubrik": "Nudelaufläufe",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "nudelauflauf-hawaii",
@@ -10210,7 +10283,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Nudelaufläufe"
+   "rubrik": "Nudelaufläufe",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "nudelauflauf-mit-spinat-und-lachs",
@@ -10332,7 +10406,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Nudelaufläufe"
+   "rubrik": "Nudelaufläufe",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "nudelsalat-auf-italienisch",
@@ -10487,7 +10562,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Nudelsalate"
+   "rubrik": "Nudelsalate",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "nussecken-2",
@@ -10635,7 +10711,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "nussecken",
@@ -10799,7 +10876,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "nutella-kirsch-kaesekuchen",
@@ -10955,7 +11033,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "ofen-frikadellen",
@@ -11062,7 +11141,8 @@
    ],
    "art": "rezept",
    "rs": 9,
-   "rubrik": "Hackfleisch"
+   "rubrik": "Hackfleisch",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "omas-beste-frikadellen",
@@ -11228,7 +11308,8 @@
    ],
    "art": "rezept",
    "rs": 9,
-   "rubrik": "Hackfleisch"
+   "rubrik": "Hackfleisch",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "partysuppe-a-la-karin",
@@ -11374,7 +11455,8 @@
    ],
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Partysuppen"
+   "rubrik": "Partysuppen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "partysuppe-a-la-maike",
@@ -11565,7 +11647,8 @@
    ],
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Partysuppen"
+   "rubrik": "Partysuppen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "penne-al-arrabbiata-vegetarisch",
@@ -11691,7 +11774,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "pfannengyros",
@@ -11822,7 +11906,8 @@
    ],
    "art": "rezept",
    "rs": 4,
-   "rubrik": "Schwein › Gyros"
+   "rubrik": "Schwein › Gyros",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "pikante-thai-suppe-mit-kokos-und-huehnchen",
@@ -11982,7 +12067,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Pikante Thai-Suppe mit Kokos und Hühnchen“ von mila_d, chefkoch.de/rezepte/1651831272990064. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 3,
-   "rubrik": "Suppen"
+   "rubrik": "Suppen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "pizza-partysuppe",
@@ -12155,7 +12241,8 @@
    ],
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Partysuppen"
+   "rubrik": "Partysuppen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "pizzabroetchen-aufstrich",
@@ -12259,7 +12346,8 @@
    ],
    "art": "rezept",
    "rs": 2,
-   "rubrik": "Pizzabrötchen"
+   "rubrik": "Pizzabrötchen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "pizzateig-neapolitanisch",
@@ -12349,7 +12437,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Teige"
+   "rubrik": "Teige",
+   "herkunft": "Eigenes Rezept"
   },
   {
    "id": "pulled-pork",
@@ -12494,7 +12583,8 @@
    ],
    "art": "rezept",
    "rs": 2,
-   "rubrik": "Schwein"
+   "rubrik": "Schwein",
+   "herkunft": "Eigenes Rezept"
   },
   {
    "id": "putenbraten-easy-going",
@@ -12621,7 +12711,8 @@
    ],
    "art": "rezept",
    "rs": 7,
-   "rubrik": "Geflügel › Pute"
+   "rubrik": "Geflügel › Pute",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "ramen-japanische-nudelsuppe-mit-huehnerbruehe-und-schweinefi",
@@ -12826,7 +12917,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Ramen – Japanische Nudelsuppe mit Hühnerbrühe und Schweinefilet“ von dynamind, chefkoch.de/rezepte/1804511291817891. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 3,
-   "rubrik": "Suppen"
+   "rubrik": "Suppen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "rehkeule-aus-dem-gaensebraeter-nach-veras-art",
@@ -12976,7 +13068,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule aus dem Gänsebräter nach Veras Art“ von nanou5, chefkoch.de/rezepte/1828461296416957. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 12,
-   "rubrik": "Wild › Reh › Rehkeule"
+   "rubrik": "Wild › Reh › Rehkeule",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "rehkeule-in-backpflaumensosse",
@@ -13122,7 +13215,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule in Backpflaumensoße“ von mellig, chefkoch.de/rezepte/894391194947094. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 12,
-   "rubrik": "Wild › Reh › Rehkeule"
+   "rubrik": "Wild › Reh › Rehkeule",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "rehkeule-mit-rotweinsauce",
@@ -13259,7 +13353,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule mit Rotweinsauce“ von hacki2106, chefkoch.de/rezepte/839211188979028. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 12,
-   "rubrik": "Wild › Reh › Rehkeule"
+   "rubrik": "Wild › Reh › Rehkeule",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "rehruecken-ausgeloest",
@@ -13473,7 +13568,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehrücken ausgelöst“ von schrat, chefkoch.de/rezepte/485281142608656. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 11,
-   "rubrik": "Wild › Reh"
+   "rubrik": "Wild › Reh",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "rinderbraten-ganz-einfach",
@@ -13585,7 +13681,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Rind › Braten"
+   "rubrik": "Rind › Braten",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "rinderbraten-in-rotwein",
@@ -13726,7 +13823,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Rind › Braten"
+   "rubrik": "Rind › Braten",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "rinderbraten-mit-balsamico-rotwein-sauce",
@@ -13860,7 +13958,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Rind › Braten"
+   "rubrik": "Rind › Braten",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "rinderbraten-mit-rotweinsauce",
@@ -14001,7 +14100,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Rind › Braten"
+   "rubrik": "Rind › Braten",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "roros-gyros-im-fladenbrot-mit-tzatzki-zwiebeln-und-krautsala",
@@ -14249,7 +14349,8 @@
    ],
    "art": "rezept",
    "rs": 4,
-   "rubrik": "Schwein › Gyros"
+   "rubrik": "Schwein › Gyros",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "rouladen-in-rotweinsauce",
@@ -14399,7 +14500,8 @@
    ],
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Rind › Rouladen"
+   "rubrik": "Rind › Rouladen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "rouladen",
@@ -14535,7 +14637,8 @@
    ],
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Rind › Rouladen"
+   "rubrik": "Rind › Rouladen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "salatdressing",
@@ -14637,7 +14740,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "schinken-hack-rouladen",
@@ -14775,7 +14879,8 @@
    ],
    "art": "rezept",
    "rs": 9,
-   "rubrik": "Hackfleisch"
+   "rubrik": "Hackfleisch",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "schnelle-calzone",
@@ -14909,7 +15014,8 @@
    ],
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Pizza und Calzone"
+   "rubrik": "Pizza und Calzone",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "schneller-flammkuchen",
@@ -15035,7 +15141,8 @@
    ],
    "art": "rezept",
    "rs": 3,
-   "rubrik": "Flammkuchen"
+   "rubrik": "Flammkuchen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "schnitzel-nach-wiener-art",
@@ -15139,7 +15246,8 @@
    ],
    "art": "rezept",
    "rs": 2,
-   "rubrik": "Schwein"
+   "rubrik": "Schwein",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "schweinefilet-im-speckmantel",
@@ -15258,7 +15366,8 @@
    ],
    "art": "rezept",
    "rs": 3,
-   "rubrik": "Schwein › Filet"
+   "rubrik": "Schwein › Filet",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "schweinefleisch-suesssauer",
@@ -15445,7 +15554,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Schweinefleisch süßsauer“ von Seide, chefkoch.de/rezepte/44421015087957. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Wok und Pfanne"
+   "rubrik": "Wok und Pfanne",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "schweinemedaillons-im-speckmantel",
@@ -15549,7 +15659,8 @@
    ],
    "art": "rezept",
    "rs": 3,
-   "rubrik": "Schwein › Filet"
+   "rubrik": "Schwein › Filet",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "sour-cream-nach-steakhaus-art",
@@ -15659,7 +15770,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "sour-cream",
@@ -15768,7 +15880,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "spaghetti-carbonara",
@@ -15867,7 +15980,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "spitzkohl-curry",
@@ -16009,7 +16123,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Spitzkohl-Curry“ von ars_vivendi, chefkoch.de/rezepte/2033501329494843. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Currys"
+   "rubrik": "Currys",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "strassburger-auflauf",
@@ -16143,7 +16258,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Nudelaufläufe"
+   "rubrik": "Nudelaufläufe",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "studenten-arrabiata",
@@ -16246,7 +16362,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "studenten-gyros",
@@ -16423,7 +16540,8 @@
    ],
    "art": "rezept",
    "rs": 4,
-   "rubrik": "Schwein › Gyros"
+   "rubrik": "Schwein › Gyros",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "superschnelle-pizzabroetchen",
@@ -16543,7 +16661,8 @@
    ],
    "art": "rezept",
    "rs": 2,
-   "rubrik": "Pizzabrötchen"
+   "rubrik": "Pizzabrötchen",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "thai-curry-erdnuss-kokos-huehnchen",
@@ -16703,7 +16822,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Currys"
+   "rubrik": "Currys",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "thai-curry-huhn-erdnuss",
@@ -16892,7 +17012,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Currys"
+   "rubrik": "Currys",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "thai-curry",
@@ -17042,7 +17163,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Currys"
+   "rubrik": "Currys",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "thai-red-curry-fuer-mehrere-variationen",
@@ -17188,7 +17310,8 @@
    ],
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Currys"
+   "rubrik": "Currys",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "tiramisu",
@@ -17286,7 +17409,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "udon-nudeln-mit-rindfleisch-pak-choi-und-roestzwiebeln",
@@ -17401,7 +17525,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Udon Nudeln mit Rindfleisch, Pak Choi und Röstzwiebeln“ von felix_scheel_1, chefkoch.de/rezepte/4437081783602919. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 2,
-   "rubrik": "Nudeln und Reis"
+   "rubrik": "Nudeln und Reis",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "ungarisches-gulasch-poerkoelt",
@@ -17547,7 +17672,8 @@
    ],
    "art": "rezept",
    "rs": 2,
-   "rubrik": "Schwein"
+   "rubrik": "Schwein",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "veganes-soja-chicken-korma",
@@ -17715,7 +17841,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Veganes Soja-\"Chicken\"-Korma“ von Aerenchym, chefkoch.de/rezepte/3274371486501413. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 0,
-   "rubrik": "Currys"
+   "rubrik": "Currys",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "vegetarische-frikadellen-bouletten",
@@ -17823,7 +17950,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "wildschweingulasch",
@@ -17992,7 +18120,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Wildschweingulasch“ von petraehm, chefkoch.de/rezepte/1498571255339854. Schritte in eigenen Worten.",
    "art": "rezept",
    "rs": 14,
-   "rubrik": "Wild › Wildschwein"
+   "rubrik": "Wild › Wildschwein",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "zucchini-carbonara",
@@ -18120,7 +18249,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Chefkoch"
   },
   {
    "id": "zucchini-lasagne",
@@ -18278,7 +18408,8 @@
    ],
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Lasagne"
+   "rubrik": "Lasagne",
+   "herkunft": "Chefkoch"
   },
   {
    "id": "kerntemperaturen",
@@ -18427,7 +18558,8 @@
     }
    ],
    "art": "wissen",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Eigenes Rezept"
   },
   {
    "id": "masse-und-gewichte",
@@ -18540,7 +18672,8 @@
     }
    ],
    "art": "wissen",
-   "rs": 0
+   "rs": 0,
+   "herkunft": "Eigenes Rezept"
   }
  ]
 }

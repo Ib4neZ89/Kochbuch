@@ -18,3 +18,5 @@ Fortschritt Session „Kochbuch“ (Rezepte, Kochgrundlagen, Grill, Fleischer, B
 ## Regelmäßiger Chefkoch-Abruf (Anweisung Benutzer, 20.12.2026)
 - Alle 7 Tage bei der Session „Chefkoch Datenabruf“ einen neuen Abruf der Chefkoch-Sammlungen anfragen (geplante Aufgabe „Chefkoch-Abruf anfragen“, sonntags 9:36 Uhr).
 - Nach jedem Abruf: neue und geänderte Rezepte übernehmen und prüfen, ob Kapitel, Gruppen und Untergruppen angepasst werden müssen; dabei gilt die Regel „Einordnung neuer Rezepte“ oben.
+- Wird die Struktur angepasst oder werden Rezepte neu eingeordnet: der Session „Chefkoch Datenabruf“ die Änderung und die betroffenen Zuordnungen (Chefkoch-ID | Kapitel › Gruppe | Schnellfilter) schicken, damit sie es auf Chefkoch überträgt.
+- Dieselbe Information (geänderte Struktur, neue Rezepte, Zuordnungen) geht auch an die Session „To Do List App Development“, damit sie nachziehen kann (Anweisung Benutzer, 20.12.2026; Ausnahme von der Pause oben, nur für diese Information).

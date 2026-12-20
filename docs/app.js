@@ -123,6 +123,21 @@ function vorratsTreffer(r, begriffe) {
 // Schnellfilter: Gerichtsart und Küche (Rezept-tags); erscheinen nur, wenn ein Rezept das Stichwort trägt
 const SCHNELL = ['Braten', 'Gulasch', 'Rouladen', 'Hack', 'Wild', 'Festtag', 'Party', 'Beilage', 'Thai', 'Chinesisch', 'Japanisch', 'Indisch', 'Vietnamesisch', 'Koreanisch'];
 let stichwort = '';
+// Detailansicht je Kapitel (aufklappbar): Anzahl je Gruppe, Herkunft der Rezepte und Bilder
+function kapDetail(k) {
+  const alle = daten.eintraege.filter(x => x.kapitel === k);
+  const rez = alle.filter(x => x.art === 'rezept');
+  const zaehl = (l, f) => Object.entries(l.reduce((m, x) => { const v = f(x); if (v) m[v] = (m[v] || 0) + 1; return m; }, {})).sort((a, b) => b[1] - a[1]);
+  const rang = Object.fromEntries(rez.map(x => [x.rubrik || '', x.rs || 0]));
+  const gruppen = zaehl(rez, x => x.rubrik || '').sort((a, b) => rang[a[0]] - rang[b[0]]);
+  const herkunft = zaehl(rez, x => x.herkunft || 'Sonstige');
+  const bilder = zaehl(rez, x => x.bild ? (x.bild.ki ? 'KI-generiert' : 'Foto mit Lizenz (Wikimedia Commons)') : 'ohne Bild');
+  const ck = (daten.chefkochAnzahl || {})[k];
+  const li = l => l.map(([a, n]) => `<li>${esc(a)}: <b>${n}</b></li>`).join('');
+  return `<details class="kapdetail"><summary>Details</summary><p>${alle.length} ${alle.length === 1 ? 'Eintrag' : 'Einträge'}${rez.length !== alle.length ? `, davon ${rez.length} Rezepte` : ''}${ck ? ` · in der Chefkoch-Sammlung: ${ck}` : ''}</p>`
+    + (gruppen.length > 1 || (gruppen[0] && gruppen[0][0]) ? `<h4>Gruppen</h4><ul>${li(gruppen)}</ul>` : '')
+    + `<h4>Herkunft</h4><ul>${li(herkunft)}</ul><h4>Bilder</h4><ul>${li(bilder)}</ul></details>`;
+}
 function liste() {
   const q = norm(suche);
   const begriffe = vorrat.split(/[,;\n]+/).map(t => norm(t.trim())).filter(t => t.length >= 3);
@@ -138,7 +153,7 @@ function liste() {
   let html = `<h1>Unser Kochbuch</h1><p class="sub">${daten.eintraege.filter(x => x.art === 'rezept').length} Rezepte · Stand ${esc(daten.stand)}</p>
   <input class="suche" id="suche" type="search" placeholder="Rezept oder Zutat suchen …" value="${esc(suche)}" aria-label="Suche">
   <div class="kacheln">${['Alle', ...daten.kapitel].map(k => { const n = k === 'Alle' ? daten.eintraege.length : daten.eintraege.filter(x => x.kapitel === k).length, ck = (daten.chefkochAnzahl || {})[k];
-    return `<button class="kachel${n ? '' : ' leer'}" data-k="${esc(k)}" aria-pressed="${k === filter}"><span class="ic" aria-hidden="true">${kapIcon(k)}</span><b>${esc(k)}</b><small>${ck ? `${n} hier · ${ck} bei Chefkoch` : n ? n + (n === 1 ? ' Eintrag' : ' Einträge') : 'noch leer'}</small></button>`; }).join('')}</div>
+    return `<button class="kachel${n ? '' : ' leer'}" data-k="${esc(k)}" aria-pressed="${k === filter}"><span class="ic" aria-hidden="true">${kapIcon(k)}</span><b>${esc(k)}</b><small>${(() => { const r = daten.eintraege.filter(x => (k === 'Alle' || x.kapitel === k) && x.art === 'rezept').length, w = n - r; return n ? [r ? r + (r === 1 ? ' Rezept' : ' Rezepte') : '', w ? w + (w === 1 ? ' Wissensseite' : ' Wissensseiten') : ''].filter(Boolean).join(' · ') : 'noch leer'; })()}</small></button>`; }).join('')}</div>
   <div class="chips filter"><button class="chip" id="fFav" aria-pressed="${nurFav}">★ Gemerkt</button>${SCHNELL.filter(w => daten.eintraege.some(x => (x.tags || []).some(t => norm(t) === norm(w)))).map(w => `<button class="chip" data-w="${esc(w)}" aria-pressed="${stichwort === w}">${esc(w)}</button>`).join('')}${[30, 60].map(m => `<button class="chip" data-z="${m}" aria-pressed="${maxZeit === m}">bis ${m} min</button>`).join('')}${alleAllergene.map(a => `<button class="chip" data-a="${esc(a)}" aria-pressed="${ohne.has(a)}">ohne ${esc(a)}</button>`).join('')}</div>
   ${ohne.size ? '<p class="hinweis">Rezepte ohne hinterlegte Allergene sind ausgeblendet.</p>' : ''}
   <details class="vorrat" ${vorrat ? 'open' : ''}><summary>Was kann ich kochen?</summary><label for="vorrat">Was ist da? Zutaten mit Komma trennen. Salz, Pfeffer, Zucker, Öl und Wasser zählen als Vorrat.</label><input class="suche" id="vorrat" placeholder="z. B. Hähnchen, Paprika, Reis" value="${esc(vorrat)}"></details>`;
@@ -149,7 +164,7 @@ function liste() {
   if (!treffer.length) html += `<p class="leer">Nichts gefunden. Anderen Begriff versuchen oder Filter zurücksetzen.</p>`;
   for (const k of daten.kapitel) {
     const t = treffer.filter(x => x.kapitel === k).sort((a, b) => (a.rs || 0) - (b.rs || 0) || a.titel.localeCompare(b.titel, 'de'));
-    if (t.length) html += `<section class="kap"><h2>${esc(k)}</h2>${t.map((x, n) => (x.rubrik && x.rubrik !== t[n - 1]?.rubrik ? `<h3 class="rubrik">${esc(x.rubrik)}</h3>` : '') + zeile(x)).join('')}</section>`;
+    if (t.length) html += `<section class="kap"><h2>${esc(k)}</h2>${kapDetail(k)}${t.map((x, n) => (x.rubrik && x.rubrik !== t[n - 1]?.rubrik ? `<h3 class="rubrik">${esc(x.rubrik)}</h3>` : '') + zeile(x)).join('')}</section>`;
   }
   app.innerHTML = html;
   const fokus = (id, v) => { const n = document.getElementById(id); n.focus(); n.setSelectionRange(v, v); };

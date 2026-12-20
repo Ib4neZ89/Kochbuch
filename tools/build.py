@@ -147,6 +147,10 @@ def druck(eintraege, stand):
 def main():
     eintraege = lade("rezepte", "rezept") + lade("wissen", "wissen")
     gruppen_sortieren(eintraege)
+    for x in eintraege:  # Herkunft für die Detailansicht
+        q = x.get("quelle", "")
+        x["herkunft"] = ("Chefkoch" if x.get("chefkoch") or "chefkoch" in q.lower() else "essen-und-trinken.de" if "essen-und-trinken" in q
+                         else "Herstellerangaben" if "Etikett" in q or "Produktseite" in q else "Eigenes Rezept" if "Claude" in q or not q else "Sonstige")
     stand = datetime.date.today().strftime("%d.%m.%Y")
     os.makedirs(os.path.join(ROOT, "docs"), exist_ok=True)
     json.dump({"stand": stand, "kapitel": KAPITEL, "chefkochAnzahl": CHEFKOCH_ANZAHL, "eintraege": eintraege},

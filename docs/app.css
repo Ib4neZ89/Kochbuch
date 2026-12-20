@@ -118,3 +118,5 @@ td:last-child,th:last-child{text-align:right;white-space:nowrap}
 .kachel.leer{opacity:.6}.kachel.leer[aria-pressed=true]{opacity:1}
 .bildnachweis{font-family:Inter,system-ui,sans-serif;font-size:11px;color:var(--mut);margin:-8px 0 12px}.bildnachweis a{color:inherit}
 .fotoknopf[hidden]{display:none}
+
+.kapdetail{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--mut);margin:0 0 8px}.kapdetail summary{cursor:pointer;font-size:12px;display:inline-block;padding:2px 0}.kapdetail p{margin:6px 0}.kapdetail h4{font-size:12px;margin:8px 0 2px;color:var(--ink,inherit)}.kapdetail ul{margin:0;padding-left:18px}
