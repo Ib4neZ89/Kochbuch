@@ -2,7 +2,7 @@
   "id": "gyros-selber-machen",
   "titel": "Gyros selber machen",
   "untertitel": "Würzig mariniertes Pfannengyros wie beim Griechen",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Schweineschnitzel in Streifen, mit Kreuzkümmel, Majoran, Thymian, Paprika, Zitrone und Olivenöl mariniert und scharf gebraten. Unkompliziert für den Alltag, gut genug für einen griechischen Abend.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -118,5 +118,9 @@
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "quelle": "https://commons.wikimedia.org/wiki/File:2_%CF%80%CE%B9%CE%AC%CF%84%CE%B1_%CE%BC%CE%B5_%CE%B3%CF%8D%CF%81%CE%BF_%F0%9F%91%80.jpg",
     "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
-  }
+  },
+  "gruppe": [
+    "Schwein",
+    "Gyros"
+  ]
 }

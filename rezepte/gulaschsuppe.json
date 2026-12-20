@@ -16,7 +16,8 @@
     "suppe",
     "rindfleisch",
     "deftig",
-    "paprika"
+    "paprika",
+    "gulasch"
   ],
   "allergene": [
     "Milch",
@@ -141,5 +142,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Gulaschsuppen"
+  ]
 }

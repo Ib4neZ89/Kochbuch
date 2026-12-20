@@ -16,7 +16,8 @@
     "nudeln",
     "hackfleisch",
     "ofen",
-    "käse"
+    "käse",
+    "hack"
   ],
   "allergene": [
     "Gluten (Weizen)",
@@ -123,5 +124,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Nudelaufläufe"
+  ]
 }

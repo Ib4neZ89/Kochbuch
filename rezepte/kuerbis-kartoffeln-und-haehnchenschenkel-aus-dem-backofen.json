@@ -1,7 +1,7 @@
 {
   "id": "kuerbis-kartoffeln-und-haehnchenschenkel-aus-dem-backofen",
   "titel": "Kürbis, Kartoffeln und Hähnchenschenkel aus dem Backofen",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Ofengericht aus Kürbis, Kartoffeln und würzig bepinselten Hähnchenschenkeln mit Rosmarin und Thymian.",
   "portionen": 6,
   "einheitPortion": "Portionen",
@@ -124,5 +124,10 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Keulen und Schenkel"
+  ]
 }

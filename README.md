@@ -19,7 +19,7 @@ python3 tools/build.py
 
 ## Kapitel
 
-Grundlagen · Salat · Suppen · Eintöpfe · Fleischgerichte · Braten · Asiatisch · Pasta · Pizza · Aufläufe · Vegetarisch · Dips, Dressings und Soßen · Teig- und Backwaren · Kuchen und Teilchen · Desserts · Drinks · Gewürze (Rubrik Gewürzmischungen) · Anhang (die Sammlungen aus dem Chefkoch-Kochbuch plus Grundlagen, Gewürze, Anhang)
+Grundlagen · Salat · Suppen · Eintöpfe · Fleisch (Chefkoch-Sammlungen Braten und Fleischgerichte) · Asiatisch · Pasta · Pizza · Aufläufe · Vegetarisch · Dips, Dressings und Soßen · Teig- und Backwaren · Kuchen und Teilchen · Desserts · Drinks · Gewürze (Rubrik Gewürzmischungen) · Anhang (die Sammlungen aus dem Chefkoch-Kochbuch plus Grundlagen, Gewürze, Anhang)
 
 ## Rezeptformat
 
@@ -53,7 +53,9 @@ Suche über Titel und Zutaten, Filter nach Kapitel, Portionsrechner, Kochmodus (
 - Merken (★), eigene Notizen, „gekocht“-Zähler je Rezept (nur im Browser gespeichert)
 - Einkaufsliste nach Kategorien, gleiche Zutaten zusammengefasst; Auftrag an die To-Do-App (nur Zutaten)
 - Teilen per Link, offline nutzbar, Druck/PDF
-- Optionale Rezeptfelder: `rubrik` (Unterabschnitt im Kapitel, z. B. „Gewürzmischungen“), `untertitel`, `allergene` [..], `naehrwerte` {kcal, eiweiss, fett, kohlenhydrate, quelle}
+- Untergruppen: Feld `gruppe` als Pfad, z. B. `["Wild", "Reh", "Rehkeule"]`; Reihenfolge und bekannte Gruppen in `tools/build.py` (`GRUPPEN`). Fleisch: Tier > Stück (Stück nur ab etwa 3 Rezepten), Asiatisch: Art des Gerichts. Leere Gruppen erscheinen nicht, Rezepte ohne Gruppe stehen unter „Weitere“.
+- Schnellfilter (Gerichtsart und Küche) über `tags`: Braten, Gulasch, Rouladen, Hack, Wild, Festtag, Party, Beilage, Thai, Chinesisch, Japanisch, Indisch, Vietnamesisch, Koreanisch (Liste `SCHNELL` in `docs/app.js`).
+- Optionale Rezeptfelder:, `untertitel`, `allergene` [..], `naehrwerte` {kcal, eiweiss, fett, kohlenhydrate, quelle}
 
 ## Bilder
 - Hinterlegte Fotos sind frei lizenzierte Symbolbilder von Wikimedia Commons (`docs/bilder/`, Feld `bild` mit Urheber, Lizenz und Quelle); der Nachweis steht unter dem Bild und im PDF.

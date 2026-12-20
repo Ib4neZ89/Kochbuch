@@ -1,7 +1,7 @@
 {
   "id": "hackbraten-roulade-mit-spinat",
   "titel": "Hackbraten-Roulade mit Spinat",
-  "kapitel": "Braten",
+  "kapitel": "Fleisch",
   "beschreibung": "Hackfleischteig, gefüllt mit Spinat und Käse, als Roulade gerollt und mit Ofengemüse gebacken.",
   "portionen": 5,
   "einheitPortion": "Portionen",
@@ -16,7 +16,9 @@
     "roulade",
     "ofen",
     "spinat",
-    "gemüse"
+    "gemüse",
+    "braten",
+    "hack"
   ],
   "allergene": [
     "Gluten (Weizen)",
@@ -118,5 +120,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Hackfleisch",
+    "Hackbraten"
+  ]
 }

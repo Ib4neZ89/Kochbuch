@@ -1,7 +1,7 @@
 {
   "id": "gefuellter-putenbraten-italienischer-art",
   "titel": "Gefüllter Putenbraten-italienischer Art",
-  "kapitel": "Braten",
+  "kapitel": "Fleisch",
   "beschreibung": "Aufgeklappte Putenbrust mit Füllung aus Bacon, Tomate, Käse und Basilikum, im Ofen geschmort und mit pürierter Gemüsesauce serviert.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -16,7 +16,8 @@
     "braten",
     "ofen",
     "italienisch",
-    "gefüllt"
+    "gefüllt",
+    "festtag"
   ],
   "allergene": [
     "Milch",
@@ -160,5 +161,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Geflügel",
+    "Pute"
+  ]
 }

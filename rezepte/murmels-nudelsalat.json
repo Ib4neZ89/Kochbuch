@@ -16,7 +16,8 @@
     "party",
     "kalt",
     "buffet",
-    "nudeln"
+    "nudeln",
+    "beilage"
   ],
   "allergene": [
     "Gluten (Weizen)",
@@ -130,5 +131,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Nudelsalate"
+  ]
 }

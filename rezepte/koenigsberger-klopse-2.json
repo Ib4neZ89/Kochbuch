@@ -1,7 +1,7 @@
 {
   "id": "koenigsberger-klopse-2",
   "titel": "Königsberger Klopse",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Zarte Hackfleischklopse in heller Kapernsauce mit Zitrone und Sahne, mit Eigelb legiert.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -16,7 +16,8 @@
     "hackfleisch",
     "kapern",
     "klassiker",
-    "sauce"
+    "sauce",
+    "hack"
   ],
   "allergene": [
     "Gluten (Weizen)",
@@ -207,5 +208,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Hackfleisch"
+  ]
 }

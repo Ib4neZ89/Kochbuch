@@ -1,7 +1,7 @@
 {
   "id": "schnitzel-nach-wiener-art",
   "titel": "Schnitzel nach Wiener Art",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Knusprig frittiertes, paniertes Schnitzel, vorher mit Knoblauch gebeizt.",
   "portionen": 6,
   "einheitPortion": "Portionen",
@@ -94,5 +94,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Schwein"
+  ]
 }

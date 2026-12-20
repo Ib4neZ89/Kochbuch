@@ -2,7 +2,7 @@
   "id": "studenten-gyros",
   "titel": "Studenten-Gyros",
   "untertitel": "Einfach, günstig und mit Glück schneller als der Lieferservice",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Minutensteaks mit Kräuterpaste und Zwiebeln geschichtet, im Ofen gegart und danach klein geschnitten. Dazu ein schnelles Tzatziki.",
   "portionen": 3,
   "einheitPortion": "Portionen",
@@ -166,5 +166,9 @@
     "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
     "quelle": "https://commons.wikimedia.org/wiki/File:Plate_with_Gyros_Vegetables.jpg",
     "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
-  }
+  },
+  "gruppe": [
+    "Schwein",
+    "Gyros"
+  ]
 }

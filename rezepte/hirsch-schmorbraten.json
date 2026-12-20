@@ -1,7 +1,7 @@
 {
   "id": "hirsch-schmorbraten",
   "titel": "Hirsch - Schmorbraten",
-  "kapitel": "Braten",
+  "kapitel": "Fleisch",
   "beschreibung": "Würzig geschmorter Hirschbraten aus der Keule mit Rotwein-Wildsauce, Wacholder und Apfelgelee.",
   "portionen": 5,
   "einheitPortion": "Portionen",
@@ -16,7 +16,9 @@
     "hirsch",
     "schmorbraten",
     "festlich",
-    "ofen"
+    "ofen",
+    "braten",
+    "festtag"
   ],
   "allergene": [
     "Milch",
@@ -138,5 +140,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Wild",
+    "Hirsch"
+  ]
 }

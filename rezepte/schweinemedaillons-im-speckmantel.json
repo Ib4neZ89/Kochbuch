@@ -1,7 +1,7 @@
 {
   "id": "schweinemedaillons-im-speckmantel",
   "titel": "Schweinemedaillons im Speckmantel",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Schweinemedaillons im Speckmantel, im Ofen gegart und mit Sahne serviert.",
   "portionen": 2,
   "einheitPortion": "Portionen",
@@ -93,5 +93,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Schwein",
+    "Filet"
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "putenbraten-easy-going",
   "titel": "Putenbraten easy going",
-  "kapitel": "Braten",
+  "kapitel": "Fleisch",
   "beschreibung": "Saftiger Putenbrustbraten mit Senf-Honig-Kruste und Baconhülle, im Ofen mit Zwiebeln und Brühe gegart.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -116,5 +116,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Geflügel",
+    "Pute"
+  ]
 }

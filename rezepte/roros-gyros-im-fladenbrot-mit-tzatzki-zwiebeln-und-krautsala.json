@@ -1,7 +1,7 @@
 {
   "id": "roros-gyros-im-fladenbrot-mit-tzatzki-zwiebeln-und-krautsala",
   "titel": "Roros Gyros im Fladenbrot mit Tzatzki, Zwiebeln und Krautsalat",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Selbstgemachtes Gyros aus mariniertem Schweinenacken im Fladenbrot mit frischem Tzatziki, Zwiebeln und Krautsalat.",
   "portionen": 3,
   "einheitPortion": "Portionen",
@@ -237,5 +237,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Schwein",
+    "Gyros"
+  ]
 }

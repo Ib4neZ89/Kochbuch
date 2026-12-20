@@ -16,7 +16,8 @@
     "italienisch",
     "vegetarisch",
     "party",
-    "salat"
+    "salat",
+    "beilage"
   ],
   "allergene": [
     "Gluten (Weizen)",
@@ -122,5 +123,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Nudelsalate"
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "dornfelder-rouladen-im-roemertopf",
   "titel": "Dornfelder Rouladen im Römertopf",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Rinderrouladen mit Senf, Schinken und Zwiebeln, die ohne Anbraten im Römertopf in Rotwein und Brühe schonend gegart werden.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -125,5 +125,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Rind",
+    "Rouladen"
+  ]
 }

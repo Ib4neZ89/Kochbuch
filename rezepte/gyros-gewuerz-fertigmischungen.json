@@ -2,7 +2,6 @@
   "id": "gyros-gewuerz-fertigmischungen",
   "titel": "Gyros-Gewürz: Fertigmischungen",
   "kapitel": "Gewürze",
-  "rubrik": "Gewürzmischungen",
   "beschreibung": "Zwei gekaufte Gyros-Gewürze als Alternative zur eigenen Mischung. Die Hersteller nennen keine Mengenanteile, deshalb steht hier nur, was drin ist und wie man sie verwendet.",
   "portionen": 1,
   "einheitPortion": "Packung",
@@ -44,5 +43,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Gewürzmischungen"
+  ]
 }

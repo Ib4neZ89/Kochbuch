@@ -16,7 +16,8 @@
     "party",
     "hackfleisch",
     "vorbereiten",
-    "herzhaft"
+    "herzhaft",
+    "hack"
   ],
   "allergene": [
     "Milch"
@@ -180,5 +181,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Partysuppen"
+  ]
 }

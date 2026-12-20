@@ -16,7 +16,8 @@
     "auflauf",
     "hackfleisch",
     "italienisch",
-    "ofen"
+    "ofen",
+    "hack"
   ],
   "allergene": [
     "Gluten (Weizen)",
@@ -172,5 +173,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Lasagne"
+  ]
 }

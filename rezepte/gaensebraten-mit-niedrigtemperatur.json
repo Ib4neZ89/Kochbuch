@@ -1,7 +1,7 @@
 {
   "id": "gaensebraten-mit-niedrigtemperatur",
   "titel": "Gänsebraten mit Niedrigtemperatur",
-  "kapitel": "Braten",
+  "kapitel": "Fleisch",
   "beschreibung": "Zart und saftig gegarte Weihnachtsgans, die nach kurzem Anbraten über viele Stunden bei niedriger Temperatur im Ofen gart.",
   "portionen": 1,
   "einheitPortion": "Gans",
@@ -16,7 +16,8 @@
     "braten",
     "weihnachten",
     "niedrigtemperatur",
-    "ofen"
+    "ofen",
+    "festtag"
   ],
   "allergene": [],
   "naehrwerte": {
@@ -112,5 +113,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Geflügel",
+    "Gans und Ente"
+  ]
 }

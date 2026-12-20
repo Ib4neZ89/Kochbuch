@@ -1,7 +1,7 @@
 {
   "id": "marinierter-putenbraten",
   "titel": "Marinierter Putenbraten",
-  "kapitel": "Braten",
+  "kapitel": "Fleisch",
   "beschreibung": "Über Nacht in Soja-Honig-Marinade eingelegte Putenbrust, im Topf gegart, mit leichter Sahnesoße.",
   "portionen": 3,
   "einheitPortion": "Portionen",
@@ -16,7 +16,8 @@
     "geflügel",
     "marinade",
     "fettarm",
-    "low carb"
+    "low carb",
+    "braten"
   ],
   "allergene": [
     "Soja",
@@ -113,5 +114,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Geflügel",
+    "Pute"
+  ]
 }

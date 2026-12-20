@@ -1,7 +1,7 @@
 {
   "id": "annas-rouladen-mit-seidenkloessen",
   "titel": "Annas Rouladen mit Seidenklößen",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Gefüllte Rinderrouladen mit Bratwurstbrät, Bacon und Gurke in Rotweinsoße, dazu gefüllte Kartoffelklöße.",
   "portionen": 6,
   "einheitPortion": "Portionen",
@@ -222,5 +222,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Rind",
+    "Rouladen"
+  ]
 }

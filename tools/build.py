@@ -6,12 +6,43 @@
 import json, glob, os, sys, html, subprocess, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-KAPITEL = ["Grundlagen", "Salat", "Suppen", "Eintöpfe", "Fleischgerichte", "Braten", "Asiatisch", "Pasta", "Pizza", "Aufläufe",
+KAPITEL = ["Grundlagen", "Salat", "Suppen", "Eintöpfe", "Fleisch", "Asiatisch", "Pasta", "Pizza", "Aufläufe",
            "Vegetarisch", "Dips, Dressings und Soßen", "Teig- und Backwaren", "Kuchen und Teilchen", "Desserts", "Drinks", "Gewürze", "Anhang"]
-# Kapitel = Sammlungen des Chefkoch-Kochbuchs des Benutzers (bestand/chefkoch.md) plus Grundlagen, Gewürze, Anhang
-CHEFKOCH_ANZAHL = {"Asiatisch": 4, "Aufläufe": 12, "Braten": 17, "Desserts": 4, "Dips, Dressings und Soßen": 8, "Drinks": 1,
-    "Eintöpfe": 4, "Fleischgerichte": 23, "Kuchen und Teilchen": 4, "Pasta": 5, "Pizza": 8, "Salat": 4, "Suppen": 10,
+# Kapitel = Sammlungen des Chefkoch-Kochbuchs des Benutzers (bestand/chefkoch.md) plus Grundlagen, Gewürze, Anhang;
+# die Sammlungen Braten und Fleischgerichte sind im Kapitel Fleisch zusammengefasst (Entscheidung Benutzer, 20.12.2026)
+CHEFKOCH_ANZAHL = {"Asiatisch": 4, "Aufläufe": 12, "Desserts": 4, "Dips, Dressings und Soßen": 8, "Drinks": 1,
+    "Eintöpfe": 4, "Fleisch": 40, "Kuchen und Teilchen": 4, "Pasta": 5, "Pizza": 8, "Salat": 4, "Suppen": 10,
     "Teig- und Backwaren": 1, "Vegetarisch": 1}
+# Untergruppen (Feld "gruppe" im Rezept, Pfad als Liste). Reihenfolge hier = Reihenfolge in App und PDF;
+# nicht aufgeführte Gruppen folgen alphabetisch, Rezepte ohne Gruppe stehen unter "Weitere". Leere Gruppen erscheinen nicht.
+# Fleisch: Tier > (Stück, nur ab etwa 3 Rezepten). Gerichtsart (Braten, Gulasch, Rouladen, Hack …) als Schnellfilter über tags.
+GRUPPEN = {
+    "Fleisch": ["Rind", "Rind/Braten", "Rind/Rouladen", "Schwein", "Schwein/Filet", "Schwein/Gyros",
+                "Geflügel", "Geflügel/Hähnchen", "Geflügel/Hähnchen/Keulen und Schenkel", "Geflügel/Pute", "Geflügel/Gans und Ente",
+                "Hackfleisch", "Hackfleisch/Hackbraten", "Wild", "Wild/Reh", "Wild/Hirsch", "Wild/Wildschwein"],
+    "Asiatisch": ["Currys", "Wok und Pfanne", "Nudeln und Reis", "Suppen", "Teigtaschen und Snacks"],
+    "Salat": ["Nudelsalate", "Blattsalate"],
+    "Suppen": ["Gulaschsuppen", "Partysuppen"],
+    "Aufläufe": ["Nudelaufläufe", "Lasagne", "Gemüse"],
+    "Pizza": ["Teige", "Pizza und Calzone", "Pizzabrötchen", "Flammkuchen"],
+    "Gewürze": ["Gewürzmischungen"],
+}
+
+def gruppen_sortieren(eintraege):
+    """Setzt rubrik (Anzeigetext der Gruppe) und rs (Sortierrang der Gruppe im Kapitel)."""
+    for k in KAPITEL:
+        reihe = GRUPPEN.get(k, [])
+        def schluessel(g):
+            if not g: return [(9999, "")]
+            return [(reihe.index("/".join(g[:i + 1])) if "/".join(g[:i + 1]) in reihe else 5000, g[i].lower()) for i in range(len(g))]
+        rez = [x for x in eintraege if x.get("kapitel") == k]
+        hat = any(x.get("gruppe") for x in rez)
+        pfade = sorted({tuple(x.get("gruppe") or ()) for x in rez}, key=lambda g: schluessel(list(g)))
+        for x in rez:
+            g = tuple(x.get("gruppe") or ())
+            x["rs"] = pfade.index(g)
+            if g: x["rubrik"] = " › ".join(g)
+            elif hat: x["rubrik"] = "Weitere"
 
 def lade(ordner, art):
     out = []
@@ -92,7 +123,7 @@ def druck(eintraege, stand):
         inhalt += f"<section class=kapitel id=kap{kapnr}><p class=nr>Kapitel {kapnr}</p><h1>{e(k)}</h1></section>"
         toc += f"<li class=k><a href='#kap{kapnr}'>{kapnr}. {e(k)}</a></li>"
         rub = None
-        for x in sorted(nach_kap[k], key=lambda x: (x.get("rubrik", ""), x["titel"])):
+        for x in sorted(nach_kap[k], key=lambda x: (x.get("rs", 0), x["titel"])):
             if x.get("rubrik", "") != (rub or ""):
                 rub = x.get("rubrik", ""); toc += f"<li class=r>{e(rub)}</li>"
             inhalt += rezept_html(x) if x["art"] == "rezept" else wissen_html(x)
@@ -115,6 +146,7 @@ def druck(eintraege, stand):
 
 def main():
     eintraege = lade("rezepte", "rezept") + lade("wissen", "wissen")
+    gruppen_sortieren(eintraege)
     stand = datetime.date.today().strftime("%d.%m.%Y")
     os.makedirs(os.path.join(ROOT, "docs"), exist_ok=True)
     json.dump({"stand": stand, "kapitel": KAPITEL, "chefkochAnzahl": CHEFKOCH_ANZAHL, "eintraege": eintraege},

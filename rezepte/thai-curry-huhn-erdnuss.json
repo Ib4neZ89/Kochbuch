@@ -16,7 +16,8 @@
     "asiatisch",
     "curry",
     "huhn",
-    "reis"
+    "reis",
+    "thai"
   ],
   "allergene": [
     "Fisch",
@@ -178,5 +179,8 @@
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "quelle": "https://commons.wikimedia.org/wiki/File:DFC_6120_A_steaming_bowl_of_spicy_Thai_red_curry_with_tender_chicken_basil_bell_peppers_and_bamboo_shoots.jpg",
     "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
-  }
+  },
+  "gruppe": [
+    "Currys"
+  ]
 }

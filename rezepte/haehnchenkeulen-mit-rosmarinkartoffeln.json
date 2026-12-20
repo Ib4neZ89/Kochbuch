@@ -1,7 +1,7 @@
 {
   "id": "haehnchenkeulen-mit-rosmarinkartoffeln",
   "titel": "Hähnchenkeulen mit Rosmarinkartoffeln",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Hähnchenkeulen und Gemüse mit Rosmarinkartoffeln, alles zusammen auf einem Blech im Ofen gegart.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -96,5 +96,10 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Keulen und Schenkel"
+  ]
 }

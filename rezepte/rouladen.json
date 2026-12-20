@@ -1,7 +1,7 @@
 {
   "id": "rouladen",
   "titel": "Rouladen",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Klassische Rinderrouladen mit Senf, Gurke und Speck, im Ofen geschmort und mit sahniger Sauce.",
   "portionen": 10,
   "einheitPortion": "Portionen",
@@ -125,5 +125,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Rind",
+    "Rouladen"
+  ]
 }

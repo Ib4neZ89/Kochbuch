@@ -1,7 +1,7 @@
 {
   "id": "haehnchenkeulen-vom-blech",
   "titel": "Hähnchenkeulen vom Blech",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Hähnchenschenkel mit süß-scharfer Glasur, Kartoffeln, Zwiebeln und Kräutern vom Blech, mit Brühe angegossen.",
   "portionen": 12,
   "einheitPortion": "Portionen",
@@ -128,5 +128,10 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Keulen und Schenkel"
+  ]
 }

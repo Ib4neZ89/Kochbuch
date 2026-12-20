@@ -1,7 +1,7 @@
 {
   "id": "gefuellter-putenbraten-mit-kraeuter-kruste",
   "titel": "Gefüllter Putenbraten mit Kräuter-Kruste",
-  "kapitel": "Braten",
+  "kapitel": "Fleisch",
   "beschreibung": "Saftiger Putenbraten mit Toastbrot-Kräuter-Füllung, der mit Porree und Tomaten im Ofen gart.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -16,7 +16,8 @@
     "braten",
     "ofen",
     "gefüllt",
-    "kräuter"
+    "kräuter",
+    "festtag"
   ],
   "allergene": [
     "Gluten (Weizen)",
@@ -139,5 +140,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Geflügel",
+    "Pute"
+  ]
 }

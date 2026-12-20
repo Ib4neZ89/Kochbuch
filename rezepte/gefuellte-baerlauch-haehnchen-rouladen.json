@@ -1,7 +1,7 @@
 {
   "id": "gefuellte-baerlauch-haehnchen-rouladen",
   "titel": "Gefüllte Bärlauch-Hähnchen-Rouladen",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Hähnchenbrust-Taschen mit Bärlauch-Käse-Füllung, in Bacon gewickelt und mit cremiger Weißweinsauce serviert.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -16,7 +16,8 @@
     "bärlauch",
     "ofen",
     "bacon",
-    "frühling"
+    "frühling",
+    "rouladen"
   ],
   "allergene": [
     "Milch",
@@ -165,5 +166,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Geflügel",
+    "Hähnchen"
+  ]
 }

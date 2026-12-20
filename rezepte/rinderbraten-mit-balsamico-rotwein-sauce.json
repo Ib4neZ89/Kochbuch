@@ -1,7 +1,7 @@
 {
   "id": "rinderbraten-mit-balsamico-rotwein-sauce",
   "titel": "Rinderbraten mit Balsamico-Rotwein-Sauce",
-  "kapitel": "Braten",
+  "kapitel": "Fleisch",
   "beschreibung": "Zart geschmorter Rinderbraten, der über Nacht in Rotwein und Balsamico mariniert und sehr langsam gegart wird.",
   "portionen": 6,
   "einheitPortion": "Portionen",
@@ -123,5 +123,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Rind",
+    "Braten"
+  ]
 }

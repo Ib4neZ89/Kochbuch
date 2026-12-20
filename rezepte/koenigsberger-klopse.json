@@ -1,7 +1,7 @@
 {
   "id": "koenigsberger-klopse",
   "titel": "Königsberger Klopse",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Klassische Klopse aus Rinderhack in cremiger, süßsaurer Kapernsauce.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -16,7 +16,8 @@
     "klopse",
     "klassiker",
     "kapern",
-    "soße"
+    "soße",
+    "hack"
   ],
   "allergene": [
     "Eier",
@@ -135,5 +136,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Hackfleisch"
+  ]
 }

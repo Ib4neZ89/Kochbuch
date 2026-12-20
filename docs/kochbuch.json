@@ -1,12 +1,11 @@
 {
- "stand": "15.12.2026",
+ "stand": "20.12.2026",
  "kapitel": [
   "Grundlagen",
   "Salat",
   "Suppen",
   "Eintöpfe",
-  "Fleischgerichte",
-  "Braten",
+  "Fleisch",
   "Asiatisch",
   "Pasta",
   "Pizza",
@@ -23,12 +22,11 @@
  "chefkochAnzahl": {
   "Asiatisch": 4,
   "Aufläufe": 12,
-  "Braten": 17,
   "Desserts": 4,
   "Dips, Dressings und Soßen": 8,
   "Drinks": 1,
   "Eintöpfe": 4,
-  "Fleischgerichte": 23,
+  "Fleisch": 40,
   "Kuchen und Teilchen": 4,
   "Pasta": 5,
   "Pizza": 8,
@@ -130,7 +128,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "aioli",
@@ -226,7 +225,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "alt-wiener-apfelstrudel",
@@ -383,7 +383,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "angeliques-schneller-nudelauflauf",
@@ -493,12 +494,17 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Nudelaufläufe"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Nudelaufläufe"
   },
   {
    "id": "annas-rouladen-mit-seidenkloessen",
    "titel": "Annas Rouladen mit Seidenklößen",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Gefüllte Rinderrouladen mit Bratwurstbrät, Bacon und Gurke in Rotweinsoße, dazu gefüllte Kartoffelklöße.",
    "portionen": 6,
    "einheitPortion": "Portionen",
@@ -720,7 +726,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Rind",
+    "Rouladen"
+   ],
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Rind › Rouladen"
   },
   {
    "id": "bauerntopf-2",
@@ -824,7 +836,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "bauerntopf",
@@ -945,7 +958,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "beeren-tiramisu",
@@ -1080,7 +1094,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "bester-vegetarischer-nudelauflauf",
@@ -1197,7 +1212,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Nudelaufläufe"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Nudelaufläufe"
   },
   {
    "id": "cremiger-nudelauflauf-mit-tomaten-und-mozzarella",
@@ -1339,7 +1359,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Nudelaufläufe"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Nudelaufläufe"
   },
   {
    "id": "cuba-libre",
@@ -1424,7 +1449,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "deftige-gulaschsuppe",
@@ -1583,7 +1609,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Gulaschsuppen"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Gulaschsuppen"
   },
   {
    "id": "der-beste-pizzateig",
@@ -1708,7 +1739,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Teige"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Teige"
   },
   {
    "id": "die-besten-pizzabroetchen-aller-zeiten",
@@ -1831,7 +1867,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Pizzabrötchen"
+   ],
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Pizzabrötchen"
   },
   {
    "id": "die-echte-sauce-bolognese",
@@ -1987,7 +2028,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "die-perfekten-hamburgerbroetchen",
@@ -2118,7 +2160,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "die-wohl-schnellste-aioli-der-welt",
@@ -2199,12 +2242,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "dornfelder-rouladen-im-roemertopf",
    "titel": "Dornfelder Rouladen im Römertopf",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Rinderrouladen mit Senf, Schinken und Zwiebeln, die ohne Anbraten im Römertopf in Rotwein und Brühe schonend gegart werden.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -2329,7 +2373,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Rind",
+    "Rouladen"
+   ],
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Rind › Rouladen"
   },
   {
    "id": "erdbeer-tiramisu",
@@ -2435,12 +2485,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "festliche-martins-oder-weihnachtsgans",
    "titel": "Festliche Martins- oder Weihnachtsgans",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Festliche Gans, 12 Stunden in aromatischer Rotweinlake eingelegt, mit Äpfeln und Orange gefüllt und mit Honigglasur gebraten.",
    "portionen": 8,
    "einheitPortion": "Portionen",
@@ -2455,7 +2506,8 @@
     "festlich",
     "weihnachten",
     "braten",
-    "ofen"
+    "ofen",
+    "festtag"
    ],
    "allergene": [
     "Sulfite"
@@ -2618,12 +2670,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Geflügel",
+    "Gans und Ente"
+   ],
+   "art": "rezept",
+   "rs": 8,
+   "rubrik": "Geflügel › Gans und Ente"
   },
   {
    "id": "filettopf",
    "titel": "Filettopf",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Zartes, rosa gebratenes Schweinefilet in cremiger Champignon-Schinken-Sauce, ideal zum Vorbereiten für Gäste.",
    "portionen": 6,
    "einheitPortion": "Portionen",
@@ -2774,7 +2832,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Schwein",
+    "Filet"
+   ],
+   "art": "rezept",
+   "rs": 3,
+   "rubrik": "Schwein › Filet"
   },
   {
    "id": "flammkuchen-elsaesser-art-suess-oder-herzhaft",
@@ -2940,12 +3004,17 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Flammkuchen"
+   ],
+   "art": "rezept",
+   "rs": 3,
+   "rubrik": "Flammkuchen"
   },
   {
    "id": "gaensebraten-mit-niedrigtemperatur",
    "titel": "Gänsebraten mit Niedrigtemperatur",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Zart und saftig gegarte Weihnachtsgans, die nach kurzem Anbraten über viele Stunden bei niedriger Temperatur im Ofen gart.",
    "portionen": 1,
    "einheitPortion": "Gans",
@@ -2960,7 +3029,8 @@
     "braten",
     "weihnachten",
     "niedrigtemperatur",
-    "ofen"
+    "ofen",
+    "festtag"
    ],
    "allergene": [],
    "naehrwerte": {
@@ -3057,12 +3127,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Geflügel",
+    "Gans und Ente"
+   ],
+   "art": "rezept",
+   "rs": 8,
+   "rubrik": "Geflügel › Gans und Ente"
   },
   {
    "id": "gefluegelfond",
    "titel": "Heller Geflügelfond",
-   "kapitel": "Suppen",
+   "kapitel": "Grundlagen",
    "beschreibung": "Die Basis für Suppen, Risotto und helle Saucen: klar, gelatinereich und mild.",
    "portionen": 2,
    "einheitPortion": "Liter",
@@ -3168,12 +3244,13 @@
     "quelle": "https://commons.wikimedia.org/wiki/File:Pot_of_chicken_broth.jpg",
     "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "gefuellte-baerlauch-haehnchen-rouladen",
    "titel": "Gefüllte Bärlauch-Hähnchen-Rouladen",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Hähnchenbrust-Taschen mit Bärlauch-Käse-Füllung, in Bacon gewickelt und mit cremiger Weißweinsauce serviert.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -3188,7 +3265,8 @@
     "bärlauch",
     "ofen",
     "bacon",
-    "frühling"
+    "frühling",
+    "rouladen"
    ],
    "allergene": [
     "Milch",
@@ -3338,12 +3416,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Geflügel",
+    "Hähnchen"
+   ],
+   "art": "rezept",
+   "rs": 5,
+   "rubrik": "Geflügel › Hähnchen"
   },
   {
    "id": "gefuellter-putenbraten-italienischer-art",
    "titel": "Gefüllter Putenbraten-italienischer Art",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Aufgeklappte Putenbrust mit Füllung aus Bacon, Tomate, Käse und Basilikum, im Ofen geschmort und mit pürierter Gemüsesauce serviert.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -3358,7 +3442,8 @@
     "braten",
     "ofen",
     "italienisch",
-    "gefüllt"
+    "gefüllt",
+    "festtag"
    ],
    "allergene": [
     "Milch",
@@ -3503,12 +3588,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Geflügel",
+    "Pute"
+   ],
+   "art": "rezept",
+   "rs": 7,
+   "rubrik": "Geflügel › Pute"
   },
   {
    "id": "gefuellter-putenbraten-mit-kraeuter-kruste",
    "titel": "Gefüllter Putenbraten mit Kräuter-Kruste",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Saftiger Putenbraten mit Toastbrot-Kräuter-Füllung, der mit Porree und Tomaten im Ofen gart.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -3523,7 +3614,8 @@
     "braten",
     "ofen",
     "gefüllt",
-    "kräuter"
+    "kräuter",
+    "festtag"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -3647,12 +3739,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Geflügel",
+    "Pute"
+   ],
+   "art": "rezept",
+   "rs": 7,
+   "rubrik": "Geflügel › Pute"
   },
   {
    "id": "geschmorter-rinderbraten-in-suess-saurer-himbeersosse",
    "titel": "Geschmorter Rinderbraten in süß - saurer Himbeersoße",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Langsam geschmorter Rinderbraten in einer fruchtig-säuerlichen Soße aus Himbeeressig, Rotwein und Himbeerkonfitüre.",
    "portionen": 6,
    "einheitPortion": "Portionen",
@@ -3772,7 +3870,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Rind",
+    "Braten"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Rind › Braten"
   },
   {
    "id": "griechischer-zucchini-auflauf-mit-feta",
@@ -3903,7 +4007,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Gemüse"
+   ],
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Gemüse"
   },
   {
    "id": "griechisches-tzatziki",
@@ -4003,7 +4112,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "gulaschsuppe-a-la-tick",
@@ -4172,7 +4282,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Gulaschsuppen"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Gulaschsuppen"
   },
   {
    "id": "gulaschsuppe-budapester-art",
@@ -4361,7 +4476,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Gulaschsuppen"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Gulaschsuppen"
   },
   {
    "id": "gulaschsuppe",
@@ -4381,7 +4501,8 @@
     "suppe",
     "rindfleisch",
     "deftig",
-    "paprika"
+    "paprika",
+    "gulasch"
    ],
    "allergene": [
     "Milch",
@@ -4507,13 +4628,17 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Gulaschsuppen"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Gulaschsuppen"
   },
   {
    "id": "gyros-gewuerz-fertigmischungen",
    "titel": "Gyros-Gewürz: Fertigmischungen",
    "kapitel": "Gewürze",
-   "rubrik": "Gewürzmischungen",
    "beschreibung": "Zwei gekaufte Gyros-Gewürze als Alternative zur eigenen Mischung. Die Hersteller nennen keine Mengenanteile, deshalb steht hier nur, was drin ist und wie man sie verwendet.",
    "portionen": 1,
    "einheitPortion": "Packung",
@@ -4556,13 +4681,17 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Gewürzmischungen"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Gewürzmischungen"
   },
   {
    "id": "gyros-gewuerz-selber-machen",
    "titel": "Gyros-Gewürz selber machen",
    "kapitel": "Gewürze",
-   "rubrik": "Gewürzmischungen",
    "beschreibung": "Kräftige Mischung aus getrockneten Kräutern, Paprika, Pfeffer und etwas Chili für Gyros und andere Fleischgerichte. Ein Glas reicht für viele Gyros-Abende.",
    "portionen": 1,
    "einheitPortion": "Glas (ca. 100 g)",
@@ -4651,13 +4780,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Gewürzmischungen"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Gewürzmischungen"
   },
   {
    "id": "gyros-selber-machen",
    "titel": "Gyros selber machen",
    "untertitel": "Würzig mariniertes Pfannengyros wie beim Griechen",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Schweineschnitzel in Streifen, mit Kreuzkümmel, Majoran, Thymian, Paprika, Zitrone und Olivenöl mariniert und scharf gebraten. Unkompliziert für den Alltag, gut genug für einen griechischen Abend.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -4774,7 +4908,13 @@
     "quelle": "https://commons.wikimedia.org/wiki/File:2_%CF%80%CE%B9%CE%AC%CF%84%CE%B1_%CE%BC%CE%B5_%CE%B3%CF%8D%CF%81%CE%BF_%F0%9F%91%80.jpg",
     "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Schwein",
+    "Gyros"
+   ],
+   "art": "rezept",
+   "rs": 4,
+   "rubrik": "Schwein › Gyros"
   },
   {
    "id": "hack-kaese-porree-suppe",
@@ -4794,7 +4934,8 @@
     "hackfleisch",
     "porree",
     "käse",
-    "deftig"
+    "deftig",
+    "hack"
    ],
    "allergene": [
     "Milch"
@@ -4887,12 +5028,14 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Weitere"
   },
   {
    "id": "hackbraten-auf-italienische-art",
    "titel": "Hackbraten auf italienische Art",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Gefüllter Hackbraten mit Oliven, getrockneten Tomaten und Mozzarella, umhüllt von Parmaschinken.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -4907,7 +5050,9 @@
     "italienisch",
     "gefüllt",
     "ofen",
-    "mozzarella"
+    "mozzarella",
+    "braten",
+    "hack"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -5020,12 +5165,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Hackfleisch",
+    "Hackbraten"
+   ],
+   "art": "rezept",
+   "rs": 10,
+   "rubrik": "Hackfleisch › Hackbraten"
   },
   {
    "id": "hackbraten-mit-kartoffeln-in-sahne",
    "titel": "Hackbraten mit Kartoffeln in Sahne",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Saftiger Hackbraten mit Schafskäsefüllung, umgeben von Kartoffelscheiben in Sahne, alles zusammen im Ofen gegart.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -5040,7 +5191,9 @@
     "kartoffeln",
     "schafskäse",
     "ofen",
-    "hauptgericht"
+    "hauptgericht",
+    "braten",
+    "hack"
    ],
    "allergene": [
     "Eier",
@@ -5141,12 +5294,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Hackfleisch",
+    "Hackbraten"
+   ],
+   "art": "rezept",
+   "rs": 10,
+   "rubrik": "Hackfleisch › Hackbraten"
   },
   {
    "id": "hackbraten-roulade-mit-spinat",
    "titel": "Hackbraten-Roulade mit Spinat",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Hackfleischteig, gefüllt mit Spinat und Käse, als Roulade gerollt und mit Ofengemüse gebacken.",
    "portionen": 5,
    "einheitPortion": "Portionen",
@@ -5161,7 +5320,9 @@
     "roulade",
     "ofen",
     "spinat",
-    "gemüse"
+    "gemüse",
+    "braten",
+    "hack"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -5264,12 +5425,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Hackfleisch",
+    "Hackbraten"
+   ],
+   "art": "rezept",
+   "rs": 10,
+   "rubrik": "Hackfleisch › Hackbraten"
   },
   {
    "id": "hackbraten-supersaftig",
    "titel": "Hackbraten supersaftig",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Saftiger Hackbraten mit Gewürzgurke und Zitronensaft, der mit einer Paprika-Sahne-Sauce überbacken wird.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -5283,7 +5450,9 @@
     "hackbraten",
     "hackfleisch",
     "ofen",
-    "klassiker"
+    "klassiker",
+    "braten",
+    "hack"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -5417,7 +5586,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Hackfleisch",
+    "Hackbraten"
+   ],
+   "art": "rezept",
+   "rs": 10,
+   "rubrik": "Hackfleisch › Hackbraten"
   },
   {
    "id": "haehnchen-curry-lauch-suppe",
@@ -5576,12 +5751,14 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Weitere"
   },
   {
    "id": "haehnchenkeulen-mit-rosmarinkartoffeln",
    "titel": "Hähnchenkeulen mit Rosmarinkartoffeln",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Hähnchenkeulen und Gemüse mit Rosmarinkartoffeln, alles zusammen auf einem Blech im Ofen gegart.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -5677,12 +5854,19 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Keulen und Schenkel"
+   ],
+   "art": "rezept",
+   "rs": 6,
+   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel"
   },
   {
    "id": "haehnchenkeulen-vom-blech",
    "titel": "Hähnchenkeulen vom Blech",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Hähnchenschenkel mit süß-scharfer Glasur, Kartoffeln, Zwiebeln und Kräutern vom Blech, mit Brühe angegossen.",
    "portionen": 12,
    "einheitPortion": "Portionen",
@@ -5810,12 +5994,19 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Keulen und Schenkel"
+   ],
+   "art": "rezept",
+   "rs": 6,
+   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel"
   },
   {
    "id": "haehnchenschenkel-vom-blech",
    "titel": "Hähnchenschenkel vom Blech",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Knusprige Hähnchenschenkel mit Kartoffeln und Karotten, alles zusammen auf einem Blech gebraten.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -5918,12 +6109,19 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Keulen und Schenkel"
+   ],
+   "art": "rezept",
+   "rs": 6,
+   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel"
   },
   {
    "id": "hirsch-schmorbraten",
    "titel": "Hirsch - Schmorbraten",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Würzig geschmorter Hirschbraten aus der Keule mit Rotwein-Wildsauce, Wacholder und Apfelgelee.",
    "portionen": 5,
    "einheitPortion": "Portionen",
@@ -5938,7 +6136,9 @@
     "hirsch",
     "schmorbraten",
     "festlich",
-    "ofen"
+    "ofen",
+    "braten",
+    "festtag"
    ],
    "allergene": [
     "Milch",
@@ -6061,7 +6261,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Wild",
+    "Hirsch"
+   ],
+   "art": "rezept",
+   "rs": 11,
+   "rubrik": "Wild › Hirsch"
   },
   {
    "id": "italienischer-nudelsalat-mit-getrockneten-tomaten-und-schafs",
@@ -6081,7 +6287,8 @@
     "italienisch",
     "vegetarisch",
     "party",
-    "salat"
+    "salat",
+    "beilage"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -6188,7 +6395,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Nudelsalate"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Nudelsalate"
   },
   {
    "id": "italienischer-pizzateig",
@@ -6285,7 +6497,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Teige"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Teige"
   },
   {
    "id": "jaegerschnitzel-auflauf",
@@ -6450,7 +6667,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 3,
+   "rubrik": "Weitere"
   },
   {
    "id": "kaese-lauch-suppe-mit-hackfleisch",
@@ -6470,7 +6689,8 @@
     "lauch",
     "hackfleisch",
     "käse",
-    "cremig"
+    "cremig",
+    "hack"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -6580,7 +6800,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Weitere"
   },
   {
    "id": "kaesekuchen-mit-kirschen-und-streuseln",
@@ -6742,12 +6964,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "klassisches-jaegerschnitzel",
    "titel": "Klassisches Jägerschnitzel",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Paniertes Schweineschnitzel mit cremiger Champignon-Speck-Sauce.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -6891,12 +7114,17 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Schwein"
+   ],
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Schwein"
   },
   {
    "id": "knusprige-haehnchenkeulen-aus-dem-ofen",
    "titel": "Knusprige Hähnchenkeulen aus dem Ofen",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Hähnchenkeulen mit würziger Paprika-Curry-Paste, im Ofen kross gebacken.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -7006,12 +7234,19 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Keulen und Schenkel"
+   ],
+   "art": "rezept",
+   "rs": 6,
+   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel"
   },
   {
    "id": "koenigsberger-klopse-2",
    "titel": "Königsberger Klopse",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Zarte Hackfleischklopse in heller Kapernsauce mit Zitrone und Sahne, mit Eigelb legiert.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -7026,7 +7261,8 @@
     "hackfleisch",
     "kapern",
     "klassiker",
-    "sauce"
+    "sauce",
+    "hack"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -7218,12 +7454,17 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Hackfleisch"
+   ],
+   "art": "rezept",
+   "rs": 9,
+   "rubrik": "Hackfleisch"
   },
   {
    "id": "koenigsberger-klopse",
    "titel": "Königsberger Klopse",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Klassische Klopse aus Rinderhack in cremiger, süßsaurer Kapernsauce.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -7238,7 +7479,8 @@
     "klopse",
     "klassiker",
     "kapern",
-    "soße"
+    "soße",
+    "hack"
    ],
    "allergene": [
     "Eier",
@@ -7358,12 +7600,17 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Hackfleisch"
+   ],
+   "art": "rezept",
+   "rs": 9,
+   "rubrik": "Hackfleisch"
   },
   {
    "id": "kuerbis-kartoffeln-und-haehnchenschenkel-aus-dem-backofen",
    "titel": "Kürbis, Kartoffeln und Hähnchenschenkel aus dem Backofen",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Ofengericht aus Kürbis, Kartoffeln und würzig bepinselten Hähnchenschenkeln mit Rosmarin und Thymian.",
    "portionen": 6,
    "einheitPortion": "Portionen",
@@ -7487,7 +7734,14 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Keulen und Schenkel"
+   ],
+   "art": "rezept",
+   "rs": 6,
+   "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel"
   },
   {
    "id": "lasagne-bolognese",
@@ -7507,7 +7761,8 @@
     "auflauf",
     "hackfleisch",
     "italienisch",
-    "ofen"
+    "ofen",
+    "hack"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -7664,7 +7919,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Lasagne"
+   ],
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Lasagne"
   },
   {
    "id": "lasagne",
@@ -7846,7 +8106,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Lasagne"
+   ],
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Lasagne"
   },
   {
    "id": "leckeres-salatdressing-fuer-alle-blattsalate",
@@ -7956,12 +8221,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "marinierter-putenbraten",
    "titel": "Marinierter Putenbraten",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Über Nacht in Soja-Honig-Marinade eingelegte Putenbrust, im Topf gegart, mit leichter Sahnesoße.",
    "portionen": 3,
    "einheitPortion": "Portionen",
@@ -7976,7 +8242,8 @@
     "geflügel",
     "marinade",
     "fettarm",
-    "low carb"
+    "low carb",
+    "braten"
    ],
    "allergene": [
     "Soja",
@@ -8074,12 +8341,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Geflügel",
+    "Pute"
+   ],
+   "art": "rezept",
+   "rs": 7,
+   "rubrik": "Geflügel › Pute"
   },
   {
    "id": "mediterraner-hackbraten-mit-oregano-kartoffeln",
    "titel": "Mediterraner Hackbraten mit Oregano-Kartoffeln",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Gefüllter Hackbraten mit Paprika, Oliven und Schafskäse im Schinkenmantel, im Ofen mit Oregano-Kartoffelspalten gebacken.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -8094,7 +8367,9 @@
     "ofen",
     "kartoffeln",
     "mediterran",
-    "schafskäse"
+    "schafskäse",
+    "braten",
+    "hack"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -8232,7 +8507,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Hackfleisch",
+    "Hackbraten"
+   ],
+   "art": "rezept",
+   "rs": 10,
+   "rubrik": "Hackfleisch › Hackbraten"
   },
   {
    "id": "mediterraner-nudelsalat-mit-rucola",
@@ -8252,7 +8533,9 @@
     "salat",
     "rucola",
     "mediterran",
-    "vegetarisch"
+    "vegetarisch",
+    "beilage",
+    "party"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -8367,7 +8650,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Nudelsalate"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Nudelsalate"
   },
   {
    "id": "moehren-und-kartoffeln-untereinander-rheinische-art",
@@ -8487,7 +8775,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "moehren-untereinander",
@@ -8582,7 +8871,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "murmels-nudelsalat",
@@ -8602,7 +8892,8 @@
     "party",
     "kalt",
     "buffet",
-    "nudeln"
+    "nudeln",
+    "beilage"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -8717,7 +9008,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Nudelsalate"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Nudelsalate"
   },
   {
    "id": "nudelauflauf-bolognese",
@@ -8737,7 +9033,8 @@
     "auflauf",
     "hackfleisch",
     "fettarm",
-    "gemüse"
+    "gemüse",
+    "hack"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -8875,7 +9172,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Nudelaufläufe"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Nudelaufläufe"
   },
   {
    "id": "nudelauflauf-hawaii",
@@ -9004,7 +9306,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Nudelaufläufe"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Nudelaufläufe"
   },
   {
    "id": "nudelauflauf-mit-spinat-und-lachs",
@@ -9121,7 +9428,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Nudelaufläufe"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Nudelaufläufe"
   },
   {
    "id": "nudelsalat-auf-italienisch",
@@ -9141,7 +9453,9 @@
     "italienisch",
     "salat",
     "mozzarella",
-    "kalt"
+    "kalt",
+    "beilage",
+    "party"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -9269,7 +9583,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Nudelsalate"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Nudelsalate"
   },
   {
    "id": "nussecken-2",
@@ -9416,7 +9735,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "nussecken",
@@ -9579,7 +9899,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "nutella-kirsch-kaesekuchen",
@@ -9734,12 +10055,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "ofen-frikadellen",
    "titel": "Ofen-Frikadellen",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Saftige Frikadellen, die im Ofen auf dem Blech gebacken werden, statt in der Pfanne.",
    "portionen": 8,
    "einheitPortion": "Portionen",
@@ -9753,7 +10075,8 @@
     "frikadellen",
     "hackfleisch",
     "ofen",
-    "blech"
+    "blech",
+    "hack"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -9835,12 +10158,17 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Hackfleisch"
+   ],
+   "art": "rezept",
+   "rs": 9,
+   "rubrik": "Hackfleisch"
   },
   {
    "id": "omas-beste-frikadellen",
    "titel": "Omas beste Frikadellen",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Saftige, lockere Frikadellen aus gemischtem Hackfleisch mit eingeweichtem Brötchen und kräftiger Würzung.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -9855,7 +10183,8 @@
     "hackfleisch",
     "pfanne",
     "klassiker",
-    "hausmannskost"
+    "hausmannskost",
+    "hack"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -9996,7 +10325,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Hackfleisch"
+   ],
+   "art": "rezept",
+   "rs": 9,
+   "rubrik": "Hackfleisch"
   },
   {
    "id": "partysuppe-a-la-karin",
@@ -10016,7 +10350,9 @@
     "hackfleisch",
     "suppe",
     "für gäste",
-    "einfach"
+    "einfach",
+    "party",
+    "hack"
    ],
    "allergene": [
     "Milch"
@@ -10135,7 +10471,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Partysuppen"
+   ],
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Partysuppen"
   },
   {
    "id": "partysuppe-a-la-maike",
@@ -10155,7 +10496,8 @@
     "party",
     "hackfleisch",
     "vorbereiten",
-    "herzhaft"
+    "herzhaft",
+    "hack"
    ],
    "allergene": [
     "Milch"
@@ -10320,7 +10662,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Partysuppen"
+   ],
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Partysuppen"
   },
   {
    "id": "penne-al-arrabbiata-vegetarisch",
@@ -10445,12 +10792,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "pfannengyros",
    "titel": "Pfannengyros",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Hauchdünne Schweinestreifen, ein bis zwei Tage in reichlich Olivenöl, Kräutern, Paprika und etwas scharfem Senf mariniert. Die lange Marinierzeit macht den Geschmack.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -10570,7 +10918,13 @@
     "quelle": "https://commons.wikimedia.org/wiki/File:Taxiteller.jpg",
     "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Schwein",
+    "Gyros"
+   ],
+   "art": "rezept",
+   "rs": 4,
+   "rubrik": "Schwein › Gyros"
   },
   {
    "id": "pizza-partysuppe",
@@ -10590,7 +10944,8 @@
     "party",
     "hackfleisch",
     "paprika",
-    "großportion"
+    "großportion",
+    "hack"
    ],
    "allergene": [
     "Milch"
@@ -10737,7 +11092,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Partysuppen"
+   ],
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Partysuppen"
   },
   {
    "id": "pizzabroetchen-aufstrich",
@@ -10836,7 +11196,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Pizzabrötchen"
+   ],
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Pizzabrötchen"
   },
   {
    "id": "pizzateig-neapolitanisch",
@@ -10921,12 +11286,17 @@
     "quelle": "https://commons.wikimedia.org/wiki/File:Making_pizza_dough_in_kitchen.jpg",
     "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Teige"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Teige"
   },
   {
    "id": "pulled-pork",
    "titel": "Pulled Pork vom Grill",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Schweinenacken, über viele Stunden indirekt bei niedriger Temperatur mit Rauch gegart, bis er von selbst zerfällt.",
    "portionen": 8,
    "einheitPortion": "Portionen",
@@ -10940,7 +11310,8 @@
     "Low & Slow",
     "Smoken",
     "Schwein",
-    "Grillmeister"
+    "Grillmeister",
+    "braten"
    ],
    "zutaten": [
     {
@@ -11060,12 +11431,17 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Schwein"
+   ],
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Schwein"
   },
   {
    "id": "putenbraten-easy-going",
    "titel": "Putenbraten easy going",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Saftiger Putenbrustbraten mit Senf-Honig-Kruste und Baconhülle, im Ofen mit Zwiebeln und Brühe gegart.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -11181,12 +11557,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Geflügel",
+    "Pute"
+   ],
+   "art": "rezept",
+   "rs": 7,
+   "rubrik": "Geflügel › Pute"
   },
   {
    "id": "rinderbraten-ganz-einfach",
    "titel": "Rinderbraten, ganz einfach",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Einfacher Schmorbraten mit Senf, Rotwein und Zwiebeln, der im Ofen gart.",
    "portionen": 6,
    "einheitPortion": "Portionen",
@@ -11287,12 +11669,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Rind",
+    "Braten"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Rind › Braten"
   },
   {
    "id": "rinderbraten-in-rotwein",
    "titel": "Rinderbraten in Rotwein",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Langsam geschmorter Rinderbraten in Rotweinsauce mit Paprika, Backpflaumen und Knoblauch, der butterweich wird.",
    "portionen": 6,
    "einheitPortion": "Portionen",
@@ -11422,12 +11810,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Rind",
+    "Braten"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Rind › Braten"
   },
   {
    "id": "rinderbraten-mit-balsamico-rotwein-sauce",
    "titel": "Rinderbraten mit Balsamico-Rotwein-Sauce",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "Zart geschmorter Rinderbraten, der über Nacht in Rotwein und Balsamico mariniert und sehr langsam gegart wird.",
    "portionen": 6,
    "einheitPortion": "Portionen",
@@ -11550,12 +11944,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Rind",
+    "Braten"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Rind › Braten"
   },
   {
    "id": "rinderbraten-mit-rotweinsauce",
    "titel": "Rinderbraten mit Rotweinsauce",
-   "kapitel": "Braten",
+   "kapitel": "Fleisch",
    "beschreibung": "In Rotwein eingelegter Rinderbraten, im Römertopf mit Gemüse geschmort und mit pürierter Sauce serviert.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -11685,12 +12085,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Rind",
+    "Braten"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Rind › Braten"
   },
   {
    "id": "roros-gyros-im-fladenbrot-mit-tzatzki-zwiebeln-und-krautsala",
    "titel": "Roros Gyros im Fladenbrot mit Tzatzki, Zwiebeln und Krautsalat",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Selbstgemachtes Gyros aus mariniertem Schweinenacken im Fladenbrot mit frischem Tzatziki, Zwiebeln und Krautsalat.",
    "portionen": 3,
    "einheitPortion": "Portionen",
@@ -11927,12 +12333,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Schwein",
+    "Gyros"
+   ],
+   "art": "rezept",
+   "rs": 4,
+   "rubrik": "Schwein › Gyros"
   },
   {
    "id": "rouladen-in-rotweinsauce",
    "titel": "Rouladen in Rotweinsauce",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Rinderrouladen mit Speck, Gurke und Senf, lange geschmort in Rotwein-Preiselbeer-Sauce.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -11947,7 +12359,8 @@
     "roulade",
     "schmoren",
     "rotwein",
-    "klassiker"
+    "klassiker",
+    "rouladen"
    ],
    "allergene": [
     "Senf",
@@ -12070,12 +12483,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Rind",
+    "Rouladen"
+   ],
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Rind › Rouladen"
   },
   {
    "id": "rouladen",
    "titel": "Rouladen",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Klassische Rinderrouladen mit Senf, Gurke und Speck, im Ofen geschmort und mit sahniger Sauce.",
    "portionen": 10,
    "einheitPortion": "Portionen",
@@ -12200,7 +12619,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Rind",
+    "Rouladen"
+   ],
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Rind › Rouladen"
   },
   {
    "id": "salatdressing",
@@ -12301,12 +12726,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "schinken-hack-rouladen",
    "titel": "Schinken-Hack-Rouladen",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Hackfleischröllchen mit Kochschinken und Schmelzkäse, im Ofen in einer Tomaten-Sahne-Sauce gebacken.",
    "portionen": 3,
    "einheitPortion": "Portionen",
@@ -12321,7 +12747,8 @@
     "rouladen",
     "auflauf",
     "ofen",
-    "schinken"
+    "schinken",
+    "hack"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -12433,7 +12860,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Hackfleisch"
+   ],
+   "art": "rezept",
+   "rs": 9,
+   "rubrik": "Hackfleisch"
   },
   {
    "id": "schnelle-calzone",
@@ -12562,7 +12994,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Pizza und Calzone"
+   ],
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Pizza und Calzone"
   },
   {
    "id": "schneller-flammkuchen",
@@ -12683,12 +13120,17 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Flammkuchen"
+   ],
+   "art": "rezept",
+   "rs": 3,
+   "rubrik": "Flammkuchen"
   },
   {
    "id": "schnitzel-nach-wiener-art",
    "titel": "Schnitzel nach Wiener Art",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Knusprig frittiertes, paniertes Schnitzel, vorher mit Knoblauch gebeizt.",
    "portionen": 6,
    "einheitPortion": "Portionen",
@@ -12782,12 +13224,17 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Schwein"
+   ],
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Schwein"
   },
   {
    "id": "schweinefilet-im-speckmantel",
    "titel": "Schweinefilet im Speckmantel",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Schweinefiletmedaillons im Frühstücksspeckmantel, im Ofen in einer Sahne-Crème-fraîche-Sauce mit Curry gegart.",
    "portionen": 4,
    "einheitPortion": "Portionen",
@@ -12895,12 +13342,18 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Schwein",
+    "Filet"
+   ],
+   "art": "rezept",
+   "rs": 3,
+   "rubrik": "Schwein › Filet"
   },
   {
    "id": "schweinemedaillons-im-speckmantel",
    "titel": "Schweinemedaillons im Speckmantel",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Schweinemedaillons im Speckmantel, im Ofen gegart und mit Sahne serviert.",
    "portionen": 2,
    "einheitPortion": "Portionen",
@@ -12993,7 +13446,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Schwein",
+    "Filet"
+   ],
+   "art": "rezept",
+   "rs": 3,
+   "rubrik": "Schwein › Filet"
   },
   {
    "id": "sour-cream-nach-steakhaus-art",
@@ -13102,7 +13561,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "sour-cream",
@@ -13210,7 +13670,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "spaghetti-carbonara",
@@ -13308,7 +13769,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "strassburger-auflauf",
@@ -13328,7 +13790,8 @@
     "nudeln",
     "hackfleisch",
     "ofen",
-    "käse"
+    "käse",
+    "hack"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -13436,7 +13899,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Nudelaufläufe"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Nudelaufläufe"
   },
   {
    "id": "studenten-arrabiata",
@@ -13538,13 +14006,14 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "studenten-gyros",
    "titel": "Studenten-Gyros",
    "untertitel": "Einfach, günstig und mit Glück schneller als der Lieferservice",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Minutensteaks mit Kräuterpaste und Zwiebeln geschichtet, im Ofen gegart und danach klein geschnitten. Dazu ein schnelles Tzatziki.",
    "portionen": 3,
    "einheitPortion": "Portionen",
@@ -13709,7 +14178,13 @@
     "quelle": "https://commons.wikimedia.org/wiki/File:Plate_with_Gyros_Vegetables.jpg",
     "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Schwein",
+    "Gyros"
+   ],
+   "art": "rezept",
+   "rs": 4,
+   "rubrik": "Schwein › Gyros"
   },
   {
    "id": "superschnelle-pizzabroetchen",
@@ -13824,7 +14299,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Pizzabrötchen"
+   ],
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Pizzabrötchen"
   },
   {
    "id": "thai-curry-erdnuss-kokos-huehnchen",
@@ -13979,7 +14459,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Currys"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Currys"
   },
   {
    "id": "thai-curry-huhn-erdnuss",
@@ -13999,7 +14484,8 @@
     "asiatisch",
     "curry",
     "huhn",
-    "reis"
+    "reis",
+    "thai"
    ],
    "allergene": [
     "Fisch",
@@ -14162,7 +14648,12 @@
     "quelle": "https://commons.wikimedia.org/wiki/File:DFC_6120_A_steaming_bowl_of_spicy_Thai_red_curry_with_tender_chicken_basil_bell_peppers_and_bamboo_shoots.jpg",
     "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Currys"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Currys"
   },
   {
    "id": "thai-curry",
@@ -14307,7 +14798,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Currys"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Currys"
   },
   {
    "id": "thai-red-curry-fuer-mehrere-variationen",
@@ -14448,7 +14944,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Currys"
+   ],
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Currys"
   },
   {
    "id": "tiramisu",
@@ -14545,12 +15046,13 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "ungarisches-gulasch-poerkoelt",
    "titel": "Ungarisches Gulasch - Pörkölt",
-   "kapitel": "Fleischgerichte",
+   "kapitel": "Fleisch",
    "beschreibung": "Ungarisches Pörkölt: Schweinegulasch, das erst kalt mariniert und dann langsam in Paprika-Tomaten-Sauce geschmort wird.",
    "portionen": 2,
    "einheitPortion": "Portionen",
@@ -14686,7 +15188,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Schwein"
+   ],
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Schwein"
   },
   {
    "id": "vegetarische-frikadellen-bouletten",
@@ -14793,7 +15300,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "zucchini-carbonara",
@@ -14920,7 +15428,8 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "art": "rezept",
+   "rs": 0
   },
   {
    "id": "zucchini-lasagne",
@@ -15073,7 +15582,12 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
-   "art": "rezept"
+   "gruppe": [
+    "Lasagne"
+   ],
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Lasagne"
   },
   {
    "id": "kerntemperaturen",
@@ -15221,7 +15735,8 @@
      "text": "Geflügel, Hackfleisch und Wurstbrät immer vollständig durchgaren (mindestens 70 °C für 2 Minuten im Kern). Thermometer vor dem Messen in der dicksten Stelle platzieren, ohne Knochenkontakt."
     }
    ],
-   "art": "wissen"
+   "art": "wissen",
+   "rs": 0
   },
   {
    "id": "masse-und-gewichte",
@@ -15333,7 +15848,8 @@
      ]
     }
    ],
-   "art": "wissen"
+   "art": "wissen",
+   "rs": 0
   }
  ]
 }

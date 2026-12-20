@@ -1,7 +1,7 @@
 {
   "id": "festliche-martins-oder-weihnachtsgans",
   "titel": "Festliche Martins- oder Weihnachtsgans",
-  "kapitel": "Braten",
+  "kapitel": "Fleisch",
   "beschreibung": "Festliche Gans, 12 Stunden in aromatischer Rotweinlake eingelegt, mit Äpfeln und Orange gefüllt und mit Honigglasur gebraten.",
   "portionen": 8,
   "einheitPortion": "Portionen",
@@ -16,7 +16,8 @@
     "festlich",
     "weihnachten",
     "braten",
-    "ofen"
+    "ofen",
+    "festtag"
   ],
   "allergene": [
     "Sulfite"
@@ -178,5 +179,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Geflügel",
+    "Gans und Ente"
+  ]
 }

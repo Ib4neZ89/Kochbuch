@@ -1,7 +1,7 @@
 {
   "id": "ofen-frikadellen",
   "titel": "Ofen-Frikadellen",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Saftige Frikadellen, die im Ofen auf dem Blech gebacken werden, statt in der Pfanne.",
   "portionen": 8,
   "einheitPortion": "Portionen",
@@ -15,7 +15,8 @@
     "frikadellen",
     "hackfleisch",
     "ofen",
-    "blech"
+    "blech",
+    "hack"
   ],
   "allergene": [
     "Gluten (Weizen)",
@@ -96,5 +97,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Hackfleisch"
+  ]
 }

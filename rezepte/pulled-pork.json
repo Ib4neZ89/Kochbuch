@@ -1,7 +1,7 @@
 {
   "id": "pulled-pork",
   "titel": "Pulled Pork vom Grill",
-  "kapitel": "Braten",
+  "kapitel": "Fleisch",
   "beschreibung": "Schweinenacken, über viele Stunden indirekt bei niedriger Temperatur mit Rauch gegart, bis er von selbst zerfällt.",
   "portionen": 8,
   "einheitPortion": "Portionen",
@@ -15,7 +15,8 @@
     "Low & Slow",
     "Smoken",
     "Schwein",
-    "Grillmeister"
+    "Grillmeister",
+    "braten"
   ],
   "zutaten": [
     {
@@ -134,5 +135,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Schwein"
+  ]
 }

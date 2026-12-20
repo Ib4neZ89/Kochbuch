@@ -1,7 +1,7 @@
 {
   "id": "schinken-hack-rouladen",
   "titel": "Schinken-Hack-Rouladen",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Hackfleischröllchen mit Kochschinken und Schmelzkäse, im Ofen in einer Tomaten-Sahne-Sauce gebacken.",
   "portionen": 3,
   "einheitPortion": "Portionen",
@@ -16,7 +16,8 @@
     "rouladen",
     "auflauf",
     "ofen",
-    "schinken"
+    "schinken",
+    "hack"
   ],
   "allergene": [
     "Gluten (Weizen)",
@@ -127,5 +128,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Hackfleisch"
+  ]
 }

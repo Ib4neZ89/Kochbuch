@@ -16,7 +16,9 @@
     "salat",
     "rucola",
     "mediterran",
-    "vegetarisch"
+    "vegetarisch",
+    "beilage",
+    "party"
   ],
   "allergene": [
     "Gluten (Weizen)",
@@ -130,5 +132,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Nudelsalate"
+  ]
 }

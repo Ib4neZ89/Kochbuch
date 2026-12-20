@@ -1,7 +1,7 @@
 {
   "id": "rouladen-in-rotweinsauce",
   "titel": "Rouladen in Rotweinsauce",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Rinderrouladen mit Speck, Gurke und Senf, lange geschmort in Rotwein-Preiselbeer-Sauce.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -16,7 +16,8 @@
     "roulade",
     "schmoren",
     "rotwein",
-    "klassiker"
+    "klassiker",
+    "rouladen"
   ],
   "allergene": [
     "Senf",
@@ -138,5 +139,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Rind",
+    "Rouladen"
+  ]
 }

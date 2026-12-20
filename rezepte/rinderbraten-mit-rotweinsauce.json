@@ -1,7 +1,7 @@
 {
   "id": "rinderbraten-mit-rotweinsauce",
   "titel": "Rinderbraten mit Rotweinsauce",
-  "kapitel": "Braten",
+  "kapitel": "Fleisch",
   "beschreibung": "In Rotwein eingelegter Rinderbraten, im Römertopf mit Gemüse geschmort und mit pürierter Sauce serviert.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -130,5 +130,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Rind",
+    "Braten"
+  ]
 }

@@ -33,8 +33,8 @@ async function fotoLoeschen(id) { await fotoTx('readwrite', st => st.delete(id))
 function fotosEinsetzen(wurzel) { wurzel.querySelectorAll('[data-foto]').forEach(async el => { const u = (await fotoUrl(el.dataset.foto)) || el.dataset.bild; if (u) { el.style.backgroundImage = `url("${u}")`; el.classList.add('hat'); } }); }
 const bildNachweis = b => b && b.ki ? `<p class="bildnachweis">${esc(b.hinweis || 'KI-generiertes Symbolbild')} (${esc(b.urheber || 'KI')})</p>` : b ? `<p class="bildnachweis">${esc(b.hinweis || 'Foto')}: <a href="${esc(b.quelle)}" target="_blank" rel="noopener">${esc(b.urheber || 'unbekannt')}</a>, ${b.lizenzUrl ? `<a href="${esc(b.lizenzUrl)}" target="_blank" rel="noopener">${esc(b.lizenz)}</a>` : esc(b.lizenz)}</p>` : '';
 
-const ICONS = { 'Grundlagen': '📘', 'Salat': '🥗', 'Suppen': '🍲', 'Eintöpfe': '🥘', 'Fleischgerichte': '🥩', 'Braten': '🍖', 'Asiatisch': '🥢', 'Pasta': '🍝', 'Pizza': '🍕', 'Aufläufe': '🧀', 'Vegetarisch': '🥦', 'Dips, Dressings und Soßen': '🥣', 'Teig- und Backwaren': '🥨', 'Kuchen und Teilchen': '🍰', 'Desserts': '🍮', 'Drinks': '🍹', 'Gewürze': '🧂', 'Anhang': '📎', 'Alle': '📖' };
-const ICON_DATEI = { 'Alle': 'alle', 'Grundlagen': 'grundlagen', 'Salat': 'salat', 'Suppen': 'suppen', 'Eintöpfe': 'eintoepfe', 'Fleischgerichte': 'fleischgerichte', 'Braten': 'braten', 'Asiatisch': 'asiatisch', 'Pasta': 'pasta', 'Pizza': 'pizza', 'Aufläufe': 'auflaeufe', 'Vegetarisch': 'vegetarisch', 'Dips, Dressings und Soßen': 'dips-dressings-sossen', 'Teig- und Backwaren': 'teig-backwaren', 'Kuchen und Teilchen': 'kuchen-teilchen', 'Desserts': 'desserts', 'Drinks': 'drinks', 'Gewürze': 'gewuerze', 'Anhang': 'anhang' };
+const ICONS = { 'Grundlagen': '📘', 'Salat': '🥗', 'Suppen': '🍲', 'Eintöpfe': '🥘', 'Fleisch': '🥩', 'Fleischgerichte': '🥩', 'Braten': '🍖', 'Asiatisch': '🥢', 'Pasta': '🍝', 'Pizza': '🍕', 'Aufläufe': '🧀', 'Vegetarisch': '🥦', 'Dips, Dressings und Soßen': '🥣', 'Teig- und Backwaren': '🥨', 'Kuchen und Teilchen': '🍰', 'Desserts': '🍮', 'Drinks': '🍹', 'Gewürze': '🧂', 'Anhang': '📎', 'Alle': '📖' };
+const ICON_DATEI = { 'Alle': 'alle', 'Grundlagen': 'grundlagen', 'Salat': 'salat', 'Suppen': 'suppen', 'Eintöpfe': 'eintoepfe', 'Fleisch': 'fleischgerichte', 'Fleischgerichte': 'fleischgerichte', 'Braten': 'braten', 'Asiatisch': 'asiatisch', 'Pasta': 'pasta', 'Pizza': 'pizza', 'Aufläufe': 'auflaeufe', 'Vegetarisch': 'vegetarisch', 'Dips, Dressings und Soßen': 'dips-dressings-sossen', 'Teig- und Backwaren': 'teig-backwaren', 'Kuchen und Teilchen': 'kuchen-teilchen', 'Desserts': 'desserts', 'Drinks': 'drinks', 'Gewürze': 'gewuerze', 'Anhang': 'anhang' };
 const kapIcon = k => ICON_DATEI[k] ? `<img class="icimg" src="icons/${ICON_DATEI[k]}.png" alt="" width="40" height="40">` : (ICONS[k] || '🍽️');
 function sterne(w) { const v = Math.round(w * 2) / 2; return '★'.repeat(Math.floor(v)) + (v % 1 ? '⯪' : '') + '☆'.repeat(5 - Math.ceil(v)); }
 
@@ -120,6 +120,9 @@ function vorratsTreffer(r, begriffe) {
   const da = pruef.filter(z => begriffe.some(t => norm(z).includes(t)));
   return { da, fehlt: pruef.filter(z => !da.includes(z)) };
 }
+// Schnellfilter: Gerichtsart und Küche (Rezept-tags); erscheinen nur, wenn ein Rezept das Stichwort trägt
+const SCHNELL = ['Braten', 'Gulasch', 'Rouladen', 'Hack', 'Wild', 'Festtag', 'Party', 'Beilage', 'Thai', 'Chinesisch', 'Japanisch', 'Indisch', 'Vietnamesisch', 'Koreanisch'];
+let stichwort = '';
 function liste() {
   const q = norm(suche);
   const begriffe = vorrat.split(/[,;\n]+/).map(t => norm(t.trim())).filter(t => t.length >= 3);
@@ -128,6 +131,7 @@ function liste() {
   const treffer = daten.eintraege.filter(x => (filter === 'Alle' || x.kapitel === filter)
     && (!q || norm(JSON.stringify([x.titel, x.untertitel, x.beschreibung, x.tags, x.zutaten])).includes(q))
     && (!nurFav || favs.includes(x.id))
+    && (!stichwort || (x.tags || []).some(t => norm(t) === norm(stichwort)))
     && (!maxZeit || (x.art === 'rezept' && gesamt(x) && gesamt(x) <= maxZeit))
     && (!ohne.size || (x.art === 'rezept' && x.allergene && !x.allergene.some(a => ohne.has(a)))));
   const zeile = x => `<a class="eintrag" href="#${esc(x.id)}">${x.art === 'rezept' ? `<span class="mini" data-foto="${esc(x.id)}"${x.bild ? ` data-bild="${esc(x.bild.datei)}"` : ''} aria-hidden="true">${ICONS[x.kapitel] || ''}</span>` : ''}<div class="txt"><b>${favs.includes(x.id) ? '<span class="stern">★</span> ' : ''}${esc(x.titel)}</b><p>${x.chefkoch ? `<span class="st">★ ${String(x.chefkoch.bewertung).replace('.', ',')}</span> · ` : ''}${esc(x.beschreibung || '')}</p></div><span>${x.art === 'rezept' ? esc(dauer(gesamt(x))) : 'Wissen'}</span></a>`;
@@ -135,7 +139,7 @@ function liste() {
   <input class="suche" id="suche" type="search" placeholder="Rezept oder Zutat suchen …" value="${esc(suche)}" aria-label="Suche">
   <div class="kacheln">${['Alle', ...daten.kapitel].map(k => { const n = k === 'Alle' ? daten.eintraege.length : daten.eintraege.filter(x => x.kapitel === k).length, ck = (daten.chefkochAnzahl || {})[k];
     return `<button class="kachel${n ? '' : ' leer'}" data-k="${esc(k)}" aria-pressed="${k === filter}"><span class="ic" aria-hidden="true">${kapIcon(k)}</span><b>${esc(k)}</b><small>${ck ? `${n} hier · ${ck} bei Chefkoch` : n ? n + (n === 1 ? ' Eintrag' : ' Einträge') : 'noch leer'}</small></button>`; }).join('')}</div>
-  <div class="chips filter"><button class="chip" id="fFav" aria-pressed="${nurFav}">★ Gemerkt</button>${[30, 60].map(m => `<button class="chip" data-z="${m}" aria-pressed="${maxZeit === m}">bis ${m} min</button>`).join('')}${alleAllergene.map(a => `<button class="chip" data-a="${esc(a)}" aria-pressed="${ohne.has(a)}">ohne ${esc(a)}</button>`).join('')}</div>
+  <div class="chips filter"><button class="chip" id="fFav" aria-pressed="${nurFav}">★ Gemerkt</button>${SCHNELL.filter(w => daten.eintraege.some(x => (x.tags || []).some(t => norm(t) === norm(w)))).map(w => `<button class="chip" data-w="${esc(w)}" aria-pressed="${stichwort === w}">${esc(w)}</button>`).join('')}${[30, 60].map(m => `<button class="chip" data-z="${m}" aria-pressed="${maxZeit === m}">bis ${m} min</button>`).join('')}${alleAllergene.map(a => `<button class="chip" data-a="${esc(a)}" aria-pressed="${ohne.has(a)}">ohne ${esc(a)}</button>`).join('')}</div>
   ${ohne.size ? '<p class="hinweis">Rezepte ohne hinterlegte Allergene sind ausgeblendet.</p>' : ''}
   <details class="vorrat" ${vorrat ? 'open' : ''}><summary>Was kann ich kochen?</summary><label for="vorrat">Was ist da? Zutaten mit Komma trennen. Salz, Pfeffer, Zucker, Öl und Wasser zählen als Vorrat.</label><input class="suche" id="vorrat" placeholder="z. B. Hähnchen, Paprika, Reis" value="${esc(vorrat)}"></details>`;
   if (begriffe.length) {
@@ -144,7 +148,7 @@ function liste() {
   }
   if (!treffer.length) html += `<p class="leer">Nichts gefunden. Anderen Begriff versuchen oder Filter zurücksetzen.</p>`;
   for (const k of daten.kapitel) {
-    const t = treffer.filter(x => x.kapitel === k).sort((a, b) => (a.rubrik || '').localeCompare(b.rubrik || '', 'de') || a.titel.localeCompare(b.titel, 'de'));
+    const t = treffer.filter(x => x.kapitel === k).sort((a, b) => (a.rs || 0) - (b.rs || 0) || a.titel.localeCompare(b.titel, 'de'));
     if (t.length) html += `<section class="kap"><h2>${esc(k)}</h2>${t.map((x, n) => (x.rubrik && x.rubrik !== t[n - 1]?.rubrik ? `<h3 class="rubrik">${esc(x.rubrik)}</h3>` : '') + zeile(x)).join('')}</section>`;
   }
   app.innerHTML = html;
@@ -155,6 +159,7 @@ function liste() {
   v.addEventListener('input', () => { vorrat = v.value; const pos = v.selectionStart; liste(); fokus('vorrat', pos); });
   app.querySelectorAll('.kachel[data-k]').forEach(c => c.addEventListener('click', () => { filter = c.dataset.k; liste(); document.querySelector('.kap')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
   fotosEinsetzen(app);
+  app.querySelectorAll('.chip[data-w]').forEach(c => c.addEventListener('click', () => { stichwort = stichwort === c.dataset.w ? '' : c.dataset.w; liste(); }));
   app.querySelectorAll('.chip[data-z]').forEach(c => c.addEventListener('click', () => { maxZeit = maxZeit === +c.dataset.z ? 0 : +c.dataset.z; liste(); }));
   app.querySelectorAll('.chip[data-a]').forEach(c => c.addEventListener('click', () => { ohne.has(c.dataset.a) ? ohne.delete(c.dataset.a) : ohne.add(c.dataset.a); liste(); }));
   document.getElementById('fFav').onclick = () => { nurFav = !nurFav; liste(); };

@@ -1,7 +1,7 @@
 {
   "id": "hackbraten-mit-kartoffeln-in-sahne",
   "titel": "Hackbraten mit Kartoffeln in Sahne",
-  "kapitel": "Braten",
+  "kapitel": "Fleisch",
   "beschreibung": "Saftiger Hackbraten mit Schafskäsefüllung, umgeben von Kartoffelscheiben in Sahne, alles zusammen im Ofen gegart.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -16,7 +16,9 @@
     "kartoffeln",
     "schafskäse",
     "ofen",
-    "hauptgericht"
+    "hauptgericht",
+    "braten",
+    "hack"
   ],
   "allergene": [
     "Eier",
@@ -116,5 +118,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Hackfleisch",
+    "Hackbraten"
+  ]
 }

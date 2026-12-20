@@ -1,7 +1,7 @@
 {
   "id": "schweinefilet-im-speckmantel",
   "titel": "Schweinefilet im Speckmantel",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Schweinefiletmedaillons im Frühstücksspeckmantel, im Ofen in einer Sahne-Crème-fraîche-Sauce mit Curry gegart.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -108,5 +108,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Schwein",
+    "Filet"
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "ungarisches-gulasch-poerkoelt",
   "titel": "Ungarisches Gulasch - Pörkölt",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Ungarisches Pörkölt: Schweinegulasch, das erst kalt mariniert und dann langsam in Paprika-Tomaten-Sauce geschmort wird.",
   "portionen": 2,
   "einheitPortion": "Portionen",
@@ -136,5 +136,8 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Schwein"
+  ]
 }

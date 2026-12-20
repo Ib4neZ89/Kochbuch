@@ -1,7 +1,7 @@
 {
   "id": "pfannengyros",
   "titel": "Pfannengyros",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Hauchdünne Schweinestreifen, ein bis zwei Tage in reichlich Olivenöl, Kräutern, Paprika und etwas scharfem Senf mariniert. Die lange Marinierzeit macht den Geschmack.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -120,5 +120,9 @@
     "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "quelle": "https://commons.wikimedia.org/wiki/File:Taxiteller.jpg",
     "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
-  }
+  },
+  "gruppe": [
+    "Schwein",
+    "Gyros"
+  ]
 }

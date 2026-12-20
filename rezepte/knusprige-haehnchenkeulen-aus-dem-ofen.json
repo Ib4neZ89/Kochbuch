@@ -1,7 +1,7 @@
 {
   "id": "knusprige-haehnchenkeulen-aus-dem-ofen",
   "titel": "Knusprige Hähnchenkeulen aus dem Ofen",
-  "kapitel": "Fleischgerichte",
+  "kapitel": "Fleisch",
   "beschreibung": "Hähnchenkeulen mit würziger Paprika-Curry-Paste, im Ofen kross gebacken.",
   "portionen": 4,
   "einheitPortion": "Portionen",
@@ -110,5 +110,10 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Keulen und Schenkel"
+  ]
 }
