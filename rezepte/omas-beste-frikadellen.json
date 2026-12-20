@@ -2,7 +2,7 @@
   "id": "omas-beste-frikadellen",
   "titel": "Omas beste Frikadellen",
   "kapitel": "Fleisch",
-  "beschreibung": "Saftige, lockere Frikadellen aus gemischtem Hackfleisch mit eingeweichtem Brötchen und kräftiger Würzung.",
+  "beschreibung": "Saftige Frikadellen aus gemischtem Hack mit eingeweichtem Brötchen und kräftiger Würzung. Gründliches Kneten macht sie besonders locker.",
   "portionen": 4,
   "einheitPortion": "Portionen",
   "zeiten": {
@@ -17,14 +17,14 @@
     "pfanne",
     "klassiker",
     "hausmannskost",
-    "hack"
+    "hack",
+    "hauptspeise"
   ],
   "allergene": [
     "Gluten (Weizen)",
     "Eier",
     "Senf",
-    "Milch",
-    "Soja"
+    "Milch"
   ],
   "naehrwerte": {
     "kcal": 377,
@@ -58,7 +58,7 @@
           "menge": 1,
           "einheit": "",
           "zutat": "Ei",
-          "hinweis": "Größe M"
+          "hinweis": "Kl. M"
         },
         {
           "menge": 1,
@@ -69,7 +69,7 @@
           "menge": 1,
           "einheit": "TL",
           "zutat": "Majoran",
-          "hinweis": "getrocknet, gestrichen"
+          "hinweis": "getrockneter, gestrichen"
         },
         {
           "menge": 1,
@@ -81,7 +81,7 @@
           "menge": 2,
           "einheit": "TL",
           "zutat": "Petersilie",
-          "hinweis": "getrocknet, oder 2 EL frisch gehackt"
+          "hinweis": "getrocknete, oder 2 EL frische gehackte"
         },
         {
           "menge": 1,
@@ -110,19 +110,19 @@
           "menge": 500,
           "einheit": "g",
           "zutat": "Hackfleisch",
-          "hinweis": "gemischt"
+          "hinweis": "gemischtes"
         },
         {
           "menge": null,
           "einheit": "",
           "zutat": "Mehl",
-          "hinweis": "für die Arbeitsfläche, nach Bedarf"
+          "hinweis": "für die Arbeitsfläche"
         },
         {
           "menge": null,
           "einheit": "",
           "zutat": "Mehl",
-          "hinweis": "oder Semmelbrösel zum Wenden, evtl."
+          "hinweis": "evtl., oder Semmelbrösel zum Wenden"
         },
         {
           "menge": 2,
@@ -134,21 +134,20 @@
     }
   ],
   "schritte": [
-    "Brötchen in Wasser einweichen. Zwiebel schälen und fein würfeln, auf Wunsch kurz in Butter glasig dünsten.",
-    "Ei, Zwiebel, Senf und Gewürze mit dem Hack verkneten, per Löffel oder von Hand; kein Mixer, davon werden Frikadellen zäh.",
-    "Brötchen kräftig auspressen, in den Fleischteig kneten und alles gründlich durcharbeiten. Das Kneten darf 10 bis 15 Minuten dauern, dann werden die Frikadellen lockerer.",
-    "Teig abschmecken oder ein Probestück braten. Gleichgroße Bällchen formen, auf bemehlter Fläche flach drücken und glätten, wer möchte, in Mehl oder Semmelbröseln wenden.",
-    "Schwere Pfanne mit Fett (Margarine oder Öl) stark erhitzen, die Frikadellen auf beiden Seiten kurz scharf anbraten.",
-    "Bei mittlerer bis geringer Hitze ca. 15 bis 20 Minuten durchbraten, ein- bis zweimal behutsam wenden. Pfanne nicht überfüllen, lieber in Portionen braten."
+    "Brötchen in Wasser einweichen. Zwiebel schälen und fein würfeln; nach Wunsch kurz in Butter glasig dünsten.",
+    "Ei, Zwiebel, Senf und alle Gewürze zum Hack geben und gut verarbeiten, am besten per Hand oder mit einem Kochlöffel. Ein Rührgerät macht die Frikadellen zäh.",
+    "Das Brötchen sehr gut ausdrücken, zur Hackmasse geben und erneut kräftig durchkneten. Insgesamt mindestens 10–15 Minuten arbeiten: Je gründlicher geknetet wird, desto lockerer das Ergebnis. Zum Abschmecken eine kleine Probe braten.",
+    "Gleichmäßige, nicht zu kleine Bällchen formen und auf einer bemehlten Fläche flach drücken. Wer mag, wendet sie in Mehl oder Semmelbröseln.",
+    "Margarine oder Öl in einer schweren Pfanne stark erhitzen. Frikadellen beidseitig kurz scharf anbraten, dann bei mittlerer bis schwacher Hitze ca. 15–20 Minuten fertig braten und dabei 1–2 Mal vorsichtig wenden. Die Pfanne nicht überfüllen, lieber in Portionen oder in zwei Pfannen braten."
   ],
   "tipps": [
-    "Dazu schmeckt z. B. Kartoffelsalat."
+    "Dazu passt Kartoffelsalat."
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Omas beste Frikadellen“ von Schwalbe, chefkoch.de/rezepte/819141186405890. Schritte in eigenen Worten.",
   "chefkoch": {
     "bewertung": 4.8,
-    "stimmen": 3261,
-    "stand": "07.12.2026",
+    "stimmen": 3263,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/819141186405890/Omas-beste-Frikadellen.html",
     "direktlink": true
   },

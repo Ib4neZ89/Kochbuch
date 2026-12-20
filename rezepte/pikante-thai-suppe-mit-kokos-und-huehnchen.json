@@ -1,0 +1,157 @@
+{
+  "id": "pikante-thai-suppe-mit-kokos-und-huehnchen",
+  "titel": "Pikante Thai-Suppe mit Kokos und Hühnchen",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Suppen"
+  ],
+  "tags": [
+    "suppe",
+    "asiatisch",
+    "thai",
+    "hähnchen",
+    "kokosmilch",
+    "scharf"
+  ],
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "naehrwerte": {
+    "kcal": 521,
+    "eiweiss": 37.7,
+    "fett": 25.7,
+    "kohlenhydrate": 33.7,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Würzige Thai-Suppe mit Kokosmilch, zartem Hühnchen, buntem Gemüse und Eiernudeln. Schnell gekocht und angenehm scharf.",
+  "allergene": [
+    "Eier",
+    "Gluten (Weizen)",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Hühnerbrust"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Frühlingszwiebeln",
+          "hinweis": "klein"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Ingwerwurzel",
+          "hinweis": "ca. 2 cm, oder 2 TL Ingwerpulver"
+        },
+        {
+          "menge": 1,
+          "einheit": "l",
+          "zutat": "Hühnerbrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Kokosmilch",
+          "hinweis": "ca. 400 ml"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Currypaste",
+          "hinweis": "rote (oder grüne)"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Paprikaschote",
+          "hinweis": "rote, gewürfelt"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Champignons",
+          "hinweis": "gewürfelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stängel",
+          "zutat": "Zitronengras",
+          "hinweis": "oder 1–2 TL getrocknet"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "frische, oder getrocknet, gehackt"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "chinesische Eiernudeln"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Koriandergrün",
+          "hinweis": "geschnitten"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Chilifäden",
+          "hinweis": "evtl., zum Garnieren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hühnerbrust klein würfeln und im Topf mit dem Öl kurz anbraten. Frühlingszwiebeln in Ringe schneiden, Ingwer fein hacken, beides zum Fleisch geben und kurz mitgaren.",
+    "Mit der Hühnerbrühe angießen, dann Kokosmilch, Sojasauce und Currypaste einrühren. Das Zitronengras mehrfach einkerben, dabei im Ganzen lassen, und in die Suppe legen; so lässt es sich später leicht herausfischen.",
+    "Etwa 5 Minuten köcheln lassen. Anschließend Paprika, Champignons, Chili sowie Salz und Pfeffer zufügen.",
+    "Eiernudeln separat nach Packungsanleitung garen und in die Suppe geben. Zitronengras entfernen, mit Koriandergrün und nach Wunsch Chilifäden bestreut servieren."
+  ],
+  "tipps": [
+    "Für mehr Aroma die Currypaste vorab mit Ingwer, Chili und etwas Öl anrösten.",
+    "Paprikastreifen etwas früher in die Suppe geben als Pilze und Nudeln, dann werden sie weicher und bekömmlicher.",
+    "Zwei Prisen Zucker runden die Suppe ab."
+  ],
+  "varianten": [
+    "Statt Frühlingszwiebeln Schalotten oder Zwiebeln verwenden.",
+    "Beim Anrichten Nudeln und Gemüse in den Teller legen, Suppe darübergießen und mit Koriander und etwas Minze garnieren."
+  ],
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1063,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1651831272990064/Pikante-Thai-Suppe-mit-Kokos-und-Huehnchen.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Pikante Thai-Suppe mit Kokos und Hühnchen“ von mila_d, chefkoch.de/rezepte/1651831272990064. Schritte in eigenen Worten."
+}

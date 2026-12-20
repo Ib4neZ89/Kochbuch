@@ -1,0 +1,143 @@
+{
+  "id": "rehkeule-in-backpflaumensosse",
+  "titel": "Rehkeule in Backpflaumensoße",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Wild",
+    "Reh",
+    "Rehkeule"
+  ],
+  "tags": [
+    "wild",
+    "rehkeule",
+    "schmoren",
+    "festlich",
+    "weihnachten",
+    "braten",
+    "festtag"
+  ],
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "naehrwerte": {
+    "kcal": 443,
+    "eiweiss": 48.7,
+    "fett": 17.9,
+    "kohlenhydrate": 14.6,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Gewürzte Rehkeule, im Ofen mit Rotwein und Wildfond geschmort, dazu eine cremige Sauce mit Backpflaumen und Portwein.",
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.2,
+          "einheit": "kg",
+          "zutat": "Rehfleisch",
+          "hinweis": "Keule ohne Knochen, küchenfertig"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Wacholderbeeren"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Pfeffer",
+          "hinweis": "ganze Körner"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Piment",
+          "hinweis": "ganze Körner"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Butterschmalz"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Karotten"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Wein",
+          "hinweis": "rot"
+        },
+        {
+          "menge": 400,
+          "einheit": "ml",
+          "zutat": "Wildfond"
+        },
+        {
+          "menge": 6,
+          "einheit": "cl",
+          "zutat": "Portwein"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Backpflaumen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Speisestärke"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Die Keule abspülen, trocken tupfen und mit Salz und Pfeffer würzen. Wacholder, Pfeffer und Piment im Mörser pulverisieren und rundum auf das Fleisch reiben.",
+    "Im Bräter Butterschmalz heiß werden lassen, die Keule von allen Seiten bräunen. Zwiebel und Karotten schälen, in kleine Würfel schneiden und einen Moment mitrösten. Tomatenmark anschwitzen, klein geschnittene Backpflaumen untermischen.",
+    "Rotwein und Wildfond angießen, Deckel schließen und im heißen Ofen (200 °C, Umluft 180 °C) ca. 1,5 Stunden garen.",
+    "Fleisch aus dem Fond heben und warm stellen. Den Fond sieben, den Portwein zugeben, aufkochen und mit etwas aufgelöster Stärke andicken. Zum Schluss abschmecken und die Crème fraîche einrühren.",
+    "Die Keule in Scheiben schneiden, auf angewärmten Tellern verteilen und Sauce dazugeben."
+  ],
+  "tipps": [
+    "Als Beilagen eignen sich Rotkohl oder Buttergemüse, Klöße oder Spätzle sowie Birnenhälften mit Preiselbeerkompott."
+  ],
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 242,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/894391194947094/Rehkeule-in-Backpflaumensosse.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule in Backpflaumensoße“ von mellig, chefkoch.de/rezepte/894391194947094. Schritte in eigenen Worten."
+}

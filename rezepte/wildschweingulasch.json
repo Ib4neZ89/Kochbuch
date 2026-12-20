@@ -1,0 +1,166 @@
+{
+  "id": "wildschweingulasch",
+  "titel": "Wildschweingulasch",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Wild",
+    "Wildschwein"
+  ],
+  "tags": [
+    "wild",
+    "schmoren",
+    "gulasch",
+    "festlich",
+    "hauptgericht"
+  ],
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 100,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "naehrwerte": {
+    "kcal": 839,
+    "eiweiss": 60.5,
+    "fett": 54.1,
+    "kohlenhydrate": 14.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Würziges Schmorgericht aus zartem Wildschwein mit Speck, Preiselbeeren und einer cremigen Schmandsauce. Passt gut zu Knödeln oder Kartoffeln.",
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "Für das Fleisch",
+      "items": [
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Öl",
+          "hinweis": "zum Anbraten"
+        },
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Wildschweingulasch",
+          "hinweis": "von Haut, Fett und Sehnen befreit"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Rosmarin",
+          "hinweis": "getrocknet, gerebelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Majoran",
+          "hinweis": "getrocknet, gerebelt"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "TL",
+          "zutat": "Thymian",
+          "hinweis": "getrocknet, gerebelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Kümmelpulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "EL",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "EL",
+          "zutat": "Paprikapulver",
+          "hinweis": "rosenscharf"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Sauce",
+      "items": [
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Bacon",
+          "hinweis": "gewürfelt"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Zwiebeln",
+          "hinweis": "mittelgroß, geschält, fein gewürfelt"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "mittelgroß, geschält, fein gewürfelt"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Tomatenmark",
+          "hinweis": "ca. 100 g"
+        },
+        {
+          "menge": 350,
+          "einheit": "ml",
+          "zutat": "Wein",
+          "hinweis": "halbtrocken oder trocken (Rosé oder Rotwein)"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Wildfond",
+          "hinweis": "oder Fleischbrühe"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Preiselbeeren",
+          "hinweis": "aus dem Glas, ca. 4 EL"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Schmand"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ofen auf 200 °C (Ober-/Unterhitze) vorwärmen. Sämtliche Gewürze der Fleischgruppe unter das Gulasch mischen.",
+    "Im Bräter das Öl auf dem Herd stark erhitzen; Bacon, Zwiebel- und Knoblauchwürfel sowie Tomatenmark darin rösten. Anschließend das gewürzte Fleisch einlegen und unter oftmaligem Wenden kräftig bräunen.",
+    "Wein und Wildfond angießen, einmal sprudelnd aufkochen und glatt verrühren.",
+    "Bräter abdecken und mittig in den Ofen setzen. Nach ca. 45 Minuten Schmorzeit Preiselbeeren unterheben, dann zugedeckt weitere 45 Minuten garen.",
+    "Den Bräter zurück auf den Herd stellen, Schmand unterziehen, mit Salz und Pfeffer nachwürzen und nochmals kurz erhitzen."
+  ],
+  "tipps": [
+    "Als Beilage eignen sich Knödel (Semmel oder Brezen), Kartoffeln sowie Feldsalat oder Rucola.",
+    "Wer mag, gibt nach 80 Minuten Schmorzeit 250–300 g geputzte Pilze dazu; sie garen ca. 10 Minuten mit."
+  ],
+  "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 382,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1498571255339854/Wildschweingulasch.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Wildschweingulasch“ von petraehm, chefkoch.de/rezepte/1498571255339854. Schritte in eigenen Worten."
+}

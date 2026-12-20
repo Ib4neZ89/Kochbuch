@@ -1,0 +1,119 @@
+{
+  "id": "gebratene-nudeln",
+  "titel": "Gebratene Nudeln",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Nudeln und Reis"
+  ],
+  "tags": [
+    "nudeln",
+    "wok",
+    "geflügel",
+    "schnell",
+    "asiatisch",
+    "chinesisch"
+  ],
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "naehrwerte": {
+    "kcal": 777,
+    "eiweiss": 43.0,
+    "fett": 25.6,
+    "kohlenhydrate": 92.6,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Einfache Wok-Nudeln mit Geflügel, Sojasprossen und Lauchzwiebeln, nach Belieben scharf gewürzt. Perfekt für bereits gekochte Nudeln.",
+  "allergene": [
+    "Eier",
+    "Gluten (Weizen)",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "chinesische Eiernudeln",
+          "hinweis": "gekocht"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Sojasprossen",
+          "hinweis": "oder Mungobohnenkeimlinge"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Lauchzwiebel",
+          "hinweis": "kleine, klein geschnitten"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sojasauce",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sambal Oelek",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Currypulver",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Chilipulver",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Geflügelfleisch"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Das Fleisch dünn aufschneiden und mit Sambal Oelek sowie einem Schuss Sojasauce marinieren.",
+    "Im Wok oder in der Pfanne 5 EL Öl mit 1 TL Sojasauce erhitzen. Fleisch darin anbraten, Sprossen und Lauchzwiebeln zufügen, kurz darauf die Nudeln.",
+    "Unter regelmäßigem Wenden ca. 5 Minuten braten. Zum Schluss mit Paprika-, Curry- und Chilipulver nach Geschmack abschmecken."
+  ],
+  "tipps": [
+    "Es werden bereits gekochte Nudeln verwendet."
+  ],
+  "chefkoch": {
+    "bewertung": 4.3,
+    "stimmen": 596,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/63051022929691/Gebratene-Nudeln.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Gebratene Nudeln“ von niciha, chefkoch.de/rezepte/63051022929691. Schritte in eigenen Worten."
+}

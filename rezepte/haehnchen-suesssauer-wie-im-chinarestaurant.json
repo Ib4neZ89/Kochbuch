@@ -1,0 +1,126 @@
+{
+  "id": "haehnchen-suesssauer-wie-im-chinarestaurant",
+  "titel": "Hähnchen süßsauer wie im Chinarestaurant",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Wok und Pfanne"
+  ],
+  "tags": [
+    "chinesisch",
+    "süßsauer",
+    "hähnchen",
+    "reis",
+    "pfanne"
+  ],
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "naehrwerte": {
+    "kcal": 712,
+    "eiweiss": 27.1,
+    "fett": 17.0,
+    "kohlenhydrate": 109.0,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Knusprig-zarte Hähnchenstücke in Stärke- und Eihülle mit Paprika, Ananas und sämiger süßsaurer Sauce, dazu Reis.",
+  "allergene": [
+    "Eier",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Reis"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Hähnchenbrüste"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Speisestärke"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Ananas"
+        },
+        {
+          "menge": 7,
+          "einheit": "EL",
+          "zutat": "Apfelessig",
+          "hinweis": "oder Weißweinessig"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Ketchup"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Öl",
+          "hinweis": "neutral, z. B. Sonnenblumenöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Paprikaschoten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Reis in Salzwasser garen; Naturreis braucht ca. 35 Minuten.",
+    "Hähnchenbrust trocken tupfen und in mundgerechte Stücke schneiden. Das Ei mit Salz und Pfeffer verquirlen, 2 EL Stärke in eine zweite Schale geben.",
+    "Die Fleischstücke zuerst rundum in der Stärke wenden, dann durch das Ei ziehen. In einer beschichteten Pfanne ohne Fett rundum durchbraten und auf einem Teller beiseitestellen.",
+    "Ananasstücke über einem Sieb abgießen, dabei den Saft sammeln. Für die Sauce Sojasauce, Ketchup, Öl, Essig, Zucker und 1 TL Salz vermengen.",
+    "Die Zwiebel fein aufringeln und in der Bratpfanne anrösten. Paprika in Stücke schneiden, mit der Ananas zugeben und ca. 5 Minuten mitbraten. Die Sauce angießen und bei mittlerer Hitze ca. 3 Minuten köcheln.",
+    "Die übrigen 2 EL Stärke mit 60–80 ml Ananassaft glatt rühren, in die Pfanne geben und die Sauce eindicken lassen.",
+    "Reis abgießen. Das Fleisch zum Gemüse geben und kurz miterhitzen. Auf Reis anrichten und mit Sauce übergießen."
+  ],
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1261,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2826671434712499/Haehnchen-suesssauer-wie-im-Chinarestaurant.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Hähnchen süßsauer wie im Chinarestaurant“ von NatuerlichLecker, chefkoch.de/rezepte/2826671434712499. Schritte in eigenen Worten."
+}

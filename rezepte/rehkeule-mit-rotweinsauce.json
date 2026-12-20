@@ -1,0 +1,134 @@
+{
+  "id": "rehkeule-mit-rotweinsauce",
+  "titel": "Rehkeule mit Rotweinsauce",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Wild",
+    "Reh",
+    "Rehkeule"
+  ],
+  "tags": [
+    "wild",
+    "reh",
+    "braten",
+    "rotweinsauce",
+    "festlich",
+    "schmoren",
+    "festtag"
+  ],
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 120,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "naehrwerte": {
+    "kcal": 659,
+    "eiweiss": 78.0,
+    "fett": 32.2,
+    "kohlenhydrate": 7.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Im Ofen geschmorte Rehkeule mit Wacholder und Thymian, dazu eine sämige Rotweinsauce aus dem pürierten Schmorgemüse. Ein festlicher Braten für die Wildsaison.",
+  "allergene": [
+    "Milch",
+    "Sellerie",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "kg",
+          "zutat": "Rehkeule"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Wacholderbeeren"
+        },
+        {
+          "menge": 1,
+          "einheit": "Msp.",
+          "zutat": "Ingwerpulver"
+        },
+        {
+          "menge": 75,
+          "einheit": "g",
+          "zutat": "Butter oder Margarine",
+          "hinweis": "zum Braten"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Lorbeerblatt"
+        },
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Pfefferkörner"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zweig",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebeln",
+          "hinweis": "klein geschnitten"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Suppengrün",
+          "hinweis": "klein geschnitten"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Wildfond"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Rotwein",
+          "hinweis": "trocken"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Am Knochen die Keule leicht einritzen. Salz, Pfeffer, Wacholder und Ingwer im Mörser grob zerreiben und das Fleisch rundum würzen.",
+    "Das Fett im Bräter schmelzen, die Keule von allen Seiten kräftig anbraten. Lorbeer, Pfefferkörner, Thymian, Zwiebelstücke, Suppengrün sowie Wildfond hinzufügen.",
+    "Deckel auflegen und bei 220 °C Ober-/Unterhitze (Ofen vorgeheizt) ca. 1,5–2 Stunden schmoren; zwischendurch Fond über das Fleisch schöpfen. Die Keule danach in Alufolie packen, den Ofen auf 120 °C zurückschalten und sie dort warmhalten.",
+    "Gemüse samt Bratensud und Rotwein ca. 5 Minuten aufkochen, dann fein pürieren; die Crème fraîche unterrühren, bis die Sauce sämig ist.",
+    "Das Fleisch in Scheiben schneiden und mit reichlich Sauce servieren."
+  ],
+  "tipps": [
+    "Klassische Beilagen sind Klöße oder Salzkartoffeln mit Rot- oder Grünkohl; auch Pfifferlinge passen gut."
+  ],
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 83,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/839211188979028/Rehkeule-mit-Rotweinsauce.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule mit Rotweinsauce“ von hacki2106, chefkoch.de/rezepte/839211188979028. Schritte in eigenen Worten."
+}

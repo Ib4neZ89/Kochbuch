@@ -20,13 +20,13 @@
   "Anhang"
  ],
  "chefkochAnzahl": {
-  "Asiatisch": 4,
+  "Asiatisch": 16,
   "Aufläufe": 12,
   "Desserts": 4,
   "Dips, Dressings und Soßen": 8,
   "Drinks": 1,
   "Eintöpfe": 4,
-  "Fleisch": 40,
+  "Fleisch": 46,
   "Kuchen und Teilchen": 4,
   "Pasta": 5,
   "Pizza": 8,
@@ -214,8 +214,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen): „Aioli“ von manusch, chefkoch.de/rezepte/372401122971871. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.7,
-    "stimmen": 1263,
-    "stand": "07.12.2026",
+    "stimmen": 1264,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/372401122971871/Aioli.html",
     "direktlink": true
    },
@@ -372,8 +372,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Desserts): „Alt-Wiener Apfelstrudel“ von wabe, chefkoch.de/rezepte/1550611262213964. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.7,
-    "stimmen": 591,
-    "stand": "07.12.2026",
+    "stimmen": 593,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1550611262213964/Alt-Wiener-Apfelstrudel.html",
     "direktlink": true
    },
@@ -715,8 +715,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Annas Rouladen mit Seidenklößen“ von arthurdent42, chefkoch.de/rezepte/512261146932016. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.7,
-    "stimmen": 163,
-    "stand": "07.12.2026",
+    "stimmen": 164,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/512261146932016/Annas-Rouladen-mit-Seidenkloessen.html",
     "direktlink": true
    },
@@ -825,8 +825,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Eintöpfe): „Bauerntopf“ von John_IV, chefkoch.de/rezepte/792041182582750. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.6,
-    "stimmen": 626,
-    "stand": "07.12.2026",
+    "stimmen": 627,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/792041182582750/Bauerntopf.html",
     "direktlink": true
    },
@@ -947,8 +947,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Eintöpfe): „Bauerntopf“ von Lizzbaby, chefkoch.de/rezepte/1385291243604216. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.7,
-    "stimmen": 2062,
-    "stand": "07.12.2026",
+    "stimmen": 2074,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1385291243604216/Bauerntopf.html",
     "direktlink": true
    },
@@ -1201,8 +1201,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Bester vegetarischer Nudelauflauf“ von sannella, chefkoch.de/rezepte/802701184066929. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.4,
-    "stimmen": 2158,
-    "stand": "07.12.2026",
+    "stimmen": 2160,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/802701184066929/Bester-vegetarischer-Nudelauflauf.html",
     "direktlink": true
    },
@@ -1218,6 +1218,130 @@
    "art": "rezept",
    "rs": 0,
    "rubrik": "Nudelaufläufe"
+  },
+  {
+   "id": "bratnudeln-mit-rindfleisch",
+   "titel": "Bratnudeln mit Rindfleisch",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Nudeln und Reis"
+   ],
+   "tags": [
+    "nudeln",
+    "rindfleisch",
+    "wok",
+    "chinakohl",
+    "asiatisch",
+    "chinesisch"
+   ],
+   "portionen": 3,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 20,
+    "garen": 15,
+    "ruhen": 0
+   },
+   "schwierigkeit": "normal",
+   "naehrwerte": {
+    "kcal": 440,
+    "eiweiss": 34.5,
+    "fett": 13.9,
+    "kohlenhydrate": 43.2,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Knusprig gebratene Eiernudeln mit Rindfleischstreifen, Paprika und Chinakohl, kräftig mit Sojasauce und Ingwer abgeschmeckt.",
+   "allergene": [
+    "Eier",
+    "Gluten (Weizen)",
+    "Soja"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "chinesische Eiernudeln",
+       "hinweis": "Mie-Nudeln"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz und Pfeffer",
+       "hinweis": "Pfeffer schwarz"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Zwiebel",
+       "hinweis": "mittelgroße"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ingwer",
+       "hinweis": "walnussgroß"
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Paprikaschoten",
+       "hinweis": "kleine"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Chinakohl"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Rindersteak",
+       "hinweis": "Hüft- oder Rumpsteak"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 5,
+       "einheit": "EL",
+       "zutat": "Sojasauce"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Koriandergrün",
+       "hinweis": "evtl., zum Garnieren"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Eiernudeln in einem großen Topf mit sprudelndem Salzwasser 4–5 Minuten kochen, danach in ein Sieb geben, kalt überbrausen und trocken schütteln.",
+    "Die geschälten Zwiebeln, Knoblauchzehen und den Ingwer in kleine Würfel hacken. Paprika und Chinakohl putzen, abspülen und in dünne Streifen teilen; auch das abgetupfte Fleisch in Streifen schneiden.",
+    "Den Wok (oder eine große Pfanne) mit dem Öl auf höchster Stufe heiß werden lassen. Fleisch in mehreren Durchgängen braun braten, würzen und beiseitestellen. Rührend Zwiebel, Knoblauch und Paprika im restlichen Fett anbraten.",
+    "Nudeln, Ingwer und Chinakohl hineingeben, 2–3 Minuten mitbraten. Zum Schluss das Fleisch samt 5–7 EL Sojasauce untermengen und mit Pfeffer, bei Bedarf noch Sojasauce, nachwürzen.",
+    "Koriandergrün darüberstreuen und servieren."
+   ],
+   "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 267,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/959951201595332/Bratnudeln-mit-Rindfleisch.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Bratnudeln mit Rindfleisch“ von Engelmietz, chefkoch.de/rezepte/959951201595332. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Nudeln und Reis"
   },
   {
    "id": "cremiger-nudelauflauf-mit-tomaten-und-mozzarella",
@@ -1348,8 +1472,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Cremiger Nudelauflauf mit Tomaten und Mozzarella“ von Katrinili, chefkoch.de/rezepte/2352371374010722. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.7,
-    "stimmen": 3376,
-    "stand": "07.12.2026",
+    "stimmen": 3379,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2352371374010722/Cremiger-Nudelauflauf-mit-Tomaten-und-Mozzarella.html",
     "direktlink": true
    },
@@ -1598,8 +1722,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Suppen): „Deftige Gulaschsuppe“ von badegast1, chefkoch.de/rezepte/2183131350572745. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.8,
-    "stimmen": 1090,
-    "stand": "07.12.2026",
+    "stimmen": 1095,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2183131350572745/Deftige-Gulaschsuppe.html",
     "direktlink": true
    },
@@ -1620,7 +1744,7 @@
    "id": "der-beste-pizzateig",
    "titel": "Der beste Pizzateig",
    "kapitel": "Pizza",
-   "beschreibung": "Pizzateig mit sehr wenig Hefe und langer Ruhezeit, dazu eine einfache kalt pürierte Tomatensauce.",
+   "beschreibung": "Pizzateig mit sehr langer, kühler Ruhe und wenig Hefe, dazu eine einfache ungekochte Tomatensauce. Reicht für vier Pizzen.",
    "portionen": 4,
    "einheitPortion": "Pizzen",
    "zeiten": {
@@ -1634,7 +1758,10 @@
     "teig",
     "hefeteig",
     "italienisch",
-    "tomatensauce"
+    "tomatensauce",
+    "pizzateig",
+    "basisrezept",
+    "vegan"
    ],
    "allergene": [
     "Gluten (Weizen)"
@@ -1648,7 +1775,7 @@
    },
    "zutaten": [
     {
-     "gruppe": "Für den Hefeteig",
+     "gruppe": "Hefeteig",
      "items": [
       {
        "menge": 500,
@@ -1659,8 +1786,7 @@
       {
        "menge": 300,
        "einheit": "ml",
-       "zutat": "Wasser",
-       "hinweis": "lauwarm"
+       "zutat": "Wasser"
       },
       {
        "menge": 2,
@@ -1676,13 +1802,13 @@
      ]
     },
     {
-     "gruppe": "Für die Sauce",
+     "gruppe": "Sauce",
      "items": [
       {
        "menge": 1,
        "einheit": "Dose",
        "zutat": "Pizzatomaten",
-       "hinweis": "oder geschälte Tomaten, ca. 400 g"
+       "hinweis": "oder geschälte Tomaten (ca. 400 g)"
       },
       {
        "menge": 2,
@@ -1701,7 +1827,7 @@
       },
       {
        "menge": 6,
-       "einheit": "Blatt",
+       "einheit": "Blätter",
        "zutat": "Basilikum",
        "hinweis": "frisch"
       },
@@ -1709,27 +1835,26 @@
        "menge": 1,
        "einheit": "EL",
        "zutat": "Oregano",
-       "hinweis": "getrocknet, gerebelt"
+       "hinweis": "getrocknet und gerebelt"
       }
      ]
     }
    ],
    "schritte": [
-    "Mehl und Salz zusammen sieben und in die Schüssel einer Küchenmaschine füllen. Frischhefe im lauwarmen Wasser verrühren und zum Mehl geben; Trockenhefe lässt sich direkt ins Mehl mischen.",
-    "Alles 20 Minuten zu einem geschmeidigen, elastischen Teig kneten, am besten maschinell oder mit den Knethaken eines Handrührgeräts.",
-    "Den gekneteten Teig mit feuchtem Tuch bedecken und 2 Stunden ruhen lassen. Danach vier Portionen à 200 g abteilen, Kugeln formen und zugedeckt weitere 6 Stunden gehen lassen.",
-    "Tomaten für die Sauce mit den restlichen Zutaten ungekocht fein pürieren.",
-    "Ofen auf die höchste Stufe, ca. 250–270 °C, vorheizen. Teig etwa 4 mm dick ausrollen oder von Hand dehnen. Sauce mit einer Kelle in Kreisbewegungen hauchdünn über die ganze Fläche streichen; belegen, wie man mag.",
-    "Jede Pizza benötigt im heißen Ofen 7–12 Minuten."
+    "Mehl und Salz durchsieben und in die Schüssel der Küchenmaschine oder in den Brotbackautomaten (Teigprogramm) füllen. Frischhefe im lauwarmen Wasser verrühren und untermischen; Trockenhefe gehört direkt ins Mehl.",
+    "Ca. 20 Minuten kneten, bis ein glatter, elastischer Teig entsteht; von Hand ist das kaum zu schaffen, daher Maschine oder Handrührer mit Knethaken nutzen.",
+    "Teig mit feuchtem Tuch zudecken und 2 Stunden stehen lassen. Daraus vier Teiglinge à 200 g abstechen, rund formen und zugedeckt noch 6 Stunden gehen lassen.",
+    "Für die Sauce die Tomaten mit Knoblauch, Salz, Pfeffer, Zucker, Basilikum und Oregano roh aufmixen.",
+    "Ofen auf die höchste Stufe (ca. 250–270 °C) aufheizen. Eine Kugel etwa 4 mm dick ausrollen oder dehnen, Sauce in dünner Schicht spiralförmig mit der Kelle verteilen, nach Geschmack belegen und 7–12 Minuten backen."
    ],
    "tipps": [
-    "Die kleine Hefemenge von nur 5 g ist kein Druckfehler und gelingt zuverlässig."
+    "Die geringe Hefemenge von nur 5 g stimmt, bei der langen Gehzeit reicht sie."
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Pizza): „Der beste Pizzateig“ von Jehuty, chefkoch.de/rezepte/1151011221381450. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.8,
-    "stimmen": 3044,
-    "stand": "07.12.2026",
+    "stimmen": 3047,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1151011221381450/Der-beste-Pizzateig.html",
     "direktlink": true
    },
@@ -1878,7 +2003,7 @@
    "id": "die-echte-sauce-bolognese",
    "titel": "Die echte Sauce Bolognese",
    "kapitel": "Pasta",
-   "beschreibung": "Klassische Bolognese mit langsam gedünstetem Soffritto, Milch und Tomaten, die stundenlang sanft köchelt.",
+   "beschreibung": "Langsam gekochte Hackfleischsauce auf Basis eines fein geschmorten Gemüse-Soffritto, mit Milch und Tomaten. Je länger sie köchelt, desto besser.",
    "portionen": 6,
    "einheitPortion": "Portionen",
    "zeiten": {
@@ -1892,7 +2017,8 @@
     "pasta",
     "hackfleisch",
     "italienisch",
-    "schmoren"
+    "schmoren",
+    "soße"
    ],
    "allergene": [
     "Milch",
@@ -1901,15 +2027,15 @@
     "Sulfite"
    ],
    "naehrwerte": {
-    "kcal": 1001,
-    "eiweiss": 52.0,
-    "fett": 50.0,
-    "kohlenhydrate": 84.2,
+    "kcal": 1012,
+    "eiweiss": 52.5,
+    "fett": 50.1,
+    "kohlenhydrate": 86.0,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "zutaten": [
     {
-     "gruppe": "Für das Soffritto:",
+     "gruppe": "Für das Soffritto",
      "items": [
       {
        "menge": 125,
@@ -1928,21 +2054,20 @@
        "hinweis": "groß, ca. 300–350 g"
       },
       {
-       "menge": 3,
-       "einheit": "",
-       "zutat": "Möhren",
-       "hinweis": "ca. 250–300 g"
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Möhren"
       },
       {
-       "menge": 3,
-       "einheit": "Stange",
+       "menge": 200,
+       "einheit": "g",
        "zutat": "Staudensellerie",
-       "hinweis": "ca. 150–200 g"
+       "hinweis": "ca. 3 Stangen"
       }
      ]
     },
     {
-     "gruppe": "Für den Sugo:",
+     "gruppe": "Für den Sugo",
      "items": [
       {
        "menge": 1,
@@ -1970,7 +2095,7 @@
        "menge": 3,
        "einheit": "Zehe",
        "zutat": "Knoblauch",
-       "hinweis": "in Scheiben"
+       "hinweis": "in Scheiben geschnitten"
       },
       {
        "menge": 3,
@@ -1981,18 +2106,13 @@
       {
        "menge": null,
        "einheit": "",
-       "zutat": "Meersalz"
-      },
-      {
-       "menge": null,
-       "einheit": "",
-       "zutat": "Pfeffer",
+       "zutat": "Meersalz und Pfeffer",
        "hinweis": "schwarz"
       }
      ]
     },
     {
-     "gruppe": "Außerdem:",
+     "gruppe": "Außerdem",
      "items": [
       {
        "menge": 600,
@@ -2003,22 +2123,21 @@
     }
    ],
    "schritte": [
-    "Soffritto zubereiten: In einer Pfanne Butter (ca. 125 g) mit etwas Olivenöl zerlassen; das Öl verhindert, dass die Butter verbrennt. Zwiebeln, Möhren und Staudensellerie säubern bzw. schälen, sehr fein hacken und bei niedrigster Hitze mindestens 30 Minuten in der Fettmischung dünsten, bis sie glasig und weich sind. Das Gemüse darf nicht anbraten, deshalb nicht zu heiß werden lassen.",
-    "Inzwischen in einer weiteren Pfanne das Rinderhack heiß anbraten, bis es kräftig bräunt. Einen Schuss Weißwein angießen und den angesetzten Bratensatz lösen.",
-    "Je nach Menge der Sauce ca. 1/4 bis 1/2 Liter Milch zugeben; sie umhüllt das Hackfleisch und verleiht ihm einen milden Geschmack. Aufkochen lassen und die Dosentomaten dazugeben.",
-    "Sobald alles wieder kocht, das Soffritto einrühren. Knoblauchscheiben und zerdrückte Peperoncini ebenfalls zugeben, dann Meersalz und schwarzen Pfeffer frisch aus der Mühle zum Würzen verwenden.",
-    "Die Bolognese braucht lange: mindestens 2 Stunden, ideal ca. 5 Stunden köcheln. Falls nötig, zwischendurch einen Schuss Wasser oder leichte Brühe zugießen, damit sie nicht ansetzt.",
-    "Wer möchte, lässt sie abkühlen und wärmt sie ca. 1 Stunde vor dem Essen sanft auf; ebenso gut kann sie sofort auf den Tisch. Spaghetti nach Packungsanweisung bissfest garen und abgießen, auf Tellern anrichten und die heiße Bolognese darüber geben."
+    "Für das Soffritto Butter und Olivenöl in einer Pfanne erhitzen. Zwiebeln, Möhren und Sellerie putzen, sehr fein hacken und bei kleinster Hitze mindestens 30 Minuten garen, bis das Gemüse weich und glasig ist. Es soll nur dünsten, nicht braten.",
+    "Parallel das Hackfleisch in einer zweiten Pfanne kräftig anbraten, bis es gut Farbe hat. Mit einem Schuss Weißwein ablöschen und den Ansatz lösen. Je nach Saucenmenge 250–500 ml Milch zugießen; sie macht das Fleisch mild.",
+    "Sobald Fleisch, Wein und Milch kochen, die Dosentomaten zugeben (am besten San Marzano). Nach erneutem Aufkochen Soffritto, Knoblauch und Peperoncini unterrühren und mit Meersalz und Pfeffer abschmecken.",
+    "Die Sauce mindestens 2 Stunden köcheln lassen, gern bis zu 5 Stunden. Wird sie zu dick, mit Wasser oder dünner Brühe strecken, damit sie nicht anhaftet.",
+    "Wer möchte, lässt die Sauce auskühlen und wärmt sie ca. 1 Stunde vor dem Servieren sanft auf; sofortiges Essen ist ebenso möglich.",
+    "Spaghetti nach Packungsanweisung bissfest kochen und abgießen. Auf Tellern anrichten und die heiße Bolognese darübergeben."
    ],
    "tipps": [
-    "Etwas frisch gehackte Möhre und Staudensellerie am Ende zugeben, dann hat das Gemüse mehr Biss.",
-    "San-Marzano-Tomaten aus der Dose haben ein süßliches Aroma und eignen sich besonders gut."
+    "Für mehr Biss kurz vor dem Servieren etwas frisch gehackte Möhre und Staudensellerie unterrühren."
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Pasta): „Die echte Sauce Bolognese“ von tillek, chefkoch.de/rezepte/772011180069862. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.7,
-    "stimmen": 4169,
-    "stand": "07.12.2026",
+    "stimmen": 4173,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/772011180069862/Die-echte-Sauce-Bolognese.html",
     "direktlink": true
    },
@@ -2231,8 +2350,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen): „Die wohl schnellste Aioli der Welt“ von DonValkone, chefkoch.de/rezepte/1572031264751267. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.7,
-    "stimmen": 830,
-    "stand": "07.12.2026",
+    "stimmen": 831,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1572031264751267/Die-wohl-schnellste-Aioli-der-Welt.html",
     "direktlink": true
    },
@@ -2659,8 +2778,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Festliche Martins- oder Weihnachtsgans“, chefkoch.de/rezepte/480971142175241. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.7,
-    "stimmen": 183,
-    "stand": "07.12.2026",
+    "stimmen": 184,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/480971142175241/Festliche-Martins-oder-Weihnachtsgans.html",
     "direktlink": true
    },
@@ -2821,8 +2940,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Filettopf“ von ingwe, chefkoch.de/rezepte/1342761239096947. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.7,
-    "stimmen": 1934,
-    "stand": "07.12.2026",
+    "stimmen": 1949,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1342761239096947/Filettopf.html",
     "direktlink": true
    },
@@ -3134,6 +3253,128 @@
    "art": "rezept",
    "rs": 8,
    "rubrik": "Geflügel › Gans und Ente"
+  },
+  {
+   "id": "gebratene-nudeln",
+   "titel": "Gebratene Nudeln",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Nudeln und Reis"
+   ],
+   "tags": [
+    "nudeln",
+    "wok",
+    "geflügel",
+    "schnell",
+    "asiatisch",
+    "chinesisch"
+   ],
+   "portionen": 2,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 10,
+    "garen": 15,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "naehrwerte": {
+    "kcal": 777,
+    "eiweiss": 43.0,
+    "fett": 25.6,
+    "kohlenhydrate": 92.6,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Einfache Wok-Nudeln mit Geflügel, Sojasprossen und Lauchzwiebeln, nach Belieben scharf gewürzt. Perfekt für bereits gekochte Nudeln.",
+   "allergene": [
+    "Eier",
+    "Gluten (Weizen)",
+    "Soja"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "chinesische Eiernudeln",
+       "hinweis": "gekocht"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Sojasprossen",
+       "hinweis": "oder Mungobohnenkeimlinge"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Lauchzwiebel",
+       "hinweis": "kleine, klein geschnitten"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Öl",
+       "hinweis": "nach Belieben"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Sojasauce",
+       "hinweis": "nach Belieben"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Sambal Oelek",
+       "hinweis": "nach Belieben"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Paprikapulver",
+       "hinweis": "nach Belieben"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Currypulver",
+       "hinweis": "nach Belieben"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Chilipulver",
+       "hinweis": "nach Belieben"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Geflügelfleisch"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Das Fleisch dünn aufschneiden und mit Sambal Oelek sowie einem Schuss Sojasauce marinieren.",
+    "Im Wok oder in der Pfanne 5 EL Öl mit 1 TL Sojasauce erhitzen. Fleisch darin anbraten, Sprossen und Lauchzwiebeln zufügen, kurz darauf die Nudeln.",
+    "Unter regelmäßigem Wenden ca. 5 Minuten braten. Zum Schluss mit Paprika-, Curry- und Chilipulver nach Geschmack abschmecken."
+   ],
+   "tipps": [
+    "Es werden bereits gekochte Nudeln verwendet."
+   ],
+   "chefkoch": {
+    "bewertung": 4.3,
+    "stimmen": 596,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/63051022929691/Gebratene-Nudeln.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Gebratene Nudeln“ von niciha, chefkoch.de/rezepte/63051022929691. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Nudeln und Reis"
   },
   {
    "id": "gefluegelfond",
@@ -3746,6 +3987,151 @@
    "art": "rezept",
    "rs": 7,
    "rubrik": "Geflügel › Pute"
+  },
+  {
+   "id": "gemuese-nach-gonbao-art",
+   "titel": "Gemüse nach Gonbao-Art",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Wok und Pfanne"
+   ],
+   "tags": [
+    "chinesisch",
+    "vegetarisch",
+    "wok",
+    "gemüse",
+    "schnell"
+   ],
+   "portionen": 3,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 15,
+    "garen": 15,
+    "ruhen": 0
+   },
+   "schwierigkeit": "normal",
+   "naehrwerte": {
+    "kcal": 408,
+    "eiweiss": 23.1,
+    "fett": 21.4,
+    "kohlenhydrate": 29.9,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Schnelle vegetarische Wokpfanne mit Paprika und Champignons in einer süßsauren Sojasauce mit gerösteten Erdnüssen.",
+   "allergene": [
+    "Soja",
+    "Erdnüsse"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "Für die Gonbao-Sauce",
+     "items": [
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Speisestärke",
+       "hinweis": "gehäuft"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Wasser",
+       "hinweis": "kalt"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Reisessig"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Sojasauce",
+       "hinweis": "hell"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Sojasauce",
+       "hinweis": "dunkel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch",
+       "hinweis": "fein gehackt"
+      }
+     ]
+    },
+    {
+     "gruppe": "Für das Gemüse",
+     "items": [
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Paprikaschoten"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Chilischoten",
+       "hinweis": "nach Belieben"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Champignons"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Frühlingszwiebeln"
+      },
+      {
+       "menge": 1,
+       "einheit": "Handvoll",
+       "zutat": "Erdnüsse",
+       "hinweis": "geröstet"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Öl",
+       "hinweis": "zum Braten"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz und Pfeffer"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Stärke mit dem kalten Wasser klümpchenfrei anrühren, dann die restlichen Saucenzutaten untermischen.",
+    "Champignons in Viertel teilen, Paprika in Stücke und Frühlingszwiebeln in Ringe schneiden, Chilis klein hacken.",
+    "Im Wok Öl heiß werden lassen und Paprika mit Chili bei mittlerer bis starker Hitze anbraten. Champignons nach etwa 3 Minuten zufügen, salzen, pfeffern und unter ständigem Rühren noch ca. 5 Minuten braten.",
+    "Sauce und Frühlingszwiebeln unterrühren und einmal aufkochen. Hitze reduzieren, Erdnüsse zugeben und alles garen, bis das Gemüse weich ist, aber noch Biss hat."
+   ],
+   "tipps": [
+    "Dazu passen gekochter Reis oder chinesische Nudeln."
+   ],
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 202,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3676711553884546/Gemuese-nach-Gonbao-Art.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Gemüse nach Gonbao-Art“ von zuiko, chefkoch.de/rezepte/3676711553884546. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Wok und Pfanne"
   },
   {
    "id": "geschmorter-rinderbraten-in-suess-saurer-himbeersosse",
@@ -4894,8 +5280,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers: „Gyros selber machen“ von NatuerlichLecker, chefkoch.de. Schritte und Tipps in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.8,
-    "stimmen": 488,
-    "stand": "07.12.2026",
+    "stimmen": 491,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2826591434709897/Gyros-selber-machen.html",
     "direktlink": true
    },
@@ -5437,7 +5823,7 @@
    "id": "hackbraten-supersaftig",
    "titel": "Hackbraten supersaftig",
    "kapitel": "Fleisch",
-   "beschreibung": "Saftiger Hackbraten mit Gewürzgurke und Zitronensaft, der mit einer Paprika-Sahne-Sauce überbacken wird.",
+   "beschreibung": "Saftiger Hackbraten mit Gewürzgurken und Zitronensaft, im Ofen mit Butter bestrichen und mit einer Sahnesauce übergossen.",
    "portionen": 4,
    "einheitPortion": "Portionen",
    "zeiten": {
@@ -5452,7 +5838,9 @@
     "ofen",
     "klassiker",
     "braten",
-    "hack"
+    "hack",
+    "ofengericht",
+    "hauptgericht"
    ],
    "allergene": [
     "Gluten (Weizen)",
@@ -5472,19 +5860,19 @@
      "items": [
       {
        "menge": 1.5,
-       "einheit": "Stk",
-       "zutat": "Semmel",
+       "einheit": "",
+       "zutat": "Semmeln",
        "hinweis": "altbacken"
       },
       {
        "menge": 2,
-       "einheit": "Stk",
-       "zutat": "Gewürzgurke"
+       "einheit": "",
+       "zutat": "Gewürzgurken"
       },
       {
        "menge": 2,
-       "einheit": "Stk",
-       "zutat": "Zwiebel",
+       "einheit": "",
+       "zutat": "Zwiebeln",
        "hinweis": "klein"
       },
       {
@@ -5506,8 +5894,8 @@
       },
       {
        "menge": 2,
-       "einheit": "Stk",
-       "zutat": "Ei",
+       "einheit": "",
+       "zutat": "Eier",
        "hinweis": "klein, Kl. S"
       },
       {
@@ -5518,17 +5906,12 @@
       {
        "menge": null,
        "einheit": "",
-       "zutat": "Salz"
-      },
-      {
-       "menge": null,
-       "einheit": "",
-       "zutat": "Pfeffer",
+       "zutat": "Salz und Pfeffer",
        "hinweis": "schwarz"
       },
       {
-       "menge": null,
-       "einheit": "",
+       "menge": 1,
+       "einheit": "Prise",
        "zutat": "Cayennepfeffer"
       },
       {
@@ -5562,21 +5945,21 @@
     }
    ],
    "schritte": [
-    "Wasser über die in Scheiben geschnittenen Semmeln gießen, 10 Minuten stehen lassen, dann gut auspressen. Gewürzgurken und Zwiebeln winzig würfeln.",
-    "Zwiebeln in 1 EL zerlassener Butter glasig schwitzen, Petersilie unterrühren.",
-    "Die Zwiebeln mit Petersilie, Semmeln, Gurken, Hack, Eier und Zitronensaft zu einer Masse verkneten; kräftig mit Cayennepfeffer, Salz und schwarzem Pfeffer würzen.",
-    "Rest der Butter zerlassen und eine Form damit auspinseln. Masse als Laib in die Form legen und bei Umluft 180 °C, untere Schiene, 30 Minuten garen; dabei wiederholt mit flüssiger Butter einstreichen.",
-    "Paprikapulver, Crème fraîche und Sahne mit erhitzter Brühe verrühren, über den Braten geben, 10–15 Minuten fertig garen."
+    "Die Semmeln aufschneiden, ca. 10 Minuten in Wasser quellen lassen und danach fest auspressen. Gurken und Zwiebeln in sehr kleine Würfel schneiden.",
+    "Einen Esslöffel Butter zerlassen, Zwiebeln darin weich und durchscheinend garen, Petersilie kurz mitziehen lassen.",
+    "Zwiebelmasse in eine Schüssel füllen und Hack, Semmeln, Gurken, Eier und Zitronensaft untermengen. Mit Salz, Pfeffer und Cayenne abschmecken und gründlich verkneten.",
+    "Übrige Butter schmelzen und die Form ausfetten. Aus der Fleischmasse einen Laib formen, hineinsetzen und ca. 30 Minuten bei 180 °C Umluft auf unterster Schiene backen und zwischendurch mehrfach mit Butter einpinseln.",
+    "Für die Sauce Brühe aufwärmen, Sahne, Crème fraîche und Paprika einrühren und über den Hackbraten verteilen. Noch 10–15 Minuten im Ofen lassen."
    ],
    "tipps": [
-    "Dazu serviert man Salzkartoffeln.",
-    "Bei Vorliebe für reichlich Sauce die Menge verdoppeln."
+    "Dazu passen Salzkartoffeln.",
+    "Wer viel Sauce mag, verdoppelt die Saucenzutaten."
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Hackbraten supersaftig“ von Delphinella, chefkoch.de/rezepte/1170311223132029. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.6,
     "stimmen": 1463,
-    "stand": "07.12.2026",
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1170311223132029/Hackbraten-supersaftig.html",
     "direktlink": true
    },
@@ -5593,6 +5976,138 @@
    "art": "rezept",
    "rs": 10,
    "rubrik": "Hackfleisch › Hackbraten"
+  },
+  {
+   "id": "haehnchen-ananas-curry-mit-reis",
+   "titel": "Hähnchen-Ananas-Curry mit Reis",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Currys"
+   ],
+   "tags": [
+    "curry",
+    "hähnchen",
+    "ananas",
+    "reis",
+    "schnell"
+   ],
+   "portionen": 2,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 20,
+    "garen": 15,
+    "ruhen": 0
+   },
+   "schwierigkeit": "normal",
+   "naehrwerte": {
+    "kcal": 1122,
+    "eiweiss": 48.6,
+    "fett": 37.2,
+    "kohlenhydrate": 145.9,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Zartes Hähnchen und süße Ananas in einer cremigen Currysauce mit Schmelzkäse. Ein schnelles Pfannengericht für zwei.",
+   "allergene": [
+    "Milch"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 2,
+       "einheit": "Beutel",
+       "zutat": "Reis",
+       "hinweis": "à 125 g"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Hähnchenbrustfilet",
+       "hinweis": "oder Putenbrust"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Öl",
+       "hinweis": "etwas"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Honig"
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Frühlingszwiebeln",
+       "hinweis": "in Ringe geschnitten"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch",
+       "hinweis": "gehackt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Dose",
+       "zutat": "Ananasstücke",
+       "hinweis": "à 560 g, Abtropfgewicht 340 g"
+      },
+      {
+       "menge": 3,
+       "einheit": "TL",
+       "zutat": "Currypulver",
+       "hinweis": "nach Belieben mild oder scharf"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "Sahne"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Sahneschmelzkäse"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz und Pfeffer"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Hühnerbrühepulver",
+       "hinweis": "oder Gemüsebrühepulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Chilipulver",
+       "hinweis": "nach Belieben mehr"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Reis nach Packungsangabe garen.",
+    "Hähnchen abbrausen, Haut und Sehnen entfernen und in kleine Würfel (ca. 1 cm) teilen. In einer Pfanne mit einem Schluck Öl bräunen; zeigt das Fleisch erste Farbe, den Honig untermengen.",
+    "Frühlingszwiebelringe und Knoblauch kurz mitgaren. Die Ananas abgießen und den Saft in einer Schale sammeln; die Fruchtstücke kurz in der Pfanne schwenken. Currypulver darüberstäuben und unter Rühren anrösten.",
+    "Sahne angießen und den Schmelzkäse in Stücken darin einschmelzen. Aufkochen, dann mit Salz, Pfeffer, Curry, Brühepulver, Chili und einem Teil des Ananassafts abrunden. Auf dem Reis servieren."
+   ],
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 2156,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1069361212490339/Haehnchen-Ananas-Curry-mit-Reis.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Hähnchen-Ananas-Curry mit Reis“ von Hot-as-Hell, chefkoch.de/rezepte/1069361212490339. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Currys"
   },
   {
    "id": "haehnchen-curry-lauch-suppe",
@@ -5740,8 +6255,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Suppen): „Hähnchen-Curry-Lauch-Suppe“ von Critters99, chefkoch.de/rezepte/2997561452604004. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.8,
-    "stimmen": 592,
-    "stand": "07.12.2026",
+    "stimmen": 593,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2997561452604004/Haehnchen-Curry-Lauch-Suppe.html",
     "direktlink": true
    },
@@ -5754,6 +6269,135 @@
    "art": "rezept",
    "rs": 2,
    "rubrik": "Weitere"
+  },
+  {
+   "id": "haehnchen-suesssauer-wie-im-chinarestaurant",
+   "titel": "Hähnchen süßsauer wie im Chinarestaurant",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Wok und Pfanne"
+   ],
+   "tags": [
+    "chinesisch",
+    "süßsauer",
+    "hähnchen",
+    "reis",
+    "pfanne"
+   ],
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 25,
+    "garen": 30,
+    "ruhen": 0
+   },
+   "schwierigkeit": "normal",
+   "naehrwerte": {
+    "kcal": 712,
+    "eiweiss": 27.1,
+    "fett": 17.0,
+    "kohlenhydrate": 109.0,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Knusprig-zarte Hähnchenstücke in Stärke- und Eihülle mit Paprika, Ananas und sämiger süßsaurer Sauce, dazu Reis.",
+   "allergene": [
+    "Eier",
+    "Soja"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Reis"
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Hähnchenbrüste"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ei"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Speisestärke"
+      },
+      {
+       "menge": 1,
+       "einheit": "Dose",
+       "zutat": "Ananas"
+      },
+      {
+       "menge": 7,
+       "einheit": "EL",
+       "zutat": "Apfelessig",
+       "hinweis": "oder Weißweinessig"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Ketchup"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Sojasauce"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Öl",
+       "hinweis": "neutral, z. B. Sonnenblumenöl"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Paprikaschoten"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Reis in Salzwasser garen; Naturreis braucht ca. 35 Minuten.",
+    "Hähnchenbrust trocken tupfen und in mundgerechte Stücke schneiden. Das Ei mit Salz und Pfeffer verquirlen, 2 EL Stärke in eine zweite Schale geben.",
+    "Die Fleischstücke zuerst rundum in der Stärke wenden, dann durch das Ei ziehen. In einer beschichteten Pfanne ohne Fett rundum durchbraten und auf einem Teller beiseitestellen.",
+    "Ananasstücke über einem Sieb abgießen, dabei den Saft sammeln. Für die Sauce Sojasauce, Ketchup, Öl, Essig, Zucker und 1 TL Salz vermengen.",
+    "Die Zwiebel fein aufringeln und in der Bratpfanne anrösten. Paprika in Stücke schneiden, mit der Ananas zugeben und ca. 5 Minuten mitbraten. Die Sauce angießen und bei mittlerer Hitze ca. 3 Minuten köcheln.",
+    "Die übrigen 2 EL Stärke mit 60–80 ml Ananassaft glatt rühren, in die Pfanne geben und die Sauce eindicken lassen.",
+    "Reis abgießen. Das Fleisch zum Gemüse geben und kurz miterhitzen. Auf Reis anrichten und mit Sauce übergießen."
+   ],
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1261,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2826671434712499/Haehnchen-suesssauer-wie-im-Chinarestaurant.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Hähnchen süßsauer wie im Chinarestaurant“ von NatuerlichLecker, chefkoch.de/rezepte/2826671434712499. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Wok und Pfanne"
   },
   {
    "id": "haehnchenkeulen-mit-rosmarinkartoffeln",
@@ -6266,7 +6910,7 @@
     "Hirsch"
    ],
    "art": "rezept",
-   "rs": 11,
+   "rs": 13,
    "rubrik": "Wild › Hirsch"
   },
   {
@@ -6486,8 +7130,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Pizza): „Italienischer Pizzateig“ von Katja242, chefkoch.de/rezepte/716331174378295. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.8,
-    "stimmen": 3025,
-    "stand": "07.12.2026",
+    "stimmen": 3026,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/716331174378295/Italienischer-Pizzateig.html",
     "direktlink": true
    },
@@ -6672,10 +7316,131 @@
    "rubrik": "Weitere"
   },
   {
+   "id": "japanischer-gegrillter-lachs-mit-teriyakisauce",
+   "titel": "Japanischer gegrillter Lachs mit Teriyakisauce",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Wok und Pfanne"
+   ],
+   "tags": [
+    "fisch",
+    "lachs",
+    "japanisch",
+    "grillen",
+    "teriyaki"
+   ],
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 20,
+    "garen": 10,
+    "ruhen": 10
+   },
+   "schwierigkeit": "normal",
+   "naehrwerte": {
+    "kcal": 394,
+    "eiweiss": 41.6,
+    "fett": 23.3,
+    "kohlenhydrate": 3.6,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Lachssteaks in einer süß-salzigen Marinade aus Sojasauce, Sake und Mirin, vom Grill oder aus der Pfanne. Mit frischer Kresse und Rettich serviert.",
+   "allergene": [
+    "Fisch",
+    "Soja"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "Für den Fisch",
+     "items": [
+      {
+       "menge": 4,
+       "einheit": "",
+       "zutat": "Lachssteaks",
+       "hinweis": "je ca. 250 g"
+      }
+     ]
+    },
+    {
+     "gruppe": "Für die Teriyakisauce",
+     "items": [
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Sake",
+       "hinweis": "alternativ Weißwein oder milder Sherry"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Mirin"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Sojasauce",
+       "hinweis": "japanische"
+      }
+     ]
+    },
+    {
+     "gruppe": "Außerdem",
+     "items": [
+      {
+       "menge": 1,
+       "einheit": "Pck.",
+       "zutat": "Kresse"
+      },
+      {
+       "menge": 15,
+       "einheit": "cm",
+       "zutat": "Rettich",
+       "hinweis": "weißer"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Öl zum Braten"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Lachssteaks trocken tupfen und, wenn möglich, Haut und Mittelgräte vorsichtig herauslösen, ohne dass die Steaks zerfallen.",
+    "Zucker, Sake, Mirin und Sojasauce zu einer Marinade mischen; sanftes Erwärmen löst die Zuckerkristalle schneller auf. Den Lachs ca. 10 Minuten in dieser Marinade ziehen lassen und dabei oft drehen.",
+    "Kresse abbrausen und trockenschütteln, Rettich fein reiben.",
+    "Grillen: Lachs leicht abtropfen lassen, Marinade aufbewahren. Fisch auf den Rost legen und pro Seite ca. 3 Minuten grillen, zwischendurch mit Marinade einpinseln.",
+    "Pfanne: Etwas Öl erhitzen und den Lachs pro Seite ca. 3 Minuten braten. Überschüssiges Fett abgießen, restliche Marinade zugeben, aufkochen und den Fisch darin einige Minuten gar ziehen lassen.",
+    "Lachs auf vier Teller verteilen, mit Bratfond oder übriger Marinade beträufeln und mit Kresse und Rettich anrichten."
+   ],
+   "tipps": [
+    "Dazu passen Reis und Salat."
+   ],
+   "varianten": [
+    "Statt Lachssteaks Lachsforellenfilet, Thunfisch, Jakobsmuscheln oder Hühnerfleisch verwenden."
+   ],
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 189,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/322641114240712/Japanischer-gegrillter-Lachs-mit-Teriyakisauce.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Japanischer gegrillter Lachs mit Teriyakisauce“ von Shimone, chefkoch.de/rezepte/322641114240712. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Wok und Pfanne"
+  },
+  {
    "id": "kaese-lauch-suppe-mit-hackfleisch",
    "titel": "Käse-Lauch-Suppe mit Hackfleisch",
    "kapitel": "Suppen",
-   "beschreibung": "Cremige Lauchsuppe mit Hackfleisch, Schmelzkäse und Crème fraîche, dazu aufgebackenes Baguette.",
+   "beschreibung": "Cremige Suppe aus Lauch und Hackfleisch mit Schmelzkäse und Crème fraîche. Dazu knuspriges Baguette.",
    "portionen": 4,
    "einheitPortion": "Portionen",
    "zeiten": {
@@ -6690,17 +7455,18 @@
     "hackfleisch",
     "käse",
     "cremig",
-    "hack"
+    "hack",
+    "eintopf"
    ],
    "allergene": [
     "Gluten (Weizen)",
     "Milch"
    ],
    "naehrwerte": {
-    "kcal": 897,
-    "eiweiss": 39.8,
-    "fett": 59.0,
-    "kohlenhydrate": 52.5,
+    "kcal": 914,
+    "eiweiss": 41.2,
+    "fett": 59.1,
+    "kohlenhydrate": 54.6,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "zutaten": [
@@ -6710,7 +7476,7 @@
       {
        "menge": 2,
        "einheit": "",
-       "zutat": "Baguette",
+       "zutat": "Baguettes",
        "hinweis": "kleine, zum Aufbacken"
       },
       {
@@ -6731,10 +7497,10 @@
        "hinweis": "aus der Mühle, nach Bedarf"
       },
       {
-       "menge": 3,
-       "einheit": "Stange",
+       "menge": 800,
+       "einheit": "g",
        "zutat": "Lauch",
-       "hinweis": "etwa 750–800 g"
+       "hinweis": "etwa 3 große Stangen"
       },
       {
        "menge": 700,
@@ -6752,10 +7518,9 @@
        "zutat": "Schmelzkäse"
       },
       {
-       "menge": 1,
-       "einheit": "Becher",
-       "zutat": "Crème fraîche",
-       "hinweis": "ca. 150 g"
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Crème fraîche"
       },
       {
        "menge": null,
@@ -6779,18 +7544,17 @@
     }
    ],
    "schritte": [
-    "Baguettes ca. 10 Minuten im Backofen aufbacken (175 °C Ober-/Unterhitze, vorgeheizt).",
-    "Inzwischen in einem großen Topf Öl heiß werden lassen und das Hackfleisch rundum scharf braten, bis es krümelt; würzen (Salz, Pfeffer).",
-    "Den Lauch in Ringe geschnitten zum Hack geben, ca. 5 Minuten mitbraten.",
-    "Mit Wasser aufgießen, Brühwürfel hineingeben und etwa 10 Minuten bei geringer Hitze garen.",
-    "Danach Temperatur stark zurückdrehen oder den Topf kurz von der Platte nehmen, erst dann Schmelzkäse und Crème fraîche einrühren. Die Suppe darf nun nicht mehr sprudeln, sonst gerinnt das Eiweiß und sie wird nicht cremig.",
-    "Mit Muskat, Knoblauch- und Zwiebelpulver, Salz und Pfeffer kräftig würzen. Baguette in Scheiben schneiden und dazu servieren."
+    "Ofen vorheizen (175 °C Ober-/Unterhitze) und die Baguettes ca. 10 Minuten aufbacken.",
+    "Währenddessen Im großen Topf das Öl heiß werden lassen und das Hack darin kräftig anbraten, bis es bröselig ist, und salzen, pfeffern. Den Lauch säubern, in dünne Scheiben schneiden, einrühren und ca. 5 Minuten mitbraten.",
+    "Wasser angießen, Würfel darin auflösen und bei geringer Hitze ca. 10 Minuten durchgaren.",
+    "Vor dem Einrühren von Schmelzkäse und Crème fraîche die Flamme auf kleinste Stufe stellen oder den Topf für einen Moment von der Platte ziehen. Danach nur noch sanft erwärmen: Kocht die Suppe heftig, gerinnt das Eiweiß und das Fett trennt sich ab.",
+    "Mit Muskat, Knoblauch- und Zwiebelpulver sowie Salz und Pfeffer kräftig nachwürzen. Baguette aufschneiden und dazu servieren."
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Suppen): „Käse-Lauch-Suppe mit Hackfleisch“ von Nitseltrik, chefkoch.de/rezepte/982031203667502. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.8,
-    "stimmen": 3939,
-    "stand": "07.12.2026",
+    "stimmen": 3950,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/982031203667502/Kaese-Lauch-Suppe-mit-Hackfleisch.html",
     "direktlink": true
    },
@@ -7247,7 +8011,7 @@
    "id": "koenigsberger-klopse-2",
    "titel": "Königsberger Klopse",
    "kapitel": "Fleisch",
-   "beschreibung": "Zarte Hackfleischklopse in heller Kapernsauce mit Zitrone und Sahne, mit Eigelb legiert.",
+   "beschreibung": "Klassische Hackfleischklöße in heller Brühe mit cremiger Kapernsauce. Die Sauce wird süßsauer abgeschmeckt und mit Eigelb legiert.",
    "portionen": 4,
    "einheitPortion": "Portionen",
    "zeiten": {
@@ -7262,19 +8026,20 @@
     "kapern",
     "klassiker",
     "sauce",
-    "hack"
+    "hack",
+    "kapernsauce",
+    "hauptspeise"
    ],
    "allergene": [
     "Gluten (Weizen)",
     "Eier",
-    "Milch",
-    "Fisch"
+    "Milch"
    ],
    "naehrwerte": {
-    "kcal": 610,
-    "eiweiss": 33.3,
-    "fett": 45.6,
-    "kohlenhydrate": 16.7,
+    "kcal": 602,
+    "eiweiss": 33.2,
+    "fett": 45.5,
+    "kohlenhydrate": 15.9,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "zutaten": [
@@ -7297,7 +8062,7 @@
        "menge": 1,
        "einheit": "",
        "zutat": "Zwiebel",
-       "hinweis": "groß"
+       "hinweis": "große"
       },
       {
        "menge": 250,
@@ -7312,7 +8077,7 @@
       {
        "menge": 2,
        "einheit": "",
-       "zutat": "Ei"
+       "zutat": "Eier"
       },
       {
        "menge": null,
@@ -7340,13 +8105,13 @@
        "menge": 1,
        "einheit": "",
        "zutat": "Zwiebel",
-       "hinweis": "groß"
+       "hinweis": "große"
       },
       {
        "menge": 1,
        "einheit": "l",
        "zutat": "Fleischbrühe",
-       "hinweis": "klar"
+       "hinweis": "klare"
       },
       {
        "menge": 1,
@@ -7378,7 +8143,7 @@
        "menge": 1,
        "einheit": "Glas",
        "zutat": "Kapern",
-       "hinweis": "klein"
+       "hinweis": "kleines"
       },
       {
        "menge": 3,
@@ -7402,14 +8167,16 @@
        "zutat": "Sahne"
       },
       {
-       "menge": null,
-       "einheit": "",
-       "zutat": "Zitronensaft"
+       "menge": 1,
+       "einheit": "Spritzer",
+       "zutat": "Zitronensaft",
+       "hinweis": "nach Bedarf mehr"
       },
       {
-       "menge": null,
-       "einheit": "",
-       "zutat": "Zucker"
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Zucker",
+       "hinweis": "nach Bedarf mehr"
       },
       {
        "menge": null,
@@ -7425,26 +8192,25 @@
        "menge": 1,
        "einheit": "Bund",
        "zutat": "Petersilie",
-       "hinweis": "klein, zum Garnieren"
+       "hinweis": "kleiner, zum Garnieren"
       }
      ]
     }
    ],
    "schritte": [
-    "Brötchenstücke 5 bis 10 Minuten in Milch oder Wasser quellen lassen; die Flüssigkeit muss alles bedecken.",
-    "Zwiebel hacken und mit Hackfleisch und Eiern vermischen. Brötchen fest ausdrücken und zugeben. Mit Salz, Pfeffer und optional Sardellenpaste würzen und gründlich durchkneten; bei zu weicher Masse Paniermehl einarbeiten.",
-    "Portionen von ca. 50 g (tennisballgroß) zu Kugeln rollen und bereitstellen.",
-    "Für den Sud Zwiebel fein hacken, mit Brühe und Gewürzen erhitzen, bei Bedarf nachsalzen. Kurz sprudelnd kochen, Klopse einlegen und leise köcheln.",
-    "Nach 10 Minuten Lorbeerblatt, Piment und Pfefferkörner herausnehmen, weitere 10 Minuten ziehen lassen. Klopse herausheben, zugedeckt warm halten.",
-    "Kapern abgießen. Fett (Margarine oder Butter) im Topf mittelheiß schmelzen, das Mehl mit dem Schneebesen kurz darin erhitzen. Brühe schöpfkellenweise unter Rühren zugeben, bis die Sauce sämig ist.",
-    "Sahne und Kapern zufügen; ab jetzt darf die Sauce nicht mehr kochen. Für die süßsaure Note Zucker, Zitronensaft, Pfeffer und Salz zugeben.",
-    "Eigelb mit 4 bis 5 EL Sauce glattrühren und einrühren (Sauce heiß, aber nicht kochend); das macht sie sämig und glänzend. Klopse in die Sauce geben, gehackte Petersilie darüber, servieren."
+    "Brötchen zerpflücken und mit Wasser oder Milch bedecken; 5–10 Minuten quellen lassen.",
+    "Zwiebel fein hacken und mit Hackfleisch und Eiern vermengen. Das Brötchen kräftig ausdrücken, untermischen, mit Salz, Pfeffer und optional Sardellenpaste würzen und zu einem gleichmäßigen Fleischteig kneten; ist er zu weich, Paniermehl einarbeiten. Aus Portionen von ca. 50 g Kugeln formen.",
+    "Für die Brühe die zweite gehackte Zwiebel mit Fleischbrühe, Lorbeer, Piment und Pfefferkörnern aufkochen, bei Bedarf salzen. Die Klopse einlegen und bei schwacher Hitze köcheln.",
+    "Nach 10 Minuten die Gewürzkörner und das Lorbeerblatt herausnehmen, die Klopse weitere 10 Minuten gar ziehen lassen, dann herausheben und abgedeckt warm halten.",
+    "Kapern abtropfen lassen. Fett bei mittlerer Hitze im Topf zerlassen, Mehl einrühren und kurz anschwitzen. Die Brühe nach und nach unter Rühren zugießen, bis die Sauce sämig ist.",
+    "Kapern und Sahne zugeben; danach darf die Sauce nicht mehr sprudeln. Die Sauce mit Zitronensaft, einer Prise Zucker, Salz und Pfeffer in Richtung süßsauer würzen.",
+    "Zum Legieren 4–5 EL Sauce mit dem Eigelb glatt rühren und das Gemisch in die heiße, aber nicht kochende Sauce geben. Klopse in die Sauce geben, mit gehackter Petersilie bestreuen und servieren."
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Königsberger Klopse“ von Stefan_Lieder, chefkoch.de/rezepte/1998981323763212. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.8,
-    "stimmen": 2090,
-    "stand": "07.12.2026",
+    "stimmen": 2095,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1998981323763212/Koenigsberger-Klopse.html",
     "direktlink": true
    },
@@ -7908,8 +8674,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Lasagne Bolognese“ von chefkoch, chefkoch.de/rezepte/1112181217260303. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.6,
-    "stimmen": 766,
-    "stand": "07.12.2026",
+    "stimmen": 770,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1112181217260303/Lasagne-Bolognese.html",
     "direktlink": true
    },
@@ -7930,7 +8696,7 @@
    "id": "lasagne",
    "titel": "Lasagne",
    "kapitel": "Aufläufe",
-   "beschreibung": "Klassische Lasagne mit Hackfleisch-Tomatensauce und Béchamel, mit Käse überbacken.",
+   "beschreibung": "Geschichtete Lasagne mit langsam geköchelter Hackfleischsauce und cremiger Béchamel, überbacken mit Käse.",
    "portionen": 4,
    "einheitPortion": "Portionen",
    "zeiten": {
@@ -7944,23 +8710,24 @@
     "hackfleisch",
     "auflauf",
     "nudeln",
-    "käse"
+    "käse",
+    "béchamel",
+    "pasta"
    ],
    "allergene": [
     "Gluten (Weizen)",
-    "Milch",
-    "Sulfite"
+    "Milch"
    ],
    "naehrwerte": {
-    "kcal": 1015,
-    "eiweiss": 48.9,
-    "fett": 56.7,
-    "kohlenhydrate": 74.9,
+    "kcal": 1039,
+    "eiweiss": 50.1,
+    "fett": 57.0,
+    "kohlenhydrate": 78.8,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "zutaten": [
     {
-     "gruppe": "Für die Bolognese",
+     "gruppe": "Bolognese",
      "items": [
       {
        "menge": 1,
@@ -7987,7 +8754,7 @@
        "menge": 500,
        "einheit": "g",
        "zutat": "Hackfleisch",
-       "hinweis": "gemischtes"
+       "hinweis": "gemischt"
       },
       {
        "menge": 1,
@@ -7995,16 +8762,16 @@
        "zutat": "Tomatenmark"
       },
       {
-       "menge": 1,
-       "einheit": "Dose",
+       "menge": 800,
+       "einheit": "g",
        "zutat": "Tomaten",
-       "hinweis": "geschälte, 800 g"
+       "hinweis": "geschält, 1 große Dose"
       },
       {
-       "menge": null,
-       "einheit": "",
+       "menge": 50,
+       "einheit": "ml",
        "zutat": "Rotwein",
-       "hinweis": "etwas, und Brühe oder Balsamico, ca. 50–100 ml"
+       "hinweis": "alternativ Brühe oder Balsamico, nach Bedarf etwas mehr"
       },
       {
        "menge": null,
@@ -8014,7 +8781,7 @@
      ]
     },
     {
-     "gruppe": "Für die Béchamelsauce",
+     "gruppe": "Béchamelsauce",
      "items": [
       {
        "menge": 30,
@@ -8078,25 +8845,22 @@
     }
    ],
    "schritte": [
-    "Zwiebel fein würfeln, Knoblauch und Petersilie fein hacken.",
-    "In einem breiten Topf 1 bis 2 EL Olivenöl stark erhitzen. Hackfleisch zugeben und 5 bis 7 Minuten krümelig braten; die ersten 1 bis 2 Minuten nicht rühren, so entstehen Röstaromen.",
-    "Zwiebeln 2 bis 3 Minuten mitbraten, bis sie glasig sind, dann Knoblauch und Petersilie 30 bis 60 Sekunden mitgaren. Tomatenmark einrühren und 1 Minute rösten.",
-    "Geschälte Tomaten zugeben und grob zerdrücken, wahlweise mit Rotwein (oder Brühe bzw. Balsamico) verrühren, salzen und pfeffern. Unbedeckt 30 bis 40 Minuten sanft köcheln, alle 5 bis 10 Minuten umrühren und den Bratensatz mit dem Löffel vom Boden kratzen.",
-    "Für die Béchamel Butter bei mittlerer Hitze zerlassen, Mehl rasch einrühren und 1 bis 2 Minuten unter Rühren hell anschwitzen.",
-    "Die Milch portionsweise (3 bis 4 Mal) mit dem Schneebesen glattrühren. 8 bis 12 Minuten leise köcheln und regelmäßig bis zum Boden rühren. Zum Schluss Zitronensaft, Muskat, Salz und Pfeffer zugeben.",
-    "Ofen auf 180 °C Ober-/Unterhitze vorheizen, Auflaufform einfetten.",
-    "Zuunterst Bolognese verteilen, Lasagneplatten ohne Überlappung auflegen, wieder Bolognese und eine dünne Béchamelschicht darübergeben. So fortfahren, bis alles aufgebraucht ist; obenauf kommt Béchamel.",
-    "Mit Käse bestreuen, Butterflöckchen daraufsetzen. 35 bis 45 Minuten im heißen Ofen (180 °C Ober-/Unterhitze) goldbraun backen. Danach 10 bis 15 Minuten abstehen lassen, bevor man anschneidet."
+    "Zwiebel in feine Würfel schneiden, Knoblauch und trocken geschüttelte Petersilie fein hacken.",
+    "Das Olivenöl in einem weiten Topf stark erhitzen. Das Hackfleisch 5–7 Minuten krümelig braten und in den ersten 1–2 Minuten nicht rühren, damit Röstaromen entstehen. Zwiebeln 2–3 Minuten mitbraten, bis sie glasig sind, dann Knoblauch und Petersilie 30–60 Sekunden mitgaren und das Tomatenmark 1 Minute mitrösten.",
+    "Tomaten zugeben und grob zerdrücken, nach Wunsch Rotwein (oder Brühe bzw. Balsamico) einrühren, salzen und pfeffern. Die Sauce offen 30–40 Minuten leise köcheln lassen, alle 5–10 Minuten rühren und den Ansatz vom Boden lösen.",
+    "Für die Béchamel Butter bei mittlerer Hitze zerlassen, Mehl rasch einrühren und 1–2 Minuten unter Rühren hell anschwitzen. Die Milch in 3–4 Portionen mit dem Schneebesen einrühren, bis die Sauce glatt ist, dann 8–12 Minuten bei kleiner Hitze köcheln und regelmäßig bis zum Boden rühren. Zum Schluss Zitronensaft, Muskat, Salz und Pfeffer zugeben.",
+    "Den Ofen auf 180 °C Ober-/Unterhitze vorheizen und die Form fetten. Abwechselnd schichten: Bolognese, nicht überlappende Lasagneplatten, Bolognese, dünn Béchamel, wieder Platten; so fortfahren, bis alles verbraucht ist. Die oberste Schicht ist Béchamel.",
+    "Käse darüberstreuen, Butterflöckchen daraufsetzen und im heißen Ofen bei 180 °C Ober-/Unterhitze 35–45 Minuten goldbraun backen. Vor dem Servieren die Lasagne 10–15 Minuten ruhen lassen."
    ],
    "tipps": [
-    "Gibt das Hack viel Flüssigkeit ab und kocht eher, die Hitze erhöhen, bis sie verdampft ist; notfalls in zwei Portionen braten.",
-    "Ist die Sauce sehr dick, 2 bis 4 EL Wasser nur an den Rand der Form gießen, nicht obendrauf."
+    "Gibt das Hackfleisch viel Flüssigkeit ab und kocht eher, die Hitze erhöhen und weiterbraten, bis alles verdampft ist; bei Bedarf in zwei Portionen braten.",
+    "Ist die Sauce sehr dick, 2–4 EL Wasser an den Formrand (nicht obendrauf) gießen; so gart die Lasagne gleichmäßig, ohne wässrig zu werden."
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Lasagne“ von hexe107810, chefkoch.de/rezepte/745721177147257. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.7,
-    "stimmen": 5058,
-    "stand": "07.12.2026",
+    "stimmen": 5066,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/745721177147257/Lasagne.html",
     "direktlink": true
    },
@@ -8656,6 +9420,141 @@
    "art": "rezept",
    "rs": 0,
    "rubrik": "Nudelsalate"
+  },
+  {
+   "id": "meine-koenigsberger-klopse",
+   "titel": "Meine Königsberger Klopse",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Hackfleisch"
+   ],
+   "tags": [
+    "klopse",
+    "hackfleisch",
+    "kapernsauce",
+    "klassiker",
+    "hausmannskost",
+    "hack"
+   ],
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 30,
+    "garen": 45,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "naehrwerte": {
+    "kcal": 602,
+    "eiweiss": 26.1,
+    "fett": 50.4,
+    "kohlenhydrate": 11.8,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Klassische Fleischklößchen in heller Kapernsauce mit Zitrone. Die Variante mit gemischtem Hackfleisch ist unkompliziert und gelingt zuverlässig.",
+   "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Hackfleisch",
+       "hinweis": "gemischt"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Brötchen",
+       "hinweis": "altbacken"
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Schalotten"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Bio-Zitrone"
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "Fleischbrühe",
+       "hinweis": "gewürzt"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Mehl"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Sahne"
+      },
+      {
+       "menge": 80,
+       "einheit": "g",
+       "zutat": "Kapern"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz und Pfeffer"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Muskat"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Brötchen einweichen (heißes Wasser) und danach fest auspressen. Schalotten fein hacken und mit 1 EL Butter in der Pfanne ohne Farbe weich werden lassen. Von der heiß gewaschenen Zitrone 1 TL Schale fein abreiben.",
+    "Hackfleisch, Brötchen, Schalotten, Eier und Zitronenschale gründlich vermengen, dabei mit Salz, Pfeffer und Muskat würzen. Mit angefeuchteten Handflächen kleine Bällchen rollen.",
+    "Brühe aufkochen, Klopse einlegen und bei kleinster Hitze ca. 20 Minuten garziehen.",
+    "Für die Sauce die übrige Butter schmelzen und das Mehl hell darin anschwitzen; mit Kochbrühe auffüllen, bis die Sauce cremig bindet, und ca. 5 Minuten kochen lassen. Dann Sahne und Kapern zufügen und mit Muskat sowie 1–2 EL Zitronensaft pikant abschmecken. Die Klopse noch ca. 10 Minuten in der Sauce garziehen."
+   ],
+   "tipps": [
+    "Dazu passen Salzkartoffeln und Rote-Bete-Salat."
+   ],
+   "varianten": [
+    "Klassisch werden die Klopse aus feinst durchgedrehtem Kalbfleisch mit Sardellenfilets zubereitet."
+   ],
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 650,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/27131006360850/Meine-Koenigsberger-Klopse.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Meine Königsberger Klopse“ von Dine, chefkoch.de/rezepte/27131006360850. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 9,
+   "rubrik": "Hackfleisch"
   },
   {
    "id": "moehren-und-kartoffeln-untereinander-rheinische-art",
@@ -9417,8 +10316,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Nudelauflauf mit Spinat und Lachs“ von queeny, chefkoch.de/rezepte/97851038758685. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.4,
-    "stimmen": 724,
-    "stand": "07.12.2026",
+    "stimmen": 725,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/97851038758685/Nudelauflauf-mit-Spinat-und-Lachs.html",
     "direktlink": true
    },
@@ -9724,8 +10623,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Kuchen und Teilchen): „Nussecken“ von Pumuckl alias Heike, chefkoch.de/rezepte/43751014909800. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.8,
-    "stimmen": 2348,
-    "stand": "07.12.2026",
+    "stimmen": 2363,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/43751014909800/Nussecken.html",
     "direktlink": true
    },
@@ -9888,8 +10787,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Kuchen und Teilchen): „Nussecken“ von kuchenzwerg, chefkoch.de/rezepte/1256021231072628. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.8,
-    "stimmen": 792,
-    "stand": "07.12.2026",
+    "stimmen": 793,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1256021231072628/Nussecken.html",
     "direktlink": true
    },
@@ -10147,8 +11046,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Ofen-Frikadellen“ von Koelkast, chefkoch.de/rezepte/841101189258657. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.7,
-    "stimmen": 910,
-    "stand": "07.12.2026",
+    "stimmen": 911,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/841101189258657/Ofen-Frikadellen.html",
     "direktlink": true
    },
@@ -10169,7 +11068,7 @@
    "id": "omas-beste-frikadellen",
    "titel": "Omas beste Frikadellen",
    "kapitel": "Fleisch",
-   "beschreibung": "Saftige, lockere Frikadellen aus gemischtem Hackfleisch mit eingeweichtem Brötchen und kräftiger Würzung.",
+   "beschreibung": "Saftige Frikadellen aus gemischtem Hack mit eingeweichtem Brötchen und kräftiger Würzung. Gründliches Kneten macht sie besonders locker.",
    "portionen": 4,
    "einheitPortion": "Portionen",
    "zeiten": {
@@ -10184,14 +11083,14 @@
     "pfanne",
     "klassiker",
     "hausmannskost",
-    "hack"
+    "hack",
+    "hauptspeise"
    ],
    "allergene": [
     "Gluten (Weizen)",
     "Eier",
     "Senf",
-    "Milch",
-    "Soja"
+    "Milch"
    ],
    "naehrwerte": {
     "kcal": 377,
@@ -10225,7 +11124,7 @@
        "menge": 1,
        "einheit": "",
        "zutat": "Ei",
-       "hinweis": "Größe M"
+       "hinweis": "Kl. M"
       },
       {
        "menge": 1,
@@ -10236,7 +11135,7 @@
        "menge": 1,
        "einheit": "TL",
        "zutat": "Majoran",
-       "hinweis": "getrocknet, gestrichen"
+       "hinweis": "getrockneter, gestrichen"
       },
       {
        "menge": 1,
@@ -10248,7 +11147,7 @@
        "menge": 2,
        "einheit": "TL",
        "zutat": "Petersilie",
-       "hinweis": "getrocknet, oder 2 EL frisch gehackt"
+       "hinweis": "getrocknete, oder 2 EL frische gehackte"
       },
       {
        "menge": 1,
@@ -10277,19 +11176,19 @@
        "menge": 500,
        "einheit": "g",
        "zutat": "Hackfleisch",
-       "hinweis": "gemischt"
+       "hinweis": "gemischtes"
       },
       {
        "menge": null,
        "einheit": "",
        "zutat": "Mehl",
-       "hinweis": "für die Arbeitsfläche, nach Bedarf"
+       "hinweis": "für die Arbeitsfläche"
       },
       {
        "menge": null,
        "einheit": "",
        "zutat": "Mehl",
-       "hinweis": "oder Semmelbrösel zum Wenden, evtl."
+       "hinweis": "evtl., oder Semmelbrösel zum Wenden"
       },
       {
        "menge": 2,
@@ -10301,21 +11200,20 @@
     }
    ],
    "schritte": [
-    "Brötchen in Wasser einweichen. Zwiebel schälen und fein würfeln, auf Wunsch kurz in Butter glasig dünsten.",
-    "Ei, Zwiebel, Senf und Gewürze mit dem Hack verkneten, per Löffel oder von Hand; kein Mixer, davon werden Frikadellen zäh.",
-    "Brötchen kräftig auspressen, in den Fleischteig kneten und alles gründlich durcharbeiten. Das Kneten darf 10 bis 15 Minuten dauern, dann werden die Frikadellen lockerer.",
-    "Teig abschmecken oder ein Probestück braten. Gleichgroße Bällchen formen, auf bemehlter Fläche flach drücken und glätten, wer möchte, in Mehl oder Semmelbröseln wenden.",
-    "Schwere Pfanne mit Fett (Margarine oder Öl) stark erhitzen, die Frikadellen auf beiden Seiten kurz scharf anbraten.",
-    "Bei mittlerer bis geringer Hitze ca. 15 bis 20 Minuten durchbraten, ein- bis zweimal behutsam wenden. Pfanne nicht überfüllen, lieber in Portionen braten."
+    "Brötchen in Wasser einweichen. Zwiebel schälen und fein würfeln; nach Wunsch kurz in Butter glasig dünsten.",
+    "Ei, Zwiebel, Senf und alle Gewürze zum Hack geben und gut verarbeiten, am besten per Hand oder mit einem Kochlöffel. Ein Rührgerät macht die Frikadellen zäh.",
+    "Das Brötchen sehr gut ausdrücken, zur Hackmasse geben und erneut kräftig durchkneten. Insgesamt mindestens 10–15 Minuten arbeiten: Je gründlicher geknetet wird, desto lockerer das Ergebnis. Zum Abschmecken eine kleine Probe braten.",
+    "Gleichmäßige, nicht zu kleine Bällchen formen und auf einer bemehlten Fläche flach drücken. Wer mag, wendet sie in Mehl oder Semmelbröseln.",
+    "Margarine oder Öl in einer schweren Pfanne stark erhitzen. Frikadellen beidseitig kurz scharf anbraten, dann bei mittlerer bis schwacher Hitze ca. 15–20 Minuten fertig braten und dabei 1–2 Mal vorsichtig wenden. Die Pfanne nicht überfüllen, lieber in Portionen oder in zwei Pfannen braten."
    ],
    "tipps": [
-    "Dazu schmeckt z. B. Kartoffelsalat."
+    "Dazu passt Kartoffelsalat."
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Omas beste Frikadellen“ von Schwalbe, chefkoch.de/rezepte/819141186405890. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.8,
-    "stimmen": 3261,
-    "stand": "07.12.2026",
+    "stimmen": 3263,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/819141186405890/Omas-beste-Frikadellen.html",
     "direktlink": true
    },
@@ -10925,6 +11823,166 @@
    "art": "rezept",
    "rs": 4,
    "rubrik": "Schwein › Gyros"
+  },
+  {
+   "id": "pikante-thai-suppe-mit-kokos-und-huehnchen",
+   "titel": "Pikante Thai-Suppe mit Kokos und Hühnchen",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Suppen"
+   ],
+   "tags": [
+    "suppe",
+    "asiatisch",
+    "thai",
+    "hähnchen",
+    "kokosmilch",
+    "scharf"
+   ],
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 20,
+    "garen": 10,
+    "ruhen": 0
+   },
+   "schwierigkeit": "normal",
+   "naehrwerte": {
+    "kcal": 521,
+    "eiweiss": 37.7,
+    "fett": 25.7,
+    "kohlenhydrate": 33.7,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Würzige Thai-Suppe mit Kokosmilch, zartem Hühnchen, buntem Gemüse und Eiernudeln. Schnell gekocht und angenehm scharf.",
+   "allergene": [
+    "Eier",
+    "Gluten (Weizen)",
+    "Soja"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Hühnerbrust"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Frühlingszwiebeln",
+       "hinweis": "klein"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ingwerwurzel",
+       "hinweis": "ca. 2 cm, oder 2 TL Ingwerpulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "Hühnerbrühe"
+      },
+      {
+       "menge": 1,
+       "einheit": "Dose",
+       "zutat": "Kokosmilch",
+       "hinweis": "ca. 400 ml"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Sojasauce"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Currypaste",
+       "hinweis": "rote (oder grüne)"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Paprikaschote",
+       "hinweis": "rote, gewürfelt"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Champignons",
+       "hinweis": "gewürfelt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stängel",
+       "zutat": "Zitronengras",
+       "hinweis": "oder 1–2 TL getrocknet"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Chilischote",
+       "hinweis": "frische, oder getrocknet, gehackt"
+      },
+      {
+       "menge": 125,
+       "einheit": "g",
+       "zutat": "chinesische Eiernudeln"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 1,
+       "einheit": "Handvoll",
+       "zutat": "Koriandergrün",
+       "hinweis": "geschnitten"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz und Pfeffer"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Chilifäden",
+       "hinweis": "evtl., zum Garnieren"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Hühnerbrust klein würfeln und im Topf mit dem Öl kurz anbraten. Frühlingszwiebeln in Ringe schneiden, Ingwer fein hacken, beides zum Fleisch geben und kurz mitgaren.",
+    "Mit der Hühnerbrühe angießen, dann Kokosmilch, Sojasauce und Currypaste einrühren. Das Zitronengras mehrfach einkerben, dabei im Ganzen lassen, und in die Suppe legen; so lässt es sich später leicht herausfischen.",
+    "Etwa 5 Minuten köcheln lassen. Anschließend Paprika, Champignons, Chili sowie Salz und Pfeffer zufügen.",
+    "Eiernudeln separat nach Packungsanleitung garen und in die Suppe geben. Zitronengras entfernen, mit Koriandergrün und nach Wunsch Chilifäden bestreut servieren."
+   ],
+   "tipps": [
+    "Für mehr Aroma die Currypaste vorab mit Ingwer, Chili und etwas Öl anrösten.",
+    "Paprikastreifen etwas früher in die Suppe geben als Pilze und Nudeln, dann werden sie weicher und bekömmlicher.",
+    "Zwei Prisen Zucker runden die Suppe ab."
+   ],
+   "varianten": [
+    "Statt Frühlingszwiebeln Schalotten oder Zwiebeln verwenden.",
+    "Beim Anrichten Nudeln und Gemüse in den Teller legen, Suppe darübergießen und mit Koriander und etwas Minze garnieren."
+   ],
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1063,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1651831272990064/Pikante-Thai-Suppe-mit-Kokos-und-Huehnchen.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Pikante Thai-Suppe mit Kokos und Hühnchen“ von mila_d, chefkoch.de/rezepte/1651831272990064. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 3,
+   "rubrik": "Suppen"
   },
   {
    "id": "pizza-partysuppe",
@@ -11566,6 +12624,858 @@
    "rubrik": "Geflügel › Pute"
   },
   {
+   "id": "ramen-japanische-nudelsuppe-mit-huehnerbruehe-und-schweinefi",
+   "titel": "Ramen – Japanische Nudelsuppe mit Hühnerbrühe und Schweinefilet",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Suppen"
+   ],
+   "tags": [
+    "ramen",
+    "nudelsuppe",
+    "japanisch",
+    "schweinefilet",
+    "brühe"
+   ],
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 45,
+    "garen": 300,
+    "ruhen": 0
+   },
+   "schwierigkeit": "pfiffig",
+   "naehrwerte": {
+    "kcal": 1121,
+    "eiweiss": 91.8,
+    "fett": 58.4,
+    "kohlenhydrate": 52.2,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Japanische Nudelsuppe mit langsam gezogener Hühnerbrühe, in Sojasud geschmortem Schweinefilet und gebräunten Eiern. Aufwendig in der Zeit, einfach in der Handhabung.",
+   "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Soja"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "Brühe",
+     "items": [
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Suppenhuhn",
+       "hinweis": "auch TK"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stange",
+       "zutat": "Lauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 4,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stück",
+       "zutat": "Ingwerwurzel",
+       "hinweis": "ca. 5 cm"
+      },
+      {
+       "menge": 4,
+       "einheit": "",
+       "zutat": "Karotten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Handvoll",
+       "zutat": "Algen",
+       "hinweis": "optional"
+      }
+     ]
+    },
+    {
+     "gruppe": "Fleisch",
+     "items": [
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Schweinefilet",
+       "hinweis": "am Stück, ca. 500 g"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "Sojasauce",
+       "hinweis": "japanisch"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "Reiswein",
+       "hinweis": "oder Sake"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Frühlingszwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stück",
+       "zutat": "Ingwerwurzel",
+       "hinweis": "ca. 3 cm"
+      }
+     ]
+    },
+    {
+     "gruppe": "Einlage",
+     "items": [
+      {
+       "menge": 3,
+       "einheit": "",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Ramen-Nudeln",
+       "hinweis": "oder andere Nudeln"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Noriblatt"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Sojasprossen",
+       "hinweis": "frische"
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Frühlingszwiebeln"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz und Pfeffer"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Wasser",
+       "hinweis": "nach Bedarf"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Sojasauce",
+       "hinweis": "evtl."
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Reiswein",
+       "hinweis": "evtl., oder Sake"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Für die Brühe Suppenhuhn, Lauch, Zwiebel, Knoblauch, Ingwer, Karotten, Algen und 1 Prise Salz in einen großen Topf (ideal ca. 5 Liter) geben und mit kaltem Wasser auffüllen, bis das Huhn vollständig unter Wasser liegt; insgesamt kommen etwa 2–3 Liter Wasser zusammen.",
+    "Langsam erhitzen und mindestens 3–4 Stunden nur ganz leicht simmern lassen, noch besser sind 6–8 Stunden. Aufsteigenden Schaum kann man abschöpfen, nötig ist es nicht. Danach die Brühe durch ein Sieb gießen.",
+    "Für das Fleisch das Filet ringsum kurz scharf anbraten, nur leicht bräunen. In einen Topf legen, Sojasauce und 50–100 ml Reiswein angießen, Zucker, Frühlingszwiebel in Scheiben (hauptsächlich das Grün) und geriebenen Ingwer zugeben. Mit etwas Wasser auffüllen, bis das Filet fast bedeckt ist, und bei milder Hitze ca. 40 Minuten sanft ziehen lassen. Anschließend herausnehmen und in 2–3 mm dünne Scheiben schneiden.",
+    "Die Eier hart kochen, schälen und ca. 10 Minuten im Fleischsud mitziehen lassen; dabei mehrmals drehen, damit sie gleichmäßig Farbe annehmen. Danach halbieren.",
+    "Nudeln nach Packungsanleitung kochen, lieber etwas bissfest als weich (Suppennudeln aus dem Asialaden, auch Spaghetti gehen).",
+    "Hühnerbrühe und Fleischsud in einem Topf vereinen, mit einigen EL Sojasauce und einem Schuss Reiswein würzen, nur bei Bedarf nachsalzen, und aufkochen; wer es milder mag, verdünnt mit Wasser. Sojasprossen in einem Sieb mit heißem Wasser überbrühen, das Grün der Frühlingszwiebeln in Ringe schneiden, das Noriblatt in Streifen von etwa 2 × 3 cm teilen.",
+    "Zum Anrichten Nudeln in tiefe Schalen füllen und mit der kochend heißen Brühe übergießen, bis sie fast bedeckt sind. 2–3 Filetscheiben auflegen, Eihälften mit der Dotterseite nach oben am Schalenrand platzieren, Sprossen, Frühlingszwiebelringe und Nori darüber verteilen; nach Wunsch groben Pfeffer darübermahlen."
+   ],
+   "tipps": [
+    "Qualität lohnt sich: ein richtiges Suppenhuhn oder frisches Hähnchen nehmen. Beim Hähnchen kann man das Fleisch nach ca. 1 Stunde von den Knochen ablösen; Knochen, Knorpel und Haut kochen dann weiter in der Brühe, das Fleisch eignet sich für andere Gerichte.",
+    "Das Schweinefilet vom guten Metzger kaufen: Nach dem Schmoren bleibt es zart und saftig.",
+    "Die Brühe braucht Zeit, aber kaum Arbeit; je länger sie zieht, desto aromatischer wird sie.",
+    "Das gegarte Filet schmeckt auch auf Reis mit etwas Sud übergossen."
+   ],
+   "varianten": [
+    "Brühe mit Dashi oder Algen verfeinern oder zusätzlich Schweineknochen mitkochen.",
+    "Als Einlage passen viele weitere Zutaten; frei ausprobieren."
+   ],
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 366,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1804511291817891/Ramen-Japanische-Nudelsuppe-mit-Huehnerbruehe-und-Schweinefilet.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Ramen – Japanische Nudelsuppe mit Hühnerbrühe und Schweinefilet“ von dynamind, chefkoch.de/rezepte/1804511291817891. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 3,
+   "rubrik": "Suppen"
+  },
+  {
+   "id": "rehkeule-aus-dem-gaensebraeter-nach-veras-art",
+   "titel": "Rehkeule aus dem Gänsebräter nach Veras Art",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Wild",
+    "Reh",
+    "Rehkeule"
+   ],
+   "tags": [
+    "wild",
+    "rehkeule",
+    "schmoren",
+    "festlich",
+    "winter",
+    "braten",
+    "festtag"
+   ],
+   "portionen": 6,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 45,
+    "garen": 240,
+    "ruhen": 1440
+   },
+   "schwierigkeit": "pfiffig",
+   "naehrwerte": {
+    "kcal": 956,
+    "eiweiss": 103.0,
+    "fett": 30.2,
+    "kohlenhydrate": 39.9,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Im Bräter langsam geschmorte Rehkeule auf Wurzelgemüse mit Rotwein, Backpflaumen und Tomaten. Das Fleisch wird sehr zart.",
+   "allergene": [
+    "Milch",
+    "Sellerie",
+    "Sulfite"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 2.5,
+       "einheit": "kg",
+       "zutat": "Rehkeule"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "Buttermilch",
+       "hinweis": "zum Einlegen"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Knollensellerie",
+       "hinweis": "klein"
+      },
+      {
+       "menge": 5,
+       "einheit": "",
+       "zutat": "Möhren",
+       "hinweis": "mittelgroß"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Backpflaumen",
+       "hinweis": "entsteint"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "Rotwein",
+       "hinweis": "trocken, ca."
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Gemüsezwiebeln",
+       "hinweis": "mittelgroß"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "Dose",
+       "zutat": "Tomaten",
+       "hinweis": "stückig, kleine Dose (400 g)"
+      },
+      {
+       "menge": 6,
+       "einheit": "EL",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Majoran"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz",
+       "hinweis": "gestrichen, oder nach Geschmack"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "Pfeffer",
+       "hinweis": "gestrichen, oder nach Geschmack"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Zucker",
+       "hinweis": "gestrichen"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Sehnen und Häute von der Keule entfernen, das Fleisch einen Tag in Buttermilch legen. Das mildert den Wildgeschmack und ist optional.",
+    "Zwiebeln würfeln und im Topf in Olivenöl glasig dünsten. Gewürfelten Sellerie und Möhren zugeben, salzen, pfeffern und zugedeckt ca. 10 Minuten schmoren.",
+    "Währenddessen die Keule salzen, pfeffern, leicht in Mehl wenden und im Bräter von allen Seiten scharf anbraten. Herausnehmen und den Bratensatz mit Rotwein lösen.",
+    "Backpflaumen, Salz, Pfeffer und Majoran in den Wein geben, nach ca. 5 Minuten Dosentomaten und Zucker ergänzen. Kurz aufkochen, den Sud umfüllen und den Bräter leeren.",
+    "Den Bräterboden bei Bedarf mit etwas Olivenöl ausstreichen, das Gemüse einfüllen, die Keule darauflegen und den Sud darübergießen. Fast bedeckt sollte sie sein; andernfalls Wasser, Rotwein oder Tomatensaft nachgießen.",
+    "Mit Deckel in der Ofenmitte bei 175 °C Ober-/Unterhitze ca. 3,5 Stunden schmoren, bis das Fleisch fast von selbst zerfällt."
+   ],
+   "tipps": [
+    "Sud und Gemüse pürieren und mit Wein und Sahne zu einer Sauce verfeinern.",
+    "Als Beilage passen Rotkohl und Kartoffeln."
+   ],
+   "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 83,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1828461296416957/Rehkeule-aus-dem-Gaensebraeter-nach-Veras-Art.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule aus dem Gänsebräter nach Veras Art“ von nanou5, chefkoch.de/rezepte/1828461296416957. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 12,
+   "rubrik": "Wild › Reh › Rehkeule"
+  },
+  {
+   "id": "rehkeule-in-backpflaumensosse",
+   "titel": "Rehkeule in Backpflaumensoße",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Wild",
+    "Reh",
+    "Rehkeule"
+   ],
+   "tags": [
+    "wild",
+    "rehkeule",
+    "schmoren",
+    "festlich",
+    "weihnachten",
+    "braten",
+    "festtag"
+   ],
+   "portionen": 6,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "normal",
+   "naehrwerte": {
+    "kcal": 443,
+    "eiweiss": 48.7,
+    "fett": 17.9,
+    "kohlenhydrate": 14.6,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Gewürzte Rehkeule, im Ofen mit Rotwein und Wildfond geschmort, dazu eine cremige Sauce mit Backpflaumen und Portwein.",
+   "allergene": [
+    "Milch",
+    "Sulfite"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 1.2,
+       "einheit": "kg",
+       "zutat": "Rehfleisch",
+       "hinweis": "Keule ohne Knochen, küchenfertig"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Wacholderbeeren"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Pfeffer",
+       "hinweis": "ganze Körner"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Piment",
+       "hinweis": "ganze Körner"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Butterschmalz"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Karotten"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Tomatenmark"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "Wein",
+       "hinweis": "rot"
+      },
+      {
+       "menge": 400,
+       "einheit": "ml",
+       "zutat": "Wildfond"
+      },
+      {
+       "menge": 6,
+       "einheit": "cl",
+       "zutat": "Portwein"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Crème fraîche"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Backpflaumen"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz und Pfeffer"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Speisestärke"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Die Keule abspülen, trocken tupfen und mit Salz und Pfeffer würzen. Wacholder, Pfeffer und Piment im Mörser pulverisieren und rundum auf das Fleisch reiben.",
+    "Im Bräter Butterschmalz heiß werden lassen, die Keule von allen Seiten bräunen. Zwiebel und Karotten schälen, in kleine Würfel schneiden und einen Moment mitrösten. Tomatenmark anschwitzen, klein geschnittene Backpflaumen untermischen.",
+    "Rotwein und Wildfond angießen, Deckel schließen und im heißen Ofen (200 °C, Umluft 180 °C) ca. 1,5 Stunden garen.",
+    "Fleisch aus dem Fond heben und warm stellen. Den Fond sieben, den Portwein zugeben, aufkochen und mit etwas aufgelöster Stärke andicken. Zum Schluss abschmecken und die Crème fraîche einrühren.",
+    "Die Keule in Scheiben schneiden, auf angewärmten Tellern verteilen und Sauce dazugeben."
+   ],
+   "tipps": [
+    "Als Beilagen eignen sich Rotkohl oder Buttergemüse, Klöße oder Spätzle sowie Birnenhälften mit Preiselbeerkompott."
+   ],
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 242,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/894391194947094/Rehkeule-in-Backpflaumensosse.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule in Backpflaumensoße“ von mellig, chefkoch.de/rezepte/894391194947094. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 12,
+   "rubrik": "Wild › Reh › Rehkeule"
+  },
+  {
+   "id": "rehkeule-mit-rotweinsauce",
+   "titel": "Rehkeule mit Rotweinsauce",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Wild",
+    "Reh",
+    "Rehkeule"
+   ],
+   "tags": [
+    "wild",
+    "reh",
+    "braten",
+    "rotweinsauce",
+    "festlich",
+    "schmoren",
+    "festtag"
+   ],
+   "portionen": 6,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 25,
+    "garen": 120,
+    "ruhen": 0
+   },
+   "schwierigkeit": "normal",
+   "naehrwerte": {
+    "kcal": 659,
+    "eiweiss": 78.0,
+    "fett": 32.2,
+    "kohlenhydrate": 7.9,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Im Ofen geschmorte Rehkeule mit Wacholder und Thymian, dazu eine sämige Rotweinsauce aus dem pürierten Schmorgemüse. Ein festlicher Braten für die Wildsaison.",
+   "allergene": [
+    "Milch",
+    "Sellerie",
+    "Sulfite"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 2,
+       "einheit": "kg",
+       "zutat": "Rehkeule"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz und Pfeffer"
+      },
+      {
+       "menge": 4,
+       "einheit": "",
+       "zutat": "Wacholderbeeren"
+      },
+      {
+       "menge": 1,
+       "einheit": "Msp.",
+       "zutat": "Ingwerpulver"
+      },
+      {
+       "menge": 75,
+       "einheit": "g",
+       "zutat": "Butter oder Margarine",
+       "hinweis": "zum Braten"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Lorbeerblatt"
+      },
+      {
+       "menge": 6,
+       "einheit": "",
+       "zutat": "Pfefferkörner"
+      },
+      {
+       "menge": 1,
+       "einheit": "Zweig",
+       "zutat": "Thymian"
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Zwiebeln",
+       "hinweis": "klein geschnitten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Suppengrün",
+       "hinweis": "klein geschnitten"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Wildfond"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Crème fraîche"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "Rotwein",
+       "hinweis": "trocken"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Am Knochen die Keule leicht einritzen. Salz, Pfeffer, Wacholder und Ingwer im Mörser grob zerreiben und das Fleisch rundum würzen.",
+    "Das Fett im Bräter schmelzen, die Keule von allen Seiten kräftig anbraten. Lorbeer, Pfefferkörner, Thymian, Zwiebelstücke, Suppengrün sowie Wildfond hinzufügen.",
+    "Deckel auflegen und bei 220 °C Ober-/Unterhitze (Ofen vorgeheizt) ca. 1,5–2 Stunden schmoren; zwischendurch Fond über das Fleisch schöpfen. Die Keule danach in Alufolie packen, den Ofen auf 120 °C zurückschalten und sie dort warmhalten.",
+    "Gemüse samt Bratensud und Rotwein ca. 5 Minuten aufkochen, dann fein pürieren; die Crème fraîche unterrühren, bis die Sauce sämig ist.",
+    "Das Fleisch in Scheiben schneiden und mit reichlich Sauce servieren."
+   ],
+   "tipps": [
+    "Klassische Beilagen sind Klöße oder Salzkartoffeln mit Rot- oder Grünkohl; auch Pfifferlinge passen gut."
+   ],
+   "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 83,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/839211188979028/Rehkeule-mit-Rotweinsauce.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule mit Rotweinsauce“ von hacki2106, chefkoch.de/rezepte/839211188979028. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 12,
+   "rubrik": "Wild › Reh › Rehkeule"
+  },
+  {
+   "id": "rehruecken-ausgeloest",
+   "titel": "Rehrücken ausgelöst",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Wild",
+    "Reh"
+   ],
+   "tags": [
+    "wild",
+    "rehrücken",
+    "festlich",
+    "weihnachten",
+    "fond",
+    "braten",
+    "festtag"
+   ],
+   "portionen": 6,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 120,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "pfiffig",
+   "naehrwerte": {
+    "kcal": 308,
+    "eiweiss": 3.9,
+    "fett": 23.8,
+    "kohlenhydrate": 7.4,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Rosa gebratener, ausgelöster Rehrücken mit einer kräftigen Sauce aus selbst gekochtem Wildfond. Aufwendig, aber gut vorzubereiten.",
+   "allergene": [
+    "Milch",
+    "Sellerie",
+    "Senf",
+    "Sulfite"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "Für den Rehrücken",
+     "items": [
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Rehrücken"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 10,
+       "einheit": "",
+       "zutat": "Wacholderbeeren",
+       "hinweis": "zerdrückt"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Pfeffer",
+       "hinweis": "schwarz, grob gemahlen oder gemörsert"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz"
+      }
+     ]
+    },
+    {
+     "gruppe": "Für die Brühe",
+     "items": [
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 500,
+       "einheit": "ml",
+       "zutat": "Rotwein",
+       "hinweis": "trocken"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Zwiebel",
+       "hinweis": "mit Schale"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stange",
+       "zutat": "Lauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Möhre"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "Knollensellerie"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Petersilienwurzel",
+       "hinweis": "oder 10 Stängel Petersilie"
+      },
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "Schinken",
+       "hinweis": "gewürfelt"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Lorbeerblatt"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Thymian",
+       "hinweis": "getrocknet"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Pfefferkörner",
+       "hinweis": "weiß, geschrotet"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Wacholderbeeren",
+       "hinweis": "zerdrückt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch",
+       "hinweis": "zerdrückt"
+      }
+     ]
+    },
+    {
+     "gruppe": "Für die Sauce",
+     "items": [
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Senf"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz und Pfeffer",
+       "hinweis": "aus der Mühle"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Johannisbeergelee"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Crema di Balsamico"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Butter",
+       "hinweis": "evtl., eiskalt, in Stückchen"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ein bis zwei Tage vorher den Rücken auslösen und die Stränge von Fett und Häutchen befreien (übrig bleiben etwa 1000–1200 g Fleisch). Mit Olivenöl, Wacholder und grobem Pfeffer einreiben, in Alufolie wickeln und kalt stellen; so hält es 2–3 Tage.",
+    "Für den Fond Knochen und Fleischabschnitte klein hacken und in Olivenöl im Ofen oder in einer schweren Pfanne gleichmäßig bräunen, ohne dass etwas verbrennt, sonst wird die Sauce bitter. In einen großen Topf geben, den Bratsatz mit einem Glas Rotwein lösen, einkochen und dazugießen.",
+    "Zwiebel halbieren und auf den Schnittflächen anrösten. Das übrige Gemüse würfeln und mit dem Schinken in Olivenöl anrösten, ebenfalls in den Topf geben und mit etwas Rotwein ablöschen. Mit kaltem Wasser bedecken, Lorbeer, Thymian, Pfefferkörner, Wacholder und Knoblauch zugeben. Offen 4–5 Stunden leise köcheln, immer wieder abschäumen und verdampfte Flüssigkeit nach und nach durch den restlichen Rotwein ersetzen.",
+    "Feststoffe entfernen, den Fond durch ein feines Sieb oder Tuch in einen weiteren Topf gießen und bei starker Hitze auf knapp einen halben Liter einkochen. Abkühlen lassen.",
+    "Vor dem Braten die Fettschicht vom geleeartig gestockten Fond abheben. Den Fond aufwärmen und 1 TL Senf unterrühren, dann mit Salz und Pfeffer würzen und mit Johannisbeergelee und Crema di Balsamico abschmecken. Nach Wunsch mit kalten Butterstückchen binden.",
+    "Am Tag des Bratens das Fleisch 1–2 Stunden früher herausholen, denn direkt aus dem Kühlschrank bliebe die Mitte zu kalt. Backofen auf 200 °C Ober-/Unterhitze vorheizen. Die 100 g Butter in einer flachen Form, in der die Stränge nebeneinander passen (evtl. halbieren), im Ofen schmelzen, leicht salzen; sie soll heiß werden, aber nicht bräunen.",
+    "Das Fleisch in die Butter legen. Nach 2 Minuten wenden und leicht salzen, nach weiteren 2 Minuten ohne Salz wenden, danach noch zweimal im Abstand von 2 Minuten wenden. Nach ca. 8 Minuten per Fingerdruck prüfen: Der Rücken soll leicht nachgeben, aber nicht schwammig sein. Insgesamt braucht er 10–12 Minuten.",
+    "In Alufolie wickeln und ca. 10 Minuten auf der offenen Ofentür ruhen lassen, damit beim Aufschneiden kein Saft ausläuft. Mit der Sauce servieren."
+   ],
+   "tipps": [
+    "Dazu passen Spätzle, Salzkartoffeln oder Selleriepüree mit gebratenen Waldpilzen, Rosenkohlblättern oder Spitzkohl.",
+    "Der Fond lässt sich gut ein bis zwei Tage vorher zubereiten."
+   ],
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 299,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/485281142608656/Rehruecken-ausgeloest.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehrücken ausgelöst“ von schrat, chefkoch.de/rezepte/485281142608656. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 11,
+   "rubrik": "Wild › Reh"
+  },
+  {
    "id": "rinderbraten-ganz-einfach",
    "titel": "Rinderbraten, ganz einfach",
    "kapitel": "Fleisch",
@@ -11658,8 +13568,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rinderbraten, ganz einfach“ von crazylady, chefkoch.de/rezepte/179991078060438. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.6,
-    "stimmen": 669,
-    "stand": "07.12.2026",
+    "stimmen": 670,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/179991078060438/Rinderbraten-ganz-einfach.html",
     "direktlink": true
    },
@@ -13331,8 +15241,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Schweinefilet im Speckmantel“ von Coco1970, chefkoch.de/rezepte/585741157724044. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.7,
-    "stimmen": 229,
-    "stand": "07.12.2026",
+    "stimmen": 231,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/585741157724044/Schweinefilet-im-Speckmantel.html",
     "direktlink": true
    },
@@ -13349,6 +15259,193 @@
    "art": "rezept",
    "rs": 3,
    "rubrik": "Schwein › Filet"
+  },
+  {
+   "id": "schweinefleisch-suesssauer",
+   "titel": "Schweinefleisch süßsauer",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Wok und Pfanne"
+   ],
+   "tags": [
+    "süßsauer",
+    "schwein",
+    "asiatisch",
+    "gemüse",
+    "wok",
+    "chinesisch"
+   ],
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 25,
+    "garen": 15,
+    "ruhen": 60
+   },
+   "schwierigkeit": "normal",
+   "naehrwerte": {
+    "kcal": 426,
+    "eiweiss": 24.7,
+    "fett": 21.3,
+    "kohlenhydrate": 32.7,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Knusprig gebratene Schweinewürfel mit buntem Gemüse und Ananas in süßsaurer Sauce. Schnell gemacht und gut abwandelbar.",
+   "allergene": [
+    "Soja",
+    "Gluten (Weizen)"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "Fleisch und Marinade",
+     "items": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Schweinefleisch"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Sojasauce"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Pfeffer"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Öl",
+       "hinweis": "zum Braten"
+      }
+     ]
+    },
+    {
+     "gruppe": "Zum Wenden des marinierten Fleisches",
+     "items": [
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Mehl"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Speisestärke"
+      }
+     ]
+    },
+    {
+     "gruppe": "Gemüse und Sauce",
+     "items": [
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Möhren"
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Paprikaschoten",
+       "hinweis": "rote"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Paprikaschote",
+       "hinweis": "grüne"
+      },
+      {
+       "menge": 1,
+       "einheit": "Dose",
+       "zutat": "Ananas",
+       "hinweis": "kleine"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Knoblauch",
+       "hinweis": "nach Bedarf"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Tomatenmark"
+      },
+      {
+       "menge": 2,
+       "einheit": "Tasse",
+       "zutat": "Brühe"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Rotweinessig"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 0.25,
+       "einheit": "TL",
+       "zutat": "Sambal Oelek"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Speisestärke",
+       "hinweis": "etwas"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Aus Sojasauce, Zucker, Salz und Pfeffer eine Marinade anrühren. Das Fleisch in mundgerechte Stücke teilen und ca. 1 Stunde darin marinieren.",
+    "Die marinierten Würfel in der Mehl-Stärke-Mischung wälzen und bei starker Hitze zügig in Öl braten.",
+    "Möhren, Paprika und Zwiebel in dünne Streifen schneiden und in die Pfanne geben; Paprika erst später zufügen, sie braucht die geringste Garzeit.",
+    "Ananas, Knoblauch, Tomatenmark, Brühe, Essig, Zucker, Salz und Sambal Oelek zugeben und kurz köcheln. Stärke mit wenig Wasser glattrühren, einrühren und die Sauce damit binden. Zum Servieren alles auf dem fertigen Fleisch verteilen."
+   ],
+   "tipps": [
+    "Statt Schweinefleisch gelingt das Gericht auch mit Hähnchen, Rind, Ente, Wild oder Fisch."
+   ],
+   "varianten": [
+    "Das Gemüse nach Belieben austauschen; Honig statt Zucker verwenden."
+   ],
+   "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 163,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/44421015087957/Schweinefleisch-suesssauer.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Schweinefleisch süßsauer“ von Seide, chefkoch.de/rezepte/44421015087957. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Wok und Pfanne"
   },
   {
    "id": "schweinemedaillons-im-speckmantel",
@@ -13758,8 +15855,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Pasta): „Spaghetti Carbonara“ von Loeckchen87, chefkoch.de/rezepte/1491131254215808. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.4,
-    "stimmen": 818,
-    "stand": "07.12.2026",
+    "stimmen": 821,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1491131254215808/Spaghetti-Carbonara.html",
     "direktlink": true
    },
@@ -13771,6 +15868,148 @@
    },
    "art": "rezept",
    "rs": 0
+  },
+  {
+   "id": "spitzkohl-curry",
+   "titel": "Spitzkohl-Curry",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Currys"
+   ],
+   "tags": [
+    "curry",
+    "vegetarisch",
+    "spitzkohl",
+    "linsen",
+    "eintopf"
+   ],
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 25,
+    "garen": 30,
+    "ruhen": 0
+   },
+   "schwierigkeit": "normal",
+   "naehrwerte": {
+    "kcal": 260,
+    "eiweiss": 11.9,
+    "fett": 8.2,
+    "kohlenhydrate": 33.5,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Mildes Gemüsecurry mit Spitzkohl, Kartoffeln, Möhren und roten Linsen in Kokosmilch. Vegetarisch und gut vorzubereiten.",
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Spitzkohl",
+       "hinweis": "kleiner, ca. 600 g"
+      },
+      {
+       "menge": 3,
+       "einheit": "",
+       "zutat": "Kartoffeln",
+       "hinweis": "mittelgroße"
+      },
+      {
+       "menge": 3,
+       "einheit": "",
+       "zutat": "Möhren"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ingwer",
+       "hinweis": "ca. 2 cm"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Chilischote"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Currypulver",
+       "hinweis": "mildes oder scharfes, je nach Geschmack"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Kreuzkümmelpulver",
+       "hinweis": "etwas"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Kokosmilch"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "Gemüsebrühe",
+       "hinweis": "etwa"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Linsen",
+       "hinweis": "rote"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz und Pfeffer"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Zucker"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Beim Spitzkohl den Strunk keilförmig herausschneiden, den Rest in schmale Streifen hobeln. Kartoffeln würfeln, Möhren scheibeln. Knoblauch, Zwiebel hacken, Ingwer fein reiben, Chili entkernen und kleinwürfeln.",
+    "Im heißen Öl das Gemüse anschwitzen, danach Currypulver und Kreuzkümmel einstreuen und einen Moment rösten.",
+    "Kokosmilch plus einen Teil der Brühe zugießen und mit Deckel ca. 10 Minuten sanft kochen. Dann die Linsen unterrühren und ca. 10 Minuten weiter garen (Garzeit laut Packung). Ist es zu trocken, löffelweise restliche Brühe ergänzen.",
+    "Zuletzt mit einer Prise Zucker sowie Salz und Pfeffer würzen und probieren."
+   ],
+   "tipps": [
+    "Dazu passt Naan-Brot.",
+    "Das Curry soll eher trocken sein; für mehr Sauce einfach mehr Flüssigkeit verwenden und kräftiger nachwürzen."
+   ],
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 878,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2033501329494843/Spitzkohl-Curry.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Spitzkohl-Curry“ von ars_vivendi, chefkoch.de/rezepte/2033501329494843. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Currys"
   },
   {
    "id": "strassburger-auflauf",
@@ -13888,8 +16127,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Straßburger Auflauf“ von Needoja, chefkoch.de/rezepte/701911172819472. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.6,
-    "stimmen": 1743,
-    "stand": "07.12.2026",
+    "stimmen": 1744,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/701911172819472/Strassburger-Auflauf.html",
     "direktlink": true
    },
@@ -15050,6 +17289,121 @@
    "rs": 0
   },
   {
+   "id": "udon-nudeln-mit-rindfleisch-pak-choi-und-roestzwiebeln",
+   "titel": "Udon Nudeln mit Rindfleisch, Pak Choi und Röstzwiebeln",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Nudeln und Reis"
+   ],
+   "tags": [
+    "nudeln",
+    "udon",
+    "rindfleisch",
+    "pak choi",
+    "schnell",
+    "pfanne",
+    "japanisch"
+   ],
+   "portionen": 2,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 10,
+    "garen": 10,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "naehrwerte": {
+    "kcal": 656,
+    "eiweiss": 33.1,
+    "fett": 28.8,
+    "kohlenhydrate": 63.8,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Schnelle Pfanne mit Udon-Nudeln, scharf angebratenem Rindfleisch und Pak Choi in süß-herzhafter Sauce. Knusprige Röstzwiebeln setzen den Abschluss.",
+   "allergene": [
+    "Gluten (Weizen)",
+    "Erdnüsse",
+    "Weichtiere"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Udon-Nudeln",
+       "hinweis": "gekocht und vakuumiert"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Rindfleisch",
+       "hinweis": "z. B. Filet oder Hüfte"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Pak Choi"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Schalotte"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Erdnussöl"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Sweet Chili Sauce"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Austernsauce"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Pfeffer",
+       "hinweis": "weißer"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Röstzwiebeln"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Udon-Nudeln in ein Sieb geben und abtropfen lassen. Das Fleisch abtrocknen und in kleine Stücke teilen. Beim Pak Choi die weißen Stiele von den grünen Blättern trennen und beides grob schneiden. Schalotte und Knoblauch hacken.",
+    "Erdnussöl in der Pfanne erhitzen, das Fleisch rundherum scharf anbraten. Weiße Pak-Choi-Teile, Schalotte und Knoblauch dazugeben und mitdünsten.",
+    "Beide Saucen mischen, über die Nudeln in der Pfanne gießen und alles gut vermengen, bis es richtig durchgeheizt ist. Pak-Choi-Grün und weißen Pfeffer unterschwenken.",
+    "In einer Schüssel anrichten und mit Röstzwiebeln bestreuen."
+   ],
+   "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 24,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/4437081783602919/Udon-Nudeln-mit-Rindfleisch-Pak-Choi-und-Roestzwiebeln.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Udon Nudeln mit Rindfleisch, Pak Choi und Röstzwiebeln“ von felix_scheel_1, chefkoch.de/rezepte/4437081783602919. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Nudeln und Reis"
+  },
+  {
    "id": "ungarisches-gulasch-poerkoelt",
    "titel": "Ungarisches Gulasch - Pörkölt",
    "kapitel": "Fleisch",
@@ -15196,6 +17550,174 @@
    "rubrik": "Schwein"
   },
   {
+   "id": "veganes-soja-chicken-korma",
+   "titel": "Veganes Soja-\"Chicken\"-Korma",
+   "kapitel": "Asiatisch",
+   "gruppe": [
+    "Currys"
+   ],
+   "tags": [
+    "vegan",
+    "korma",
+    "sojaschnetzel",
+    "kokosmilch",
+    "indisch"
+   ],
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 30,
+    "garen": 15,
+    "ruhen": 30
+   },
+   "schwierigkeit": "normal",
+   "naehrwerte": {
+    "kcal": 350,
+    "eiweiss": 30.5,
+    "fett": 7.5,
+    "kohlenhydrate": 39.0,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Veganes Curry mit gewürzten Sojaschnetzeln in cremiger Kokossauce, angelehnt an das indische Chicken Korma. Mit Reis und Naan ein sättigendes Hauptgericht.",
+   "allergene": [
+    "Soja",
+    "Schalenfrüchte",
+    "Gluten (Weizen)"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Sojaschnetzel"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "Gemüsebrühe"
+      },
+      {
+       "menge": 2,
+       "einheit": "Dose",
+       "zutat": "Kokosmilch"
+      },
+      {
+       "menge": 3,
+       "einheit": "TL",
+       "zutat": "Currypaste",
+       "hinweis": "rote"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Tube",
+       "zutat": "Tomatenmark"
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Zwiebeln"
+      },
+      {
+       "menge": 4,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stück",
+       "zutat": "Ingwer",
+       "hinweis": "ca. daumenlang"
+      },
+      {
+       "menge": 4,
+       "einheit": "",
+       "zutat": "Nelken"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Pfeffer"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Kurkuma"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Currypulver"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Kreuzkümmel"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Mandelblättchen",
+       "hinweis": "einige, geröstet"
+      },
+      {
+       "menge": 10,
+       "einheit": "Stiel",
+       "zutat": "Koriander",
+       "hinweis": "und/oder Basilikum"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Öl",
+       "hinweis": "am besten Kokosöl"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Reis",
+       "hinweis": "nach Bedarf"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Naanbrot",
+       "hinweis": "nach Bedarf"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Sojaschnetzel (möglichst große Stücke) in einem großen Topf nach Packungsangabe in heißer, kräftiger Gemüsebrühe quellen lassen. Die Brühe nicht knapp bemessen: Die Schnetzel schmecken nach nichts und nehmen den Geschmack der Flüssigkeit an; außerdem wachsen sie auf das Dreifache.",
+    "Mandelblättchen ohne Fett in einer heißen Pfanne kurz anrösten und beiseitestellen (für Schärfe mit Chiliflocken rösten).",
+    "Nelken, Salz, Pfeffer, Kurkuma, Currypulver und Kreuzkümmel im Mörser fein zerreiben und mischen; die Nelken müssen wirklich fein sein.",
+    "Öl (am besten Kokosöl) im Wok erhitzen. Currypaste, Tomatenmark, gepressten Knoblauch und Ingwer, gewürfelte Zwiebeln und die Gewürzmischung kurz kräftig anbraten. Nach ca. 2 Minuten die Schnetzel abgießen (Brühe aufheben), zugeben und scharf mitbraten.",
+    "Parallel Reis kochen und nach Wunsch Naan aufbacken.",
+    "Nach ca. 5 Minuten die Kokosmilch angießen, umrühren, die Hitze auf die kleinste Stufe stellen und ca. 20 Minuten leise köcheln lassen, dabei hin und wieder rühren. Wird die Sauce zu dick, mit etwas aufgehobener Brühe strecken.",
+    "Koriander und/oder Basilikum fein hacken. Das Korma mit Reis servieren und mit Mandeln und frischen Kräutern bestreuen."
+   ],
+   "varianten": [
+    "Für mehr Schärfe die Mandeln mit Chiliflocken rösten."
+   ],
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 286,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3274371486501413/Veganes-Soja-Chicken-Korma.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Veganes Soja-\"Chicken\"-Korma“ von Aerenchym, chefkoch.de/rezepte/3274371486501413. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Currys"
+  },
+  {
    "id": "vegetarische-frikadellen-bouletten",
    "titel": "Vegetarische Frikadellen (Bouletten)",
    "kapitel": "Vegetarisch",
@@ -15302,6 +17824,175 @@
    },
    "art": "rezept",
    "rs": 0
+  },
+  {
+   "id": "wildschweingulasch",
+   "titel": "Wildschweingulasch",
+   "kapitel": "Fleisch",
+   "gruppe": [
+    "Wild",
+    "Wildschwein"
+   ],
+   "tags": [
+    "wild",
+    "schmoren",
+    "gulasch",
+    "festlich",
+    "hauptgericht"
+   ],
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 30,
+    "garen": 100,
+    "ruhen": 0
+   },
+   "schwierigkeit": "normal",
+   "naehrwerte": {
+    "kcal": 839,
+    "eiweiss": 60.5,
+    "fett": 54.1,
+    "kohlenhydrate": 14.4,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "beschreibung": "Würziges Schmorgericht aus zartem Wildschwein mit Speck, Preiselbeeren und einer cremigen Schmandsauce. Passt gut zu Knödeln oder Kartoffeln.",
+   "allergene": [
+    "Milch",
+    "Sulfite"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "Für das Fleisch",
+     "items": [
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Öl",
+       "hinweis": "zum Anbraten"
+      },
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "Wildschweingulasch",
+       "hinweis": "von Haut, Fett und Sehnen befreit"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Rosmarin",
+       "hinweis": "getrocknet, gerebelt"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Majoran",
+       "hinweis": "getrocknet, gerebelt"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "TL",
+       "zutat": "Thymian",
+       "hinweis": "getrocknet, gerebelt"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Kümmelpulver"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "EL",
+       "zutat": "Paprikapulver",
+       "hinweis": "edelsüß"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "EL",
+       "zutat": "Paprikapulver",
+       "hinweis": "rosenscharf"
+      }
+     ]
+    },
+    {
+     "gruppe": "Für die Sauce",
+     "items": [
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Bacon",
+       "hinweis": "gewürfelt"
+      },
+      {
+       "menge": 3,
+       "einheit": "",
+       "zutat": "Zwiebeln",
+       "hinweis": "mittelgroß, geschält, fein gewürfelt"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch",
+       "hinweis": "mittelgroß, geschält, fein gewürfelt"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Tomatenmark",
+       "hinweis": "ca. 100 g"
+      },
+      {
+       "menge": 350,
+       "einheit": "ml",
+       "zutat": "Wein",
+       "hinweis": "halbtrocken oder trocken (Rosé oder Rotwein)"
+      },
+      {
+       "menge": 500,
+       "einheit": "ml",
+       "zutat": "Wildfond",
+       "hinweis": "oder Fleischbrühe"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Preiselbeeren",
+       "hinweis": "aus dem Glas, ca. 4 EL"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Schmand"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ofen auf 200 °C (Ober-/Unterhitze) vorwärmen. Sämtliche Gewürze der Fleischgruppe unter das Gulasch mischen.",
+    "Im Bräter das Öl auf dem Herd stark erhitzen; Bacon, Zwiebel- und Knoblauchwürfel sowie Tomatenmark darin rösten. Anschließend das gewürzte Fleisch einlegen und unter oftmaligem Wenden kräftig bräunen.",
+    "Wein und Wildfond angießen, einmal sprudelnd aufkochen und glatt verrühren.",
+    "Bräter abdecken und mittig in den Ofen setzen. Nach ca. 45 Minuten Schmorzeit Preiselbeeren unterheben, dann zugedeckt weitere 45 Minuten garen.",
+    "Den Bräter zurück auf den Herd stellen, Schmand unterziehen, mit Salz und Pfeffer nachwürzen und nochmals kurz erhitzen."
+   ],
+   "tipps": [
+    "Als Beilage eignen sich Knödel (Semmel oder Brezen), Kartoffeln sowie Feldsalat oder Rucola.",
+    "Wer mag, gibt nach 80 Minuten Schmorzeit 250–300 g geputzte Pilze dazu; sie garen ca. 10 Minuten mit."
+   ],
+   "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 382,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1498571255339854/Wildschweingulasch.html",
+    "direktlink": true
+   },
+   "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Wildschweingulasch“ von petraehm, chefkoch.de/rezepte/1498571255339854. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "rs": 14,
+   "rubrik": "Wild › Wildschwein"
   },
   {
    "id": "zucchini-carbonara",
@@ -15417,8 +18108,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Pasta): „Zucchini-Carbonara“ von Chefkoch-Video, chefkoch.de/rezepte/2520671395239756. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.6,
-    "stimmen": 138,
-    "stand": "07.12.2026",
+    "stimmen": 139,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2520671395239756/Zucchini-Carbonara.html",
     "direktlink": true
    },
@@ -15571,8 +18262,8 @@
    "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe): „Zucchini-Lasagne“ von blueJay, chefkoch.de/rezepte/1616691268862802. Schritte in eigenen Worten.",
    "chefkoch": {
     "bewertung": 4.7,
-    "stimmen": 1743,
-    "stand": "07.12.2026",
+    "stimmen": 1744,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1616691268862802/Zucchini-Lasagne.html",
     "direktlink": true
    },

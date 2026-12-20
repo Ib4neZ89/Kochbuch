@@ -1,0 +1,132 @@
+{
+  "id": "meine-koenigsberger-klopse",
+  "titel": "Meine Königsberger Klopse",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Hackfleisch"
+  ],
+  "tags": [
+    "klopse",
+    "hackfleisch",
+    "kapernsauce",
+    "klassiker",
+    "hausmannskost",
+    "hack"
+  ],
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 45,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "naehrwerte": {
+    "kcal": 602,
+    "eiweiss": 26.1,
+    "fett": 50.4,
+    "kohlenhydrate": 11.8,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Klassische Fleischklößchen in heller Kapernsauce mit Zitrone. Die Variante mit gemischtem Hackfleisch ist unkompliziert und gelingt zuverlässig.",
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Hackfleisch",
+          "hinweis": "gemischt"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Brötchen",
+          "hinweis": "altbacken"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Schalotten"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Bio-Zitrone"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Eier"
+        },
+        {
+          "menge": 1,
+          "einheit": "l",
+          "zutat": "Fleischbrühe",
+          "hinweis": "gewürzt"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 80,
+          "einheit": "g",
+          "zutat": "Kapern"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Brötchen einweichen (heißes Wasser) und danach fest auspressen. Schalotten fein hacken und mit 1 EL Butter in der Pfanne ohne Farbe weich werden lassen. Von der heiß gewaschenen Zitrone 1 TL Schale fein abreiben.",
+    "Hackfleisch, Brötchen, Schalotten, Eier und Zitronenschale gründlich vermengen, dabei mit Salz, Pfeffer und Muskat würzen. Mit angefeuchteten Handflächen kleine Bällchen rollen.",
+    "Brühe aufkochen, Klopse einlegen und bei kleinster Hitze ca. 20 Minuten garziehen.",
+    "Für die Sauce die übrige Butter schmelzen und das Mehl hell darin anschwitzen; mit Kochbrühe auffüllen, bis die Sauce cremig bindet, und ca. 5 Minuten kochen lassen. Dann Sahne und Kapern zufügen und mit Muskat sowie 1–2 EL Zitronensaft pikant abschmecken. Die Klopse noch ca. 10 Minuten in der Sauce garziehen."
+  ],
+  "tipps": [
+    "Dazu passen Salzkartoffeln und Rote-Bete-Salat."
+  ],
+  "varianten": [
+    "Klassisch werden die Klopse aus feinst durchgedrehtem Kalbfleisch mit Sardellenfilets zubereitet."
+  ],
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 650,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/27131006360850/Meine-Koenigsberger-Klopse.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Meine Königsberger Klopse“ von Dine, chefkoch.de/rezepte/27131006360850. Schritte in eigenen Worten."
+}

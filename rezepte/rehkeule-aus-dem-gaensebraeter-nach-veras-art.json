@@ -1,0 +1,147 @@
+{
+  "id": "rehkeule-aus-dem-gaensebraeter-nach-veras-art",
+  "titel": "Rehkeule aus dem Gänsebräter nach Veras Art",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Wild",
+    "Reh",
+    "Rehkeule"
+  ],
+  "tags": [
+    "wild",
+    "rehkeule",
+    "schmoren",
+    "festlich",
+    "winter",
+    "braten",
+    "festtag"
+  ],
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 240,
+    "ruhen": 1440
+  },
+  "schwierigkeit": "pfiffig",
+  "naehrwerte": {
+    "kcal": 956,
+    "eiweiss": 103.0,
+    "fett": 30.2,
+    "kohlenhydrate": 39.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Im Bräter langsam geschmorte Rehkeule auf Wurzelgemüse mit Rotwein, Backpflaumen und Tomaten. Das Fleisch wird sehr zart.",
+  "allergene": [
+    "Milch",
+    "Sellerie",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2.5,
+          "einheit": "kg",
+          "zutat": "Rehkeule"
+        },
+        {
+          "menge": 1,
+          "einheit": "l",
+          "zutat": "Buttermilch",
+          "hinweis": "zum Einlegen"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knollensellerie",
+          "hinweis": "klein"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Möhren",
+          "hinweis": "mittelgroß"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Backpflaumen",
+          "hinweis": "entsteint"
+        },
+        {
+          "menge": 1,
+          "einheit": "l",
+          "zutat": "Rotwein",
+          "hinweis": "trocken, ca."
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Gemüsezwiebeln",
+          "hinweis": "mittelgroß"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Tomaten",
+          "hinweis": "stückig, kleine Dose (400 g)"
+        },
+        {
+          "menge": 6,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Majoran"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz",
+          "hinweis": "gestrichen, oder nach Geschmack"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Pfeffer",
+          "hinweis": "gestrichen, oder nach Geschmack"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Zucker",
+          "hinweis": "gestrichen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Sehnen und Häute von der Keule entfernen, das Fleisch einen Tag in Buttermilch legen. Das mildert den Wildgeschmack und ist optional.",
+    "Zwiebeln würfeln und im Topf in Olivenöl glasig dünsten. Gewürfelten Sellerie und Möhren zugeben, salzen, pfeffern und zugedeckt ca. 10 Minuten schmoren.",
+    "Währenddessen die Keule salzen, pfeffern, leicht in Mehl wenden und im Bräter von allen Seiten scharf anbraten. Herausnehmen und den Bratensatz mit Rotwein lösen.",
+    "Backpflaumen, Salz, Pfeffer und Majoran in den Wein geben, nach ca. 5 Minuten Dosentomaten und Zucker ergänzen. Kurz aufkochen, den Sud umfüllen und den Bräter leeren.",
+    "Den Bräterboden bei Bedarf mit etwas Olivenöl ausstreichen, das Gemüse einfüllen, die Keule darauflegen und den Sud darübergießen. Fast bedeckt sollte sie sein; andernfalls Wasser, Rotwein oder Tomatensaft nachgießen.",
+    "Mit Deckel in der Ofenmitte bei 175 °C Ober-/Unterhitze ca. 3,5 Stunden schmoren, bis das Fleisch fast von selbst zerfällt."
+  ],
+  "tipps": [
+    "Sud und Gemüse pürieren und mit Wein und Sahne zu einer Sauce verfeinern.",
+    "Als Beilage passen Rotkohl und Kartoffeln."
+  ],
+  "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 83,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1828461296416957/Rehkeule-aus-dem-Gaensebraeter-nach-Veras-Art.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule aus dem Gänsebräter nach Veras Art“ von nanou5, chefkoch.de/rezepte/1828461296416957. Schritte in eigenen Worten."
+}

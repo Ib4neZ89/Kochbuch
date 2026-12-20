@@ -1,0 +1,129 @@
+{
+  "id": "haehnchen-ananas-curry-mit-reis",
+  "titel": "Hähnchen-Ananas-Curry mit Reis",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Currys"
+  ],
+  "tags": [
+    "curry",
+    "hähnchen",
+    "ananas",
+    "reis",
+    "schnell"
+  ],
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "naehrwerte": {
+    "kcal": 1122,
+    "eiweiss": 48.6,
+    "fett": 37.2,
+    "kohlenhydrate": 145.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Zartes Hähnchen und süße Ananas in einer cremigen Currysauce mit Schmelzkäse. Ein schnelles Pfannengericht für zwei.",
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "Beutel",
+          "zutat": "Reis",
+          "hinweis": "à 125 g"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Hähnchenbrustfilet",
+          "hinweis": "oder Putenbrust"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Honig"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Frühlingszwiebeln",
+          "hinweis": "in Ringe geschnitten"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "gehackt"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Ananasstücke",
+          "hinweis": "à 560 g, Abtropfgewicht 340 g"
+        },
+        {
+          "menge": 3,
+          "einheit": "TL",
+          "zutat": "Currypulver",
+          "hinweis": "nach Belieben mild oder scharf"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Sahneschmelzkäse"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Hühnerbrühepulver",
+          "hinweis": "oder Gemüsebrühepulver"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Chilipulver",
+          "hinweis": "nach Belieben mehr"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Reis nach Packungsangabe garen.",
+    "Hähnchen abbrausen, Haut und Sehnen entfernen und in kleine Würfel (ca. 1 cm) teilen. In einer Pfanne mit einem Schluck Öl bräunen; zeigt das Fleisch erste Farbe, den Honig untermengen.",
+    "Frühlingszwiebelringe und Knoblauch kurz mitgaren. Die Ananas abgießen und den Saft in einer Schale sammeln; die Fruchtstücke kurz in der Pfanne schwenken. Currypulver darüberstäuben und unter Rühren anrösten.",
+    "Sahne angießen und den Schmelzkäse in Stücken darin einschmelzen. Aufkochen, dann mit Salz, Pfeffer, Curry, Brühepulver, Chili und einem Teil des Ananassafts abrunden. Auf dem Reis servieren."
+  ],
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 2156,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1069361212490339/Haehnchen-Ananas-Curry-mit-Reis.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Hähnchen-Ananas-Curry mit Reis“ von Hot-as-Hell, chefkoch.de/rezepte/1069361212490339. Schritte in eigenen Worten."
+}

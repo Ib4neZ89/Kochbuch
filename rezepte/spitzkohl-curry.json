@@ -1,0 +1,139 @@
+{
+  "id": "spitzkohl-curry",
+  "titel": "Spitzkohl-Curry",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Currys"
+  ],
+  "tags": [
+    "curry",
+    "vegetarisch",
+    "spitzkohl",
+    "linsen",
+    "eintopf"
+  ],
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "naehrwerte": {
+    "kcal": 260,
+    "eiweiss": 11.9,
+    "fett": 8.2,
+    "kohlenhydrate": 33.5,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Mildes Gemüsecurry mit Spitzkohl, Kartoffeln, Möhren und roten Linsen in Kokosmilch. Vegetarisch und gut vorzubereiten.",
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Spitzkohl",
+          "hinweis": "kleiner, ca. 600 g"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Kartoffeln",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Möhren"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Ingwer",
+          "hinweis": "ca. 2 cm"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Currypulver",
+          "hinweis": "mildes oder scharfes, je nach Geschmack"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kreuzkümmelpulver",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Kokosmilch"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe",
+          "hinweis": "etwa"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Linsen",
+          "hinweis": "rote"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Zucker"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Beim Spitzkohl den Strunk keilförmig herausschneiden, den Rest in schmale Streifen hobeln. Kartoffeln würfeln, Möhren scheibeln. Knoblauch, Zwiebel hacken, Ingwer fein reiben, Chili entkernen und kleinwürfeln.",
+    "Im heißen Öl das Gemüse anschwitzen, danach Currypulver und Kreuzkümmel einstreuen und einen Moment rösten.",
+    "Kokosmilch plus einen Teil der Brühe zugießen und mit Deckel ca. 10 Minuten sanft kochen. Dann die Linsen unterrühren und ca. 10 Minuten weiter garen (Garzeit laut Packung). Ist es zu trocken, löffelweise restliche Brühe ergänzen.",
+    "Zuletzt mit einer Prise Zucker sowie Salz und Pfeffer würzen und probieren."
+  ],
+  "tipps": [
+    "Dazu passt Naan-Brot.",
+    "Das Curry soll eher trocken sein; für mehr Sauce einfach mehr Flüssigkeit verwenden und kräftiger nachwürzen."
+  ],
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 878,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2033501329494843/Spitzkohl-Curry.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Spitzkohl-Curry“ von ars_vivendi, chefkoch.de/rezepte/2033501329494843. Schritte in eigenen Worten."
+}

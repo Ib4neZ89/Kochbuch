@@ -2,7 +2,7 @@
   "id": "der-beste-pizzateig",
   "titel": "Der beste Pizzateig",
   "kapitel": "Pizza",
-  "beschreibung": "Pizzateig mit sehr wenig Hefe und langer Ruhezeit, dazu eine einfache kalt pürierte Tomatensauce.",
+  "beschreibung": "Pizzateig mit sehr langer, kühler Ruhe und wenig Hefe, dazu eine einfache ungekochte Tomatensauce. Reicht für vier Pizzen.",
   "portionen": 4,
   "einheitPortion": "Pizzen",
   "zeiten": {
@@ -16,7 +16,10 @@
     "teig",
     "hefeteig",
     "italienisch",
-    "tomatensauce"
+    "tomatensauce",
+    "pizzateig",
+    "basisrezept",
+    "vegan"
   ],
   "allergene": [
     "Gluten (Weizen)"
@@ -30,7 +33,7 @@
   },
   "zutaten": [
     {
-      "gruppe": "Für den Hefeteig",
+      "gruppe": "Hefeteig",
       "items": [
         {
           "menge": 500,
@@ -41,8 +44,7 @@
         {
           "menge": 300,
           "einheit": "ml",
-          "zutat": "Wasser",
-          "hinweis": "lauwarm"
+          "zutat": "Wasser"
         },
         {
           "menge": 2,
@@ -58,13 +60,13 @@
       ]
     },
     {
-      "gruppe": "Für die Sauce",
+      "gruppe": "Sauce",
       "items": [
         {
           "menge": 1,
           "einheit": "Dose",
           "zutat": "Pizzatomaten",
-          "hinweis": "oder geschälte Tomaten, ca. 400 g"
+          "hinweis": "oder geschälte Tomaten (ca. 400 g)"
         },
         {
           "menge": 2,
@@ -83,7 +85,7 @@
         },
         {
           "menge": 6,
-          "einheit": "Blatt",
+          "einheit": "Blätter",
           "zutat": "Basilikum",
           "hinweis": "frisch"
         },
@@ -91,27 +93,26 @@
           "menge": 1,
           "einheit": "EL",
           "zutat": "Oregano",
-          "hinweis": "getrocknet, gerebelt"
+          "hinweis": "getrocknet und gerebelt"
         }
       ]
     }
   ],
   "schritte": [
-    "Mehl und Salz zusammen sieben und in die Schüssel einer Küchenmaschine füllen. Frischhefe im lauwarmen Wasser verrühren und zum Mehl geben; Trockenhefe lässt sich direkt ins Mehl mischen.",
-    "Alles 20 Minuten zu einem geschmeidigen, elastischen Teig kneten, am besten maschinell oder mit den Knethaken eines Handrührgeräts.",
-    "Den gekneteten Teig mit feuchtem Tuch bedecken und 2 Stunden ruhen lassen. Danach vier Portionen à 200 g abteilen, Kugeln formen und zugedeckt weitere 6 Stunden gehen lassen.",
-    "Tomaten für die Sauce mit den restlichen Zutaten ungekocht fein pürieren.",
-    "Ofen auf die höchste Stufe, ca. 250–270 °C, vorheizen. Teig etwa 4 mm dick ausrollen oder von Hand dehnen. Sauce mit einer Kelle in Kreisbewegungen hauchdünn über die ganze Fläche streichen; belegen, wie man mag.",
-    "Jede Pizza benötigt im heißen Ofen 7–12 Minuten."
+    "Mehl und Salz durchsieben und in die Schüssel der Küchenmaschine oder in den Brotbackautomaten (Teigprogramm) füllen. Frischhefe im lauwarmen Wasser verrühren und untermischen; Trockenhefe gehört direkt ins Mehl.",
+    "Ca. 20 Minuten kneten, bis ein glatter, elastischer Teig entsteht; von Hand ist das kaum zu schaffen, daher Maschine oder Handrührer mit Knethaken nutzen.",
+    "Teig mit feuchtem Tuch zudecken und 2 Stunden stehen lassen. Daraus vier Teiglinge à 200 g abstechen, rund formen und zugedeckt noch 6 Stunden gehen lassen.",
+    "Für die Sauce die Tomaten mit Knoblauch, Salz, Pfeffer, Zucker, Basilikum und Oregano roh aufmixen.",
+    "Ofen auf die höchste Stufe (ca. 250–270 °C) aufheizen. Eine Kugel etwa 4 mm dick ausrollen oder dehnen, Sauce in dünner Schicht spiralförmig mit der Kelle verteilen, nach Geschmack belegen und 7–12 Minuten backen."
   ],
   "tipps": [
-    "Die kleine Hefemenge von nur 5 g ist kein Druckfehler und gelingt zuverlässig."
+    "Die geringe Hefemenge von nur 5 g stimmt, bei der langen Gehzeit reicht sie."
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Pizza): „Der beste Pizzateig“ von Jehuty, chefkoch.de/rezepte/1151011221381450. Schritte in eigenen Worten.",
   "chefkoch": {
     "bewertung": 4.8,
-    "stimmen": 3044,
-    "stand": "07.12.2026",
+    "stimmen": 3047,
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1151011221381450/Der-beste-Pizzateig.html",
     "direktlink": true
   },

@@ -2,7 +2,7 @@
   "id": "hackbraten-supersaftig",
   "titel": "Hackbraten supersaftig",
   "kapitel": "Fleisch",
-  "beschreibung": "Saftiger Hackbraten mit Gewürzgurke und Zitronensaft, der mit einer Paprika-Sahne-Sauce überbacken wird.",
+  "beschreibung": "Saftiger Hackbraten mit Gewürzgurken und Zitronensaft, im Ofen mit Butter bestrichen und mit einer Sahnesauce übergossen.",
   "portionen": 4,
   "einheitPortion": "Portionen",
   "zeiten": {
@@ -17,7 +17,9 @@
     "ofen",
     "klassiker",
     "braten",
-    "hack"
+    "hack",
+    "ofengericht",
+    "hauptgericht"
   ],
   "allergene": [
     "Gluten (Weizen)",
@@ -37,19 +39,19 @@
       "items": [
         {
           "menge": 1.5,
-          "einheit": "Stk",
-          "zutat": "Semmel",
+          "einheit": "",
+          "zutat": "Semmeln",
           "hinweis": "altbacken"
         },
         {
           "menge": 2,
-          "einheit": "Stk",
-          "zutat": "Gewürzgurke"
+          "einheit": "",
+          "zutat": "Gewürzgurken"
         },
         {
           "menge": 2,
-          "einheit": "Stk",
-          "zutat": "Zwiebel",
+          "einheit": "",
+          "zutat": "Zwiebeln",
           "hinweis": "klein"
         },
         {
@@ -71,8 +73,8 @@
         },
         {
           "menge": 2,
-          "einheit": "Stk",
-          "zutat": "Ei",
+          "einheit": "",
+          "zutat": "Eier",
           "hinweis": "klein, Kl. S"
         },
         {
@@ -83,17 +85,12 @@
         {
           "menge": null,
           "einheit": "",
-          "zutat": "Salz"
-        },
-        {
-          "menge": null,
-          "einheit": "",
-          "zutat": "Pfeffer",
+          "zutat": "Salz und Pfeffer",
           "hinweis": "schwarz"
         },
         {
-          "menge": null,
-          "einheit": "",
+          "menge": 1,
+          "einheit": "Prise",
           "zutat": "Cayennepfeffer"
         },
         {
@@ -127,21 +124,21 @@
     }
   ],
   "schritte": [
-    "Wasser über die in Scheiben geschnittenen Semmeln gießen, 10 Minuten stehen lassen, dann gut auspressen. Gewürzgurken und Zwiebeln winzig würfeln.",
-    "Zwiebeln in 1 EL zerlassener Butter glasig schwitzen, Petersilie unterrühren.",
-    "Die Zwiebeln mit Petersilie, Semmeln, Gurken, Hack, Eier und Zitronensaft zu einer Masse verkneten; kräftig mit Cayennepfeffer, Salz und schwarzem Pfeffer würzen.",
-    "Rest der Butter zerlassen und eine Form damit auspinseln. Masse als Laib in die Form legen und bei Umluft 180 °C, untere Schiene, 30 Minuten garen; dabei wiederholt mit flüssiger Butter einstreichen.",
-    "Paprikapulver, Crème fraîche und Sahne mit erhitzter Brühe verrühren, über den Braten geben, 10–15 Minuten fertig garen."
+    "Die Semmeln aufschneiden, ca. 10 Minuten in Wasser quellen lassen und danach fest auspressen. Gurken und Zwiebeln in sehr kleine Würfel schneiden.",
+    "Einen Esslöffel Butter zerlassen, Zwiebeln darin weich und durchscheinend garen, Petersilie kurz mitziehen lassen.",
+    "Zwiebelmasse in eine Schüssel füllen und Hack, Semmeln, Gurken, Eier und Zitronensaft untermengen. Mit Salz, Pfeffer und Cayenne abschmecken und gründlich verkneten.",
+    "Übrige Butter schmelzen und die Form ausfetten. Aus der Fleischmasse einen Laib formen, hineinsetzen und ca. 30 Minuten bei 180 °C Umluft auf unterster Schiene backen und zwischendurch mehrfach mit Butter einpinseln.",
+    "Für die Sauce Brühe aufwärmen, Sahne, Crème fraîche und Paprika einrühren und über den Hackbraten verteilen. Noch 10–15 Minuten im Ofen lassen."
   ],
   "tipps": [
-    "Dazu serviert man Salzkartoffeln.",
-    "Bei Vorliebe für reichlich Sauce die Menge verdoppeln."
+    "Dazu passen Salzkartoffeln.",
+    "Wer viel Sauce mag, verdoppelt die Saucenzutaten."
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Hackbraten supersaftig“ von Delphinella, chefkoch.de/rezepte/1170311223132029. Schritte in eigenen Worten.",
   "chefkoch": {
     "bewertung": 4.6,
     "stimmen": 1463,
-    "stand": "07.12.2026",
+    "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1170311223132029/Hackbraten-supersaftig.html",
     "direktlink": true
   },

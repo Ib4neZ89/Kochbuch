@@ -1,0 +1,112 @@
+{
+  "id": "udon-nudeln-mit-rindfleisch-pak-choi-und-roestzwiebeln",
+  "titel": "Udon Nudeln mit Rindfleisch, Pak Choi und Röstzwiebeln",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Nudeln und Reis"
+  ],
+  "tags": [
+    "nudeln",
+    "udon",
+    "rindfleisch",
+    "pak choi",
+    "schnell",
+    "pfanne",
+    "japanisch"
+  ],
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "naehrwerte": {
+    "kcal": 656,
+    "eiweiss": 33.1,
+    "fett": 28.8,
+    "kohlenhydrate": 63.8,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Schnelle Pfanne mit Udon-Nudeln, scharf angebratenem Rindfleisch und Pak Choi in süß-herzhafter Sauce. Knusprige Röstzwiebeln setzen den Abschluss.",
+  "allergene": [
+    "Gluten (Weizen)",
+    "Erdnüsse",
+    "Weichtiere"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Udon-Nudeln",
+          "hinweis": "gekocht und vakuumiert"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Rindfleisch",
+          "hinweis": "z. B. Filet oder Hüfte"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Pak Choi"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Schalotte"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Erdnussöl"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Sweet Chili Sauce"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Austernsauce"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Pfeffer",
+          "hinweis": "weißer"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Röstzwiebeln"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Udon-Nudeln in ein Sieb geben und abtropfen lassen. Das Fleisch abtrocknen und in kleine Stücke teilen. Beim Pak Choi die weißen Stiele von den grünen Blättern trennen und beides grob schneiden. Schalotte und Knoblauch hacken.",
+    "Erdnussöl in der Pfanne erhitzen, das Fleisch rundherum scharf anbraten. Weiße Pak-Choi-Teile, Schalotte und Knoblauch dazugeben und mitdünsten.",
+    "Beide Saucen mischen, über die Nudeln in der Pfanne gießen und alles gut vermengen, bis es richtig durchgeheizt ist. Pak-Choi-Grün und weißen Pfeffer unterschwenken.",
+    "In einer Schüssel anrichten und mit Röstzwiebeln bestreuen."
+  ],
+  "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 24,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/4437081783602919/Udon-Nudeln-mit-Rindfleisch-Pak-Choi-und-Roestzwiebeln.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Udon Nudeln mit Rindfleisch, Pak Choi und Röstzwiebeln“ von felix_scheel_1, chefkoch.de/rezepte/4437081783602919. Schritte in eigenen Worten."
+}

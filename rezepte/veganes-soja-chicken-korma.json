@@ -1,0 +1,165 @@
+{
+  "id": "veganes-soja-chicken-korma",
+  "titel": "Veganes Soja-\"Chicken\"-Korma",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Currys"
+  ],
+  "tags": [
+    "vegan",
+    "korma",
+    "sojaschnetzel",
+    "kokosmilch",
+    "indisch"
+  ],
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 15,
+    "ruhen": 30
+  },
+  "schwierigkeit": "normal",
+  "naehrwerte": {
+    "kcal": 350,
+    "eiweiss": 30.5,
+    "fett": 7.5,
+    "kohlenhydrate": 39.0,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Veganes Curry mit gewürzten Sojaschnetzeln in cremiger Kokossauce, angelehnt an das indische Chicken Korma. Mit Reis und Naan ein sättigendes Hauptgericht.",
+  "allergene": [
+    "Soja",
+    "Schalenfrüchte",
+    "Gluten (Weizen)"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Sojaschnetzel"
+        },
+        {
+          "menge": 1,
+          "einheit": "l",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 2,
+          "einheit": "Dose",
+          "zutat": "Kokosmilch"
+        },
+        {
+          "menge": 3,
+          "einheit": "TL",
+          "zutat": "Currypaste",
+          "hinweis": "rote"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Tube",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebeln"
+        },
+        {
+          "menge": 4,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stück",
+          "zutat": "Ingwer",
+          "hinweis": "ca. daumenlang"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Nelken"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Kurkuma"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Currypulver"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Kreuzkümmel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mandelblättchen",
+          "hinweis": "einige, geröstet"
+        },
+        {
+          "menge": 10,
+          "einheit": "Stiel",
+          "zutat": "Koriander",
+          "hinweis": "und/oder Basilikum"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "am besten Kokosöl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Reis",
+          "hinweis": "nach Bedarf"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Naanbrot",
+          "hinweis": "nach Bedarf"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Sojaschnetzel (möglichst große Stücke) in einem großen Topf nach Packungsangabe in heißer, kräftiger Gemüsebrühe quellen lassen. Die Brühe nicht knapp bemessen: Die Schnetzel schmecken nach nichts und nehmen den Geschmack der Flüssigkeit an; außerdem wachsen sie auf das Dreifache.",
+    "Mandelblättchen ohne Fett in einer heißen Pfanne kurz anrösten und beiseitestellen (für Schärfe mit Chiliflocken rösten).",
+    "Nelken, Salz, Pfeffer, Kurkuma, Currypulver und Kreuzkümmel im Mörser fein zerreiben und mischen; die Nelken müssen wirklich fein sein.",
+    "Öl (am besten Kokosöl) im Wok erhitzen. Currypaste, Tomatenmark, gepressten Knoblauch und Ingwer, gewürfelte Zwiebeln und die Gewürzmischung kurz kräftig anbraten. Nach ca. 2 Minuten die Schnetzel abgießen (Brühe aufheben), zugeben und scharf mitbraten.",
+    "Parallel Reis kochen und nach Wunsch Naan aufbacken.",
+    "Nach ca. 5 Minuten die Kokosmilch angießen, umrühren, die Hitze auf die kleinste Stufe stellen und ca. 20 Minuten leise köcheln lassen, dabei hin und wieder rühren. Wird die Sauce zu dick, mit etwas aufgehobener Brühe strecken.",
+    "Koriander und/oder Basilikum fein hacken. Das Korma mit Reis servieren und mit Mandeln und frischen Kräutern bestreuen."
+  ],
+  "varianten": [
+    "Für mehr Schärfe die Mandeln mit Chiliflocken rösten."
+  ],
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 286,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3274371486501413/Veganes-Soja-Chicken-Korma.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Veganes Soja-\"Chicken\"-Korma“ von Aerenchym, chefkoch.de/rezepte/3274371486501413. Schritte in eigenen Worten."
+}

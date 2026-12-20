@@ -1,0 +1,121 @@
+{
+  "id": "bratnudeln-mit-rindfleisch",
+  "titel": "Bratnudeln mit Rindfleisch",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Nudeln und Reis"
+  ],
+  "tags": [
+    "nudeln",
+    "rindfleisch",
+    "wok",
+    "chinakohl",
+    "asiatisch",
+    "chinesisch"
+  ],
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "naehrwerte": {
+    "kcal": 440,
+    "eiweiss": 34.5,
+    "fett": 13.9,
+    "kohlenhydrate": 43.2,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Knusprig gebratene Eiernudeln mit Rindfleischstreifen, Paprika und Chinakohl, kräftig mit Sojasauce und Ingwer abgeschmeckt.",
+  "allergene": [
+    "Eier",
+    "Gluten (Weizen)",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "chinesische Eiernudeln",
+          "hinweis": "Mie-Nudeln"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "Pfeffer schwarz"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stk",
+          "zutat": "Ingwer",
+          "hinweis": "walnussgroß"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Paprikaschoten",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Chinakohl"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Rindersteak",
+          "hinweis": "Hüft- oder Rumpsteak"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Koriandergrün",
+          "hinweis": "evtl., zum Garnieren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Eiernudeln in einem großen Topf mit sprudelndem Salzwasser 4–5 Minuten kochen, danach in ein Sieb geben, kalt überbrausen und trocken schütteln.",
+    "Die geschälten Zwiebeln, Knoblauchzehen und den Ingwer in kleine Würfel hacken. Paprika und Chinakohl putzen, abspülen und in dünne Streifen teilen; auch das abgetupfte Fleisch in Streifen schneiden.",
+    "Den Wok (oder eine große Pfanne) mit dem Öl auf höchster Stufe heiß werden lassen. Fleisch in mehreren Durchgängen braun braten, würzen und beiseitestellen. Rührend Zwiebel, Knoblauch und Paprika im restlichen Fett anbraten.",
+    "Nudeln, Ingwer und Chinakohl hineingeben, 2–3 Minuten mitbraten. Zum Schluss das Fleisch samt 5–7 EL Sojasauce untermengen und mit Pfeffer, bei Bedarf noch Sojasauce, nachwürzen.",
+    "Koriandergrün darüberstreuen und servieren."
+  ],
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 267,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/959951201595332/Bratnudeln-mit-Rindfleisch.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Bratnudeln mit Rindfleisch“ von Engelmietz, chefkoch.de/rezepte/959951201595332. Schritte in eigenen Worten."
+}

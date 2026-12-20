@@ -1,0 +1,118 @@
+{
+  "id": "japanischer-gegrillter-lachs-mit-teriyakisauce",
+  "titel": "Japanischer gegrillter Lachs mit Teriyakisauce",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Wok und Pfanne"
+  ],
+  "tags": [
+    "fisch",
+    "lachs",
+    "japanisch",
+    "grillen",
+    "teriyaki"
+  ],
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 10,
+    "ruhen": 10
+  },
+  "schwierigkeit": "normal",
+  "naehrwerte": {
+    "kcal": 394,
+    "eiweiss": 41.6,
+    "fett": 23.3,
+    "kohlenhydrate": 3.6,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Lachssteaks in einer süß-salzigen Marinade aus Sojasauce, Sake und Mirin, vom Grill oder aus der Pfanne. Mit frischer Kresse und Rettich serviert.",
+  "allergene": [
+    "Fisch",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "Für den Fisch",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Lachssteaks",
+          "hinweis": "je ca. 250 g"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Teriyakisauce",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Sake",
+          "hinweis": "alternativ Weißwein oder milder Sherry"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Mirin"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Sojasauce",
+          "hinweis": "japanische"
+        }
+      ]
+    },
+    {
+      "gruppe": "Außerdem",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Kresse"
+        },
+        {
+          "menge": 15,
+          "einheit": "cm",
+          "zutat": "Rettich",
+          "hinweis": "weißer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl zum Braten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Lachssteaks trocken tupfen und, wenn möglich, Haut und Mittelgräte vorsichtig herauslösen, ohne dass die Steaks zerfallen.",
+    "Zucker, Sake, Mirin und Sojasauce zu einer Marinade mischen; sanftes Erwärmen löst die Zuckerkristalle schneller auf. Den Lachs ca. 10 Minuten in dieser Marinade ziehen lassen und dabei oft drehen.",
+    "Kresse abbrausen und trockenschütteln, Rettich fein reiben.",
+    "Grillen: Lachs leicht abtropfen lassen, Marinade aufbewahren. Fisch auf den Rost legen und pro Seite ca. 3 Minuten grillen, zwischendurch mit Marinade einpinseln.",
+    "Pfanne: Etwas Öl erhitzen und den Lachs pro Seite ca. 3 Minuten braten. Überschüssiges Fett abgießen, restliche Marinade zugeben, aufkochen und den Fisch darin einige Minuten gar ziehen lassen.",
+    "Lachs auf vier Teller verteilen, mit Bratfond oder übriger Marinade beträufeln und mit Kresse und Rettich anrichten."
+  ],
+  "tipps": [
+    "Dazu passen Reis und Salat."
+  ],
+  "varianten": [
+    "Statt Lachssteaks Lachsforellenfilet, Thunfisch, Jakobsmuscheln oder Hühnerfleisch verwenden."
+  ],
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 189,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/322641114240712/Japanischer-gegrillter-Lachs-mit-Teriyakisauce.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Japanischer gegrillter Lachs mit Teriyakisauce“ von Shimone, chefkoch.de/rezepte/322641114240712. Schritte in eigenen Worten."
+}

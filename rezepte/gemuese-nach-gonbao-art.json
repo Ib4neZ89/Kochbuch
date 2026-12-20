@@ -1,0 +1,142 @@
+{
+  "id": "gemuese-nach-gonbao-art",
+  "titel": "Gemüse nach Gonbao-Art",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Wok und Pfanne"
+  ],
+  "tags": [
+    "chinesisch",
+    "vegetarisch",
+    "wok",
+    "gemüse",
+    "schnell"
+  ],
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "naehrwerte": {
+    "kcal": 408,
+    "eiweiss": 23.1,
+    "fett": 21.4,
+    "kohlenhydrate": 29.9,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Schnelle vegetarische Wokpfanne mit Paprika und Champignons in einer süßsauren Sojasauce mit gerösteten Erdnüssen.",
+  "allergene": [
+    "Soja",
+    "Erdnüsse"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "Für die Gonbao-Sauce",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Speisestärke",
+          "hinweis": "gehäuft"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Wasser",
+          "hinweis": "kalt"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Reisessig"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Sojasauce",
+          "hinweis": "hell"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Sojasauce",
+          "hinweis": "dunkel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "fein gehackt"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für das Gemüse",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Paprikaschoten"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Chilischoten",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Champignons"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Frühlingszwiebeln"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Erdnüsse",
+          "hinweis": "geröstet"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "zum Braten"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Stärke mit dem kalten Wasser klümpchenfrei anrühren, dann die restlichen Saucenzutaten untermischen.",
+    "Champignons in Viertel teilen, Paprika in Stücke und Frühlingszwiebeln in Ringe schneiden, Chilis klein hacken.",
+    "Im Wok Öl heiß werden lassen und Paprika mit Chili bei mittlerer bis starker Hitze anbraten. Champignons nach etwa 3 Minuten zufügen, salzen, pfeffern und unter ständigem Rühren noch ca. 5 Minuten braten.",
+    "Sauce und Frühlingszwiebeln unterrühren und einmal aufkochen. Hitze reduzieren, Erdnüsse zugeben und alles garen, bis das Gemüse weich ist, aber noch Biss hat."
+  ],
+  "tipps": [
+    "Dazu passen gekochter Reis oder chinesische Nudeln."
+  ],
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 202,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3676711553884546/Gemuese-nach-Gonbao-Art.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Gemüse nach Gonbao-Art“ von zuiko, chefkoch.de/rezepte/3676711553884546. Schritte in eigenen Worten."
+}

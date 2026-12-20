@@ -1,0 +1,211 @@
+{
+  "id": "rehruecken-ausgeloest",
+  "titel": "Rehrücken ausgelöst",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Wild",
+    "Reh"
+  ],
+  "tags": [
+    "wild",
+    "rehrücken",
+    "festlich",
+    "weihnachten",
+    "fond",
+    "braten",
+    "festtag"
+  ],
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 120,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "naehrwerte": {
+    "kcal": 308,
+    "eiweiss": 3.9,
+    "fett": 23.8,
+    "kohlenhydrate": 7.4,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Rosa gebratener, ausgelöster Rehrücken mit einer kräftigen Sauce aus selbst gekochtem Wildfond. Aufwendig, aber gut vorzubereiten.",
+  "allergene": [
+    "Milch",
+    "Sellerie",
+    "Senf",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "Für den Rehrücken",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Rehrücken"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 10,
+          "einheit": "",
+          "zutat": "Wacholderbeeren",
+          "hinweis": "zerdrückt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "schwarz, grob gemahlen oder gemörsert"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Brühe",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Rotwein",
+          "hinweis": "trocken"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mit Schale"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stange",
+          "zutat": "Lauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Knollensellerie"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Petersilienwurzel",
+          "hinweis": "oder 10 Stängel Petersilie"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Schinken",
+          "hinweis": "gewürfelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Lorbeerblatt"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Thymian",
+          "hinweis": "getrocknet"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Pfefferkörner",
+          "hinweis": "weiß, geschrotet"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Wacholderbeeren",
+          "hinweis": "zerdrückt"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "zerdrückt"
+        }
+      ]
+    },
+    {
+      "gruppe": "Für die Sauce",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Senf"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "aus der Mühle"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Johannisbeergelee"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Crema di Balsamico"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butter",
+          "hinweis": "evtl., eiskalt, in Stückchen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ein bis zwei Tage vorher den Rücken auslösen und die Stränge von Fett und Häutchen befreien (übrig bleiben etwa 1000–1200 g Fleisch). Mit Olivenöl, Wacholder und grobem Pfeffer einreiben, in Alufolie wickeln und kalt stellen; so hält es 2–3 Tage.",
+    "Für den Fond Knochen und Fleischabschnitte klein hacken und in Olivenöl im Ofen oder in einer schweren Pfanne gleichmäßig bräunen, ohne dass etwas verbrennt, sonst wird die Sauce bitter. In einen großen Topf geben, den Bratsatz mit einem Glas Rotwein lösen, einkochen und dazugießen.",
+    "Zwiebel halbieren und auf den Schnittflächen anrösten. Das übrige Gemüse würfeln und mit dem Schinken in Olivenöl anrösten, ebenfalls in den Topf geben und mit etwas Rotwein ablöschen. Mit kaltem Wasser bedecken, Lorbeer, Thymian, Pfefferkörner, Wacholder und Knoblauch zugeben. Offen 4–5 Stunden leise köcheln, immer wieder abschäumen und verdampfte Flüssigkeit nach und nach durch den restlichen Rotwein ersetzen.",
+    "Feststoffe entfernen, den Fond durch ein feines Sieb oder Tuch in einen weiteren Topf gießen und bei starker Hitze auf knapp einen halben Liter einkochen. Abkühlen lassen.",
+    "Vor dem Braten die Fettschicht vom geleeartig gestockten Fond abheben. Den Fond aufwärmen und 1 TL Senf unterrühren, dann mit Salz und Pfeffer würzen und mit Johannisbeergelee und Crema di Balsamico abschmecken. Nach Wunsch mit kalten Butterstückchen binden.",
+    "Am Tag des Bratens das Fleisch 1–2 Stunden früher herausholen, denn direkt aus dem Kühlschrank bliebe die Mitte zu kalt. Backofen auf 200 °C Ober-/Unterhitze vorheizen. Die 100 g Butter in einer flachen Form, in der die Stränge nebeneinander passen (evtl. halbieren), im Ofen schmelzen, leicht salzen; sie soll heiß werden, aber nicht bräunen.",
+    "Das Fleisch in die Butter legen. Nach 2 Minuten wenden und leicht salzen, nach weiteren 2 Minuten ohne Salz wenden, danach noch zweimal im Abstand von 2 Minuten wenden. Nach ca. 8 Minuten per Fingerdruck prüfen: Der Rücken soll leicht nachgeben, aber nicht schwammig sein. Insgesamt braucht er 10–12 Minuten.",
+    "In Alufolie wickeln und ca. 10 Minuten auf der offenen Ofentür ruhen lassen, damit beim Aufschneiden kein Saft ausläuft. Mit der Sauce servieren."
+  ],
+  "tipps": [
+    "Dazu passen Spätzle, Salzkartoffeln oder Selleriepüree mit gebratenen Waldpilzen, Rosenkohlblättern oder Spitzkohl.",
+    "Der Fond lässt sich gut ein bis zwei Tage vorher zubereiten."
+  ],
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 299,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/485281142608656/Rehruecken-ausgeloest.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehrücken ausgelöst“ von schrat, chefkoch.de/rezepte/485281142608656. Schritte in eigenen Worten."
+}

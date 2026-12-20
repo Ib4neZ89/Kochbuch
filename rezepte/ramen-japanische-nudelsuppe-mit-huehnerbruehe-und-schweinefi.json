@@ -1,0 +1,202 @@
+{
+  "id": "ramen-japanische-nudelsuppe-mit-huehnerbruehe-und-schweinefi",
+  "titel": "Ramen – Japanische Nudelsuppe mit Hühnerbrühe und Schweinefilet",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Suppen"
+  ],
+  "tags": [
+    "ramen",
+    "nudelsuppe",
+    "japanisch",
+    "schweinefilet",
+    "brühe"
+  ],
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 300,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "naehrwerte": {
+    "kcal": 1121,
+    "eiweiss": 91.8,
+    "fett": 58.4,
+    "kohlenhydrate": 52.2,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "beschreibung": "Japanische Nudelsuppe mit langsam gezogener Hühnerbrühe, in Sojasud geschmortem Schweinefilet und gebräunten Eiern. Aufwendig in der Zeit, einfach in der Handhabung.",
+  "allergene": [
+    "Gluten (Weizen)",
+    "Eier",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "Brühe",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Suppenhuhn",
+          "hinweis": "auch TK"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stange",
+          "zutat": "Lauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 4,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stück",
+          "zutat": "Ingwerwurzel",
+          "hinweis": "ca. 5 cm"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Karotten"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Algen",
+          "hinweis": "optional"
+        }
+      ]
+    },
+    {
+      "gruppe": "Fleisch",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Schweinefilet",
+          "hinweis": "am Stück, ca. 500 g"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Sojasauce",
+          "hinweis": "japanisch"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Reiswein",
+          "hinweis": "oder Sake"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Frühlingszwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stück",
+          "zutat": "Ingwerwurzel",
+          "hinweis": "ca. 3 cm"
+        }
+      ]
+    },
+    {
+      "gruppe": "Einlage",
+      "items": [
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Eier"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Ramen-Nudeln",
+          "hinweis": "oder andere Nudeln"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Noriblatt"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Sojasprossen",
+          "hinweis": "frische"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Frühlingszwiebeln"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Wasser",
+          "hinweis": "nach Bedarf"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sojasauce",
+          "hinweis": "evtl."
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Reiswein",
+          "hinweis": "evtl., oder Sake"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Für die Brühe Suppenhuhn, Lauch, Zwiebel, Knoblauch, Ingwer, Karotten, Algen und 1 Prise Salz in einen großen Topf (ideal ca. 5 Liter) geben und mit kaltem Wasser auffüllen, bis das Huhn vollständig unter Wasser liegt; insgesamt kommen etwa 2–3 Liter Wasser zusammen.",
+    "Langsam erhitzen und mindestens 3–4 Stunden nur ganz leicht simmern lassen, noch besser sind 6–8 Stunden. Aufsteigenden Schaum kann man abschöpfen, nötig ist es nicht. Danach die Brühe durch ein Sieb gießen.",
+    "Für das Fleisch das Filet ringsum kurz scharf anbraten, nur leicht bräunen. In einen Topf legen, Sojasauce und 50–100 ml Reiswein angießen, Zucker, Frühlingszwiebel in Scheiben (hauptsächlich das Grün) und geriebenen Ingwer zugeben. Mit etwas Wasser auffüllen, bis das Filet fast bedeckt ist, und bei milder Hitze ca. 40 Minuten sanft ziehen lassen. Anschließend herausnehmen und in 2–3 mm dünne Scheiben schneiden.",
+    "Die Eier hart kochen, schälen und ca. 10 Minuten im Fleischsud mitziehen lassen; dabei mehrmals drehen, damit sie gleichmäßig Farbe annehmen. Danach halbieren.",
+    "Nudeln nach Packungsanleitung kochen, lieber etwas bissfest als weich (Suppennudeln aus dem Asialaden, auch Spaghetti gehen).",
+    "Hühnerbrühe und Fleischsud in einem Topf vereinen, mit einigen EL Sojasauce und einem Schuss Reiswein würzen, nur bei Bedarf nachsalzen, und aufkochen; wer es milder mag, verdünnt mit Wasser. Sojasprossen in einem Sieb mit heißem Wasser überbrühen, das Grün der Frühlingszwiebeln in Ringe schneiden, das Noriblatt in Streifen von etwa 2 × 3 cm teilen.",
+    "Zum Anrichten Nudeln in tiefe Schalen füllen und mit der kochend heißen Brühe übergießen, bis sie fast bedeckt sind. 2–3 Filetscheiben auflegen, Eihälften mit der Dotterseite nach oben am Schalenrand platzieren, Sprossen, Frühlingszwiebelringe und Nori darüber verteilen; nach Wunsch groben Pfeffer darübermahlen."
+  ],
+  "tipps": [
+    "Qualität lohnt sich: ein richtiges Suppenhuhn oder frisches Hähnchen nehmen. Beim Hähnchen kann man das Fleisch nach ca. 1 Stunde von den Knochen ablösen; Knochen, Knorpel und Haut kochen dann weiter in der Brühe, das Fleisch eignet sich für andere Gerichte.",
+    "Das Schweinefilet vom guten Metzger kaufen: Nach dem Schmoren bleibt es zart und saftig.",
+    "Die Brühe braucht Zeit, aber kaum Arbeit; je länger sie zieht, desto aromatischer wird sie.",
+    "Das gegarte Filet schmeckt auch auf Reis mit etwas Sud übergossen."
+  ],
+  "varianten": [
+    "Brühe mit Dashi oder Algen verfeinern oder zusätzlich Schweineknochen mitkochen.",
+    "Als Einlage passen viele weitere Zutaten; frei ausprobieren."
+  ],
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 366,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1804511291817891/Ramen-Japanische-Nudelsuppe-mit-Huehnerbruehe-und-Schweinefilet.html",
+    "direktlink": true
+  },
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Ramen – Japanische Nudelsuppe mit Hühnerbrühe und Schweinefilet“ von dynamind, chefkoch.de/rezepte/1804511291817891. Schritte in eigenen Worten."
+}

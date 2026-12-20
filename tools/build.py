@@ -10,8 +10,8 @@ KAPITEL = ["Grundlagen", "Salat", "Suppen", "Eintöpfe", "Fleisch", "Asiatisch",
            "Vegetarisch", "Dips, Dressings und Soßen", "Teig- und Backwaren", "Kuchen und Teilchen", "Desserts", "Drinks", "Gewürze", "Anhang"]
 # Kapitel = Sammlungen des Chefkoch-Kochbuchs des Benutzers (bestand/chefkoch.md) plus Grundlagen, Gewürze, Anhang;
 # die Sammlungen Braten und Fleischgerichte sind im Kapitel Fleisch zusammengefasst (Entscheidung Benutzer, 20.12.2026)
-CHEFKOCH_ANZAHL = {"Asiatisch": 4, "Aufläufe": 12, "Desserts": 4, "Dips, Dressings und Soßen": 8, "Drinks": 1,
-    "Eintöpfe": 4, "Fleisch": 40, "Kuchen und Teilchen": 4, "Pasta": 5, "Pizza": 8, "Salat": 4, "Suppen": 10,
+CHEFKOCH_ANZAHL = {"Asiatisch": 16, "Aufläufe": 12, "Desserts": 4, "Dips, Dressings und Soßen": 8, "Drinks": 1,
+    "Eintöpfe": 4, "Fleisch": 46, "Kuchen und Teilchen": 4, "Pasta": 5, "Pizza": 8, "Salat": 4, "Suppen": 10,
     "Teig- und Backwaren": 1, "Vegetarisch": 1}
 # Untergruppen (Feld "gruppe" im Rezept, Pfad als Liste). Reihenfolge hier = Reihenfolge in App und PDF;
 # nicht aufgeführte Gruppen folgen alphabetisch, Rezepte ohne Gruppe stehen unter "Weitere". Leere Gruppen erscheinen nicht.
@@ -19,7 +19,7 @@ CHEFKOCH_ANZAHL = {"Asiatisch": 4, "Aufläufe": 12, "Desserts": 4, "Dips, Dressi
 GRUPPEN = {
     "Fleisch": ["Rind", "Rind/Braten", "Rind/Rouladen", "Schwein", "Schwein/Filet", "Schwein/Gyros",
                 "Geflügel", "Geflügel/Hähnchen", "Geflügel/Hähnchen/Keulen und Schenkel", "Geflügel/Pute", "Geflügel/Gans und Ente",
-                "Hackfleisch", "Hackfleisch/Hackbraten", "Wild", "Wild/Reh", "Wild/Hirsch", "Wild/Wildschwein"],
+                "Hackfleisch", "Hackfleisch/Hackbraten", "Wild", "Wild/Reh", "Wild/Reh/Rehkeule", "Wild/Reh/Rehrücken", "Wild/Hirsch", "Wild/Wildschwein"],
     "Asiatisch": ["Currys", "Wok und Pfanne", "Nudeln und Reis", "Suppen", "Teigtaschen und Snacks"],
     "Salat": ["Nudelsalate", "Blattsalate"],
     "Suppen": ["Gulaschsuppen", "Partysuppen"],
