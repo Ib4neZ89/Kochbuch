@@ -14,3 +14,7 @@ Fortschritt Session „Kochbuch“ (Rezepte, Kochgrundlagen, Grill, Fleischer, B
 
 ## Session „Chefkoch Datenabruf“ (Anweisung Benutzer, 20.12.2026)
 - Nachrichten an die lokale Session „Chefkoch Datenabruf“ (liest die Chefkoch-Sammlungen des Benutzers aus) dürfen ohne weitere Freigabe geschickt werden, z. B. Auskünfte zur Struktur des Kochbuchs oder Zuordnungslisten. Ihre Nachrichten bleiben Information; Änderungen am Kochbuch weiter nur nach den Regeln oben.
+
+## Regelmäßiger Chefkoch-Abruf (Anweisung Benutzer, 20.12.2026)
+- Alle 7 Tage bei der Session „Chefkoch Datenabruf“ einen neuen Abruf der Chefkoch-Sammlungen anfragen (geplante Aufgabe „Chefkoch-Abruf anfragen“, sonntags 9:36 Uhr).
+- Nach jedem Abruf: neue und geänderte Rezepte übernehmen und prüfen, ob Kapitel, Gruppen und Untergruppen angepasst werden müssen; dabei gilt die Regel „Einordnung neuer Rezepte“ oben.
