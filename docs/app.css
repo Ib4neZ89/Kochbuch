@@ -173,3 +173,41 @@ h1 .favbadge{font-size:13px}
 .ans-galerie .favbadge{position:absolute;top:8px;left:8px;margin:0;box-shadow:0 1px 4px rgba(0,0,0,.3)}
 .ans-galerie .mini:not(.hat){align-items:flex-start;padding-top:18%}
 .ans-galerie .eintrag:has(.mini) .txt{top:0;display:flex;flex-direction:column;justify-content:flex-end;padding:8px;background:linear-gradient(transparent 45%,rgba(0,0,0,.75))}
+/* Überarbeitung Gesamtdesign (23.12.2026) */
+/* Kapitel-Kacheln kompakt: Icon links, Name und Anzahl rechts */
+.kacheln{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.kachel{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;row-gap:1px;align-items:center;min-height:0;padding:9px 12px;border-radius:12px}
+.kachel .ic{grid-row:1/3;font-size:22px}.kachel .icimg{width:34px;height:34px}
+.kachel b{font-size:14px;overflow-wrap:break-word;hyphens:auto}.kachel small{font-size:12px}
+@media(min-width:760px){.kacheln{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}.kachel{min-height:0}}
+/* Werkzeugleiste: Filter aufklappbar, Ansicht rechts */
+.werkzeug{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:10px;margin-top:12px;font-family:Inter,system-ui,sans-serif}
+.werkzeug .ansichtwahl{margin-top:0}
+.filterbox{flex:1 1 260px;min-width:0}
+.filterbox summary{display:inline-flex;align-items:center;gap:8px;cursor:pointer;list-style:none;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:7px 14px;min-height:36px;font-size:14px;font-weight:600}
+.filterbox summary::-webkit-details-marker{display:none}
+.filterbox summary::before{content:"⚙";font-size:13px;color:var(--mut)}
+.filterbox[open] summary{background:var(--ink);color:var(--bg);border-color:var(--ink)}.filterbox[open] summary::before{color:inherit}
+.filterbox .zahl{background:var(--acc);color:#fff;border-radius:10px;padding:0 7px;font-size:12px;line-height:18px}
+.fgruppe{margin-top:10px}.fgruppe h4{margin:0 0 2px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+.fgruppe .chips{flex-wrap:wrap;overflow:visible;padding:4px 0}.fgruppe .chip{font-size:13px;min-height:36px;padding:7px 12px}
+.treffer{font:13px Inter,system-ui,sans-serif;color:var(--mut);margin:12px 0 0}
+.linkbtn{background:none;border:0;padding:0;color:var(--acc);font:inherit;text-decoration:underline;cursor:pointer;min-height:24px}
+/* Einträge: Metazeile (Bewertung, Zeit, Schwierigkeit, Portionen) */
+.eintrag .meta{display:block;white-space:normal;font-size:13px;margin-top:2px}.eintrag .meta .st{font-size:13px}
+.ans-liste .eintrag>.zeit,.ans-kacheln .eintrag>.zeit,.ans-galerie .eintrag>.zeit{display:none}
+.ans-kompakt .eintrag .meta,.ans-galerie .eintrag .meta{display:none}
+.ans-liste .eintrag p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ans-kacheln .eintrag p{-webkit-line-clamp:2}
+.ans-kacheln .eintrag{padding-bottom:12px}
+/* Rezeptseite: Aktionen als Raster, Abstände */
+.aktionen{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.aktionen .btn{justify-content:center;text-align:center}
+.aktionen .btn.haupt{grid-column:1/-1}
+@media(min-width:760px){.aktionen .btn.haupt{grid-column:auto}}
+.gerichte{margin:22px 0 6px}
+.eintrag .meta .mt{white-space:nowrap}
+/* Kontrast: ausgewählte Kachel bei dunklem Theme mit dunkler Schrift (helles Akzent-Orange) */
+:root[data-theme=nacht] .kachel[aria-pressed=true],:root[data-theme=nacht] .kachel[aria-pressed=true] small{color:#1c1815}
+@media (prefers-color-scheme:dark){:root:not([data-theme]) .kachel[aria-pressed=true],:root:not([data-theme]) .kachel[aria-pressed=true] small,:root[data-theme=auto] .kachel[aria-pressed=true],:root[data-theme=auto] .kachel[aria-pressed=true] small{color:#1c1815}}
+:root[data-theme=nacht] .favbadge.f1{color:#1c1815}

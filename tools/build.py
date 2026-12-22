@@ -91,6 +91,8 @@ def lade(ordner, art):
     for f in sorted(glob.glob(os.path.join(ROOT, ordner, "*.json"))):
         d = json.load(open(f, encoding="utf-8"))
         d["art"] = art
+        # Allergene einheitlich benennen (Filter „ohne …“ sonst doppelt)
+        if d.get("allergene"): d["allergene"] = list(dict.fromkeys({"Eier": "Ei", "Gluten (Weizen)": "Gluten"}.get(x, x) for x in d["allergene"]))
         if d.get("kapitel") not in KAPITEL:
             sys.exit(f"{f}: unbekanntes Kapitel {d.get('kapitel')!r}; erlaubt: {', '.join(KAPITEL)}")
         out.append(d)

@@ -274,7 +274,7 @@
     "schnell"
    ],
    "allergene": [
-    "Eier",
+    "Ei",
     "Senf"
    ],
    "naehrwerte": {
@@ -637,8 +637,8 @@
     "österreichisch"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch",
     "Sulfite"
    ],
@@ -799,7 +799,7 @@
     "ofen"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch"
    ],
    "naehrwerte": {
@@ -917,8 +917,8 @@
     "festlich"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch",
     "Senf",
     "Sulfite"
@@ -1672,9 +1672,9 @@
     "ohne backen"
    ],
    "allergene": [
-    "Eier",
+    "Ei",
     "Milch",
-    "Gluten (Weizen)",
+    "Gluten",
     "Schalenfrüchte",
     "Sulfite"
    ],
@@ -1813,7 +1813,7 @@
    ],
    "allergene": [
     "Milch",
-    "Gluten (Weizen)"
+    "Gluten"
    ],
    "naehrwerte": {
     "kcal": 1208,
@@ -2310,8 +2310,8 @@
    },
    "beschreibung": "Knusprig gebratene Eiernudeln mit Rindfleischstreifen, Paprika und Chinakohl, kräftig mit Sojasauce und Ingwer abgeschmeckt.",
    "allergene": [
-    "Eier",
-    "Gluten (Weizen)",
+    "Ei",
+    "Gluten",
     "Soja"
    ],
    "zutaten": [
@@ -3080,7 +3080,7 @@
     "käse"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch"
    ],
    "naehrwerte": {
@@ -3636,7 +3636,7 @@
     "vegan"
    ],
    "allergene": [
-    "Gluten (Weizen)"
+    "Gluten"
    ],
    "naehrwerte": {
     "kcal": 1813,
@@ -3768,7 +3768,7 @@
    ],
    "allergene": [
     "Milch",
-    "Gluten (Weizen)"
+    "Gluten"
    ],
    "naehrwerte": {
     "kcal": 476,
@@ -3901,7 +3901,7 @@
    "allergene": [
     "Milch",
     "Sellerie",
-    "Gluten (Weizen)",
+    "Gluten",
     "Sulfite"
    ],
    "naehrwerte": {
@@ -4053,9 +4053,9 @@
     "sesam"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch",
-    "Eier",
+    "Ei",
     "Sesam"
    ],
    "naehrwerte": {
@@ -4700,8 +4700,8 @@
    ],
    "allergene": [
     "Milch",
-    "Eier",
-    "Gluten (Weizen)"
+    "Ei",
+    "Gluten"
    ],
    "naehrwerte": {
     "kcal": 931,
@@ -5260,7 +5260,7 @@
     "elsass"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch",
     "Schalenfrüchte"
    ],
@@ -5573,8 +5573,8 @@
    },
    "beschreibung": "Einfache Wok-Nudeln mit Geflügel, Sojasprossen und Lauchzwiebeln, nach Belieben scharf gewürzt. Perfekt für bereits gekochte Nudeln.",
    "allergene": [
-    "Eier",
-    "Gluten (Weizen)",
+    "Ei",
+    "Gluten",
     "Soja"
    ],
    "zutaten": [
@@ -5810,7 +5810,7 @@
    ],
    "allergene": [
     "Milch",
-    "Gluten (Weizen)"
+    "Gluten"
    ],
    "naehrwerte": {
     "kcal": 606,
@@ -6164,9 +6164,9 @@
     "festtag"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch",
-    "Eier",
+    "Ei",
     "Sulfite"
    ],
    "naehrwerte": {
@@ -7468,7 +7468,7 @@
     "ungarisch"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Sellerie",
     "Sulfite",
     "Soja"
@@ -8234,8 +8234,8 @@
     "hack"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch"
    ],
    "naehrwerte": {
@@ -8378,9 +8378,9 @@
     "hack"
    ],
    "allergene": [
-    "Eier",
+    "Ei",
     "Milch",
-    "Gluten (Weizen)"
+    "Gluten"
    ],
    "naehrwerte": {
     "kcal": 962,
@@ -8510,8 +8510,8 @@
     "hack"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch"
    ],
    "naehrwerte": {
@@ -8645,8 +8645,8 @@
     "hauptgericht"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch"
    ],
    "naehrwerte": {
@@ -8944,7 +8944,7 @@
     "cremig"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch",
     "Soja"
    ],
@@ -9118,7 +9118,7 @@
    },
    "beschreibung": "Knusprig-zarte Hähnchenstücke in Stärke- und Eihülle mit Paprika, Ananas und sämiger süßsaurer Sauce, dazu Reis.",
    "allergene": [
-    "Eier",
+    "Ei",
     "Soja"
    ],
    "zutaten": [
@@ -10116,7 +10116,7 @@
     "beilage"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch",
     "Schalenfrüchte"
    ],
@@ -10251,7 +10251,7 @@
     "vorbereiten"
    ],
    "allergene": [
-    "Gluten (Weizen)"
+    "Gluten"
    ],
    "naehrwerte": {
     "kcal": 3493,
@@ -10356,7 +10356,7 @@
     "sahnesoße"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch"
    ],
    "naehrwerte": {
@@ -10658,7 +10658,7 @@
     "eintopf"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch"
    ],
    "naehrwerte": {
@@ -10794,8 +10794,8 @@
     "backen"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch"
    ],
    "naehrwerte": {
@@ -10961,8 +10961,8 @@
     "pfanne"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch"
    ],
    "naehrwerte": {
@@ -11246,8 +11246,8 @@
     "hauptspeise"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch"
    ],
    "naehrwerte": {
@@ -11468,9 +11468,9 @@
     "hack"
    ],
    "allergene": [
-    "Eier",
+    "Ei",
     "Milch",
-    "Gluten (Weizen)"
+    "Gluten"
    ],
    "naehrwerte": {
     "kcal": 1050,
@@ -11834,7 +11834,7 @@
     "hack"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch",
     "Sellerie",
     "Sulfite"
@@ -12021,7 +12021,7 @@
     "pasta"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch"
    ],
    "naehrwerte": {
@@ -13392,8 +13392,8 @@
     "hack"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch"
    ],
    "naehrwerte": {
@@ -13561,7 +13561,7 @@
     "party"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch"
    ],
    "naehrwerte": {
@@ -13716,8 +13716,8 @@
    },
    "beschreibung": "Klassische Fleischklößchen in heller Kapernsauce mit Zitrone. Die Variante mit gemischtem Hackfleisch ist unkompliziert und gelingt zuverlässig.",
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch"
    ],
    "zutaten": [
@@ -14525,7 +14525,7 @@
     "beilage"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch",
     "Senf"
    ],
@@ -14828,7 +14828,7 @@
     "hack"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch"
    ],
    "naehrwerte": {
@@ -14995,7 +14995,7 @@
    ],
    "allergene": [
     "Milch",
-    "Gluten (Weizen)"
+    "Gluten"
    ],
    "naehrwerte": {
     "kcal": 1206,
@@ -15131,7 +15131,7 @@
     "einfach"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Fisch",
     "Milch"
    ],
@@ -15258,7 +15258,7 @@
     "party"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch",
     "Schalenfrüchte",
     "Senf",
@@ -15414,8 +15414,8 @@
     "süß"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch",
     "Schalenfrüchte"
    ],
@@ -15569,8 +15569,8 @@
     "backen"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch",
     "Schalenfrüchte"
    ],
@@ -15740,8 +15740,8 @@
     "backen"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch",
     "Schalenfrüchte"
    ],
@@ -15900,8 +15900,8 @@
     "hack"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Senf"
    ],
    "naehrwerte": {
@@ -16013,8 +16013,8 @@
     "hauptspeise"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Senf",
     "Milch"
    ],
@@ -16755,7 +16755,7 @@
    ],
    "allergene": [
     "Milch",
-    "Gluten (Weizen)"
+    "Gluten"
    ],
    "naehrwerte": {
     "kcal": 679,
@@ -17032,8 +17032,8 @@
    },
    "beschreibung": "Würzige Thai-Suppe mit Kokosmilch, zartem Hühnchen, buntem Gemüse und Eiernudeln. Schnell gekocht und angenehm scharf.",
    "allergene": [
-    "Eier",
-    "Gluten (Weizen)",
+    "Ei",
+    "Gluten",
     "Soja"
    ],
    "zutaten": [
@@ -17808,7 +17808,7 @@
    ],
    "quelle": "Startbeispiel aus der Einrichtung (Claude)",
    "allergene": [
-    "Gluten (Weizen)"
+    "Gluten"
    ],
    "bild": {
     "datei": "bilder/pizzateig-neapolitanisch.jpg",
@@ -18138,8 +18138,8 @@
    },
    "beschreibung": "Japanische Nudelsuppe mit langsam gezogener Hühnerbrühe, in Sojasud geschmortem Schweinefilet und gebräunten Eiern. Aufwendig in der Zeit, einfach in der Handhabung.",
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Soja"
    ],
    "zutaten": [
@@ -19565,7 +19565,7 @@
     "griechisch"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch"
    ],
    "naehrwerte": {
@@ -20186,7 +20186,7 @@
    ],
    "allergene": [
     "Milch",
-    "Eier",
+    "Ei",
     "Senf"
    ],
    "naehrwerte": {
@@ -20296,8 +20296,8 @@
     "hack"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch"
    ],
    "naehrwerte": {
@@ -20436,7 +20436,7 @@
     "schnell"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch"
    ],
    "naehrwerte": {
@@ -20573,7 +20573,7 @@
     "herzhaft"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch"
    ],
    "naehrwerte": {
@@ -20701,8 +20701,8 @@
     "österreichisch"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier"
+    "Gluten",
+    "Ei"
    ],
    "naehrwerte": {
     "kcal": 271,
@@ -20943,7 +20943,7 @@
    "beschreibung": "Knusprig gebratene Schweinewürfel mit buntem Gemüse und Ananas in süßsaurer Sauce. Schnell gemacht und gut abwandelbar.",
    "allergene": [
     "Soja",
-    "Gluten (Weizen)"
+    "Gluten"
    ],
    "zutaten": [
     {
@@ -21829,7 +21829,7 @@
     "vegetarisch"
    ],
    "allergene": [
-    "Eier",
+    "Ei",
     "Milch"
    ],
    "naehrwerte": {
@@ -22159,8 +22159,8 @@
     "italienisch"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch"
    ],
    "naehrwerte": {
@@ -22666,7 +22666,7 @@
     "hack"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Milch",
     "Sulfite"
    ],
@@ -22905,7 +22905,7 @@
     "tomaten"
    ],
    "allergene": [
-    "Gluten (Weizen)"
+    "Gluten"
    ],
    "naehrwerte": {
     "kcal": 507,
@@ -23266,7 +23266,7 @@
    ],
    "allergene": [
     "Milch",
-    "Gluten (Weizen)"
+    "Gluten"
    ],
    "naehrwerte": {
     "kcal": 703,
@@ -23920,7 +23920,7 @@
     "asiatisch"
    ],
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Soja"
    ],
    "naehrwerte": {
@@ -24339,9 +24339,9 @@
     "kaffee"
    ],
    "allergene": [
-    "Eier",
+    "Ei",
     "Milch",
-    "Gluten (Weizen)",
+    "Gluten",
     "Schalenfrüchte"
    ],
    "naehrwerte": {
@@ -24453,7 +24453,7 @@
    },
    "beschreibung": "Schnelle Pfanne mit Udon-Nudeln, scharf angebratenem Rindfleisch und Pak Choi in süß-herzhafter Sauce. Knusprige Röstzwiebeln setzen den Abschluss.",
    "allergene": [
-    "Gluten (Weizen)",
+    "Gluten",
     "Erdnüsse",
     "Weichtiere"
    ],
@@ -24726,7 +24726,7 @@
    "allergene": [
     "Soja",
     "Schalenfrüchte",
-    "Gluten (Weizen)"
+    "Gluten"
    ],
    "zutaten": [
     {
@@ -24891,7 +24891,7 @@
     "käse"
    ],
    "allergene": [
-    "Eier",
+    "Ei",
     "Milch"
    ],
    "naehrwerte": {
@@ -25799,8 +25799,8 @@
     "spaghetti"
    ],
    "allergene": [
-    "Gluten (Weizen)",
-    "Eier",
+    "Gluten",
+    "Ei",
     "Milch"
    ],
    "naehrwerte": {

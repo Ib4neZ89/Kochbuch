@@ -133,6 +133,7 @@ function gerichtListe(r) {
 }
 // Gewählter Pfad in der Gruppenleiste (Kapitel › Gruppe › Untergruppe); wirkt als Filter (Anweisung Benutzer, 22.12.2026)
 let gpfad = [];
+let filterOffen = false;
 // Darstellung der Rezeptliste (Anweisung Benutzer, 23.12.2026): Liste, Kacheln, Kompakt, Galerie; je Gerät gemerkt
 const ANSICHTEN = { liste: 'Liste', kacheln: 'Kacheln', kompakt: 'Kompakt', galerie: 'Galerie (Bilder)' };
 let ansicht = ANSICHTEN[lsGet('ansicht', 'liste')] ? lsGet('ansicht', 'liste') : 'liste';
@@ -194,6 +195,7 @@ function liste() {
   const favs = nimm('fav');
   const alleAllergene = [...new Set(daten.eintraege.flatMap(x => x.allergene || []))].sort();
   const gziel = filter !== 'Alle' && gpfad.length ? gpfad.join(' › ') : '';
+  const nFilter = (nurFav ? 1 : 0) + (stichwort ? 1 : 0) + (maxZeit ? 1 : 0) + ohne.size;
   const treffer = daten.eintraege.filter(x => (filter === 'Alle' || x.kapitel === filter)
     && (!gziel || x.rubrik === gziel || (x.rubrik || '').startsWith(gziel + ' › '))
     && (!q || norm(JSON.stringify([x.titel, x.untertitel, x.beschreibung, x.tags, x.zutaten])).includes(q))
@@ -201,14 +203,20 @@ function liste() {
     && (!stichwort || (x.tags || []).some(t => norm(t) === norm(stichwort)))
     && (!maxZeit || (x.art === 'rezept' && gesamt(x) && gesamt(x) <= maxZeit))
     && (!ohne.size || (x.art === 'rezept' && x.allergene && !x.allergene.some(a => ohne.has(a)))));
-  const zeile = x => `<a class="eintrag" href="#${esc(x.id)}">${x.art === 'rezept' ? `<span class="mini" data-foto="${esc(x.id)}"${x.bild ? ` data-bild="${esc(x.bild.datei)}"` : ''} aria-hidden="true">${ICONS[x.kapitel] || ''}</span>` : ''}<div class="txt"><b>${favs.includes(x.id) ? '<span class="stern">★</span> ' : ''}${esc(x.titel)}${favBadge(x)}</b><p>${x.chefkoch ? `<span class="st">★ ${String(x.chefkoch.bewertung).replace('.', ',')}</span> · ` : ''}${esc(x.beschreibung || '')}</p></div><span>${x.art === 'rezept' ? esc(dauer(gesamt(x))) : 'Wissen'}</span></a>`;
+  const meta = x => x.art === 'rezept' ? [x.chefkoch ? `<span class="st">★ ${String(x.chefkoch.bewertung).replace('.', ',')}</span>` : '', esc(dauer(gesamt(x))), esc(x.schwierigkeit || ''), x.portionen ? esc(`${x.portionen} ${x.einheitPortion || 'Portionen'}`) : ''].filter(Boolean).map(t => t.replace(/<[^>]+>/g, '').length <= 16 ? `<span class="mt">${t}</span>` : t).join(' · ') : 'Wissensseite';
+  const zeile = x => `<a class="eintrag" href="#${esc(x.id)}">${x.art === 'rezept' ? `<span class="mini" data-foto="${esc(x.id)}"${x.bild ? ` data-bild="${esc(x.bild.datei)}"` : ''} aria-hidden="true">${ICONS[x.kapitel] || ''}</span>` : ''}<div class="txt"><b>${favs.includes(x.id) ? '<span class="stern">★</span> ' : ''}${esc(x.titel)}${favBadge(x)}</b><span class="meta">${meta(x)}</span><p>${esc(x.beschreibung || '')}</p></div><span class="zeit">${x.art === 'rezept' ? esc(dauer(gesamt(x))) : 'Wissen'}</span></a>`;
   let html = `<h1>Unser Kochbuch</h1><p class="sub">${daten.eintraege.filter(x => x.art === 'rezept').length} Rezepte · Stand ${esc(daten.stand)}</p>
   <input class="suche" id="suche" type="search" placeholder="Rezept oder Zutat suchen …" value="${esc(suche)}" aria-label="Suche">
   <div class="kacheln">${['Alle', ...daten.kapitel].map(k => { const n = k === 'Alle' ? daten.eintraege.length : daten.eintraege.filter(x => x.kapitel === k).length, ck = (daten.chefkochAnzahl || {})[k];
     return `<button class="kachel${n ? '' : ' leer'}" data-k="${esc(k)}" aria-pressed="${k === filter}"><span class="ic" aria-hidden="true">${kapIcon(k)}</span><b>${esc(k)}</b><small>${(() => { const r = daten.eintraege.filter(x => (k === 'Alle' || x.kapitel === k) && x.art === 'rezept').length, w = n - r; return n ? [r ? r + (r === 1 ? ' Rezept' : ' Rezepte') : '', w ? w + (w === 1 ? ' Wissensseite' : ' Wissensseiten') : ''].filter(Boolean).join(' · ') : 'noch leer'; })()}</small></button>`; }).join('')}</div>
   ${gruppenLeisten()}
-  <div class="ansichtwahl"><label for="ansicht">Ansicht</label><select id="ansicht">${Object.entries(ANSICHTEN).map(([k, t]) => `<option value="${k}"${k === ansicht ? ' selected' : ''}>${t}</option>`).join('')}</select><label for="spalten">Spalten</label><select id="spalten">${[0, 1, 2, 3, 4, 5, 6].map(n => `<option value="${n}"${n === spalten ? ' selected' : ''}>${n || 'Auto'}</option>`).join('')}</select><span id="spHinweis" class="sphinweis"></span></div>
-  <div class="chips filter"><button class="chip" id="fFav" aria-pressed="${nurFav}">★ Gemerkt</button>${SCHNELL.filter(w => daten.eintraege.some(x => (x.tags || []).some(t => norm(t) === norm(w)))).map(w => `<button class="chip" data-w="${esc(w)}" aria-pressed="${stichwort === w}">${esc(w)}</button>`).join('')}${[30, 60].map(m => `<button class="chip" data-z="${m}" aria-pressed="${maxZeit === m}">bis ${m} min</button>`).join('')}${alleAllergene.map(a => `<button class="chip" data-a="${esc(a)}" aria-pressed="${ohne.has(a)}">ohne ${esc(a)}</button>`).join('')}</div>
+  <div class="werkzeug"><details class="filterbox"${filterOffen ? ' open' : ''}><summary>Filter${nFilter ? ` <span class="zahl">${nFilter}</span>` : ''}</summary>
+    <div class="fgruppe"><h4>Merkliste</h4><div class="chips"><button class="chip" id="fFav" aria-pressed="${nurFav}">★ Gemerkt</button></div></div>
+    <div class="fgruppe"><h4>Gerichtsart und Küche</h4><div class="chips">${SCHNELL.filter(w => daten.eintraege.some(x => (x.tags || []).some(t => norm(t) === norm(w)))).map(w => `<button class="chip" data-w="${esc(w)}" aria-pressed="${stichwort === w}">${esc(w)}</button>`).join('')}</div></div>
+    <div class="fgruppe"><h4>Zeit</h4><div class="chips">${[30, 60].map(m => `<button class="chip" data-z="${m}" aria-pressed="${maxZeit === m}">bis ${m} min</button>`).join('')}</div></div>
+    <div class="fgruppe"><h4>Ohne Allergen</h4><div class="chips">${alleAllergene.map(a => `<button class="chip" data-a="${esc(a)}" aria-pressed="${ohne.has(a)}">ohne ${esc(a)}</button>`).join('')}</div></div>
+  </details><div class="ansichtwahl"><label for="ansicht">Ansicht</label><select id="ansicht">${Object.entries(ANSICHTEN).map(([k, t]) => `<option value="${k}"${k === ansicht ? ' selected' : ''}>${t}</option>`).join('')}</select><label for="spalten">Spalten</label><select id="spalten">${[0, 1, 2, 3, 4, 5, 6].map(n => `<option value="${n}"${n === spalten ? ' selected' : ''}>${n || 'Auto'}</option>`).join('')}</select><span id="spHinweis" class="sphinweis"></span></div></div>
+  <p class="treffer">${treffer.length} ${treffer.length === 1 ? 'Eintrag' : 'Einträge'}${nFilter ? ` · ${nFilter} ${nFilter === 1 ? 'Filter' : 'Filter'} aktiv · <button class="linkbtn" id="fReset">zurücksetzen</button>` : ''}</p>
   ${ohne.size ? '<p class="hinweis">Rezepte ohne hinterlegte Allergene sind ausgeblendet.</p>' : ''}
   <details class="vorrat" ${vorrat ? 'open' : ''}><summary>Was kann ich kochen?</summary><label for="vorrat">Was ist da? Zutaten mit Komma trennen. Salz, Pfeffer, Zucker, Öl und Wasser zählen als Vorrat.</label><input class="suche" id="vorrat" placeholder="z. B. Hähnchen, Paprika, Reis" value="${esc(vorrat)}"></details>`;
   if (begriffe.length) {
@@ -238,6 +246,8 @@ function liste() {
   app.querySelectorAll('.chip[data-z]').forEach(c => c.addEventListener('click', () => { maxZeit = maxZeit === +c.dataset.z ? 0 : +c.dataset.z; liste(); }));
   app.querySelectorAll('.chip[data-a]').forEach(c => c.addEventListener('click', () => { ohne.has(c.dataset.a) ? ohne.delete(c.dataset.a) : ohne.add(c.dataset.a); liste(); }));
   document.getElementById('fFav').onclick = () => { nurFav = !nurFav; liste(); };
+  app.querySelector('.filterbox').addEventListener('toggle', e => { filterOffen = e.target.open; });
+  const fr = document.getElementById('fReset'); if (fr) fr.onclick = () => { nurFav = false; stichwort = ''; maxZeit = 0; ohne.clear(); liste(); };
 }
 
 function gekocht(id) { const g = nimm('gekocht-' + id), heute = new Date().toLocaleDateString('de-DE'); if (g[g.length - 1] !== heute) { g.push(heute); lsSet('gekocht-' + id, g); } }
