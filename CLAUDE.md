@@ -17,7 +17,8 @@ Fortschritt Session „Kochbuch“ (Rezepte, Kochgrundlagen, Grill, Fleischer, B
 
 ## Regelmäßiger Chefkoch-Abruf (Anweisung Benutzer, 20.12.2026)
 - Alle 7 Tage bei der Session „Chefkoch Datenabruf“ einen neuen Abruf der Chefkoch-Sammlungen anfragen (geplante Aufgabe „Chefkoch-Abruf anfragen“, sonntags 9:36 Uhr).
-- Nach jedem Abruf: neue und geänderte Rezepte übernehmen und prüfen, ob Kapitel, Gruppen und Untergruppen angepasst werden müssen; dabei gilt die Regel „Einordnung neuer Rezepte“ oben.
+- **Vor jeder Übernahme (Anweisung Benutzer, 22.12.2026):** Nichts aus dem Datenabruf übernehmen, bevor der Benutzer seine Favorisierung vorgenommen hat. Danach meldet sich die Session „Chefkoch Datenabruf“; erst mit dieser Meldung übernehmen. Rohdaten, die vorher eintreffen, nur entgegennehmen.
+- Nach jedem Abruf (und nach der Favorisierung): neue und geänderte Rezepte übernehmen und prüfen, ob Kapitel, Gruppen und Untergruppen angepasst werden müssen; dabei gilt die Regel „Einordnung neuer Rezepte“ oben.
 - Wird die Struktur angepasst oder werden Rezepte neu eingeordnet: der Session „Chefkoch Datenabruf“ die Änderung und die betroffenen Zuordnungen (Chefkoch-ID | Kapitel › Gruppe | Schnellfilter) schicken, damit sie es auf Chefkoch überträgt.
 - Dieselbe Information (geänderte Struktur, neue Rezepte, Zuordnungen) geht auch an die Session „To Do List App Development“, damit sie nachziehen kann (Anweisung Benutzer, 20.12.2026; Ausnahme von der Pause oben, nur für diese Information).
 - Die To-Do-Session nimmt keine Nachrichten aus dieser Cloud-Session an. Deshalb steht die aktuelle Struktur samt Zuordnung je Rezept in `docs/rubriken.json` (erzeugt von `tools/build.py`, also bei jedem Build aktuell). Nach einer Strukturänderung dem Benutzer sagen, dass er der To-Do-Session „Rubriken aktualisiert“ mitteilen kann (Vorschlag der To-Do-Session, 20.12.2026).
