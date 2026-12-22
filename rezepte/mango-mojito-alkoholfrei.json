@@ -1,0 +1,64 @@
+{
+  "id": "mango-mojito-alkoholfrei",
+  "titel": "Mango-Mojito (alkoholfrei)",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Virgin Mojito",
+  "favorit": 2,
+  "beschreibung": "Fruchtiger Mojito ohne Alkohol: Mango, Limette und Minze püriert und mit Sprudel aufgegossen.",
+  "portionen": 2,
+  "einheitPortion": "Gläser",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "mango",
+    "minze",
+    "sommer"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "reife Mango"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Limette"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "zutat": "frische Minze"
+        },
+        {
+          "menge": 500.0,
+          "einheit": "ml",
+          "zutat": "Mineralwasser"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mango schälen und das Fruchtfleisch vom Stein lösen; die Limette auspressen.",
+    "Mango, Limettensaft und etwa 12 Minzblätter im Mixer fein pürieren.",
+    "Das Püree auf zwei Gläser verteilen, je ca. 200 ml kaltes Mineralwasser aufgießen, Eiswürfel und einen Minzzweig dazugeben."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von lecker.de: „Mango-Mojito (alkoholfrei)“, https://www.lecker.de/mango-mojito-alkoholfrei-79439.html. Schritte in eigenen Worten."
+}

@@ -1,0 +1,84 @@
+{
+  "id": "moscow-mule",
+  "titel": "Moscow Mule",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Moscow Mule",
+  "favorit": 1,
+  "beschreibung": "Moscow Mule mit zerdrückter Gurke, Wodka, Limette und Ginger Beer.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "wodka",
+    "ingwer",
+    "gurke"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Wodka"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Limettensaft",
+          "hinweis": "frisch gepresst"
+        },
+        {
+          "menge": 200.0,
+          "einheit": "ml",
+          "zutat": "Ginger Beer",
+          "hinweis": "oder Ginger Ale"
+        },
+        {
+          "menge": 6.0,
+          "einheit": "Scheibe",
+          "zutat": "Gurke"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Zweig",
+          "zutat": "Minze",
+          "hinweis": "zum Garnieren"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel",
+          "hinweis": "einige"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Vier Gurkenscheiben in einem Glas oder Kupferbecher zerstoßen.",
+    "Wodka, Limettensaft und frische Eiswürfel dazugeben.",
+    "Mit Ginger Beer auffüllen und mit Minze und den übrigen Gurkenscheiben garnieren."
+  ],
+  "tipps": [
+    "Mit Ginger Ale statt Ginger Beer wird er milder und weniger scharf."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Moscow Mule“ von OhCinderella, chefkoch.de/rezepte/2350401373802829. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 28,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2350401373802829/Moscow-Mule.html",
+    "direktlink": true
+  }
+}

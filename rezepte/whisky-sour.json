@@ -1,0 +1,73 @@
+{
+  "id": "whisky-sour",
+  "titel": "Whisky Sour",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Whiskey Sour",
+  "favorit": 1,
+  "beschreibung": "Whisky Sour: Whisky, Zitrone und Zuckersirup kräftig geschüttelt.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "whisky",
+    "zitrone"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 5.0,
+          "einheit": "cl",
+          "zutat": "Whisky"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "cl",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Sirup",
+          "hinweis": "Zuckersirup"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "",
+          "zutat": "Eis",
+          "hinweis": "Würfel"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Zitrone",
+          "hinweis": "Scheibe oder Orangenscheibe"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Whisky, Zitronensaft, Zuckersirup und Eis in den Shaker geben und gut schütteln.",
+    "In ein Glas abgießen und mit einer Zitronen- oder Orangenscheibe garnieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Whisky Sour“ von Laabertasche, chefkoch.de/rezepte/1191261224953261. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 16,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1191261224953261/Whisky-Sour.html",
+    "direktlink": true
+  }
+}

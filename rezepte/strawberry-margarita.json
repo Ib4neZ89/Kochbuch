@@ -1,0 +1,97 @@
+{
+  "id": "strawberry-margarita",
+  "titel": "Strawberry - Margarita",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Margarita",
+  "favorit": 3,
+  "beschreibung": "Frozen Strawberry Margarita für vier aus gefrorenem Erdbeerpüree.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 0,
+    "ruhen": 180
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "tequila",
+    "erdbeeren",
+    "sommer",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 400.0,
+          "einheit": "g",
+          "zutat": "Erdbeeren"
+        },
+        {
+          "menge": 100.0,
+          "einheit": "ml",
+          "zutat": "Tequila"
+        },
+        {
+          "menge": 60.0,
+          "einheit": "ml",
+          "zutat": "Orangenlikör"
+        },
+        {
+          "menge": 100.0,
+          "einheit": "ml",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 6.0,
+          "einheit": "",
+          "zutat": "Eis",
+          "hinweis": "Würfel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zucker",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zitronensaft",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "",
+          "zutat": "Erdbeeren",
+          "hinweis": "oder"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Blüten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Erdbeeren putzen, klein schneiden, fein pürieren und das Püree etwa 3 Stunden einfrieren.",
+    "Gefrorenes Püree mit Tequila, Orangenlikör, Zitronensaft und Eis im Mixer kräftig mixen.",
+    "Glasränder erst in Zitronensaft, dann in Zucker tauchen, die Margarita einfüllen und mit Erdbeere oder Blüte garnieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Strawberry - Margarita“ von Partymaus84, chefkoch.de/rezepte/1570731264589246. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1570731264589246/Strawberry-Margarita.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "gin-tonic-2",
+  "titel": "Gin Tonic",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Gin Tonic",
+  "favorit": 2,
+  "beschreibung": "Der schlichte Gin Tonic: Gin, Tonic Water, Eis und eine Zitronenscheibe.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "gin",
+    "tonic"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6.0,
+          "einheit": "cl",
+          "zutat": "Gin",
+          "hinweis": "oder ein Dry Gin"
+        },
+        {
+          "menge": 12.0,
+          "einheit": "cl",
+          "zutat": "Tonic Water",
+          "hinweis": "zum Aufgießen"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Zitronenscheibe",
+          "hinweis": "als Garnitur"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ein Highballglas mit Eis füllen und den Gin hineingeben.",
+    "Tonic angießen und einmal behutsam umrühren.",
+    "Nach Wunsch mit einer Zitronenscheibe servieren."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Gin Tonic“, https://www.maltwhisky.de/gin-tonic/. Schritte in eigenen Worten."
+}

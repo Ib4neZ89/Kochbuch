@@ -1,0 +1,74 @@
+{
+  "id": "negroni-2",
+  "titel": "Negroni",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Negroni",
+  "favorit": 1,
+  "beschreibung": "Negroni klassisch zu gleichen Teilen aus Gin, rotem Wermut und Campari.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "gin",
+    "campari",
+    "aperitif"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "cl",
+          "zutat": "Gin",
+          "hinweis": "London Dry Gin"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "cl",
+          "zutat": "Vermouth",
+          "hinweis": "sweet"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "cl",
+          "zutat": "Campari"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Orangenschale",
+          "hinweis": "nach Belieben; oder Zitronenschale, abgeschält"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Einen Tumbler mit Eis füllen, Gin, Wermut und Campari dazugeben und gut verrühren.",
+    "Ein Stück Orangen- oder Zitronenschale über dem Glas ausdrücken, hineingeben und noch einmal umrühren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Negroni“ von NatuerlichLecker, chefkoch.de/rezepte/3171411472021946. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 7,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3171411472021946/Negroni.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "virgin-mojito",
+  "titel": "Virgin Mojito",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Virgin Mojito",
+  "favorit": 3,
+  "beschreibung": "Virgin Mojito klassisch oder mit Himbeeren: Limette, Rohrzucker, Minze, Eis und Sprudel.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "minze",
+    "limette",
+    "sommer",
+    "kinder"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2.0,
+          "einheit": "",
+          "zutat": "Limette"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "TL",
+          "zutat": "Rohrzucker"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Mineralwasser",
+          "hinweis": "eiskalt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Crushed Ice",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Minze",
+          "hinweis": "nach Belieben; frisch"
+        },
+        {
+          "menge": 50.0,
+          "einheit": "g",
+          "zutat": "Himbeeren",
+          "hinweis": "frisch, für die Himbeer- Variante"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Für jedes Glas eine halbe Limette auspressen, 1½ TL Rohrzucker und einige Minzblätter dazugeben und leicht zerstoßen.",
+    "Mit Crushed Ice füllen, ein paar Limettenstücke und ein, zwei frische Minzblätter dazugeben.",
+    "Mit kaltem Mineralwasser auffüllen und servieren."
+  ],
+  "varianten": [
+    "Himbeer-Variante: vor dem Zerstoßen ein paar Himbeeren mit ins Glas geben und auch zum Schluss einige obenauf legen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Virgin Mojito“ von amerikanisch-kochenDE, chefkoch.de/rezepte/3348061497598632. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 9,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3348061497598632/Virgin-Mojito.html",
+    "direktlink": true
+  }
+}

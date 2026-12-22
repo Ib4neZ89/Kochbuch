@@ -1,0 +1,54 @@
+{
+  "id": "stone-cold-larceny",
+  "titel": "Stone Cold Larceny",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Stone Cold Larceny",
+  "beschreibung": "Bourbon mit Apfelsaft und scharfem Ginger Beer.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "bourbon",
+    "apfel",
+    "ingwer"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6.0,
+          "einheit": "cl",
+          "zutat": "Bourbon"
+        },
+        {
+          "menge": 4.5,
+          "einheit": "cl",
+          "zutat": "Apfelsaft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Ginger Beer",
+          "hinweis": "als Filler"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Viel Eis ins Longdrinkglas geben, Bourbon und Apfelsaft dazu und etwa 10 Sekunden rühren.",
+    "Mit Ginger Beer auffüllen und nach Wunsch mit einem Apfelschnitz servieren."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Stone Cold Larceny“, https://www.maltwhisky.de/stone-cold-larceny/. Schritte in eigenen Worten."
+}

@@ -1,0 +1,74 @@
+{
+  "id": "mosquito",
+  "titel": "Mosquito",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Virgin Mojito",
+  "favorit": 1,
+  "beschreibung": "Der alkoholfreie Mojito: Minze, Limette und Rohrzucker mit Crushed Ice und Ginger Ale.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "minze",
+    "limette",
+    "ginger ale",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 3.0,
+          "einheit": "Zweig",
+          "zutat": "Minze"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Limette"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "EL",
+          "zutat": "Rohrzucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eis",
+          "hinweis": "Crushed Ice"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Ginger Ale",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Die Minzzweige ein paar Mal leicht anschlagen, damit sie duften, und in ein Glas (ca. 0,4 l) oder einen Shaker legen.",
+    "Limette in Achtel schneiden, Rohrzucker dazugeben und die Stücke sanft ausdrücken – nicht zu Brei stampfen.",
+    "Kurz durchschütteln, ins Glas geben, Crushed Ice einfüllen, Ginger Ale angießen und umrühren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mosquito“ von youarefucked, chefkoch.de/rezepte/1788751289138933. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 16,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1788751289138933/Mosquito.html",
+    "direktlink": true
+  }
+}

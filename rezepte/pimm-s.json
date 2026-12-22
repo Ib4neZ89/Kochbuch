@@ -1,0 +1,89 @@
+{
+  "id": "pimm-s",
+  "titel": "Pimm's",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Pimm’s Cup No. 1",
+  "favorit": 1,
+  "beschreibung": "Englischer Sommerdrink im Krug: Pimm's No. 1 mit Limonade, Obst, Gurke und Minze.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "pimms",
+    "sommer",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 0.25,
+          "einheit": "Flasche",
+          "zutat": "Gin",
+          "hinweis": "Pimm's No. 1"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Flasche",
+          "zutat": "Zitronenlimonade",
+          "hinweis": "oder Ginger Ale"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Orange",
+          "hinweis": "unbehandelte, gewaschene"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Zitrone",
+          "hinweis": "unbehandelte, gewaschene"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Apfel",
+          "hinweis": "gewaschener"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "",
+          "zutat": "Salatgurke",
+          "hinweis": "gewaschene"
+        },
+        {
+          "menge": null,
+          "einheit": "Stiele",
+          "zutat": "Minze",
+          "hinweis": "einige"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Pimm's und Limonade (oder Ginger Ale) kalt stellen.",
+    "Orange, Zitrone und Gurke in Scheiben, den Apfel in Spalten schneiden, Minzblätter abzupfen und alles in eine große Karaffe geben.",
+    "Pimm's dazugießen, mit Limonade oder Ginger Ale auffüllen und gekühlt servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Pimm's“ von Deliyah, chefkoch.de/rezepte/1244191229350913. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 23,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1244191229350913/Pimm-s.html",
+    "direktlink": true
+  }
+}

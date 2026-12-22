@@ -24,7 +24,7 @@
   "Aufläufe": 12,
   "Desserts": 5,
   "Dips, Dressings und Soßen": 8,
-  "Drinks": 9,
+  "Drinks": 63,
   "Eintöpfe": 4,
   "Fleisch": 46,
   "Kuchen und Teilchen": 4,
@@ -438,6 +438,168 @@
    },
    "gericht": "Cocktail Florida",
    "favorit": 1,
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "alkoholfreier-cocktail-mit-kraeuterlimonade",
+   "titel": "Alkoholfreier Cocktail mit Kräuterlimonade",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Cocktail Florida",
+   "favorit": 3,
+   "beschreibung": "Erfrischender Krug für vier: Limettensaft, Rohrzucker und Minze mit Kräuterlimonade.",
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "minze",
+    "limette",
+    "sommer",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 4.0,
+       "einheit": "",
+       "zutat": "Limette",
+       "hinweis": "den Saft davon"
+      },
+      {
+       "menge": 60.0,
+       "einheit": "g",
+       "zutat": "Rohrzucker"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Handvoll",
+       "zutat": "Minze",
+       "hinweis": "Blätter, frische"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Liter",
+       "zutat": "Limonade",
+       "hinweis": "Kräuterlimonade, z . B. Almdudler"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel",
+       "hinweis": "nach Belieben"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Limetten auspressen und den Saft mit dem Rohrzucker verrühren, bis er sich löst.",
+    "Gewaschene Minze dazugeben und die Blätter mit einem Kochlöffel leicht andrücken.",
+    "Mit der Kräuterlimonade aufgießen, kühl stellen und nach Wunsch auf Eis servieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Alkoholfreier Cocktail mit Kräuterlimonade“, chefkoch.de/rezepte/2343631372882243. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 22,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2343631372882243/Alkoholfreier-Cocktail-mit-Kraeuterlimonade.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "alkoholfreies-ginger-beer",
+   "titel": "Alkoholfreies Ginger Beer",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Virgin Moscow Mule",
+   "favorit": 1,
+   "beschreibung": "Selbst angesetztes Ginger Beer aus frischem Ingwer, Zitrone, Zucker und etwas Hefe – braucht zwei Tage.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 2880
+   },
+   "schwierigkeit": "normal",
+   "tags": [
+    "alkoholfrei",
+    "ingwer",
+    "selbstgemacht"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 2.0,
+       "einheit": "EL",
+       "zutat": "Ingwer",
+       "hinweis": "frischer, ca. 3-4 cm großes Stück"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Zitrone",
+       "hinweis": "oder Limette oder eine halbe Orange"
+      },
+      {
+       "menge": 220.0,
+       "einheit": "g",
+       "zutat": "Rohrzucker",
+       "hinweis": "oder Zucker"
+      },
+      {
+       "menge": 0.25,
+       "einheit": "TL",
+       "zutat": "Trockenhefe"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Wasser",
+       "hinweis": "stilles"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ingwer schälen, fein reiben (mindestens 2 EL) und mit dem Zitronensaft mischen.",
+    "Zucker und Hefe mit einem Trichter in eine 1-Liter-Plastikflasche füllen (keine Glasflasche – sie kann dem Gärdruck nicht standhalten), Ingwer mit Saft dazugeben.",
+    "Zur Hälfte mit stillem Wasser füllen, schütteln, dann bis etwa 5 cm unter den Rand auffüllen und verschließen.",
+    "Einen Tag lang warm gären lassen, anschließend einen Tag kühlen – die Kälte stoppt die Gärung.",
+    "Durch ein Sieb abgießen und servieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Alkoholfreies Ginger Beer“ von SaintsSinners, chefkoch.de/rezepte/2655051416931109. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 7,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2655051416931109/Alkoholfreies-Ginger-Beer.html",
+    "direktlink": true
+   },
    "art": "rezept",
    "gerichtN": 1,
    "rs": 0,
@@ -1107,6 +1269,74 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "batanga",
+   "titel": "Batanga",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Batanga",
+   "beschreibung": "Mexikanischer Highball aus Tequila, Limette und Cola mit Salzrand.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "tequila",
+    "cola",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 4.5,
+       "einheit": "cl",
+       "zutat": "Tequila",
+       "hinweis": "weiß"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "cl",
+       "zutat": "Limettensaft",
+       "hinweis": "frisch gepresst"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Cola",
+       "hinweis": "zum Aufgießen"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Meersalz",
+       "hinweis": "für den Salzrand am Glas"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Glasrand mit Limettensaft anfeuchten und kopfüber in Meersalz drehen.",
+    "Das Glas mit Eis füllen, Tequila und frischen Limettensaft hineingeben.",
+    "Mit Cola aufgießen und nach Wunsch mit einer Limettenscheibe servieren."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Batanga“, https://www.maltwhisky.de/batanga/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 1,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
+  },
+  {
    "id": "bauerntopf-2",
    "titel": "Bauerntopf",
    "kapitel": "Eintöpfe",
@@ -1338,6 +1568,66 @@
    "gerichtN": 2,
    "rs": 0,
    "herkunft": "Chefkoch"
+  },
+  {
+   "id": "bay-breeze",
+   "titel": "Bay Breeze",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Bay Breeze",
+   "favorit": 1,
+   "beschreibung": "Fruchtiger Wodka-Highball mit Cranberry- und Ananassaft.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "wodka",
+    "cranberry",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 4.5,
+       "einheit": "cl",
+       "zutat": "Wodka"
+      },
+      {
+       "menge": 9.0,
+       "einheit": "cl",
+       "zutat": "Cranberrysaft"
+      },
+      {
+       "menge": 4.5,
+       "einheit": "cl",
+       "zutat": "Ananassaft"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ein Highballglas bis oben mit Eis füllen.",
+    "Wodka und die beiden Säfte hineingeben und einmal durchrühren.",
+    "Nach Wunsch eine Limettenscheibe dazu."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Bay Breeze“, https://www.maltwhisky.de/bay-breeze/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
   },
   {
    "id": "beeren-tiramisu",
@@ -1608,6 +1898,364 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "bier-mojito",
+   "titel": "Bier-Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Lagerita",
+   "favorit": 2,
+   "beschreibung": "Bier-Cocktail mit weißem Rum, Limette, Pfefferminzlikör und Holunderblütensirup.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "rum",
+    "bier",
+    "minze"
+   ],
+   "allergene": [
+    "Gluten"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Rum",
+       "hinweis": "weiß"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Limettensaft",
+       "hinweis": "oder Zitronensaft"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Likör",
+       "hinweis": "Pfefferminz"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Sirup",
+       "hinweis": "Holunderblüten"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Bier",
+       "hinweis": "nach Belieben"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Minze"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Pfefferminzlikör, Holunderblütensirup, Limettensaft und den weißen Rum in ein Glas von etwa 300 ml füllen.",
+    "Eiswürfel dazugeben und mit gut gekühltem Bier auffüllen.",
+    "Mit Minze garnieren."
+   ],
+   "varianten": [
+    "Stärker mit 4 cl Rum, milder in einem 500-ml-Glas mit mehr Bier."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Bier-Mojito“ von Snuffocation, chefkoch.de/rezepte/2118491341297754. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.0,
+    "stimmen": 2,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2118491341297754/Bier-Mojito.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "bloody-mary-2",
+   "titel": "Bloody Mary",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Bloody Mary",
+   "favorit": 1,
+   "beschreibung": "Würziger Klassiker aus Wodka und Tomatensaft mit Zitrone, Tabasco und Worcestershire.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 0,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "wodka",
+    "tomate",
+    "würzig"
+   ],
+   "allergene": [
+    "Sellerie"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 6.0,
+       "einheit": "cl",
+       "zutat": "Wodka"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Zitronensaft",
+       "hinweis": "frisch gepresst"
+      },
+      {
+       "menge": 12.0,
+       "einheit": "cl",
+       "zutat": "Tomatensaft"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "Spritzer",
+       "zutat": "Tabasco"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "Spritzer",
+       "zutat": "Worcestershire-Sauce"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz",
+       "hinweis": "nach Geschmack"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Pfeffer",
+       "hinweis": "nach Geschmack"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Selleriestange",
+       "hinweis": "als Garnitur"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Wodka, Zitronensaft und Tomatensaft in einen Shaker mit Eis geben.",
+    "Mit Worcestershiresauce, Tabasco, Salz und Pfeffer würzen.",
+    "Etwa 15 Sekunden sanft schütteln, auf Eis ins Longdrinkglas abseihen und mit einer Selleriestange servieren."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Bloody Mary“, https://www.maltwhisky.de/bloody-mary/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
+  },
+  {
+   "id": "bloody-mary",
+   "titel": "Bloody Mary",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Bloody Mary",
+   "favorit": 2,
+   "beschreibung": "Kleine, schnelle Bloody Mary direkt im Glas verrührt.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "wodka",
+    "tomate",
+    "würzig"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Wodka"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Tomatensaft"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "cl",
+       "zutat": "Zitronensaft",
+       "hinweis": "durchgeseiht"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Scheibe",
+       "zutat": "Zitrone"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Prise",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Prise",
+       "zutat": "Pfeffer"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Spritzer",
+       "zutat": "Tabasco"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Spritzer",
+       "zutat": "Worcestersauce"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Würfel",
+       "zutat": "Eis"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Wodka, Tomaten- und Zitronensaft mit Salz, Pfeffer, Tabasco, Worcestersauce und einem Eiswürfel im Glas verrühren.",
+    "Eine Zitronenscheibe obenauf legen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Bloody Mary“ von schrat, chefkoch.de/rezepte/452081137684252. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.1,
+    "stimmen": 16,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/452081137684252/Bloody-Mary.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "bourbon-strawberry-iced-tea",
+   "titel": "Bourbon Strawberry Iced Tea",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Bourbon Strawberry Iced Tea",
+   "beschreibung": "Bourbon mit zerdrückten Erdbeeren, Zitrone und Zuckersirup, mit Eistee aufgegossen.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 4,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "bourbon",
+    "erdbeeren",
+    "eistee",
+    "sommer"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 6.0,
+       "einheit": "cl",
+       "zutat": "Bourbon"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "cl",
+       "zutat": "Zitronensaft",
+       "hinweis": "frisch gepresst"
+      },
+      {
+       "menge": 2.25,
+       "einheit": "cl",
+       "zutat": "Rohrzuckersirup"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "",
+       "zutat": "Erdbeeren",
+       "hinweis": "groß"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eistee",
+       "hinweis": "ungesüßt, zum Aufgießen"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Erdbeeren klein schneiden und mit dem Zitronensaft im Shaker zerdrücken.",
+    "Bourbon, Rohrzuckersirup und Eis dazugeben und 15–20 Sekunden kräftig schütteln.",
+    "Durch ein Barsieb auf Eis ins Longdrinkglas abseihen, mit ungesüßtem Eistee auffüllen und mit einer Erdbeere garnieren."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Bourbon Strawberry Iced Tea“, https://www.maltwhisky.de/bourbon-strawberry-iced-tea/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 1,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
+  },
+  {
    "id": "bratnudeln-mit-rindfleisch",
    "titel": "Bratnudeln mit Rindfleisch",
    "kapitel": "Asiatisch",
@@ -1741,6 +2389,393 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "caipirinha-2",
+   "titel": "Caipirinha",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Caipirinha",
+   "favorit": 2,
+   "beschreibung": "Caipirinha mit zusätzlichem Limettensirup für mehr Limettenaroma.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "cachaça",
+    "limette"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Limette",
+       "hinweis": "geachtelt"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Sirup",
+       "hinweis": "Limettensirup"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Cachaça"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "gecrusht"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "TL",
+       "zutat": "brauner Zucker",
+       "hinweis": "gehäuft"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Die Limette in Achtel schneiden und ins Glas legen.",
+    "Cachaça, Limettensirup und braunen Zucker dazugeben und alles mit einem Stößel zerdrücken.",
+    "Das Glas randvoll mit Crushed Ice füllen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Caipirinha“ von McHolle, chefkoch.de/rezepte/352371120572613. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 13,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/352371120572613/Caipirinha.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "caipirinha-3",
+   "titel": "Caipirinha",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Caipirinha",
+   "favorit": 1,
+   "beschreibung": "Klassische Caipirinha für vier: Limetten, brauner Zucker, Cachaça und Crushed Ice.",
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "cachaça",
+    "limette",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 24.0,
+       "einheit": "cl",
+       "zutat": "Cachaça"
+      },
+      {
+       "menge": 8.0,
+       "einheit": "TL",
+       "zutat": "brauner Zucker"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "",
+       "zutat": "Limette"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "nach Belieben; zerstoßen"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Unbehandelte Limetten vierteln.",
+    "Pro Glas Limettenstücke und braunen Zucker kräftig zerdrücken.",
+    "Cachaça dazugießen, mit zerstoßenem Eis auffüllen und umrühren; nach Wunsch mit etwas Soda verlängern."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Caipirinha“ von metal, chefkoch.de/rezepte/6971800010. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 62,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/6971800010/Caipirinha.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "caipirinha-alkoholfrei-2",
+   "titel": "Caipirinha alkoholfrei",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Virgin Caipirinha",
+   "favorit": 2,
+   "beschreibung": "Alkoholfreie Caipirinha mit viel Limette, braunem Zucker, Minze und Ginger Ale.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "limette",
+    "minze",
+    "ginger ale",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 2.0,
+       "einheit": "",
+       "zutat": "Limette"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "TL",
+       "zutat": "brauner Zucker"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Bund",
+       "zutat": "Minze",
+       "hinweis": "frische"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Ginger Ale",
+       "hinweis": "nach Belieben"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Eine Limette halbieren und den Saft direkt in ein großes Glas pressen.",
+    "Die zweite Limette achteln, ins Glas geben, Zucker darüberstreuen und Minze nach Geschmack dazulegen.",
+    "Mit Eis (am besten crushed) füllen, fast bis oben mit Ginger Ale aufgießen und umrühren."
+   ],
+   "tipps": [
+    "Man kann mehrmals mit Ginger Ale nachfüllen, der Geschmack wird dann aber milder."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Caipirinha alkoholfrei“ von LaraWagener, chefkoch.de/rezepte/3715621562341433. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3715621562341433/Caipirinha-alkoholfrei.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "caipirinha-alkoholfrei",
+   "titel": "Caipirinha (alkoholfrei)",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Virgin Caipirinha",
+   "favorit": 3,
+   "beschreibung": "Die schnellste Virgin Caipirinha: Limette mit Schale, brauner Zucker, Eis und Ginger Ale.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "limette",
+    "ginger ale"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 0.25,
+       "einheit": "",
+       "zutat": "Limette"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "Würfel"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "EL",
+       "zutat": "Zucker",
+       "hinweis": "braun"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Ginger Ale",
+       "hinweis": "nach Belieben"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Das Limettenstück samt Schale ins Glas legen, braunen Zucker darauf und kräftig quetschen.",
+    "Eis einfüllen und mit Ginger Ale aufgießen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Caipirinha (alkoholfrei)“ von Classic-Koch, chefkoch.de/rezepte/1761071285775132. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1761071285775132/Caipirinha-alkoholfrei.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "caipirinha-bowle-free",
+   "titel": "Caipirinha - Bowle free",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei",
+    "Bowlen"
+   ],
+   "gericht": "Virgin Caipirinha",
+   "favorit": 1,
+   "beschreibung": "Alkoholfreie Caipirinha-Bowle mit Limetten, braunem Zucker, Ginger Ale und Mineralwasser.",
+   "portionen": 1,
+   "einheitPortion": "Bowle",
+   "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "bowle",
+    "limette",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 10.0,
+       "einheit": "",
+       "zutat": "Limette",
+       "hinweis": "unbehandelt, heiß gewaschen"
+      },
+      {
+       "menge": 80.0,
+       "einheit": "g",
+       "zutat": "Rohrzucker",
+       "hinweis": "brauner"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Flasche",
+       "zutat": "Ginger Ale"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Flasche",
+       "zutat": "Mineralwasser"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "gestoßenes oder Eiswürfel"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Sechs Limetten auspressen, die übrigen vier samt Schale in Viertel schneiden.",
+    "Saft, Viertel und braunen Zucker im Bowlegefäß verrühren und mehrere Stunden durchziehen lassen.",
+    "Erst beim Servieren Ginger Ale und Sprudel angießen; in Gläsern mit viel Eis ausschenken."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Caipirinha - Bowle free“ von pasta-fan, chefkoch.de/rezepte/1181121224223512. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 83,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1181121224223512/Caipirinha-Bowle-free.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 1,
+   "rubrik": "Alkoholfrei › Bowlen",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "caipirinha-bowle",
    "titel": "Caipirinha-Bowle",
    "kapitel": "Drinks",
@@ -1836,9 +2871,166 @@
    "art": "rezept",
    "gericht": "Caipirinha-Bowle",
    "gerichtN": 1,
-   "rs": 2,
+   "rs": 3,
    "rubrik": "Alkoholhaltig › Bowlen",
    "herkunft": "Chefkoch"
+  },
+  {
+   "id": "caipirinha",
+   "titel": "Caipirinha",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Caipirinha",
+   "favorit": 3,
+   "beschreibung": "Caipirinha-Variante mit Ginger Ale statt Cachaça – mild und erfrischend.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "limette",
+    "ginger ale"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Limette"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "EL",
+       "zutat": "Rohrzucker",
+       "hinweis": "brauner"
+      },
+      {
+       "menge": 5.0,
+       "einheit": "cl",
+       "zutat": "Ginger Ale"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "gestoßenes"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Die Limette heiß abwaschen, in Viertel teilen und den Saft ins Glas drücken; die Stücke gleich mit hinein.",
+    "Braunen Zucker daraufgeben und alles mit dem Stößel quetschen.",
+    "Ginger Ale angießen, mit zerstoßenem Eis auffüllen und mit zwei kurzen Halmen servieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Caipirinha“ von Sibelia8, chefkoch.de/rezepte/1155901221811881. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 25,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1155901221811881/Caipirinha.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "cranberry-negroni-alkoholfrei",
+   "titel": "Cranberry Negroni (alkoholfrei)",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Negroni alkoholfrei",
+   "favorit": 1,
+   "beschreibung": "Herb-fruchtiger Aperitif ohne Alkohol: Cranberry, Limette, ein Hauch Zimt und alkoholfreier Bitter.",
+   "portionen": 2,
+   "einheitPortion": "Gläser",
+   "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "cranberry",
+    "aperitif",
+    "festtag"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 120.0,
+       "einheit": "ml",
+       "zutat": "Cranberrysaft"
+      },
+      {
+       "menge": 30.0,
+       "einheit": "ml",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "TL",
+       "zutat": "Agavendicksaft"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "Zimt"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      },
+      {
+       "menge": 200.0,
+       "einheit": "ml",
+       "zutat": "alkoholfreier Bitter-Aperitiv",
+       "hinweis": "z.B. Sanbitter"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Cranberry-Spieße zum Garnieren"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salbei zum Garnieren"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Cranberry- und Limettensaft mit Agavendicksaft, Zimt und zwei Eiswürfeln im Shaker gut schütteln.",
+    "Zwei Gläser mit Eis füllen und den Mix aufteilen.",
+    "Mit dem alkoholfreien Bitter auffüllen, mit Cranberries und einem Salbeiblatt garnieren."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von lecker.de: „Cranberry Negroni (alkoholfrei)“, https://www.lecker.de/cranberry-negroni-alkoholfrei-133328.html. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 1,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Sonstige"
   },
   {
    "id": "cremiger-nudelauflauf-mit-tomaten-und-mozzarella",
@@ -2081,7 +3273,146 @@
    "favorit": 1,
    "art": "rezept",
    "gerichtN": 1,
-   "rs": 1,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "dark-and-stormy-2",
+   "titel": "Dark and Stormy",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Dark and Stormy",
+   "favorit": 1,
+   "beschreibung": "Brauner Rum, der über Ginger Beer und Limette schwebt – ein Highball mit Farbverlauf.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "rum",
+    "ingwer"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 6.0,
+       "einheit": "cl",
+       "zutat": "brauner Rum",
+       "hinweis": "z. B. Goslings Black Seal Rum"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Limettensaft",
+       "hinweis": "frisch gepresst"
+      },
+      {
+       "menge": 15.0,
+       "einheit": "cl",
+       "zutat": "Ginger Beer",
+       "hinweis": "als Filler"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ein Highballglas mit Eis füllen, Limettensaft und Ginger Beer hineingeben.",
+    "Den braunen Rum langsam über einen Löffelrücken obenauf laufen lassen, damit er eine dunkle Schicht bildet.",
+    "Nach Wunsch mit einer Limettenscheibe servieren."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Dark and Stormy“, https://www.maltwhisky.de/dark-and-stormy/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
+  },
+  {
+   "id": "dark-and-stormy",
+   "titel": "Dark and Stormy",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Dark and Stormy",
+   "favorit": 2,
+   "beschreibung": "Dark and Stormy mit dunklem Rum als Haube über Ginger Beer und Limette.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "rum",
+    "ingwer"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 10.0,
+       "einheit": "cl",
+       "zutat": "Ginger Beer",
+       "hinweis": "z. B. Spicy Ginger von T. Henry"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Rum",
+       "hinweis": "dunkler"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "cl",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel",
+       "hinweis": "nach Belieben"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Glas mit Eis füllen, erst Limettensaft, dann Ginger Beer hineingießen.",
+    "Den Rum vorsichtig darübergießen, sodass er oben eine dunkle Schicht bildet.",
+    "Mit Strohhalm servieren und erst vor dem Trinken umrühren."
+   ],
+   "tipps": [
+    "Ginger Beer ist alkoholfrei, schmeckt aber deutlich schärfer nach Ingwer als Ginger Ale."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Dark and Stormy“ von dodith, chefkoch.de/rezepte/3174811472494273. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 3,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3174811472494273/Dark-and-Stormy.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
@@ -3031,6 +4362,283 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "driver-sunrise",
+   "titel": "Driver Sunrise",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Sunrise",
+   "favorit": 2,
+   "beschreibung": "Fahrertauglicher Sunrise aus Orange, Mango und Zitrone mit Blutorangensirup.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "mango",
+    "orange",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel",
+       "hinweis": "einige"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "cl",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 7.0,
+       "einheit": "cl",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": 7.0,
+       "einheit": "cl",
+       "zutat": "Mangosaft"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Blutorangensirup"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Säfte mit Eis etwa 30 Sekunden schütteln.",
+    "In ein Weißweinglas mit drei Eiswürfeln abseihen.",
+    "Den Blutorangensirup kreisend hineingießen, sodass ein Farbverlauf entsteht."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Driver Sunrise“ von NatuerlichLecker, chefkoch.de/rezepte/3162401470724215. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 3,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3162401470724215/Driver-Sunrise.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "erdbeer-margarita",
+   "titel": "Erdbeer-Margarita",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Margarita",
+   "favorit": 1,
+   "beschreibung": "Erdbeer-Margarita mit frischen Erdbeeren, Tequila, Orangenlikör und Zuckerrand.",
+   "portionen": 2,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "tequila",
+    "erdbeeren",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Cointreau"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Tequila",
+       "hinweis": "weiß"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Erdbeersirup"
+      },
+      {
+       "menge": 6.0,
+       "einheit": "",
+       "zutat": "Erdbeeren"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Zitrone",
+       "hinweis": "geviertelt"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel",
+       "hinweis": "nach Belieben"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Glasränder mit einem Zitronenviertel anfeuchten und in Zucker tupfen.",
+    "Alle flüssigen Zutaten, die Erdbeeren und vier Eiswürfel im Mixer fein mixen.",
+    "Mit etwas Eis im Shaker noch einmal kräftig schütteln und in die Gläser gießen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Erdbeer-Margarita“ von Sofi, chefkoch.de/rezepte/25751006176638. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 53,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/25751006176638/Erdbeer-Margarita.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "erdbeer-mojito",
+   "titel": "Erdbeer-Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Passion Fruit Mojito",
+   "favorit": 2,
+   "beschreibung": "Fruchtiger Mojito mit pürierten Erdbeeren, Minze, Limette, Rum und Zitronenlimonade.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "rum",
+    "erdbeeren",
+    "minze"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 2.0,
+       "einheit": "Handvoll",
+       "zutat": "Erdbeeren"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "Blätter",
+       "zutat": "Minze"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "cl",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "TL",
+       "zutat": "Zucker",
+       "hinweis": "weißer"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "TL",
+       "zutat": "Zucker",
+       "hinweis": "braun"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "cl",
+       "zutat": "Rum",
+       "hinweis": "weißer (Bacardi)"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "Crushed Ice"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Stängel",
+       "zutat": "Minze"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Sprite",
+       "hinweis": "nach Belieben"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Zwei Handvoll Erdbeeren pürieren und ins Glas geben.",
+    "Zucker, Minzblätter und Limettensaft unterrühren, dann den Rum dazugeben.",
+    "Das Glas zu etwa einem Drittel mit Crushed Ice füllen, mit Zitronenlimonade auffüllen und mit Minze garnieren."
+   ],
+   "varianten": [
+    "Ohne Rum auch für Kinder geeignet."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Erdbeer-Mojito“, chefkoch.de/rezepte/2571551402648710. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 10,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2571551402648710/Erdbeer-Mojito.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 4,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "erdbeer-tiramisu",
    "titel": "Erdbeer-Tiramisu",
    "kapitel": "Desserts",
@@ -3232,7 +4840,7 @@
    "art": "rezept",
    "gericht": "Erdbeerlimes",
    "gerichtN": 1,
-   "rs": 3,
+   "rs": 4,
    "rubrik": "Alkoholhaltig › Liköre",
    "herkunft": "Chefkoch"
   },
@@ -4936,6 +6544,442 @@
    "gerichtN": 5,
    "rs": 0,
    "rubrik": "Rind › Braten",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "gin-fizz-2",
+   "titel": "Gin Fizz",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Gin Fizz",
+   "favorit": 1,
+   "beschreibung": "Gin Fizz im Original: Gin, Zitrone und Zuckersirup, mit Soda aufgefüllt.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "gin",
+    "zitrone"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 6.0,
+       "einheit": "Würfel",
+       "zutat": "Eis"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Läuterzucker",
+       "hinweis": "Zuckersirup"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Gin"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Mineralwasser"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Gin, Zuckersirup und Zitronensaft mit Eis kurz schütteln.",
+    "In ein Longdrinkglas gießen, bis oben mit Sodawasser auffüllen und umrühren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Gin Fizz“ von simone2, chefkoch.de/rezepte/620281162282043. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 15,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/620281162282043/Gin-Fizz.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "gin-fizz",
+   "titel": "Gin Fizz",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Gin Fizz",
+   "favorit": 2,
+   "beschreibung": "Lang geschüttelter Gin Fizz für einen besonders kalten, schaumigen Drink.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "gin",
+    "zitrone"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 5.0,
+       "einheit": "cl",
+       "zutat": "Gin"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "cl",
+       "zutat": "Zitronensaft",
+       "hinweis": "frisch gepresst"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Zucker",
+       "hinweis": "Sirup"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Mineralwasser",
+       "hinweis": "spritzig"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Gin, frischen Zitronensaft und Zuckersirup mit 4–5 Eiswürfeln 1–2 Minuten kräftig schütteln (ein Tuch um den Metallshaker schützt die Finger).",
+    "Ein Longdrinkglas (ca. 200 ml) mit frischem Eis füllen und den Drink daraufseihen.",
+    "Mit kaltem Sprudel auffüllen und mit Trinkhalm servieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Gin Fizz“ von sonjagelb, chefkoch.de/rezepte/383661124898874. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 5,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/383661124898874/Gin-Fizz.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "gin-tonic-2",
+   "titel": "Gin Tonic",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Gin Tonic",
+   "favorit": 2,
+   "beschreibung": "Der schlichte Gin Tonic: Gin, Tonic Water, Eis und eine Zitronenscheibe.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "gin",
+    "tonic"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 6.0,
+       "einheit": "cl",
+       "zutat": "Gin",
+       "hinweis": "oder ein Dry Gin"
+      },
+      {
+       "menge": 12.0,
+       "einheit": "cl",
+       "zutat": "Tonic Water",
+       "hinweis": "zum Aufgießen"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Zitronenscheibe",
+       "hinweis": "als Garnitur"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ein Highballglas mit Eis füllen und den Gin hineingeben.",
+    "Tonic angießen und einmal behutsam umrühren.",
+    "Nach Wunsch mit einer Zitronenscheibe servieren."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Gin Tonic“, https://www.maltwhisky.de/gin-tonic/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
+  },
+  {
+   "id": "gin-tonic-gurke-a-la-julienne",
+   "titel": "Gin Tonic Gurke à la Julienne",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Le Gurk",
+   "favorit": 1,
+   "beschreibung": "Gin Tonic mit feinen Gurkenstiften.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "gin",
+    "gurke",
+    "tonic"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Gin"
+      },
+      {
+       "menge": 8.0,
+       "einheit": "cl",
+       "zutat": "Tonic Water"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "Scheibe",
+       "zutat": "Gurke"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Zwei schräge, etwa 6 mm dicke Gurkenscheiben in ebenso dicke Stifte schneiden.",
+    "Mit drei Eiswürfeln ins Glas geben.",
+    "Eiskalten Gin und kaltes Tonic Water dazugießen (Verhältnis 1:1 bis 1:3)."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Gin Tonic Gurke à la Julienne“ von philoup, chefkoch.de/rezepte/2685441421178423. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2685441421178423/Gin-Tonic-Gurke-a-la-Julienne.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "gin-tonic-meets-grenadine",
+   "titel": "Gin Tonic meets Grenadine",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Gin Tonic",
+   "favorit": 3,
+   "beschreibung": "Gin Tonic mit rotem Grenadine-Boden – reicht für sechs Gläser.",
+   "portionen": 6,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "gin",
+    "tonic",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 1.0,
+       "einheit": "Flasche",
+       "zutat": "Tonic Water",
+       "hinweis": "0,75 (Schweppes)"
+      },
+      {
+       "menge": 20.0,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Flasche",
+       "zutat": "Gin",
+       "hinweis": "hochwertiger (0,75 l Flasche)"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Fläschchen",
+       "zutat": "Grenadine"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Drei Eiswürfel in jedes Glas legen.",
+    "Pro Glas rund 3 cl Grenadine und 3 cl Gin dazugießen.",
+    "Mit Tonic Water auffüllen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Gin Tonic meets Grenadine“ von Eisenhannes, chefkoch.de/rezepte/3144261468166977. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3144261468166977/Gin-Tonic-meets-Grenadine.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "gin-tonic",
+   "titel": "Gin Tonic",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Gin Tonic",
+   "favorit": 1,
+   "beschreibung": "Gin Tonic mit Limette und einer Prise Salz.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "gin",
+    "tonic"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 5.0,
+       "einheit": "cl",
+       "zutat": "Gin"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Limette"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Prise",
+       "zutat": "Salz",
+       "hinweis": "kleine Prise"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "Würfel",
+       "zutat": "Eis"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Tonic Water",
+       "hinweis": "nach Belieben"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Eis und eine kleine Prise Salz in ein großes Glas geben.",
+    "Limette vierteln, die Viertel leicht ausdrücken und hineinlegen.",
+    "Gin angießen und mit Tonic auffüllen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Gin Tonic“ von antjet2000, chefkoch.de/rezepte/620441162298092. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 24,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/620441162298092/Gin-Tonic.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
   {
@@ -7506,6 +9550,93 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "himbeer-mojito",
+   "titel": "Himbeer-Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Passion Fruit Mojito",
+   "beschreibung": "Himbeer-Mojito für zwei mit TK-Himbeeren, Limette, Minze und weißem Rum.",
+   "portionen": 2,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "rum",
+    "himbeeren",
+    "minze"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Limette"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "TL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Handvoll",
+       "zutat": "Himbeeren",
+       "hinweis": "TK"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Rum",
+       "hinweis": "nach Belieben; weißer"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "Zweig",
+       "zutat": "Minze"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel",
+       "hinweis": "nach Belieben"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Die Limette achteln, auf zwei Gläser verteilen, je 2 TL Zucker dazugeben und den Saft herausdrücken.",
+    "Je einen Minzzweig zwischen den Fingern andrehen, bis er aufreißt, und ins Glas geben.",
+    "Himbeeren und nach Wunsch Eis dazugeben, mit Rum auffüllen und umrühren; angetaute Himbeeren leicht zerdrücken, bis der Drink rot wird."
+   ],
+   "varianten": [
+    "Alkoholfrei: Rum durch Zitronenlimonade ersetzen und den Zucker weglassen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Himbeer-Mojito“ von Caröchen, chefkoch.de/rezepte/2588431406280788. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.0,
+    "stimmen": 20,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2588431406280788/Himbeer-Mojito.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 4,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "hirsch-schmorbraten",
    "titel": "Hirsch - Schmorbraten",
    "kapitel": "Fleisch",
@@ -7660,6 +9791,166 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "ipanema-2",
+   "titel": "Ipanema",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Ipanema",
+   "favorit": 2,
+   "beschreibung": "Alkoholfreier Klassiker mit zerdrückter Limette, Rohrzucker, Maracuja und Ginger Ale.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "maracuja",
+    "limette",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 0.5,
+       "einheit": "",
+       "zutat": "Limette"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "Spritzer",
+       "zutat": "Limettensaft",
+       "hinweis": "oder Limettensirup"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Maracujasaft"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "zerkleinert"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Ginger Ale"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "TL",
+       "zutat": "Rohrzucker"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Die halbe Limette achteln und mit dem Rohrzucker im Glas kräftig andrücken.",
+    "Maracujasaft und einen Spritzer Limettensaft dazugeben.",
+    "Mit zerstoßenem Eis füllen, mit Ginger Ale auffüllen und durchrühren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Ipanema“ von Okapi, chefkoch.de/rezepte/471251140702692. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 100,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/471251140702692/Ipanema.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "ipanema-bowle",
+   "titel": "Ipanema-Bowle",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei",
+    "Bowlen"
+   ],
+   "gericht": "Ipanema",
+   "favorit": 3,
+   "beschreibung": "Ipanema als Bowle für sechs: Limettensaft, Maracuja, Früchte und viel Ginger Ale.",
+   "portionen": 6,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 20,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "bowle",
+    "maracuja",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 500.0,
+       "einheit": "ml",
+       "zutat": "Maracujasaft",
+       "hinweis": "oder ähnliche Säfte"
+      },
+      {
+       "menge": 6.0,
+       "einheit": "",
+       "zutat": "Limette"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "Liter",
+       "zutat": "Ginger Ale"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Obst",
+       "hinweis": "nach Belieben"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Den Saft aller Limetten in das Bowlegefäß pressen.",
+    "Früchte nach Geschmack – etwa Orange, Ananas, Melone, Kiwi oder Trauben – in mundgerechte Stücke schneiden und hineingeben.",
+    "Maracujasaft angießen und zuletzt eiskaltes Ginger Ale dazugeben; es schäumt kräftig auf."
+   ],
+   "tipps": [
+    "Wer es süßer mag, schmeckt mit etwas Rohrzucker ab. Crushed Ice lieber weglassen, wenn viele Früchte in der Bowle sind."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Ipanema-Bowle“ von cryingsparrow, chefkoch.de/rezepte/1040671209110651. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 37,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1040671209110651/Ipanema-Bowle.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 1,
+   "rubrik": "Alkoholfrei › Bowlen",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "ipanema",
    "titel": "Ipanema",
    "kapitel": "Drinks",
@@ -7747,7 +10038,7 @@
    "gericht": "Ipanema",
    "favorit": 1,
    "art": "rezept",
-   "gerichtN": 1,
+   "gerichtN": 3,
    "rs": 0,
    "rubrik": "Alkoholfrei",
    "herkunft": "Chefkoch"
@@ -9388,6 +11679,82 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "lagerita-cocktail",
+   "titel": "Lagerita Cocktail",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Lagerita",
+   "favorit": 1,
+   "beschreibung": "Margarita trifft Bier: Tequila, Orangenlikör und Limette, mit hellem Lager aufgefüllt.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "tequila",
+    "bier",
+    "party"
+   ],
+   "allergene": [
+    "Gluten"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 6.0,
+       "einheit": "cl",
+       "zutat": "Tequila",
+       "hinweis": "weiß"
+      },
+      {
+       "menge": 2.25,
+       "einheit": "cl",
+       "zutat": "Cointreau"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "cl",
+       "zutat": "Limettensaft",
+       "hinweis": "frisch gepresst"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Bier",
+       "hinweis": "zum Aufgießen (z. B. Helles Lager)"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Meersalz",
+       "hinweis": "für Salzrand (optional)"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Tequila, Orangenlikör und Limettensaft mit Eis 15–20 Sekunden schütteln.",
+    "In ein Highballglas mit Eis abseihen und mit hellem Bier auffüllen.",
+    "Nach Wunsch mit Salzrand und Limettenscheibe servieren."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Lagerita Cocktail“, https://www.maltwhisky.de/lagerita-cocktail/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
+  },
+  {
    "id": "lasagne-bolognese",
    "titel": "Lasagne Bolognese",
    "kapitel": "Aufläufe",
@@ -9762,6 +12129,78 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "le-gurk-cocktail",
+   "titel": "Le Gurk Cocktail",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Le Gurk",
+   "favorit": 2,
+   "beschreibung": "Frischer Gin-Cocktail mit Gurke, Apfelsaft, Zitrone und Holunderblüte.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 4,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "gin",
+    "gurke",
+    "holunder"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Gin"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Apfelsaft",
+       "hinweis": "naturtrüb"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Zitronensaft",
+       "hinweis": "frisch gepresst"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Holunderblütensirup"
+      },
+      {
+       "menge": 0.125,
+       "einheit": "",
+       "zutat": "Salatgurke"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Gin, Apfelsaft, Zitronensaft und Holunderblütensirup in den Shaker geben, das Gurkenstück leicht andrücken.",
+    "Mit Eis auffüllen und 15–20 Sekunden kräftig schütteln.",
+    "Durch ein Barsieb auf Eis ins Longdrinkglas abseihen und mit einem Gurkenschnitz servieren."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Le Gurk Cocktail“, https://www.maltwhisky.de/le-gurk-cocktail/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
+  },
+  {
    "id": "leckeres-salatdressing-fuer-alle-blattsalate",
    "titel": "Leckeres Salatdressing für alle Blattsalate",
    "kapitel": "Dips, Dressings und Soßen",
@@ -9876,6 +12315,103 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "long-island-ice-tea-auf-der-basis-der-originalversion",
+   "titel": "Long Island Ice Tea - auf der Basis der Originalversion",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Long Island Iced Tea",
+   "favorit": 2,
+   "beschreibung": "Long Island Ice Tea mit Rum, Wodka, Gin, Triple Sec, Zitrone und Orangensaft.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "rum",
+    "wodka",
+    "gin",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Rum",
+       "hinweis": "weiß"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Wodka"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Gin"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "cl",
+       "zutat": "Triple Sec"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "cl",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Cola"
+      },
+      {
+       "menge": null,
+       "einheit": "Würfel",
+       "zutat": "Eis",
+       "hinweis": "nach Bedarf"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Alle Zutaten außer der Cola mit Eis im Shaker gut schütteln.",
+    "In ein großes Glas (0,5 l) abseihen, mit Cola auffüllen und Crushed Ice dazugeben."
+   ],
+   "varianten": [
+    "Mit dem Saft einer halben Limette statt Zitrone schmeckt er weicher und näher am Original."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Long Island Ice Tea - auf der Basis der Originalversion“ von szink, chefkoch.de/rezepte/471131140679185. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 6,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/471131140679185/Long-Island-Ice-Tea-auf-der-Basis-der-Originalversion.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "long-island-ice-tea",
    "titel": "Long Island Ice Tea",
    "kapitel": "Drinks",
@@ -9977,8 +12513,659 @@
    "gericht": "Long Island Iced Tea",
    "favorit": 1,
    "art": "rezept",
-   "gerichtN": 1,
-   "rs": 1,
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "long-island-iced-tea",
+   "titel": "Long Island Iced Tea",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Long Island Iced Tea",
+   "favorit": 3,
+   "beschreibung": "Long Island Iced Tea mit zerstoßener Limette, Rohrzucker und vier Spirituosen.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "wodka",
+    "rum",
+    "tequila",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Limette"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "TL",
+       "zutat": "Rohrzucker"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Wodka",
+       "hinweis": "z. B Absolut"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Rum",
+       "hinweis": "weißer (z. B Havana Club)"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Tequila",
+       "hinweis": "z. B Sierra Tequila"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Cointreau"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Cola",
+       "hinweis": "etwas"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "nach Belieben; Crushed Ice"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Die Limette achteln, drei Viertel davon mit dem Rohrzucker in einem großen Glas zerstoßen.",
+    "Wodka, Rum, Tequila, Orangenlikör und Orangensaft dazugeben.",
+    "Ein bis zwei Hände Crushed Ice hinzufügen, mit Cola auffüllen und umrühren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Long Island Iced Tea“ von BobderBär, chefkoch.de/rezepte/2559691400623771. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 2,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2559691400623771/Long-Island-Iced-Tea.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "mai-tai-2",
+   "titel": "Mai Tai",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Mai Tai",
+   "favorit": 3,
+   "beschreibung": "Mai Tai mit ausgepresster Limette, Rum, Orangenlikör, Zucker- und Mandelsirup.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "rum",
+    "mandel"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 6.0,
+       "einheit": "cl",
+       "zutat": "Rum",
+       "hinweis": "Havana Club, 3 oder 7 Jahre"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Limette"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "cl",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "cl",
+       "zutat": "Sirup",
+       "hinweis": "Zuckersirup"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "cl",
+       "zutat": "Sirup",
+       "hinweis": "Mandelsirup"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Cointreau"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "in Würfeln"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ein Glas halb mit grob zerschlagenem Eis füllen.",
+    "Die Limette in Viertel teilen, Saft ins Glas drücken und die Stücke hineinlegen.",
+    "Die übrigen Zutaten mit Eis kräftig schütteln, durch ein Barsieb ins Glas gießen, umrühren und nach Wunsch mit Ananas, Kirsche und Minze garnieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mai Tai“ von ronomu, chefkoch.de/rezepte/59731021882324. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 28,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/59731021882324/Mai-Tai.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "mai-tai-soretha",
+   "titel": "Mai Tai Soretha",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Mai Tai",
+   "favorit": 1,
+   "beschreibung": "Fruchtiger Mai Tai für zwei mit zwei Rumsorten, Amaretto, Sirupen und Multivitaminsaft.",
+   "portionen": 2,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "rum",
+    "amaretto",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "brauner Rum"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "weißer Rum"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Amaretto"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Cointreau"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Mandelsirup"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Rohrzuckersirup"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Limettensirup"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 200.0,
+       "einheit": "ml",
+       "zutat": "Saft",
+       "hinweis": "Hohes C \"Mildes Frühstück\""
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Grenadine"
+      },
+      {
+       "menge": 8.0,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Alle Zutaten mit einigen Eiswürfeln in den Shaker geben.",
+    "Etwa 20 Sekunden kräftig schütteln.",
+    "In Cocktailgläser gießen und mit Ananas oder anderem Obst garnieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mai Tai Soretha“ von Kosubek, chefkoch.de/rezepte/3878591590169701. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 8,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3878591590169701/Mai-Tai-Soretha.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "mai-tai",
+   "titel": "Mai Tai",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Mai Tai",
+   "favorit": 2,
+   "beschreibung": "Mai Tai mit braunem Rum, Orangenlikör, Limette und Mandelsirup auf Crushed Ice.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "rum",
+    "mandel"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Crushed Ice"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      },
+      {
+       "menge": 6.0,
+       "einheit": "cl",
+       "zutat": "Rum",
+       "hinweis": "braun"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "cl",
+       "zutat": "Cointreau"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "cl",
+       "zutat": "Mandelsirup"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "cl",
+       "zutat": "Zuckersirup"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Zweig",
+       "zutat": "Minze"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Einen Tumbler mit Crushed Ice füllen und beiseitestellen.",
+    "Rum, Orangenlikör, Limettensaft, Mandel- und Zuckersirup mit Eiswürfeln im Shaker gut schütteln.",
+    "Auf das Crushed Ice abseihen und mit einem Minzzweig garnieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mai Tai“ von NatuerlichLecker, chefkoch.de/rezepte/3140671467622815. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 5,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3140671467622815/Mai-Tai.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "mango-margarita-on-the-rocks",
+   "titel": "Mango-Margarita on the Rocks",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Margarita",
+   "favorit": 2,
+   "beschreibung": "Mango-Margarita auf Eis mit Salzrand.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "tequila",
+    "mango"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 45.0,
+       "einheit": "ml",
+       "zutat": "Tequila",
+       "hinweis": "weißer"
+      },
+      {
+       "menge": 15.0,
+       "einheit": "ml",
+       "zutat": "Triple Sec"
+      },
+      {
+       "menge": 125.0,
+       "einheit": "ml",
+       "zutat": "Mangosaft"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "",
+       "zutat": "Limette",
+       "hinweis": "den Saft davon"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel",
+       "hinweis": "einige"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Salz",
+       "hinweis": "etwas; Margarita Salz"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Das Glas im Gefrierfach vorkühlen.",
+    "Tequila, Triple Sec, Mango- und Limettensaft mit Eis kräftig schütteln.",
+    "Den Glasrand mit der ausgedrückten Limette anfeuchten und in Salz tauchen, den Drink hineinseihen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mango-Margarita on the Rocks“ von Watzfrau, chefkoch.de/rezepte/3669851552702121. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 5,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3669851552702121/Mango-Margarita-on-the-Rocks.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "mango-mojito-alkoholfrei",
+   "titel": "Mango-Mojito (alkoholfrei)",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Virgin Mojito",
+   "favorit": 2,
+   "beschreibung": "Fruchtiger Mojito ohne Alkohol: Mango, Limette und Minze püriert und mit Sprudel aufgegossen.",
+   "portionen": 2,
+   "einheitPortion": "Gläser",
+   "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "mango",
+    "minze",
+    "sommer"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "reife Mango"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Limette"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Bund",
+       "zutat": "frische Minze"
+      },
+      {
+       "menge": 500.0,
+       "einheit": "ml",
+       "zutat": "Mineralwasser"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Mango schälen und das Fruchtfleisch vom Stein lösen; die Limette auspressen.",
+    "Mango, Limettensaft und etwa 12 Minzblätter im Mixer fein pürieren.",
+    "Das Püree auf zwei Gläser verteilen, je ca. 200 ml kaltes Mineralwasser aufgießen, Eiswürfel und einen Minzzweig dazugeben."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von lecker.de: „Mango-Mojito (alkoholfrei)“, https://www.lecker.de/mango-mojito-alkoholfrei-79439.html. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Sonstige"
+  },
+  {
+   "id": "maracuja-mojito",
+   "titel": "Maracuja Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Passion Fruit Mojito",
+   "favorit": 3,
+   "beschreibung": "Maracuja-Mojito mit frischer Passionsfrucht, Limette, Minze und weißem Rum.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "rum",
+    "maracuja",
+    "minze"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 6.0,
+       "einheit": "Blätter",
+       "zutat": "Minze"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "",
+       "zutat": "Limette",
+       "hinweis": "Saft davon"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "",
+       "zutat": "Limette",
+       "hinweis": "2 kleine Stücke davon"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "TL",
+       "zutat": "Rohrzucker",
+       "hinweis": "braun; gehäuft"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Rum",
+       "hinweis": "weiß"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Maracuja",
+       "hinweis": "reif"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Mineralwasser",
+       "hinweis": "zum Aufüllen"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Minze",
+       "hinweis": "zum Garnieren"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Minzblätter, den Saft einer halben Limette, zwei Limettenstücke und Rohrzucker im Glas kräftig quetschen.",
+    "Maracuja halbieren, Kerne und Fruchtfleisch herauslöffeln und mit dem Rum zugeben.",
+    "6–8 Eiswürfel hineingeben, mit Sprudel aufgießen und mit Minze garnieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Maracuja Mojito“ von Kirschkuchen89, chefkoch.de/rezepte/2402401379666694. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2402401379666694/Maracuja-Mojito.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 4,
+   "rs": 2,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
@@ -10792,6 +13979,445 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "mojito-2",
+   "titel": "Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Klassischer Mojito",
+   "favorit": 2,
+   "beschreibung": "Mojito mit Rohrzucker und Zuckersirup, großen Eiswürfeln und Minze.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "rum",
+    "minze",
+    "limette"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Minze",
+       "hinweis": "mehrere Stängel"
+      },
+      {
+       "menge": 5.0,
+       "einheit": "cl",
+       "zutat": "Rum",
+       "hinweis": "Havana Club, 3 jährig"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "TL",
+       "zutat": "Rohrzucker",
+       "hinweis": "braun; gehäuft"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "TL",
+       "zutat": "Zuckersirup"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel",
+       "hinweis": "möglichst große"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Mineralwasser",
+       "hinweis": "mit Kohlensäure"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Einen Minzstängel für die Deko beiseitelegen, die restliche Minze in einem 300-ml-Glas leicht andrücken.",
+    "Rohrzucker und Zuckersirup dazugeben und das Glas mit Eis füllen.",
+    "Limettensaft und Rum darübergießen, mit Mineralwasser auffüllen und mit dem Minzstängel servieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mojito“ von floridalady87, chefkoch.de/rezepte/2126521342101729. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 11,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2126521342101729/Mojito.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "mojito",
+   "titel": "Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Klassischer Mojito",
+   "favorit": 1,
+   "beschreibung": "Mojito nach kubanischer Art: Limette, Minze, heller Rohrzucker, weißer Rum und Sprudel.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "rum",
+    "minze",
+    "limette",
+    "sommer"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 0.5,
+       "einheit": "",
+       "zutat": "Limette",
+       "hinweis": "in 4 Stücke geschnitten"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Zweig",
+       "zutat": "Pfefferminze"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "EL",
+       "zutat": "Rohrzucker",
+       "hinweis": "heller"
+      },
+      {
+       "menge": 6.0,
+       "einheit": "cl",
+       "zutat": "weißer Rum"
+      },
+      {
+       "menge": 6.0,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      },
+      {
+       "menge": 300.0,
+       "einheit": "ml",
+       "zutat": "Mineralwasser mit Kohlensäure"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Heller Rohrzucker (ein gehäufter EL), die Limettenstücke und ein kleiner Minzzweig kommen zusammen ins Glas und werden kräftig zerstampft.",
+    "4–6 cl weißen Rum angießen und rühren, bis der Zucker verschwunden ist.",
+    "Einige Eiswürfel (kein Crushed Ice) dazugeben und mit Mineralwasser auffüllen."
+   ],
+   "tipps": [
+    "Den Rum vorsichtig dosieren: Man schmeckt ihn kaum, merkt ihn aber."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mojito“, chefkoch.de/rezepte/1163331222441467. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 58,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1163331222441467/Mojito.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "moscow-mule-2",
+   "titel": "Moscow Mule",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Moscow Mule",
+   "favorit": 2,
+   "beschreibung": "Moscow Mule für vier mit Ginger Ale, Gurke und Limette – milder als das Original.",
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "wodka",
+    "ingwer",
+    "gurke",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 16.0,
+       "einheit": "cl",
+       "zutat": "Wodka"
+      },
+      {
+       "menge": 800.0,
+       "einheit": "ml",
+       "zutat": "Ginger Ale"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "",
+       "zutat": "Salatgurke"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Stängel",
+       "zutat": "Minze",
+       "hinweis": "oder Zitronenmelisse"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Limette",
+       "hinweis": "in Scheiben"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Limettensaft",
+       "hinweis": "evtl."
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Gurke waschen (nach Wunsch streifig schälen) und in Scheiben oder lange Stifte schneiden.",
+    "Gläser mit Eis füllen, je 4 cl Wodka hineingeben und jeweils 200 ml Ginger Ale angießen.",
+    "Gurke und eine Limettenscheibe dazugeben, mit Minze garnieren; wer mag, gibt etwas Limettensaft dazu."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Moscow Mule“ von jodka_sour, chefkoch.de/rezepte/2535071397144231. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 33,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2535071397144231/Moscow-Mule.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "moscow-mule",
+   "titel": "Moscow Mule",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Moscow Mule",
+   "favorit": 1,
+   "beschreibung": "Moscow Mule mit zerdrückter Gurke, Wodka, Limette und Ginger Beer.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "wodka",
+    "ingwer",
+    "gurke"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Wodka"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Limettensaft",
+       "hinweis": "frisch gepresst"
+      },
+      {
+       "menge": 200.0,
+       "einheit": "ml",
+       "zutat": "Ginger Beer",
+       "hinweis": "oder Ginger Ale"
+      },
+      {
+       "menge": 6.0,
+       "einheit": "Scheibe",
+       "zutat": "Gurke"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Zweig",
+       "zutat": "Minze",
+       "hinweis": "zum Garnieren"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel",
+       "hinweis": "einige"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Vier Gurkenscheiben in einem Glas oder Kupferbecher zerstoßen.",
+    "Wodka, Limettensaft und frische Eiswürfel dazugeben.",
+    "Mit Ginger Beer auffüllen und mit Minze und den übrigen Gurkenscheiben garnieren."
+   ],
+   "tipps": [
+    "Mit Ginger Ale statt Ginger Beer wird er milder und weniger scharf."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Moscow Mule“ von OhCinderella, chefkoch.de/rezepte/2350401373802829. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 28,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2350401373802829/Moscow-Mule.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "mosquito",
+   "titel": "Mosquito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Virgin Mojito",
+   "favorit": 1,
+   "beschreibung": "Der alkoholfreie Mojito: Minze, Limette und Rohrzucker mit Crushed Ice und Ginger Ale.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "minze",
+    "limette",
+    "ginger ale",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 3.0,
+       "einheit": "Zweig",
+       "zutat": "Minze"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Limette"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "EL",
+       "zutat": "Rohrzucker"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "Crushed Ice"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Ginger Ale",
+       "hinweis": "nach Belieben"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Die Minzzweige ein paar Mal leicht anschlagen, damit sie duften, und in ein Glas (ca. 0,4 l) oder einen Shaker legen.",
+    "Limette in Achtel schneiden, Rohrzucker dazugeben und die Stücke sanft ausdrücken – nicht zu Brei stampfen.",
+    "Kurz durchschütteln, ins Glas geben, Crushed Ice einfüllen, Ginger Ale angießen und umrühren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mosquito“ von youarefucked, chefkoch.de/rezepte/1788751289138933. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 16,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1788751289138933/Mosquito.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "murmels-nudelsalat",
    "titel": "Murmels Nudelsalat",
    "kapitel": "Salat",
@@ -10933,6 +14559,163 @@
    "gerichtN": 4,
    "rs": 0,
    "rubrik": "Nudelsalate",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "negroni-2",
+   "titel": "Negroni",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Negroni",
+   "favorit": 1,
+   "beschreibung": "Negroni klassisch zu gleichen Teilen aus Gin, rotem Wermut und Campari.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "gin",
+    "campari",
+    "aperitif"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "cl",
+       "zutat": "Gin",
+       "hinweis": "London Dry Gin"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "cl",
+       "zutat": "Vermouth",
+       "hinweis": "sweet"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "cl",
+       "zutat": "Campari"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Orangenschale",
+       "hinweis": "nach Belieben; oder Zitronenschale, abgeschält"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Einen Tumbler mit Eis füllen, Gin, Wermut und Campari dazugeben und gut verrühren.",
+    "Ein Stück Orangen- oder Zitronenschale über dem Glas ausdrücken, hineingeben und noch einmal umrühren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Negroni“ von NatuerlichLecker, chefkoch.de/rezepte/3171411472021946. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 7,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3171411472021946/Negroni.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "negroni",
+   "titel": "Negroni",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Negroni",
+   "favorit": 2,
+   "beschreibung": "Kleiner Negroni aus je 2 cl Gin, Campari und rotem Wermut.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "gin",
+    "campari",
+    "aperitif"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Gin"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Campari"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Wermut",
+       "hinweis": "roter (Martini Rosso)"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Orange"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "etwas"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Gin, Campari und Wermut zu gleichen Teilen auf Eis ins Glas geben und sanft rühren.",
+    "Eine Orangenscheibe dazugeben."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Negroni“ von Cocktailqueen, chefkoch.de/rezepte/2597481408003993. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 2,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2597481408003993/Negroni.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
   {
@@ -12279,6 +16062,164 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "orange-splash-alkoholfrei",
+   "titel": "Orange Splash (alkoholfrei)",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Orange Splash",
+   "favorit": 1,
+   "beschreibung": "Spritziger alkoholfreier Mix aus Orange, Ananas und Zitrone mit Ginger Ale und Sprudel.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "orange",
+    "ginger ale",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 6.0,
+       "einheit": "cl",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Ananassaft"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Zitronensaft",
+       "hinweis": "frisch gepresst"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Ginger Ale"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Mineralwasser",
+       "hinweis": "nach Belieben; eiskalt, zum Auffüllen"
+      },
+      {
+       "menge": 7.0,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Zitrone",
+       "hinweis": "Scheibe"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Die drei Säfte mit vier Eiswürfeln etwa 15 Sekunden fest schütteln.",
+    "Durch ein Barsieb auf frische Eiswürfel ins Longdrinkglas gießen.",
+    "Mit Ginger Ale und kaltem Mineralwasser auffüllen und mit einer Zitronenscheibe servieren."
+   ],
+   "tipps": [
+    "Hübsch: eine Zitronenscheibe halb schälen, sodass ein Schalenstreifen als Spirale hängen bleibt, und an den Glasrand stecken."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Orange Splash (alkoholfrei)“ von lionqueen48, chefkoch.de/rezepte/1956171318339640. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 7,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1956171318339640/Orange-Splash-alkoholfrei.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 1,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "paloma-cocktail",
+   "titel": "Paloma Cocktail",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Paloma",
+   "favorit": 1,
+   "beschreibung": "Mexikanischer Longdrink aus Tequila, Limette und Grapefruitlimonade.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "tequila",
+    "grapefruit"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 6.0,
+       "einheit": "cl",
+       "zutat": "Tequila",
+       "hinweis": "weiß"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "cl",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Flasche",
+       "zutat": "Grapefruitlimonade"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Prise",
+       "zutat": "Meersalz",
+       "hinweis": "optional für einen Salzrand"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ein Longdrinkglas randvoll mit Eis füllen, Tequila und Limettensaft hineingeben.",
+    "Mit Grapefruitlimonade auffüllen und kurz verrühren.",
+    "Nach Wunsch mit Limettenscheibe und Salzrand servieren."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Paloma Cocktail“, https://www.maltwhisky.de/paloma-cocktail/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 1,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
+  },
+  {
    "id": "partysuppe-a-la-karin",
    "titel": "Partysuppe à la Karin",
    "kapitel": "Suppen",
@@ -12620,6 +16561,77 @@
    "rs": 1,
    "rubrik": "Partysuppen",
    "herkunft": "Chefkoch"
+  },
+  {
+   "id": "passion-fruit-mojito",
+   "titel": "Passion Fruit Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Passion Fruit Mojito",
+   "favorit": 1,
+   "beschreibung": "Mojito mit Passionsfrucht: Rum, Limette, Minze und Passionsfruchtpüree.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "rum",
+    "maracuja",
+    "minze"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 5.0,
+       "einheit": "cl",
+       "zutat": "weißer Rum"
+      },
+      {
+       "menge": 2.5,
+       "einheit": "cl",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 2.5,
+       "einheit": "",
+       "zutat": "Passionsfruchtpüree"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Minze"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Sodawasser",
+       "hinweis": "zum Aufgießen"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Minzblätter, Limettensaft und Passionsfruchtpüree im Longdrinkglas mit dem Stößel vermengen.",
+    "Rum dazugeben und das Glas mit Crushed Ice füllen.",
+    "Mit Soda aufgießen und nach Wunsch garnieren."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Passion Fruit Mojito“, https://www.maltwhisky.de/passion-fruit-mojito/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 4,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
   },
   {
    "id": "penne-al-arrabbiata-vegetarisch",
@@ -13054,6 +17066,181 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "pimm-s",
+   "titel": "Pimm's",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Pimm’s Cup No. 1",
+   "favorit": 1,
+   "beschreibung": "Englischer Sommerdrink im Krug: Pimm's No. 1 mit Limonade, Obst, Gurke und Minze.",
+   "portionen": 3,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "pimms",
+    "sommer",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 0.25,
+       "einheit": "Flasche",
+       "zutat": "Gin",
+       "hinweis": "Pimm's No. 1"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Flasche",
+       "zutat": "Zitronenlimonade",
+       "hinweis": "oder Ginger Ale"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Orange",
+       "hinweis": "unbehandelte, gewaschene"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Zitrone",
+       "hinweis": "unbehandelte, gewaschene"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Apfel",
+       "hinweis": "gewaschener"
+      },
+      {
+       "menge": 0.25,
+       "einheit": "",
+       "zutat": "Salatgurke",
+       "hinweis": "gewaschene"
+      },
+      {
+       "menge": null,
+       "einheit": "Stiele",
+       "zutat": "Minze",
+       "hinweis": "einige"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Pimm's und Limonade (oder Ginger Ale) kalt stellen.",
+    "Orange, Zitrone und Gurke in Scheiben, den Apfel in Spalten schneiden, Minzblätter abzupfen und alles in eine große Karaffe geben.",
+    "Pimm's dazugießen, mit Limonade oder Ginger Ale auffüllen und gekühlt servieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Pimm's“ von Deliyah, chefkoch.de/rezepte/1244191229350913. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 23,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1244191229350913/Pimm-s.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 1,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "pina-colada-bowle",
+   "titel": "Pina Colada Bowle",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Bowlen"
+   ],
+   "gericht": "Piña Colada",
+   "favorit": 2,
+   "beschreibung": "Partybowle nach Piña-Colada-Art: weißer Rum, Kokoslikör, Orangensaft, Ananas und Sekt.",
+   "portionen": 1,
+   "einheitPortion": "Bowle",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "bowle",
+    "rum",
+    "kokos",
+    "ananas",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 1.0,
+       "einheit": "Flasche",
+       "zutat": "Rum",
+       "hinweis": "weißer"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Flasche",
+       "zutat": "Kokoslikör",
+       "hinweis": "z. B. Batida de Coco"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Flasche",
+       "zutat": "Sekt"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Liter",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Dose",
+       "zutat": "Ananas",
+       "hinweis": "in Stücken"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Kalten Rum, Kokoslikör und Orangensaft zusammen mit der Ananas ins Bowlegefäß geben.",
+    "Kurz durchziehen lassen.",
+    "Erst beim Servieren mit dem kalten Sekt auffüllen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Pina Colada Bowle“ von hausmaeuschen, chefkoch.de/rezepte/658471167644625. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.3,
+    "stimmen": 42,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/658471167644625/Pina-Colada-Bowle.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 3,
+   "rubrik": "Alkoholhaltig › Bowlen",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "pina-colada",
    "titel": "Pina Colada",
    "kapitel": "Drinks",
@@ -13157,8 +17344,8 @@
    "gericht": "Piña Colada",
    "favorit": 1,
    "art": "rezept",
-   "gerichtN": 1,
-   "rs": 1,
+   "gerichtN": 2,
+   "rs": 2,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
@@ -15797,6 +19984,83 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "safer-sex-on-the-beach",
+   "titel": "(Safer) Sex on the Beach",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Sex on the Beach alkoholfrei",
+   "favorit": 2,
+   "beschreibung": "Schnell gerührt: Ananas, Pfirsich und Preiselbeersirup auf Eis, ganz ohne Alkohol.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "ananas",
+    "pfirsich",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 9.0,
+       "einheit": "cl",
+       "zutat": "Ananassaft"
+      },
+      {
+       "menge": 6.0,
+       "einheit": "cl",
+       "zutat": "Pfirsichsaft"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "cl",
+       "zutat": "Sirup",
+       "hinweis": "Preiselbeersirup"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "Würfel"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Scheibe",
+       "zutat": "Ananas"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ananassaft, Pfirsichsaft und Preiselbeersirup über ein paar Eiswürfel ins Longdrinkglas gießen.",
+    "Kurz umrühren und mit einer Ananasscheibe und Strohhalm servieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „(Safer) Sex on the Beach“ von Pink_22, chefkoch.de/rezepte/1705391279276580. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.0,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1705391279276580/Safer-Sex-on-the-Beach.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "salatdressing",
    "titel": "Salatdressing",
    "kapitel": "Dips, Dressings und Soßen",
@@ -16841,6 +21105,222 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "scotch-coconut-highball",
+   "titel": "Scotch Coconut Highball",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Scotch Coconut Highball",
+   "beschreibung": "Leichter Highball aus Scotch Whisky, Kokoswasser und Limette.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "whisky",
+    "kokos"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 5.0,
+       "einheit": "cl",
+       "zutat": "Scotch Whisky"
+      },
+      {
+       "menge": 15.0,
+       "einheit": "cl",
+       "zutat": "Kokoswasser"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "cl",
+       "zutat": "Limettensaft"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ein Glas mit Eis füllen, Whisky und Limettensaft hineingeben.",
+    "Mit Kokoswasser auffüllen und kurz verrühren.",
+    "Nach Wunsch mit einer Limettenspalte servieren."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Scotch Coconut Highball“, https://www.maltwhisky.de/scotch-coconut-highball/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 1,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
+  },
+  {
+   "id": "sex-on-the-beach-2",
+   "titel": "Sex on the Beach",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Sex on the Beach",
+   "favorit": 2,
+   "beschreibung": "Sex on the Beach geschüttelt: Wodka, Pfirsichlikör, Zitrone, Grenadine, Orange und Ananas.",
+   "portionen": 2,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "wodka",
+    "pfirsich",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Wodka"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Likör",
+       "hinweis": "Peach Tree"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "cl",
+       "zutat": "Grenadine"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Ananassaft"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Alle Zutaten mit Eis im Shaker schütteln.",
+    "Auf 3–4 Eiswürfel ins Longdrinkglas abseihen.",
+    "Mit Ananas und Kirsche am Spieß garnieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Sex on the Beach“, chefkoch.de/rezepte/122841052818254. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.2,
+    "stimmen": 54,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/122841052818254/Sex-on-the-Beach.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "sex-on-the-beach-shooter",
+   "titel": "Sex on the beach shooter",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Sex on the Beach",
+   "favorit": 3,
+   "beschreibung": "Sex on the Beach als Shot: Pfirsichlikör, Wodka, Cranberry und Orange.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "shot",
+    "wodka",
+    "pfirsich",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 1.5,
+       "einheit": "cl",
+       "zutat": "Pfirsichlikör"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "cl",
+       "zutat": "Wodka"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "cl",
+       "zutat": "Saft",
+       "hinweis": "Cranberrysaft"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "cl",
+       "zutat": "Orangensaft"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Alle Zutaten (für eine Runde gleich mehrfach) mit Eis im Shaker kalt schütteln.",
+    "In Shotgläser (ca. 4 cl) abseihen."
+   ],
+   "tipps": [
+    "Statt Orangensaft passt auch Ananassaft."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Sex on the beach shooter“ von romaneng, chefkoch.de/rezepte/243801098107809. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/243801098107809/Sex-on-the-beach-shooter.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "sex-on-the-beach",
    "titel": "Sex on the Beach",
    "kapitel": "Drinks",
@@ -16946,9 +21426,98 @@
    "gericht": "Sex on the Beach",
    "favorit": 1,
    "art": "rezept",
-   "gerichtN": 1,
-   "rs": 1,
+   "gerichtN": 3,
+   "rs": 2,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "sex-on-the-road",
+   "titel": "Sex On The Road",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Sex on the Beach alkoholfrei",
+   "favorit": 1,
+   "beschreibung": "Alkoholfreie Variante des Sex on the Beach mit Pfirsich, Orange, Ananas und Erdbeersirup.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "pfirsich",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 5.0,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "cl",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 8.0,
+       "einheit": "cl",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": 10.0,
+       "einheit": "cl",
+       "zutat": "Pfirsichsaft"
+      },
+      {
+       "menge": 8.0,
+       "einheit": "cl",
+       "zutat": "Ananassaft"
+      },
+      {
+       "menge": 3.5,
+       "einheit": "cl",
+       "zutat": "Sirup",
+       "hinweis": "Erdbeer"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Scheibe",
+       "zutat": "Orange"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Limetten-, Orangen-, Pfirsich- und Ananassaft mit Eis im Shaker gut durchschütteln.",
+    "Samt Eis in ein großes Glas abseihen.",
+    "Den Erdbeersirup langsam einlaufen lassen, damit unten eine rote Schicht entsteht; mit einer halben Orangenscheibe garnieren."
+   ],
+   "tipps": [
+    "Die Süße lässt sich über die Menge Erdbeersirup einstellen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Sex On The Road“ von Hobbykoch_Lena, chefkoch.de/rezepte/2466331388526193. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 2,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2466331388526193/Sex-On-The-Road.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
    "herkunft": "Chefkoch"
   },
   {
@@ -17047,8 +21616,82 @@
    "art": "rezept",
    "gericht": "Solero - Cocktail",
    "gerichtN": 1,
-   "rs": 1,
+   "rs": 2,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "sonnenaufgang",
+   "titel": "Sonnenaufgang",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Sunrise",
+   "favorit": 1,
+   "beschreibung": "Einfacher Kinderdrink: kalter Orangensaft, in den Himbeersirup wie ein Sonnenaufgang sinkt.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "orange",
+    "kinder",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 0.25,
+       "einheit": "Liter",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "EL",
+       "zutat": "Sirup",
+       "hinweis": "Himbeersirup"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Zitrone",
+       "hinweis": "1 Scheibe für den Glasrand"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Orange",
+       "hinweis": "1 Scheibe für den Glasrand"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ein hohes Glas mit gut gekühltem O-Saft füllen.",
+    "Den Himbeersirup langsam hineingießen – er sinkt nach unten und färbt den Boden rot.",
+    "Mit Orangen- und Zitronenscheibe am Rand servieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Sonnenaufgang“ von Butterblume2007, chefkoch.de/rezepte/1057881211022161. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 24,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1057881211022161/Sonnenaufgang.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
    "herkunft": "Chefkoch"
   },
   {
@@ -17274,6 +21917,102 @@
    "art": "rezept",
    "gerichtN": 2,
    "rs": 0,
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "southern-comfort-sour",
+   "titel": "Southern Comfort Sour",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Whiskey Sour",
+   "favorit": 2,
+   "beschreibung": "Sour mit Southern Comfort, Zitrone, Orange und selbst gekochtem Rohrzuckersirup.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "likör",
+    "orange"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Likör",
+       "hinweis": "Southern Comfort Likör"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Orangensaft",
+       "hinweis": "100 % Frucht"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "cl",
+       "zutat": "Sirup",
+       "hinweis": "Rohrzuckersirup"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "EL",
+       "zutat": "Eis",
+       "hinweis": "Crushed Ice"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "",
+       "zutat": "Orange",
+       "hinweis": "Scheibe"
+      },
+      {
+       "menge": 125.0,
+       "einheit": "ml",
+       "zutat": "Rohrzucker"
+      },
+      {
+       "menge": 125.0,
+       "einheit": "ml",
+       "zutat": "Wasser"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Zuerst den Sirup kochen: Wasser aufkochen, den Rohrzucker einrühren, etwa 5 Minuten köcheln und abkühlen lassen.",
+    "Shaker mit Crushed Ice füllen, Southern Comfort, Zitronensaft, Orangensaft und 1 cl Sirup dazugeben und kräftig schütteln.",
+    "In ein kleines Glas oder eine Sektschale abseihen und mit einer halben Orangenscheibe garnieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Southern Comfort Sour“ von Ziskie, chefkoch.de/rezepte/1896981309159014. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 3,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1896981309159014/Southern-Comfort-Sour.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
   {
@@ -17645,6 +22384,141 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "st-kitts-alkoholfreier-cocktail",
+   "titel": "St. Kitts - alkoholfreier Cocktail",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Cocktail Florida",
+   "favorit": 2,
+   "beschreibung": "Alkoholfreier Longdrink aus Ananas, Limette und Grenadine, mit Ginger Ale aufgefüllt.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "ananas",
+    "ginger ale",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 90.0,
+       "einheit": "ml",
+       "zutat": "Ananassaft"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "cl",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "cl",
+       "zutat": "Grenadine",
+       "hinweis": "Sirup"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Ginger Ale"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ananassaft, Limettensaft und Grenadine mit Eis kräftig im Shaker schütteln.",
+    "Ein Longdrinkglas mit drei Eiswürfeln bereitstellen, den Mix hineinseihen und mit Ginger Ale auffüllen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „St. Kitts - alkoholfreier Cocktail“ von NatuerlichLecker, chefkoch.de/rezepte/3121351465285598. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 29,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3121351465285598/St-Kitts-alkoholfreier-Cocktail.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "stone-cold-larceny",
+   "titel": "Stone Cold Larceny",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Stone Cold Larceny",
+   "beschreibung": "Bourbon mit Apfelsaft und scharfem Ginger Beer.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "bourbon",
+    "apfel",
+    "ingwer"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 6.0,
+       "einheit": "cl",
+       "zutat": "Bourbon"
+      },
+      {
+       "menge": 4.5,
+       "einheit": "cl",
+       "zutat": "Apfelsaft"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Ginger Beer",
+       "hinweis": "als Filler"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Viel Eis ins Longdrinkglas geben, Bourbon und Apfelsaft dazu und etwa 10 Sekunden rühren.",
+    "Mit Ginger Beer auffüllen und nach Wunsch mit einem Apfelschnitz servieren."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Stone Cold Larceny“, https://www.maltwhisky.de/stone-cold-larceny/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 1,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
+  },
+  {
    "id": "strassburger-auflauf",
    "titel": "Straßburger Auflauf",
    "kapitel": "Aufläufe",
@@ -17779,6 +22653,108 @@
    "gerichtN": 7,
    "rs": 0,
    "rubrik": "Nudelaufläufe",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "strawberry-margarita",
+   "titel": "Strawberry - Margarita",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Margarita",
+   "favorit": 3,
+   "beschreibung": "Frozen Strawberry Margarita für vier aus gefrorenem Erdbeerpüree.",
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 20,
+    "garen": 0,
+    "ruhen": 180
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "tequila",
+    "erdbeeren",
+    "sommer",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 400.0,
+       "einheit": "g",
+       "zutat": "Erdbeeren"
+      },
+      {
+       "menge": 100.0,
+       "einheit": "ml",
+       "zutat": "Tequila"
+      },
+      {
+       "menge": 60.0,
+       "einheit": "ml",
+       "zutat": "Orangenlikör"
+      },
+      {
+       "menge": 100.0,
+       "einheit": "ml",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 6.0,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "Würfel"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Zucker",
+       "hinweis": "etwas"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Zitronensaft",
+       "hinweis": "etwas"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "",
+       "zutat": "Erdbeeren",
+       "hinweis": "oder"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Blüten"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Erdbeeren putzen, klein schneiden, fein pürieren und das Püree etwa 3 Stunden einfrieren.",
+    "Gefrorenes Püree mit Tequila, Orangenlikör, Zitronensaft und Eis im Mixer kräftig mixen.",
+    "Glasränder erst in Zitronensaft, dann in Zucker tauchen, die Margarita einfüllen und mit Erdbeere oder Blüte garnieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Strawberry - Margarita“ von Partymaus84, chefkoch.de/rezepte/1570731264589246. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1570731264589246/Strawberry-Margarita.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
   {
@@ -18068,6 +23044,76 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "suffering-bastard",
+   "titel": "Suffering Bastard",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Suffering Bastard",
+   "beschreibung": "Bourbon und Gin mit Limette und Angostura, mit Ginger Beer aufgefüllt.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 4,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "bourbon",
+    "gin",
+    "ingwer"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 3.0,
+       "einheit": "cl",
+       "zutat": "Bourbon"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "cl",
+       "zutat": "Gin"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "cl",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "Spritzer",
+       "zutat": "Angostura"
+      },
+      {
+       "menge": 15.0,
+       "einheit": "cl",
+       "zutat": "Ginger Beer",
+       "hinweis": "als Filler"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Bourbon, Gin, Limettensaft und Angostura mit Eis 20–30 Sekunden kräftig schütteln.",
+    "In ein Longdrinkglas mit Eis abseihen.",
+    "Mit Ginger Beer aufgießen und nach Wunsch mit Minze garnieren."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Suffering Bastard“, https://www.maltwhisky.de/suffering-bastard/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 1,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
+  },
+  {
    "id": "superschnelle-pizzabroetchen",
    "titel": "Superschnelle Pizzabrötchen",
    "kapitel": "Pizza",
@@ -18191,6 +23237,95 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "tequila-sunrise-bowle",
+   "titel": "Tequila Sunrise Bowle",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Bowlen"
+   ],
+   "gericht": "Tequila Sunrise",
+   "favorit": 2,
+   "beschreibung": "Tequila Sunrise für viele: in Tequila eingelegte Orangenfilets, Säfte, Sekt und Grenadine.",
+   "portionen": 1,
+   "einheitPortion": "Bowle",
+   "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "bowle",
+    "tequila",
+    "orange",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 300.0,
+       "einheit": "ml",
+       "zutat": "Tequila",
+       "hinweis": "silber"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "",
+       "zutat": "Orangen",
+       "hinweis": "mittelgroß; filetiert, Saft aufgefangen"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "Spritzer",
+       "zutat": "Grenadine"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "Liter",
+       "zutat": "Orangensaft",
+       "hinweis": "Direktsaft"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Liter",
+       "zutat": "Ananassaft"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Flasche",
+       "zutat": "Sekt",
+       "hinweis": "trockener"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Am Vortag die Orangen filetieren und die Filets mit ihrem Saft und dem Tequila verschlossen im Kühlschrank einlegen.",
+    "Orangen- und Ananassaft im Bowlegefäß mischen, Filets samt Tequila dazugeben.",
+    "Wenn die Gäste da sind, mit Sekt aufgießen und ein paar Spritzer Grenadine hineingeben – nicht mehr umrühren."
+   ],
+   "varianten": [
+    "Alkoholfrei: Tequila weglassen und statt Sekt Mineralwasser nehmen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Tequila Sunrise Bowle“, chefkoch.de/rezepte/1410001245844935. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 34,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1410001245844935/Tequila-Sunrise-Bowle.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 3,
+   "rubrik": "Alkoholhaltig › Bowlen",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "tequila-sunrise",
    "titel": "Tequila Sunrise",
    "kapitel": "Drinks",
@@ -18271,8 +23406,8 @@
    "gericht": "Tequila Sunrise",
    "favorit": 1,
    "art": "rezept",
-   "gerichtN": 1,
-   "rs": 1,
+   "gerichtN": 2,
+   "rs": 2,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
@@ -19712,6 +24847,480 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "virgin-colada-mit-sahne",
+   "titel": "Virgin Colada mit Sahne",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Virgin Colada",
+   "favorit": 1,
+   "beschreibung": "Cremige Virgin Colada mit Ananas, Orange, Maracuja, Sahne und Kokossirup.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "kokos",
+    "ananas",
+    "party"
+   ],
+   "allergene": [
+    "Milch"
+   ],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 8.0,
+       "einheit": "cl",
+       "zutat": "Ananassaft"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Maracujasaft"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Sahne"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Kokossirup"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Scheibe",
+       "zutat": "Ananas"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Stück Cocktailfrüchte",
+       "hinweis": "Kirsche"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eis"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Säfte, Sahne und Kokossirup mit Eis im Shaker kräftig schütteln.",
+    "Auf frisches Eis ins Longdrinkglas abseihen.",
+    "Eine eingeschnittene Ananasscheibe an den Rand stecken und mit einer Cocktailkirsche garnieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Virgin Colada mit Sahne“ von Blobby, chefkoch.de/rezepte/1646291272279177. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 27,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1646291272279177/Virgin-Colada-mit-Sahne.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "virgin-colada",
+   "titel": "Virgin Colada",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Virgin Colada",
+   "favorit": 2,
+   "beschreibung": "Virgin Colada ohne Sahne: Cream of Coconut mit Orangen- und Ananassaft.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "kokos",
+    "ananas",
+    "party"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel",
+       "hinweis": "nach Belieben"
+      },
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Cream of Coconut"
+      },
+      {
+       "menge": 6.0,
+       "einheit": "cl",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": 8.0,
+       "einheit": "cl",
+       "zutat": "Ananassaft"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Scheibe",
+       "zutat": "Ananas"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Shaker mit Eis füllen, Cream of Coconut und beide Säfte dazugeben.",
+    "Etwa 30 Sekunden schütteln und in ein Longdrinkglas mit Eis abseihen.",
+    "Mit einer Ananasscheibe servieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Virgin Colada“ von NatuerlichLecker, chefkoch.de/rezepte/3140701467623738. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 7,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3140701467623738/Virgin-Colada.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "virgin-mojito",
+   "titel": "Virgin Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "gericht": "Virgin Mojito",
+   "favorit": 3,
+   "beschreibung": "Virgin Mojito klassisch oder mit Himbeeren: Limette, Rohrzucker, Minze, Eis und Sprudel.",
+   "portionen": 2,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "alkoholfrei",
+    "minze",
+    "limette",
+    "sommer",
+    "kinder"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 2.0,
+       "einheit": "",
+       "zutat": "Limette"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "TL",
+       "zutat": "Rohrzucker"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Liter",
+       "zutat": "Mineralwasser",
+       "hinweis": "eiskalt"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Crushed Ice",
+       "hinweis": "nach Belieben"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Minze",
+       "hinweis": "nach Belieben; frisch"
+      },
+      {
+       "menge": 50.0,
+       "einheit": "g",
+       "zutat": "Himbeeren",
+       "hinweis": "frisch, für die Himbeer- Variante"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Für jedes Glas eine halbe Limette auspressen, 1½ TL Rohrzucker und einige Minzblätter dazugeben und leicht zerstoßen.",
+    "Mit Crushed Ice füllen, ein paar Limettenstücke und ein, zwei frische Minzblätter dazugeben.",
+    "Mit kaltem Mineralwasser auffüllen und servieren."
+   ],
+   "varianten": [
+    "Himbeer-Variante: vor dem Zerstoßen ein paar Himbeeren mit ins Glas geben und auch zum Schluss einige obenauf legen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Virgin Mojito“ von amerikanisch-kochenDE, chefkoch.de/rezepte/3348061497598632. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 9,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3348061497598632/Virgin-Mojito.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 3,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "whisky-cola-longdrink",
+   "titel": "Whisky-Cola Longdrink",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Whiskey Tonic",
+   "favorit": 2,
+   "beschreibung": "Whisky-Cola auf Crushed Ice mit Orange und Minze.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "whisky",
+    "cola"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 200.0,
+       "einheit": "ml",
+       "zutat": "Cola"
+      },
+      {
+       "menge": 100.0,
+       "einheit": "ml",
+       "zutat": "Whisky"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Stück Orange"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "",
+       "zutat": "Minzeblätter"
+      },
+      {
+       "menge": 100.0,
+       "einheit": "ml",
+       "zutat": "Crushed Ice"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Crushed Ice in ein großes Glas (ca. 0,4 l) geben.",
+    "Whisky darübergießen und mit Cola auffüllen.",
+    "Ein Orangenstück an den Rand stecken und mit Minzblättern garnieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Whisky-Cola Longdrink“ von Eschholzgourmet, chefkoch.de/rezepte/2899311442254955. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2899311442254955/Whisky-Cola-Longdrink.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "whisky-sour",
+   "titel": "Whisky Sour",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Whiskey Sour",
+   "favorit": 1,
+   "beschreibung": "Whisky Sour: Whisky, Zitrone und Zuckersirup kräftig geschüttelt.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "whisky",
+    "zitrone"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 5.0,
+       "einheit": "cl",
+       "zutat": "Whisky"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "cl",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 2.0,
+       "einheit": "cl",
+       "zutat": "Sirup",
+       "hinweis": "Zuckersirup"
+      },
+      {
+       "menge": 3.0,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "Würfel"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Zitrone",
+       "hinweis": "Scheibe oder Orangenscheibe"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Whisky, Zitronensaft, Zuckersirup und Eis in den Shaker geben und gut schütteln.",
+    "In ein Glas abgießen und mit einer Zitronen- oder Orangenscheibe garnieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Whisky Sour“ von Laabertasche, chefkoch.de/rezepte/1191261224953261. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 16,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1191261224953261/Whisky-Sour.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "whisky-tonic",
+   "titel": "Whisky Tonic",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Whiskey Tonic",
+   "favorit": 1,
+   "beschreibung": "Scotch Whisky mit Tonic Water auf Eis.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "whisky",
+    "tonic"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 5.0,
+       "einheit": "cl",
+       "zutat": "Scotch Whisky"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Tonic Water",
+       "hinweis": "zum Aufgießen"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Schnitz",
+       "zutat": "Zitrone",
+       "hinweis": "als Garnitur"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Einen Tumbler mit Eis füllen und den Whisky hineingeben.",
+    "Mit Tonic Water aufgießen und nach Wunsch mit einem Zitronenschnitz servieren."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Whisky Tonic“, https://www.maltwhisky.de/whisky-tonic/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
+  },
+  {
    "id": "wildschweingulasch",
    "titel": "Wildschweingulasch",
    "kapitel": "Fleisch",
@@ -19888,6 +25497,144 @@
    "rs": 14,
    "rubrik": "Wild › Wildschwein",
    "herkunft": "Chefkoch"
+  },
+  {
+   "id": "wodka-cranberry",
+   "titel": "Wodka Cranberry",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Bay Breeze",
+   "favorit": 2,
+   "beschreibung": "Wodka mit Cranberrysaft und einem Schuss Limette auf Eis.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "wodka",
+    "cranberry"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 4.0,
+       "einheit": "cl",
+       "zutat": "Wodka"
+      },
+      {
+       "menge": 12.0,
+       "einheit": "cl",
+       "zutat": "Saft",
+       "hinweis": "Cranberrysaft"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "Schuss",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Limette",
+       "hinweis": "Scheibe"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel",
+       "hinweis": "nach Belieben"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Glas mit Eiswürfeln füllen und Wodka hineingeben.",
+    "Cranberrysaft und einen Schuss Limettensaft angießen, verrühren und eine Limettenscheibe an den Rand setzen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Wodka Cranberry“ von Nudelnase, chefkoch.de/rezepte/2035061329810690. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 2,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2035061329810690/Wodka-Cranberry.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "gerichtN": 2,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "wodka-lemon",
+   "titel": "Wodka Lemon",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "gericht": "Vodka Lemon",
+   "favorit": 1,
+   "beschreibung": "Einfacher Longdrink: Wodka mit Bitter Lemon auf Eis.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "longdrink",
+    "wodka",
+    "zitrone"
+   ],
+   "allergene": [],
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 5.0,
+       "einheit": "cl",
+       "zutat": "Wodka"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Bitter Lemon",
+       "hinweis": "zum Aufgießen"
+      },
+      {
+       "menge": 1.0,
+       "einheit": "",
+       "zutat": "Zitronenscheibe",
+       "hinweis": "als Garnitur"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ein Longdrinkglas mit Eis füllen und den Wodka hineingeben.",
+    "Bitter Lemon angießen und eine Zitronenscheibe dazugeben."
+   ],
+   "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Wodka Lemon“, https://www.maltwhisky.de/wodka-lemon/. Schritte in eigenen Worten.",
+   "art": "rezept",
+   "gerichtN": 1,
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "herkunft": "Sonstige"
   },
   {
    "id": "zucchini-carbonara",

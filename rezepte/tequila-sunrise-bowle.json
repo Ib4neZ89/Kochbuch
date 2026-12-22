@@ -1,0 +1,84 @@
+{
+  "id": "tequila-sunrise-bowle",
+  "titel": "Tequila Sunrise Bowle",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Bowlen"
+  ],
+  "gericht": "Tequila Sunrise",
+  "favorit": 2,
+  "beschreibung": "Tequila Sunrise für viele: in Tequila eingelegte Orangenfilets, Säfte, Sekt und Grenadine.",
+  "portionen": 1,
+  "einheitPortion": "Bowle",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "bowle",
+    "tequila",
+    "orange",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 300.0,
+          "einheit": "ml",
+          "zutat": "Tequila",
+          "hinweis": "silber"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "",
+          "zutat": "Orangen",
+          "hinweis": "mittelgroß; filetiert, Saft aufgefangen"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "Spritzer",
+          "zutat": "Grenadine"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "Liter",
+          "zutat": "Orangensaft",
+          "hinweis": "Direktsaft"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Ananassaft"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Flasche",
+          "zutat": "Sekt",
+          "hinweis": "trockener"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Am Vortag die Orangen filetieren und die Filets mit ihrem Saft und dem Tequila verschlossen im Kühlschrank einlegen.",
+    "Orangen- und Ananassaft im Bowlegefäß mischen, Filets samt Tequila dazugeben.",
+    "Wenn die Gäste da sind, mit Sekt aufgießen und ein paar Spritzer Grenadine hineingeben – nicht mehr umrühren."
+  ],
+  "varianten": [
+    "Alkoholfrei: Tequila weglassen und statt Sekt Mineralwasser nehmen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Tequila Sunrise Bowle“, chefkoch.de/rezepte/1410001245844935. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 34,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1410001245844935/Tequila-Sunrise-Bowle.html",
+    "direktlink": true
+  }
+}

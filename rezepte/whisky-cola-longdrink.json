@@ -1,0 +1,71 @@
+{
+  "id": "whisky-cola-longdrink",
+  "titel": "Whisky-Cola Longdrink",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Whiskey Tonic",
+  "favorit": 2,
+  "beschreibung": "Whisky-Cola auf Crushed Ice mit Orange und Minze.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "whisky",
+    "cola"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200.0,
+          "einheit": "ml",
+          "zutat": "Cola"
+        },
+        {
+          "menge": 100.0,
+          "einheit": "ml",
+          "zutat": "Whisky"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Stück Orange"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "",
+          "zutat": "Minzeblätter"
+        },
+        {
+          "menge": 100.0,
+          "einheit": "ml",
+          "zutat": "Crushed Ice"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Crushed Ice in ein großes Glas (ca. 0,4 l) geben.",
+    "Whisky darübergießen und mit Cola auffüllen.",
+    "Ein Orangenstück an den Rand stecken und mit Minzblättern garnieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Whisky-Cola Longdrink“ von Eschholzgourmet, chefkoch.de/rezepte/2899311442254955. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2899311442254955/Whisky-Cola-Longdrink.html",
+    "direktlink": true
+  }
+}

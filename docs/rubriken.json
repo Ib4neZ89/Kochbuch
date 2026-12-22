@@ -184,15 +184,17 @@
   },
   {
    "kapitel": "Drinks",
-   "rezepte": 10,
+   "rezepte": 81,
    "gruppen": [
     "Alkoholfrei",
+    "Alkoholfrei › Bowlen",
     "Alkoholhaltig › Cocktails und Longdrinks",
     "Alkoholhaltig › Bowlen",
     "Alkoholhaltig › Liköre"
    ],
    "angelegteGruppen": [
     "Alkoholfrei",
+    "Alkoholfrei/Bowlen",
     "Alkoholfrei/Limonaden",
     "Alkoholfrei/Eistee",
     "Alkoholfrei/Smoothies und Shakes",
@@ -1970,6 +1972,20 @@
    "favorit": null
   },
   {
+   "id": "safer-sex-on-the-beach",
+   "titel": "(Safer) Sex on the Beach",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "1705391279276580",
+   "gericht": "Sex on the Beach alkoholfrei",
+   "favorit": 2
+  },
+  {
    "id": "alkoholfreier-cocktail-florida",
    "titel": "Alkoholfreier Cocktail Florida",
    "kapitel": "Drinks",
@@ -1982,6 +1998,100 @@
    "chefkochId": "3531651527337741",
    "gericht": "Cocktail Florida",
    "favorit": 1
+  },
+  {
+   "id": "alkoholfreier-cocktail-mit-kraeuterlimonade",
+   "titel": "Alkoholfreier Cocktail mit Kräuterlimonade",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "2343631372882243",
+   "gericht": "Cocktail Florida",
+   "favorit": 3
+  },
+  {
+   "id": "alkoholfreies-ginger-beer",
+   "titel": "Alkoholfreies Ginger Beer",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2655051416931109",
+   "gericht": "Virgin Moscow Mule",
+   "favorit": 1
+  },
+  {
+   "id": "caipirinha-alkoholfrei",
+   "titel": "Caipirinha (alkoholfrei)",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1761071285775132",
+   "gericht": "Virgin Caipirinha",
+   "favorit": 3
+  },
+  {
+   "id": "caipirinha-alkoholfrei-2",
+   "titel": "Caipirinha alkoholfrei",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "3715621562341433",
+   "gericht": "Virgin Caipirinha",
+   "favorit": 2
+  },
+  {
+   "id": "cranberry-negroni-alkoholfrei",
+   "titel": "Cranberry Negroni (alkoholfrei)",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "festtag"
+   ],
+   "chefkochId": null,
+   "gericht": "Negroni alkoholfrei",
+   "favorit": 1
+  },
+  {
+   "id": "driver-sunrise",
+   "titel": "Driver Sunrise",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "3162401470724215",
+   "gericht": "Sunrise",
+   "favorit": 2
+  },
+  {
+   "id": "ipanema-2",
+   "titel": "Ipanema",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "471251140702692",
+   "gericht": "Ipanema",
+   "favorit": 2
   },
   {
    "id": "ipanema",
@@ -1998,6 +2108,281 @@
    "favorit": 1
   },
   {
+   "id": "mango-mojito-alkoholfrei",
+   "titel": "Mango-Mojito (alkoholfrei)",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null,
+   "gericht": "Virgin Mojito",
+   "favorit": 2
+  },
+  {
+   "id": "mosquito",
+   "titel": "Mosquito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "1788751289138933",
+   "gericht": "Virgin Mojito",
+   "favorit": 1
+  },
+  {
+   "id": "orange-splash-alkoholfrei",
+   "titel": "Orange Splash (alkoholfrei)",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "1956171318339640",
+   "gericht": "Orange Splash",
+   "favorit": 1
+  },
+  {
+   "id": "sex-on-the-road",
+   "titel": "Sex On The Road",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "2466331388526193",
+   "gericht": "Sex on the Beach alkoholfrei",
+   "favorit": 1
+  },
+  {
+   "id": "sonnenaufgang",
+   "titel": "Sonnenaufgang",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "1057881211022161",
+   "gericht": "Sunrise",
+   "favorit": 1
+  },
+  {
+   "id": "st-kitts-alkoholfreier-cocktail",
+   "titel": "St. Kitts - alkoholfreier Cocktail",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "3121351465285598",
+   "gericht": "Cocktail Florida",
+   "favorit": 2
+  },
+  {
+   "id": "virgin-colada",
+   "titel": "Virgin Colada",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "3140701467623738",
+   "gericht": "Virgin Colada",
+   "favorit": 2
+  },
+  {
+   "id": "virgin-colada-mit-sahne",
+   "titel": "Virgin Colada mit Sahne",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "1646291272279177",
+   "gericht": "Virgin Colada",
+   "favorit": 1
+  },
+  {
+   "id": "virgin-mojito",
+   "titel": "Virgin Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "3348061497598632",
+   "gericht": "Virgin Mojito",
+   "favorit": 3
+  },
+  {
+   "id": "caipirinha-bowle-free",
+   "titel": "Caipirinha - Bowle free",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei",
+    "Bowlen"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "1181121224223512",
+   "gericht": "Virgin Caipirinha",
+   "favorit": 1
+  },
+  {
+   "id": "ipanema-bowle",
+   "titel": "Ipanema-Bowle",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei",
+    "Bowlen"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "1040671209110651",
+   "gericht": "Ipanema",
+   "favorit": 3
+  },
+  {
+   "id": "batanga",
+   "titel": "Batanga",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": null,
+   "gericht": "Batanga",
+   "favorit": null
+  },
+  {
+   "id": "bay-breeze",
+   "titel": "Bay Breeze",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": null,
+   "gericht": "Bay Breeze",
+   "favorit": 1
+  },
+  {
+   "id": "bier-mojito",
+   "titel": "Bier-Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2118491341297754",
+   "gericht": "Lagerita",
+   "favorit": 2
+  },
+  {
+   "id": "bloody-mary-2",
+   "titel": "Bloody Mary",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null,
+   "gericht": "Bloody Mary",
+   "favorit": 1
+  },
+  {
+   "id": "bloody-mary",
+   "titel": "Bloody Mary",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "452081137684252",
+   "gericht": "Bloody Mary",
+   "favorit": 2
+  },
+  {
+   "id": "bourbon-strawberry-iced-tea",
+   "titel": "Bourbon Strawberry Iced Tea",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null,
+   "gericht": "Bourbon Strawberry Iced Tea",
+   "favorit": null
+  },
+  {
+   "id": "caipirinha-2",
+   "titel": "Caipirinha",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "352371120572613",
+   "gericht": "Caipirinha",
+   "favorit": 2
+  },
+  {
+   "id": "caipirinha-3",
+   "titel": "Caipirinha",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "6971800010",
+   "gericht": "Caipirinha",
+   "favorit": 1
+  },
+  {
+   "id": "caipirinha",
+   "titel": "Caipirinha",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1155901221811881",
+   "gericht": "Caipirinha",
+   "favorit": 3
+  },
+  {
    "id": "cuba-libre",
    "titel": "Cuba Libre",
    "kapitel": "Drinks",
@@ -2009,6 +2394,181 @@
    "chefkochId": "198201083776458",
    "gericht": "Cuba Libre",
    "favorit": 1
+  },
+  {
+   "id": "dark-and-stormy-2",
+   "titel": "Dark and Stormy",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null,
+   "gericht": "Dark and Stormy",
+   "favorit": 1
+  },
+  {
+   "id": "dark-and-stormy",
+   "titel": "Dark and Stormy",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "3174811472494273",
+   "gericht": "Dark and Stormy",
+   "favorit": 2
+  },
+  {
+   "id": "erdbeer-margarita",
+   "titel": "Erdbeer-Margarita",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "25751006176638",
+   "gericht": "Margarita",
+   "favorit": 1
+  },
+  {
+   "id": "erdbeer-mojito",
+   "titel": "Erdbeer-Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2571551402648710",
+   "gericht": "Passion Fruit Mojito",
+   "favorit": 2
+  },
+  {
+   "id": "gin-fizz-2",
+   "titel": "Gin Fizz",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "620281162282043",
+   "gericht": "Gin Fizz",
+   "favorit": 1
+  },
+  {
+   "id": "gin-fizz",
+   "titel": "Gin Fizz",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "383661124898874",
+   "gericht": "Gin Fizz",
+   "favorit": 2
+  },
+  {
+   "id": "gin-tonic-2",
+   "titel": "Gin Tonic",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null,
+   "gericht": "Gin Tonic",
+   "favorit": 2
+  },
+  {
+   "id": "gin-tonic",
+   "titel": "Gin Tonic",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "620441162298092",
+   "gericht": "Gin Tonic",
+   "favorit": 1
+  },
+  {
+   "id": "gin-tonic-gurke-a-la-julienne",
+   "titel": "Gin Tonic Gurke à la Julienne",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2685441421178423",
+   "gericht": "Le Gurk",
+   "favorit": 1
+  },
+  {
+   "id": "gin-tonic-meets-grenadine",
+   "titel": "Gin Tonic meets Grenadine",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "3144261468166977",
+   "gericht": "Gin Tonic",
+   "favorit": 3
+  },
+  {
+   "id": "himbeer-mojito",
+   "titel": "Himbeer-Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2588431406280788",
+   "gericht": "Passion Fruit Mojito",
+   "favorit": null
+  },
+  {
+   "id": "lagerita-cocktail",
+   "titel": "Lagerita Cocktail",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": null,
+   "gericht": "Lagerita",
+   "favorit": 1
+  },
+  {
+   "id": "le-gurk-cocktail",
+   "titel": "Le Gurk Cocktail",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null,
+   "gericht": "Le Gurk",
+   "favorit": 2
   },
   {
    "id": "long-island-ice-tea",
@@ -2023,6 +2583,224 @@
    ],
    "chefkochId": "319431113748875",
    "gericht": "Long Island Iced Tea",
+   "favorit": 1
+  },
+  {
+   "id": "long-island-ice-tea-auf-der-basis-der-originalversion",
+   "titel": "Long Island Ice Tea - auf der Basis der Originalversion",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "471131140679185",
+   "gericht": "Long Island Iced Tea",
+   "favorit": 2
+  },
+  {
+   "id": "long-island-iced-tea",
+   "titel": "Long Island Iced Tea",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "2559691400623771",
+   "gericht": "Long Island Iced Tea",
+   "favorit": 3
+  },
+  {
+   "id": "mai-tai-2",
+   "titel": "Mai Tai",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "59731021882324",
+   "gericht": "Mai Tai",
+   "favorit": 3
+  },
+  {
+   "id": "mai-tai",
+   "titel": "Mai Tai",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "3140671467622815",
+   "gericht": "Mai Tai",
+   "favorit": 2
+  },
+  {
+   "id": "mai-tai-soretha",
+   "titel": "Mai Tai Soretha",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "3878591590169701",
+   "gericht": "Mai Tai",
+   "favorit": 1
+  },
+  {
+   "id": "mango-margarita-on-the-rocks",
+   "titel": "Mango-Margarita on the Rocks",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "3669851552702121",
+   "gericht": "Margarita",
+   "favorit": 2
+  },
+  {
+   "id": "maracuja-mojito",
+   "titel": "Maracuja Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2402401379666694",
+   "gericht": "Passion Fruit Mojito",
+   "favorit": 3
+  },
+  {
+   "id": "mojito-2",
+   "titel": "Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2126521342101729",
+   "gericht": "Klassischer Mojito",
+   "favorit": 2
+  },
+  {
+   "id": "mojito",
+   "titel": "Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1163331222441467",
+   "gericht": "Klassischer Mojito",
+   "favorit": 1
+  },
+  {
+   "id": "moscow-mule-2",
+   "titel": "Moscow Mule",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "2535071397144231",
+   "gericht": "Moscow Mule",
+   "favorit": 2
+  },
+  {
+   "id": "moscow-mule",
+   "titel": "Moscow Mule",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2350401373802829",
+   "gericht": "Moscow Mule",
+   "favorit": 1
+  },
+  {
+   "id": "negroni-2",
+   "titel": "Negroni",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "3171411472021946",
+   "gericht": "Negroni",
+   "favorit": 1
+  },
+  {
+   "id": "negroni",
+   "titel": "Negroni",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2597481408003993",
+   "gericht": "Negroni",
+   "favorit": 2
+  },
+  {
+   "id": "paloma-cocktail",
+   "titel": "Paloma Cocktail",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null,
+   "gericht": "Paloma",
+   "favorit": 1
+  },
+  {
+   "id": "passion-fruit-mojito",
+   "titel": "Passion Fruit Mojito",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null,
+   "gericht": "Passion Fruit Mojito",
+   "favorit": 1
+  },
+  {
+   "id": "pimm-s",
+   "titel": "Pimm's",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "1244191229350913",
+   "gericht": "Pimm’s Cup No. 1",
    "favorit": 1
   },
   {
@@ -2041,6 +2819,34 @@
    "favorit": 1
   },
   {
+   "id": "scotch-coconut-highball",
+   "titel": "Scotch Coconut Highball",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null,
+   "gericht": "Scotch Coconut Highball",
+   "favorit": null
+  },
+  {
+   "id": "sex-on-the-beach-2",
+   "titel": "Sex on the Beach",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "122841052818254",
+   "gericht": "Sex on the Beach",
+   "favorit": 2
+  },
+  {
    "id": "sex-on-the-beach",
    "titel": "Sex on the Beach",
    "kapitel": "Drinks",
@@ -2056,6 +2862,21 @@
    "favorit": 1
   },
   {
+   "id": "sex-on-the-beach-shooter",
+   "titel": "Sex on the beach shooter",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "243801098107809",
+   "gericht": "Sex on the Beach",
+   "favorit": 3
+  },
+  {
    "id": "solero-cocktail",
    "titel": "Solero - Cocktail",
    "kapitel": "Drinks",
@@ -2068,6 +2889,60 @@
    ],
    "chefkochId": "629891163497995",
    "gericht": "Solero - Cocktail",
+   "favorit": null
+  },
+  {
+   "id": "southern-comfort-sour",
+   "titel": "Southern Comfort Sour",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1896981309159014",
+   "gericht": "Whiskey Sour",
+   "favorit": 2
+  },
+  {
+   "id": "stone-cold-larceny",
+   "titel": "Stone Cold Larceny",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null,
+   "gericht": "Stone Cold Larceny",
+   "favorit": null
+  },
+  {
+   "id": "strawberry-margarita",
+   "titel": "Strawberry - Margarita",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "1570731264589246",
+   "gericht": "Margarita",
+   "favorit": 3
+  },
+  {
+   "id": "suffering-bastard",
+   "titel": "Suffering Bastard",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null,
+   "gericht": "Suffering Bastard",
    "favorit": null
   },
   {
@@ -2086,6 +2961,71 @@
    "favorit": 1
   },
   {
+   "id": "whisky-sour",
+   "titel": "Whisky Sour",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1191261224953261",
+   "gericht": "Whiskey Sour",
+   "favorit": 1
+  },
+  {
+   "id": "whisky-tonic",
+   "titel": "Whisky Tonic",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null,
+   "gericht": "Whiskey Tonic",
+   "favorit": 1
+  },
+  {
+   "id": "whisky-cola-longdrink",
+   "titel": "Whisky-Cola Longdrink",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2899311442254955",
+   "gericht": "Whiskey Tonic",
+   "favorit": 2
+  },
+  {
+   "id": "wodka-cranberry",
+   "titel": "Wodka Cranberry",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "2035061329810690",
+   "gericht": "Bay Breeze",
+   "favorit": 2
+  },
+  {
+   "id": "wodka-lemon",
+   "titel": "Wodka Lemon",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": null,
+   "gericht": "Vodka Lemon",
+   "favorit": 1
+  },
+  {
    "id": "caipirinha-bowle",
    "titel": "Caipirinha-Bowle",
    "kapitel": "Drinks",
@@ -2099,6 +3039,36 @@
    "chefkochId": "51231018085747",
    "gericht": "Caipirinha-Bowle",
    "favorit": null
+  },
+  {
+   "id": "pina-colada-bowle",
+   "titel": "Pina Colada Bowle",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Bowlen"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "658471167644625",
+   "gericht": "Piña Colada",
+   "favorit": 2
+  },
+  {
+   "id": "tequila-sunrise-bowle",
+   "titel": "Tequila Sunrise Bowle",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Bowlen"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "1410001245844935",
+   "gericht": "Tequila Sunrise",
+   "favorit": 2
   },
   {
    "id": "erdbeerlimes",

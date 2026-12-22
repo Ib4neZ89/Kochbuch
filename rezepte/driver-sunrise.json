@@ -1,0 +1,72 @@
+{
+  "id": "driver-sunrise",
+  "titel": "Driver Sunrise",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Sunrise",
+  "favorit": 2,
+  "beschreibung": "Fahrertauglicher Sunrise aus Orange, Mango und Zitrone mit Blutorangensirup.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "mango",
+    "orange",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel",
+          "hinweis": "einige"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "cl",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 7.0,
+          "einheit": "cl",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 7.0,
+          "einheit": "cl",
+          "zutat": "Mangosaft"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Blutorangensirup"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Säfte mit Eis etwa 30 Sekunden schütteln.",
+    "In ein Weißweinglas mit drei Eiswürfeln abseihen.",
+    "Den Blutorangensirup kreisend hineingießen, sodass ein Farbverlauf entsteht."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Driver Sunrise“ von NatuerlichLecker, chefkoch.de/rezepte/3162401470724215. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 3,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3162401470724215/Driver-Sunrise.html",
+    "direktlink": true
+  }
+}

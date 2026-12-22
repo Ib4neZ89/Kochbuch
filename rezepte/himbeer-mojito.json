@@ -1,0 +1,82 @@
+{
+  "id": "himbeer-mojito",
+  "titel": "Himbeer-Mojito",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Passion Fruit Mojito",
+  "beschreibung": "Himbeer-Mojito für zwei mit TK-Himbeeren, Limette, Minze und weißem Rum.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "rum",
+    "himbeeren",
+    "minze"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Limette"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Handvoll",
+          "zutat": "Himbeeren",
+          "hinweis": "TK"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Rum",
+          "hinweis": "nach Belieben; weißer"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "Zweig",
+          "zutat": "Minze"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Die Limette achteln, auf zwei Gläser verteilen, je 2 TL Zucker dazugeben und den Saft herausdrücken.",
+    "Je einen Minzzweig zwischen den Fingern andrehen, bis er aufreißt, und ins Glas geben.",
+    "Himbeeren und nach Wunsch Eis dazugeben, mit Rum auffüllen und umrühren; angetaute Himbeeren leicht zerdrücken, bis der Drink rot wird."
+  ],
+  "varianten": [
+    "Alkoholfrei: Rum durch Zitronenlimonade ersetzen und den Zucker weglassen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Himbeer-Mojito“ von Caröchen, chefkoch.de/rezepte/2588431406280788. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.0,
+    "stimmen": 20,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2588431406280788/Himbeer-Mojito.html",
+    "direktlink": true
+  }
+}

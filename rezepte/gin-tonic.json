@@ -1,0 +1,73 @@
+{
+  "id": "gin-tonic",
+  "titel": "Gin Tonic",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Gin Tonic",
+  "favorit": 1,
+  "beschreibung": "Gin Tonic mit Limette und einer Prise Salz.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "gin",
+    "tonic"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 5.0,
+          "einheit": "cl",
+          "zutat": "Gin"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Limette"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Prise",
+          "zutat": "Salz",
+          "hinweis": "kleine Prise"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "Würfel",
+          "zutat": "Eis"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Tonic Water",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Eis und eine kleine Prise Salz in ein großes Glas geben.",
+    "Limette vierteln, die Viertel leicht ausdrücken und hineinlegen.",
+    "Gin angießen und mit Tonic auffüllen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Gin Tonic“ von antjet2000, chefkoch.de/rezepte/620441162298092. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 24,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/620441162298092/Gin-Tonic.html",
+    "direktlink": true
+  }
+}

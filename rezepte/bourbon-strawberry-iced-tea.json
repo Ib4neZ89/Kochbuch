@@ -1,0 +1,68 @@
+{
+  "id": "bourbon-strawberry-iced-tea",
+  "titel": "Bourbon Strawberry Iced Tea",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Bourbon Strawberry Iced Tea",
+  "beschreibung": "Bourbon mit zerdrückten Erdbeeren, Zitrone und Zuckersirup, mit Eistee aufgegossen.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 4,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "bourbon",
+    "erdbeeren",
+    "eistee",
+    "sommer"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6.0,
+          "einheit": "cl",
+          "zutat": "Bourbon"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "cl",
+          "zutat": "Zitronensaft",
+          "hinweis": "frisch gepresst"
+        },
+        {
+          "menge": 2.25,
+          "einheit": "cl",
+          "zutat": "Rohrzuckersirup"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "",
+          "zutat": "Erdbeeren",
+          "hinweis": "groß"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eistee",
+          "hinweis": "ungesüßt, zum Aufgießen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Erdbeeren klein schneiden und mit dem Zitronensaft im Shaker zerdrücken.",
+    "Bourbon, Rohrzuckersirup und Eis dazugeben und 15–20 Sekunden kräftig schütteln.",
+    "Durch ein Barsieb auf Eis ins Longdrinkglas abseihen, mit ungesüßtem Eistee auffüllen und mit einer Erdbeere garnieren."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Bourbon Strawberry Iced Tea“, https://www.maltwhisky.de/bourbon-strawberry-iced-tea/. Schritte in eigenen Worten."
+}

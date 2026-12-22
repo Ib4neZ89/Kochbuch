@@ -1,0 +1,90 @@
+{
+  "id": "erdbeer-margarita",
+  "titel": "Erdbeer-Margarita",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Margarita",
+  "favorit": 1,
+  "beschreibung": "Erdbeer-Margarita mit frischen Erdbeeren, Tequila, Orangenlikör und Zuckerrand.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "tequila",
+    "erdbeeren",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Cointreau"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Tequila",
+          "hinweis": "weiß"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Erdbeersirup"
+        },
+        {
+          "menge": 6.0,
+          "einheit": "",
+          "zutat": "Erdbeeren"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Zitrone",
+          "hinweis": "geviertelt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Glasränder mit einem Zitronenviertel anfeuchten und in Zucker tupfen.",
+    "Alle flüssigen Zutaten, die Erdbeeren und vier Eiswürfel im Mixer fein mixen.",
+    "Mit etwas Eis im Shaker noch einmal kräftig schütteln und in die Gläser gießen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Erdbeer-Margarita“ von Sofi, chefkoch.de/rezepte/25751006176638. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 53,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/25751006176638/Erdbeer-Margarita.html",
+    "direktlink": true
+  }
+}

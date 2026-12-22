@@ -1,0 +1,71 @@
+{
+  "id": "lagerita-cocktail",
+  "titel": "Lagerita Cocktail",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Lagerita",
+  "favorit": 1,
+  "beschreibung": "Margarita trifft Bier: Tequila, Orangenlikör und Limette, mit hellem Lager aufgefüllt.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "tequila",
+    "bier",
+    "party"
+  ],
+  "allergene": [
+    "Gluten"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6.0,
+          "einheit": "cl",
+          "zutat": "Tequila",
+          "hinweis": "weiß"
+        },
+        {
+          "menge": 2.25,
+          "einheit": "cl",
+          "zutat": "Cointreau"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "cl",
+          "zutat": "Limettensaft",
+          "hinweis": "frisch gepresst"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Bier",
+          "hinweis": "zum Aufgießen (z. B. Helles Lager)"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Meersalz",
+          "hinweis": "für Salzrand (optional)"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Tequila, Orangenlikör und Limettensaft mit Eis 15–20 Sekunden schütteln.",
+    "In ein Highballglas mit Eis abseihen und mit hellem Bier auffüllen.",
+    "Nach Wunsch mit Salzrand und Limettenscheibe servieren."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Lagerita Cocktail“, https://www.maltwhisky.de/lagerita-cocktail/. Schritte in eigenen Worten."
+}

@@ -1,0 +1,65 @@
+{
+  "id": "suffering-bastard",
+  "titel": "Suffering Bastard",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Suffering Bastard",
+  "beschreibung": "Bourbon und Gin mit Limette und Angostura, mit Ginger Beer aufgefüllt.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 4,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "bourbon",
+    "gin",
+    "ingwer"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 3.0,
+          "einheit": "cl",
+          "zutat": "Bourbon"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "cl",
+          "zutat": "Gin"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "cl",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "Spritzer",
+          "zutat": "Angostura"
+        },
+        {
+          "menge": 15.0,
+          "einheit": "cl",
+          "zutat": "Ginger Beer",
+          "hinweis": "als Filler"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Bourbon, Gin, Limettensaft und Angostura mit Eis 20–30 Sekunden kräftig schütteln.",
+    "In ein Longdrinkglas mit Eis abseihen.",
+    "Mit Ginger Beer aufgießen und nach Wunsch mit Minze garnieren."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Suffering Bastard“, https://www.maltwhisky.de/suffering-bastard/. Schritte in eigenen Worten."
+}

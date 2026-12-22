@@ -1,0 +1,78 @@
+{
+  "id": "sex-on-the-beach-2",
+  "titel": "Sex on the Beach",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Sex on the Beach",
+  "favorit": 2,
+  "beschreibung": "Sex on the Beach geschüttelt: Wodka, Pfirsichlikör, Zitrone, Grenadine, Orange und Ananas.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "wodka",
+    "pfirsich",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Wodka"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Likör",
+          "hinweis": "Peach Tree"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "cl",
+          "zutat": "Grenadine"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Ananassaft"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Alle Zutaten mit Eis im Shaker schütteln.",
+    "Auf 3–4 Eiswürfel ins Longdrinkglas abseihen.",
+    "Mit Ananas und Kirsche am Spieß garnieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Sex on the Beach“, chefkoch.de/rezepte/122841052818254. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.2,
+    "stimmen": 54,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/122841052818254/Sex-on-the-Beach.html",
+    "direktlink": true
+  }
+}

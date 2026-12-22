@@ -1,0 +1,86 @@
+{
+  "id": "moscow-mule-2",
+  "titel": "Moscow Mule",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Moscow Mule",
+  "favorit": 2,
+  "beschreibung": "Moscow Mule für vier mit Ginger Ale, Gurke und Limette – milder als das Original.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "wodka",
+    "ingwer",
+    "gurke",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 16.0,
+          "einheit": "cl",
+          "zutat": "Wodka"
+        },
+        {
+          "menge": 800.0,
+          "einheit": "ml",
+          "zutat": "Ginger Ale"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "zutat": "Salatgurke"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Stängel",
+          "zutat": "Minze",
+          "hinweis": "oder Zitronenmelisse"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Limette",
+          "hinweis": "in Scheiben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Limettensaft",
+          "hinweis": "evtl."
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gurke waschen (nach Wunsch streifig schälen) und in Scheiben oder lange Stifte schneiden.",
+    "Gläser mit Eis füllen, je 4 cl Wodka hineingeben und jeweils 200 ml Ginger Ale angießen.",
+    "Gurke und eine Limettenscheibe dazugeben, mit Minze garnieren; wer mag, gibt etwas Limettensaft dazu."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Moscow Mule“ von jodka_sour, chefkoch.de/rezepte/2535071397144231. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 33,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2535071397144231/Moscow-Mule.html",
+    "direktlink": true
+  }
+}

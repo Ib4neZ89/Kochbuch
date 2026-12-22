@@ -1,0 +1,72 @@
+{
+  "id": "dark-and-stormy",
+  "titel": "Dark and Stormy",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Dark and Stormy",
+  "favorit": 2,
+  "beschreibung": "Dark and Stormy mit dunklem Rum als Haube über Ginger Beer und Limette.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "rum",
+    "ingwer"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 10.0,
+          "einheit": "cl",
+          "zutat": "Ginger Beer",
+          "hinweis": "z. B. Spicy Ginger von T. Henry"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Rum",
+          "hinweis": "dunkler"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "cl",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Glas mit Eis füllen, erst Limettensaft, dann Ginger Beer hineingießen.",
+    "Den Rum vorsichtig darübergießen, sodass er oben eine dunkle Schicht bildet.",
+    "Mit Strohhalm servieren und erst vor dem Trinken umrühren."
+  ],
+  "tipps": [
+    "Ginger Beer ist alkoholfrei, schmeckt aber deutlich schärfer nach Ingwer als Ginger Ale."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Dark and Stormy“ von dodith, chefkoch.de/rezepte/3174811472494273. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 3,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3174811472494273/Dark-and-Stormy.html",
+    "direktlink": true
+  }
+}

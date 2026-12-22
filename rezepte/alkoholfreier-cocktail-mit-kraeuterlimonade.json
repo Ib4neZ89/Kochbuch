@@ -1,0 +1,76 @@
+{
+  "id": "alkoholfreier-cocktail-mit-kraeuterlimonade",
+  "titel": "Alkoholfreier Cocktail mit Kräuterlimonade",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Cocktail Florida",
+  "favorit": 3,
+  "beschreibung": "Erfrischender Krug für vier: Limettensaft, Rohrzucker und Minze mit Kräuterlimonade.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "minze",
+    "limette",
+    "sommer",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4.0,
+          "einheit": "",
+          "zutat": "Limette",
+          "hinweis": "den Saft davon"
+        },
+        {
+          "menge": 60.0,
+          "einheit": "g",
+          "zutat": "Rohrzucker"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Handvoll",
+          "zutat": "Minze",
+          "hinweis": "Blätter, frische"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Liter",
+          "zutat": "Limonade",
+          "hinweis": "Kräuterlimonade, z . B. Almdudler"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Limetten auspressen und den Saft mit dem Rohrzucker verrühren, bis er sich löst.",
+    "Gewaschene Minze dazugeben und die Blätter mit einem Kochlöffel leicht andrücken.",
+    "Mit der Kräuterlimonade aufgießen, kühl stellen und nach Wunsch auf Eis servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Alkoholfreier Cocktail mit Kräuterlimonade“, chefkoch.de/rezepte/2343631372882243. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 22,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2343631372882243/Alkoholfreier-Cocktail-mit-Kraeuterlimonade.html",
+    "direktlink": true
+  }
+}

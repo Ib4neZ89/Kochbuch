@@ -1,0 +1,76 @@
+{
+  "id": "alkoholfreies-ginger-beer",
+  "titel": "Alkoholfreies Ginger Beer",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Virgin Moscow Mule",
+  "favorit": 1,
+  "beschreibung": "Selbst angesetztes Ginger Beer aus frischem Ingwer, Zitrone, Zucker und etwas Hefe – braucht zwei Tage.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 2880
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "alkoholfrei",
+    "ingwer",
+    "selbstgemacht"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2.0,
+          "einheit": "EL",
+          "zutat": "Ingwer",
+          "hinweis": "frischer, ca. 3-4 cm großes Stück"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Zitrone",
+          "hinweis": "oder Limette oder eine halbe Orange"
+        },
+        {
+          "menge": 220.0,
+          "einheit": "g",
+          "zutat": "Rohrzucker",
+          "hinweis": "oder Zucker"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "TL",
+          "zutat": "Trockenhefe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Wasser",
+          "hinweis": "stilles"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ingwer schälen, fein reiben (mindestens 2 EL) und mit dem Zitronensaft mischen.",
+    "Zucker und Hefe mit einem Trichter in eine 1-Liter-Plastikflasche füllen (keine Glasflasche – sie kann dem Gärdruck nicht standhalten), Ingwer mit Saft dazugeben.",
+    "Zur Hälfte mit stillem Wasser füllen, schütteln, dann bis etwa 5 cm unter den Rand auffüllen und verschließen.",
+    "Einen Tag lang warm gären lassen, anschließend einen Tag kühlen – die Kälte stoppt die Gärung.",
+    "Durch ein Sieb abgießen und servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Alkoholfreies Ginger Beer“ von SaintsSinners, chefkoch.de/rezepte/2655051416931109. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 7,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2655051416931109/Alkoholfreies-Ginger-Beer.html",
+    "direktlink": true
+  }
+}

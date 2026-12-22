@@ -1,0 +1,87 @@
+{
+  "id": "orange-splash-alkoholfrei",
+  "titel": "Orange Splash (alkoholfrei)",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Orange Splash",
+  "favorit": 1,
+  "beschreibung": "Spritziger alkoholfreier Mix aus Orange, Ananas und Zitrone mit Ginger Ale und Sprudel.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "orange",
+    "ginger ale",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6.0,
+          "einheit": "cl",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Ananassaft"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Zitronensaft",
+          "hinweis": "frisch gepresst"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Ginger Ale"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mineralwasser",
+          "hinweis": "nach Belieben; eiskalt, zum Auffüllen"
+        },
+        {
+          "menge": 7.0,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Zitrone",
+          "hinweis": "Scheibe"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Die drei Säfte mit vier Eiswürfeln etwa 15 Sekunden fest schütteln.",
+    "Durch ein Barsieb auf frische Eiswürfel ins Longdrinkglas gießen.",
+    "Mit Ginger Ale und kaltem Mineralwasser auffüllen und mit einer Zitronenscheibe servieren."
+  ],
+  "tipps": [
+    "Hübsch: eine Zitronenscheibe halb schälen, sodass ein Schalenstreifen als Spirale hängen bleibt, und an den Glasrand stecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Orange Splash (alkoholfrei)“ von lionqueen48, chefkoch.de/rezepte/1956171318339640. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 7,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1956171318339640/Orange-Splash-alkoholfrei.html",
+    "direktlink": true
+  }
+}

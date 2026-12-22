@@ -1,0 +1,69 @@
+{
+  "id": "gin-tonic-meets-grenadine",
+  "titel": "Gin Tonic meets Grenadine",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Gin Tonic",
+  "favorit": 3,
+  "beschreibung": "Gin Tonic mit rotem Grenadine-Boden – reicht für sechs Gläser.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "gin",
+    "tonic",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.0,
+          "einheit": "Flasche",
+          "zutat": "Tonic Water",
+          "hinweis": "0,75 (Schweppes)"
+        },
+        {
+          "menge": 20.0,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Flasche",
+          "zutat": "Gin",
+          "hinweis": "hochwertiger (0,75 l Flasche)"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Fläschchen",
+          "zutat": "Grenadine"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Drei Eiswürfel in jedes Glas legen.",
+    "Pro Glas rund 3 cl Grenadine und 3 cl Gin dazugießen.",
+    "Mit Tonic Water auffüllen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Gin Tonic meets Grenadine“ von Eisenhannes, chefkoch.de/rezepte/3144261468166977. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3144261468166977/Gin-Tonic-meets-Grenadine.html",
+    "direktlink": true
+  }
+}

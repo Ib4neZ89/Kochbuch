@@ -1,0 +1,63 @@
+{
+  "id": "batanga",
+  "titel": "Batanga",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Batanga",
+  "beschreibung": "Mexikanischer Highball aus Tequila, Limette und Cola mit Salzrand.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "tequila",
+    "cola",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4.5,
+          "einheit": "cl",
+          "zutat": "Tequila",
+          "hinweis": "weiß"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "cl",
+          "zutat": "Limettensaft",
+          "hinweis": "frisch gepresst"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Cola",
+          "hinweis": "zum Aufgießen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Meersalz",
+          "hinweis": "für den Salzrand am Glas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Glasrand mit Limettensaft anfeuchten und kopfüber in Meersalz drehen.",
+    "Das Glas mit Eis füllen, Tequila und frischen Limettensaft hineingeben.",
+    "Mit Cola aufgießen und nach Wunsch mit einer Limettenscheibe servieren."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Batanga“, https://www.maltwhisky.de/batanga/. Schritte in eigenen Worten."
+}

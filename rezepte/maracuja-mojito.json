@@ -1,0 +1,99 @@
+{
+  "id": "maracuja-mojito",
+  "titel": "Maracuja Mojito",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Passion Fruit Mojito",
+  "favorit": 3,
+  "beschreibung": "Maracuja-Mojito mit frischer Passionsfrucht, Limette, Minze und weißem Rum.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "rum",
+    "maracuja",
+    "minze"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6.0,
+          "einheit": "Blätter",
+          "zutat": "Minze"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "zutat": "Limette",
+          "hinweis": "Saft davon"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "zutat": "Limette",
+          "hinweis": "2 kleine Stücke davon"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "TL",
+          "zutat": "Rohrzucker",
+          "hinweis": "braun; gehäuft"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Rum",
+          "hinweis": "weiß"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Maracuja",
+          "hinweis": "reif"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mineralwasser",
+          "hinweis": "zum Aufüllen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Minze",
+          "hinweis": "zum Garnieren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Minzblätter, den Saft einer halben Limette, zwei Limettenstücke und Rohrzucker im Glas kräftig quetschen.",
+    "Maracuja halbieren, Kerne und Fruchtfleisch herauslöffeln und mit dem Rum zugeben.",
+    "6–8 Eiswürfel hineingeben, mit Sprudel aufgießen und mit Minze garnieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Maracuja Mojito“ von Kirschkuchen89, chefkoch.de/rezepte/2402401379666694. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2402401379666694/Maracuja-Mojito.html",
+    "direktlink": true
+  }
+}

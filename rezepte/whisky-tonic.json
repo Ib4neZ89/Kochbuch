@@ -1,0 +1,55 @@
+{
+  "id": "whisky-tonic",
+  "titel": "Whisky Tonic",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Whiskey Tonic",
+  "favorit": 1,
+  "beschreibung": "Scotch Whisky mit Tonic Water auf Eis.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "whisky",
+    "tonic"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 5.0,
+          "einheit": "cl",
+          "zutat": "Scotch Whisky"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Tonic Water",
+          "hinweis": "zum Aufgießen"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Schnitz",
+          "zutat": "Zitrone",
+          "hinweis": "als Garnitur"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Einen Tumbler mit Eis füllen und den Whisky hineingeben.",
+    "Mit Tonic Water aufgießen und nach Wunsch mit einem Zitronenschnitz servieren."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Whisky Tonic“, https://www.maltwhisky.de/whisky-tonic/. Schritte in eigenen Worten."
+}

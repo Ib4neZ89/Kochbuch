@@ -1,0 +1,73 @@
+{
+  "id": "wodka-cranberry",
+  "titel": "Wodka Cranberry",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Bay Breeze",
+  "favorit": 2,
+  "beschreibung": "Wodka mit Cranberrysaft und einem Schuss Limette auf Eis.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "wodka",
+    "cranberry"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Wodka"
+        },
+        {
+          "menge": 12.0,
+          "einheit": "cl",
+          "zutat": "Saft",
+          "hinweis": "Cranberrysaft"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Schuss",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Limette",
+          "hinweis": "Scheibe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Glas mit Eiswürfeln füllen und Wodka hineingeben.",
+    "Cranberrysaft und einen Schuss Limettensaft angießen, verrühren und eine Limettenscheibe an den Rand setzen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Wodka Cranberry“ von Nudelnase, chefkoch.de/rezepte/2035061329810690. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 2,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2035061329810690/Wodka-Cranberry.html",
+    "direktlink": true
+  }
+}

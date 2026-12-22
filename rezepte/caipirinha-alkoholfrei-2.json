@@ -1,0 +1,77 @@
+{
+  "id": "caipirinha-alkoholfrei-2",
+  "titel": "Caipirinha alkoholfrei",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Virgin Caipirinha",
+  "favorit": 2,
+  "beschreibung": "Alkoholfreie Caipirinha mit viel Limette, braunem Zucker, Minze und Ginger Ale.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "limette",
+    "minze",
+    "ginger ale",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2.0,
+          "einheit": "",
+          "zutat": "Limette"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "TL",
+          "zutat": "brauner Zucker"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Bund",
+          "zutat": "Minze",
+          "hinweis": "frische"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Ginger Ale",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Eine Limette halbieren und den Saft direkt in ein großes Glas pressen.",
+    "Die zweite Limette achteln, ins Glas geben, Zucker darüberstreuen und Minze nach Geschmack dazulegen.",
+    "Mit Eis (am besten crushed) füllen, fast bis oben mit Ginger Ale aufgießen und umrühren."
+  ],
+  "tipps": [
+    "Man kann mehrmals mit Ginger Ale nachfüllen, der Geschmack wird dann aber milder."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Caipirinha alkoholfrei“ von LaraWagener, chefkoch.de/rezepte/3715621562341433. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3715621562341433/Caipirinha-alkoholfrei.html",
+    "direktlink": true
+  }
+}

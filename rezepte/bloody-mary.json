@@ -1,0 +1,92 @@
+{
+  "id": "bloody-mary",
+  "titel": "Bloody Mary",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Bloody Mary",
+  "favorit": 2,
+  "beschreibung": "Kleine, schnelle Bloody Mary direkt im Glas verrührt.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "wodka",
+    "tomate",
+    "würzig"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Wodka"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Tomatensaft"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "cl",
+          "zutat": "Zitronensaft",
+          "hinweis": "durchgeseiht"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Scheibe",
+          "zutat": "Zitrone"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Prise",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Prise",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Spritzer",
+          "zutat": "Tabasco"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Spritzer",
+          "zutat": "Worcestersauce"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Würfel",
+          "zutat": "Eis"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Wodka, Tomaten- und Zitronensaft mit Salz, Pfeffer, Tabasco, Worcestersauce und einem Eiswürfel im Glas verrühren.",
+    "Eine Zitronenscheibe obenauf legen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Bloody Mary“ von schrat, chefkoch.de/rezepte/452081137684252. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.1,
+    "stimmen": 16,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/452081137684252/Bloody-Mary.html",
+    "direktlink": true
+  }
+}

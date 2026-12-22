@@ -1,0 +1,91 @@
+{
+  "id": "southern-comfort-sour",
+  "titel": "Southern Comfort Sour",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Whiskey Sour",
+  "favorit": 2,
+  "beschreibung": "Sour mit Southern Comfort, Zitrone, Orange und selbst gekochtem Rohrzuckersirup.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "likör",
+    "orange"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Likör",
+          "hinweis": "Southern Comfort Likör"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Orangensaft",
+          "hinweis": "100 % Frucht"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "cl",
+          "zutat": "Sirup",
+          "hinweis": "Rohrzuckersirup"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "EL",
+          "zutat": "Eis",
+          "hinweis": "Crushed Ice"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "zutat": "Orange",
+          "hinweis": "Scheibe"
+        },
+        {
+          "menge": 125.0,
+          "einheit": "ml",
+          "zutat": "Rohrzucker"
+        },
+        {
+          "menge": 125.0,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zuerst den Sirup kochen: Wasser aufkochen, den Rohrzucker einrühren, etwa 5 Minuten köcheln und abkühlen lassen.",
+    "Shaker mit Crushed Ice füllen, Southern Comfort, Zitronensaft, Orangensaft und 1 cl Sirup dazugeben und kräftig schütteln.",
+    "In ein kleines Glas oder eine Sektschale abseihen und mit einer halben Orangenscheibe garnieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Southern Comfort Sour“ von Ziskie, chefkoch.de/rezepte/1896981309159014. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 3,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1896981309159014/Southern-Comfort-Sour.html",
+    "direktlink": true
+  }
+}

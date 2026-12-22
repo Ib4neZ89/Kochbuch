@@ -1,0 +1,83 @@
+{
+  "id": "mojito",
+  "titel": "Mojito",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Klassischer Mojito",
+  "favorit": 1,
+  "beschreibung": "Mojito nach kubanischer Art: Limette, Minze, heller Rohrzucker, weißer Rum und Sprudel.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "rum",
+    "minze",
+    "limette",
+    "sommer"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "zutat": "Limette",
+          "hinweis": "in 4 Stücke geschnitten"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Zweig",
+          "zutat": "Pfefferminze"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "EL",
+          "zutat": "Rohrzucker",
+          "hinweis": "heller"
+        },
+        {
+          "menge": 6.0,
+          "einheit": "cl",
+          "zutat": "weißer Rum"
+        },
+        {
+          "menge": 6.0,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        },
+        {
+          "menge": 300.0,
+          "einheit": "ml",
+          "zutat": "Mineralwasser mit Kohlensäure"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Heller Rohrzucker (ein gehäufter EL), die Limettenstücke und ein kleiner Minzzweig kommen zusammen ins Glas und werden kräftig zerstampft.",
+    "4–6 cl weißen Rum angießen und rühren, bis der Zucker verschwunden ist.",
+    "Einige Eiswürfel (kein Crushed Ice) dazugeben und mit Mineralwasser auffüllen."
+  ],
+  "tipps": [
+    "Den Rum vorsichtig dosieren: Man schmeckt ihn kaum, merkt ihn aber."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mojito“, chefkoch.de/rezepte/1163331222441467. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 58,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1163331222441467/Mojito.html",
+    "direktlink": true
+  }
+}

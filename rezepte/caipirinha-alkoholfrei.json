@@ -1,0 +1,67 @@
+{
+  "id": "caipirinha-alkoholfrei",
+  "titel": "Caipirinha (alkoholfrei)",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Virgin Caipirinha",
+  "favorit": 3,
+  "beschreibung": "Die schnellste Virgin Caipirinha: Limette mit Schale, brauner Zucker, Eis und Ginger Ale.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "limette",
+    "ginger ale"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 0.25,
+          "einheit": "",
+          "zutat": "Limette"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "",
+          "zutat": "Eis",
+          "hinweis": "Würfel"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "EL",
+          "zutat": "Zucker",
+          "hinweis": "braun"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Ginger Ale",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Das Limettenstück samt Schale ins Glas legen, braunen Zucker darauf und kräftig quetschen.",
+    "Eis einfüllen und mit Ginger Ale aufgießen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Caipirinha (alkoholfrei)“ von Classic-Koch, chefkoch.de/rezepte/1761071285775132. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1761071285775132/Caipirinha-alkoholfrei.html",
+    "direktlink": true
+  }
+}

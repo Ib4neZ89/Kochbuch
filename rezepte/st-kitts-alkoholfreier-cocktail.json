@@ -1,0 +1,71 @@
+{
+  "id": "st-kitts-alkoholfreier-cocktail",
+  "titel": "St. Kitts - alkoholfreier Cocktail",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Cocktail Florida",
+  "favorit": 2,
+  "beschreibung": "Alkoholfreier Longdrink aus Ananas, Limette und Grenadine, mit Ginger Ale aufgefüllt.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "ananas",
+    "ginger ale",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 90.0,
+          "einheit": "ml",
+          "zutat": "Ananassaft"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "cl",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "cl",
+          "zutat": "Grenadine",
+          "hinweis": "Sirup"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Ginger Ale"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ananassaft, Limettensaft und Grenadine mit Eis kräftig im Shaker schütteln.",
+    "Ein Longdrinkglas mit drei Eiswürfeln bereitstellen, den Mix hineinseihen und mit Ginger Ale auffüllen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „St. Kitts - alkoholfreier Cocktail“ von NatuerlichLecker, chefkoch.de/rezepte/3121351465285598. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 29,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3121351465285598/St-Kitts-alkoholfreier-Cocktail.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "virgin-colada",
+  "titel": "Virgin Colada",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Virgin Colada",
+  "favorit": 2,
+  "beschreibung": "Virgin Colada ohne Sahne: Cream of Coconut mit Orangen- und Ananassaft.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "kokos",
+    "ananas",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Cream of Coconut"
+        },
+        {
+          "menge": 6.0,
+          "einheit": "cl",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 8.0,
+          "einheit": "cl",
+          "zutat": "Ananassaft"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Scheibe",
+          "zutat": "Ananas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Shaker mit Eis füllen, Cream of Coconut und beide Säfte dazugeben.",
+    "Etwa 30 Sekunden schütteln und in ein Longdrinkglas mit Eis abseihen.",
+    "Mit einer Ananasscheibe servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Virgin Colada“ von NatuerlichLecker, chefkoch.de/rezepte/3140701467623738. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 7,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3140701467623738/Virgin-Colada.html",
+    "direktlink": true
+  }
+}

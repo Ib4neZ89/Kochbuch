@@ -1,0 +1,89 @@
+{
+  "id": "virgin-colada-mit-sahne",
+  "titel": "Virgin Colada mit Sahne",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Virgin Colada",
+  "favorit": 1,
+  "beschreibung": "Cremige Virgin Colada mit Ananas, Orange, Maracuja, Sahne und Kokossirup.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "kokos",
+    "ananas",
+    "party"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 8.0,
+          "einheit": "cl",
+          "zutat": "Ananassaft"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Maracujasaft"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Kokossirup"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Scheibe",
+          "zutat": "Ananas"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Stück Cocktailfrüchte",
+          "hinweis": "Kirsche"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eis"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Säfte, Sahne und Kokossirup mit Eis im Shaker kräftig schütteln.",
+    "Auf frisches Eis ins Longdrinkglas abseihen.",
+    "Eine eingeschnittene Ananasscheibe an den Rand stecken und mit einer Cocktailkirsche garnieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Virgin Colada mit Sahne“ von Blobby, chefkoch.de/rezepte/1646291272279177. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 27,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1646291272279177/Virgin-Colada-mit-Sahne.html",
+    "direktlink": true
+  }
+}

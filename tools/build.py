@@ -10,7 +10,7 @@ KAPITEL = ["Grundlagen", "Salat", "Suppen", "Eintöpfe", "Fleisch", "Asiatisch",
            "Vegetarisch", "Dips, Dressings und Soßen", "Teig- und Backwaren", "Kuchen und Teilchen", "Desserts", "Drinks", "Gewürze", "Anhang"]
 # Kapitel = Sammlungen des Chefkoch-Kochbuchs des Benutzers (bestand/chefkoch.md) plus Grundlagen, Gewürze, Anhang;
 # die Sammlungen Braten und Fleischgerichte sind im Kapitel Fleisch zusammengefasst (Entscheidung Benutzer, 20.12.2026)
-CHEFKOCH_ANZAHL = {"Asiatisch": 16, "Aufläufe": 12, "Desserts": 5, "Dips, Dressings und Soßen": 8, "Drinks": 9,
+CHEFKOCH_ANZAHL = {"Asiatisch": 16, "Aufläufe": 12, "Desserts": 5, "Dips, Dressings und Soßen": 8, "Drinks": 63,
     "Eintöpfe": 4, "Fleisch": 46, "Kuchen und Teilchen": 4, "Pasta": 5, "Pizza": 8, "Salat": 4, "Suppen": 10,
     "Teig- und Backwaren": 1, "Vegetarisch": 1}
 # Untergruppen (Feld "gruppe" im Rezept, Pfad als Liste). Reihenfolge hier = Reihenfolge in App und PDF;
@@ -26,7 +26,7 @@ GRUPPEN = {
     "Aufläufe": ["Nudelaufläufe", "Lasagne", "Gemüse"],
     "Pizza": ["Teige", "Pizza und Calzone", "Pizzabrötchen", "Flammkuchen"],
     "Desserts": ["Tiramisu"],
-    "Drinks": ["Alkoholfrei", "Alkoholfrei/Limonaden", "Alkoholfrei/Eistee", "Alkoholfrei/Smoothies und Shakes",
+    "Drinks": ["Alkoholfrei", "Alkoholfrei/Bowlen", "Alkoholfrei/Limonaden", "Alkoholfrei/Eistee", "Alkoholfrei/Smoothies und Shakes",
                "Alkoholhaltig", "Alkoholhaltig/Cocktails und Longdrinks", "Alkoholhaltig/Bowlen", "Alkoholhaltig/Liköre", "Alkoholhaltig/Punsch und Glühwein"],
     # Drinks nach den Getränke-Kategorien von Chefkoch (Entscheidung Benutzer, 22.12.2026); leere Gruppen erscheinen nicht
     "Gewürze": ["Gewürzmischungen"],

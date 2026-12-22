@@ -1,0 +1,68 @@
+{
+  "id": "caipirinha-3",
+  "titel": "Caipirinha",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Caipirinha",
+  "favorit": 1,
+  "beschreibung": "Klassische Caipirinha für vier: Limetten, brauner Zucker, Cachaça und Crushed Ice.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "cachaça",
+    "limette",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 24.0,
+          "einheit": "cl",
+          "zutat": "Cachaça"
+        },
+        {
+          "menge": 8.0,
+          "einheit": "TL",
+          "zutat": "brauner Zucker"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "",
+          "zutat": "Limette"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eis",
+          "hinweis": "nach Belieben; zerstoßen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Unbehandelte Limetten vierteln.",
+    "Pro Glas Limettenstücke und braunen Zucker kräftig zerdrücken.",
+    "Cachaça dazugießen, mit zerstoßenem Eis auffüllen und umrühren; nach Wunsch mit etwas Soda verlängern."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Caipirinha“ von metal, chefkoch.de/rezepte/6971800010. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 62,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/6971800010/Caipirinha.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "cranberry-negroni-alkoholfrei",
+  "titel": "Cranberry Negroni (alkoholfrei)",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Negroni alkoholfrei",
+  "favorit": 1,
+  "beschreibung": "Herb-fruchtiger Aperitif ohne Alkohol: Cranberry, Limette, ein Hauch Zimt und alkoholfreier Bitter.",
+  "portionen": 2,
+  "einheitPortion": "Gläser",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "cranberry",
+    "aperitif",
+    "festtag"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 120.0,
+          "einheit": "ml",
+          "zutat": "Cranberrysaft"
+        },
+        {
+          "menge": 30.0,
+          "einheit": "ml",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "TL",
+          "zutat": "Agavendicksaft"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Zimt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        },
+        {
+          "menge": 200.0,
+          "einheit": "ml",
+          "zutat": "alkoholfreier Bitter-Aperitiv",
+          "hinweis": "z.B. Sanbitter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Cranberry-Spieße zum Garnieren"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salbei zum Garnieren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Cranberry- und Limettensaft mit Agavendicksaft, Zimt und zwei Eiswürfeln im Shaker gut schütteln.",
+    "Zwei Gläser mit Eis füllen und den Mix aufteilen.",
+    "Mit dem alkoholfreien Bitter auffüllen, mit Cranberries und einem Salbeiblatt garnieren."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von lecker.de: „Cranberry Negroni (alkoholfrei)“, https://www.lecker.de/cranberry-negroni-alkoholfrei-133328.html. Schritte in eigenen Worten."
+}

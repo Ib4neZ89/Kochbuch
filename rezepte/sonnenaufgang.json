@@ -1,0 +1,69 @@
+{
+  "id": "sonnenaufgang",
+  "titel": "Sonnenaufgang",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Sunrise",
+  "favorit": 1,
+  "beschreibung": "Einfacher Kinderdrink: kalter Orangensaft, in den Himbeersirup wie ein Sonnenaufgang sinkt.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "orange",
+    "kinder",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 0.25,
+          "einheit": "Liter",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "EL",
+          "zutat": "Sirup",
+          "hinweis": "Himbeersirup"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zitrone",
+          "hinweis": "1 Scheibe für den Glasrand"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Orange",
+          "hinweis": "1 Scheibe für den Glasrand"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ein hohes Glas mit gut gekühltem O-Saft füllen.",
+    "Den Himbeersirup langsam hineingießen – er sinkt nach unten und färbt den Boden rot.",
+    "Mit Orangen- und Zitronenscheibe am Rand servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Sonnenaufgang“ von Butterblume2007, chefkoch.de/rezepte/1057881211022161. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 24,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1057881211022161/Sonnenaufgang.html",
+    "direktlink": true
+  }
+}

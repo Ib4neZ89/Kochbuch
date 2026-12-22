@@ -1,0 +1,86 @@
+{
+  "id": "bloody-mary-2",
+  "titel": "Bloody Mary",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Bloody Mary",
+  "favorit": 1,
+  "beschreibung": "Würziger Klassiker aus Wodka und Tomatensaft mit Zitrone, Tabasco und Worcestershire.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 0,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "wodka",
+    "tomate",
+    "würzig"
+  ],
+  "allergene": [
+    "Sellerie"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6.0,
+          "einheit": "cl",
+          "zutat": "Wodka"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Zitronensaft",
+          "hinweis": "frisch gepresst"
+        },
+        {
+          "menge": 12.0,
+          "einheit": "cl",
+          "zutat": "Tomatensaft"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "Spritzer",
+          "zutat": "Tabasco"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "Spritzer",
+          "zutat": "Worcestershire-Sauce"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz",
+          "hinweis": "nach Geschmack"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "nach Geschmack"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Selleriestange",
+          "hinweis": "als Garnitur"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Wodka, Zitronensaft und Tomatensaft in einen Shaker mit Eis geben.",
+    "Mit Worcestershiresauce, Tabasco, Salz und Pfeffer würzen.",
+    "Etwa 15 Sekunden sanft schütteln, auf Eis ins Longdrinkglas abseihen und mit einer Selleriestange servieren."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Bloody Mary“, https://www.maltwhisky.de/bloody-mary/. Schritte in eigenen Worten."
+}

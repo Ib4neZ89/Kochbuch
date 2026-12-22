@@ -1,0 +1,87 @@
+{
+  "id": "mojito-2",
+  "titel": "Mojito",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Klassischer Mojito",
+  "favorit": 2,
+  "beschreibung": "Mojito mit Rohrzucker und Zuckersirup, großen Eiswürfeln und Minze.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "rum",
+    "minze",
+    "limette"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Minze",
+          "hinweis": "mehrere Stängel"
+        },
+        {
+          "menge": 5.0,
+          "einheit": "cl",
+          "zutat": "Rum",
+          "hinweis": "Havana Club, 3 jährig"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "TL",
+          "zutat": "Rohrzucker",
+          "hinweis": "braun; gehäuft"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "TL",
+          "zutat": "Zuckersirup"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel",
+          "hinweis": "möglichst große"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mineralwasser",
+          "hinweis": "mit Kohlensäure"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Einen Minzstängel für die Deko beiseitelegen, die restliche Minze in einem 300-ml-Glas leicht andrücken.",
+    "Rohrzucker und Zuckersirup dazugeben und das Glas mit Eis füllen.",
+    "Limettensaft und Rum darübergießen, mit Mineralwasser auffüllen und mit dem Minzstängel servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mojito“ von floridalady87, chefkoch.de/rezepte/2126521342101729. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 11,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2126521342101729/Mojito.html",
+    "direktlink": true
+  }
+}

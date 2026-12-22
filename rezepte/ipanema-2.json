@@ -1,0 +1,78 @@
+{
+  "id": "ipanema-2",
+  "titel": "Ipanema",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Ipanema",
+  "favorit": 2,
+  "beschreibung": "Alkoholfreier Klassiker mit zerdrückter Limette, Rohrzucker, Maracuja und Ginger Ale.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "maracuja",
+    "limette",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "zutat": "Limette"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "Spritzer",
+          "zutat": "Limettensaft",
+          "hinweis": "oder Limettensirup"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Maracujasaft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eis",
+          "hinweis": "zerkleinert"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Ginger Ale"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "TL",
+          "zutat": "Rohrzucker"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Die halbe Limette achteln und mit dem Rohrzucker im Glas kräftig andrücken.",
+    "Maracujasaft und einen Spritzer Limettensaft dazugeben.",
+    "Mit zerstoßenem Eis füllen, mit Ginger Ale auffüllen und durchrühren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Ipanema“ von Okapi, chefkoch.de/rezepte/471251140702692. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 100,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/471251140702692/Ipanema.html",
+    "direktlink": true
+  }
+}

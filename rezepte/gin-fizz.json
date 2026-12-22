@@ -1,0 +1,69 @@
+{
+  "id": "gin-fizz",
+  "titel": "Gin Fizz",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Gin Fizz",
+  "favorit": 2,
+  "beschreibung": "Lang geschüttelter Gin Fizz für einen besonders kalten, schaumigen Drink.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "gin",
+    "zitrone"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 5.0,
+          "einheit": "cl",
+          "zutat": "Gin"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "cl",
+          "zutat": "Zitronensaft",
+          "hinweis": "frisch gepresst"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Zucker",
+          "hinweis": "Sirup"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mineralwasser",
+          "hinweis": "spritzig"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gin, frischen Zitronensaft und Zuckersirup mit 4–5 Eiswürfeln 1–2 Minuten kräftig schütteln (ein Tuch um den Metallshaker schützt die Finger).",
+    "Ein Longdrinkglas (ca. 200 ml) mit frischem Eis füllen und den Drink daraufseihen.",
+    "Mit kaltem Sprudel auffüllen und mit Trinkhalm servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Gin Fizz“ von sonjagelb, chefkoch.de/rezepte/383661124898874. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 5,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/383661124898874/Gin-Fizz.html",
+    "direktlink": true
+  }
+}

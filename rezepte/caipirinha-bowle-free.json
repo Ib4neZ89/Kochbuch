@@ -1,0 +1,75 @@
+{
+  "id": "caipirinha-bowle-free",
+  "titel": "Caipirinha - Bowle free",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Bowlen"
+  ],
+  "gericht": "Virgin Caipirinha",
+  "favorit": 1,
+  "beschreibung": "Alkoholfreie Caipirinha-Bowle mit Limetten, braunem Zucker, Ginger Ale und Mineralwasser.",
+  "portionen": 1,
+  "einheitPortion": "Bowle",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "bowle",
+    "limette",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 10.0,
+          "einheit": "",
+          "zutat": "Limette",
+          "hinweis": "unbehandelt, heiß gewaschen"
+        },
+        {
+          "menge": 80.0,
+          "einheit": "g",
+          "zutat": "Rohrzucker",
+          "hinweis": "brauner"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Flasche",
+          "zutat": "Ginger Ale"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Flasche",
+          "zutat": "Mineralwasser"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eis",
+          "hinweis": "gestoßenes oder Eiswürfel"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Sechs Limetten auspressen, die übrigen vier samt Schale in Viertel schneiden.",
+    "Saft, Viertel und braunen Zucker im Bowlegefäß verrühren und mehrere Stunden durchziehen lassen.",
+    "Erst beim Servieren Ginger Ale und Sprudel angießen; in Gläsern mit viel Eis ausschenken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Caipirinha - Bowle free“ von pasta-fan, chefkoch.de/rezepte/1181121224223512. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 83,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1181121224223512/Caipirinha-Bowle-free.html",
+    "direktlink": true
+  }
+}

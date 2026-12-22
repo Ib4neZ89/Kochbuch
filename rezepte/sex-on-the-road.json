@@ -1,0 +1,84 @@
+{
+  "id": "sex-on-the-road",
+  "titel": "Sex On The Road",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Sex on the Beach alkoholfrei",
+  "favorit": 1,
+  "beschreibung": "Alkoholfreie Variante des Sex on the Beach mit Pfirsich, Orange, Ananas und Erdbeersirup.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "pfirsich",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 5.0,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "cl",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": 8.0,
+          "einheit": "cl",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 10.0,
+          "einheit": "cl",
+          "zutat": "Pfirsichsaft"
+        },
+        {
+          "menge": 8.0,
+          "einheit": "cl",
+          "zutat": "Ananassaft"
+        },
+        {
+          "menge": 3.5,
+          "einheit": "cl",
+          "zutat": "Sirup",
+          "hinweis": "Erdbeer"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Scheibe",
+          "zutat": "Orange"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Limetten-, Orangen-, Pfirsich- und Ananassaft mit Eis im Shaker gut durchschütteln.",
+    "Samt Eis in ein großes Glas abseihen.",
+    "Den Erdbeersirup langsam einlaufen lassen, damit unten eine rote Schicht entsteht; mit einer halben Orangenscheibe garnieren."
+  ],
+  "tipps": [
+    "Die Süße lässt sich über die Menge Erdbeersirup einstellen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Sex On The Road“ von Hobbykoch_Lena, chefkoch.de/rezepte/2466331388526193. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 2,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2466331388526193/Sex-On-The-Road.html",
+    "direktlink": true
+  }
+}

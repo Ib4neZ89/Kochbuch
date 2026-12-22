@@ -1,0 +1,70 @@
+{
+  "id": "sex-on-the-beach-shooter",
+  "titel": "Sex on the beach shooter",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Sex on the Beach",
+  "favorit": 3,
+  "beschreibung": "Sex on the Beach als Shot: Pfirsichlikör, Wodka, Cranberry und Orange.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "shot",
+    "wodka",
+    "pfirsich",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.5,
+          "einheit": "cl",
+          "zutat": "Pfirsichlikör"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "cl",
+          "zutat": "Wodka"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "cl",
+          "zutat": "Saft",
+          "hinweis": "Cranberrysaft"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "cl",
+          "zutat": "Orangensaft"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Alle Zutaten (für eine Runde gleich mehrfach) mit Eis im Shaker kalt schütteln.",
+    "In Shotgläser (ca. 4 cl) abseihen."
+  ],
+  "tipps": [
+    "Statt Orangensaft passt auch Ananassaft."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Sex on the beach shooter“ von romaneng, chefkoch.de/rezepte/243801098107809. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/243801098107809/Sex-on-the-beach-shooter.html",
+    "direktlink": true
+  }
+}

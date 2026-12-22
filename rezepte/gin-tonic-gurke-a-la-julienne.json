@@ -1,0 +1,67 @@
+{
+  "id": "gin-tonic-gurke-a-la-julienne",
+  "titel": "Gin Tonic Gurke à la Julienne",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Le Gurk",
+  "favorit": 1,
+  "beschreibung": "Gin Tonic mit feinen Gurkenstiften.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "gin",
+    "gurke",
+    "tonic"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Gin"
+        },
+        {
+          "menge": 8.0,
+          "einheit": "cl",
+          "zutat": "Tonic Water"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "Scheibe",
+          "zutat": "Gurke"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwei schräge, etwa 6 mm dicke Gurkenscheiben in ebenso dicke Stifte schneiden.",
+    "Mit drei Eiswürfeln ins Glas geben.",
+    "Eiskalten Gin und kaltes Tonic Water dazugießen (Verhältnis 1:1 bis 1:3)."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Gin Tonic Gurke à la Julienne“ von philoup, chefkoch.de/rezepte/2685441421178423. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2685441421178423/Gin-Tonic-Gurke-a-la-Julienne.html",
+    "direktlink": true
+  }
+}

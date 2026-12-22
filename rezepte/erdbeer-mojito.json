@@ -1,0 +1,100 @@
+{
+  "id": "erdbeer-mojito",
+  "titel": "Erdbeer-Mojito",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Passion Fruit Mojito",
+  "favorit": 2,
+  "beschreibung": "Fruchtiger Mojito mit pürierten Erdbeeren, Minze, Limette, Rum und Zitronenlimonade.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "rum",
+    "erdbeeren",
+    "minze"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2.0,
+          "einheit": "Handvoll",
+          "zutat": "Erdbeeren"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "Blätter",
+          "zutat": "Minze"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "cl",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "TL",
+          "zutat": "Zucker",
+          "hinweis": "weißer"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "TL",
+          "zutat": "Zucker",
+          "hinweis": "braun"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "cl",
+          "zutat": "Rum",
+          "hinweis": "weißer (Bacardi)"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eis",
+          "hinweis": "Crushed Ice"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Stängel",
+          "zutat": "Minze"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sprite",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwei Handvoll Erdbeeren pürieren und ins Glas geben.",
+    "Zucker, Minzblätter und Limettensaft unterrühren, dann den Rum dazugeben.",
+    "Das Glas zu etwa einem Drittel mit Crushed Ice füllen, mit Zitronenlimonade auffüllen und mit Minze garnieren."
+  ],
+  "varianten": [
+    "Ohne Rum auch für Kinder geeignet."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Erdbeer-Mojito“, chefkoch.de/rezepte/2571551402648710. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 10,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2571551402648710/Erdbeer-Mojito.html",
+    "direktlink": true
+  }
+}

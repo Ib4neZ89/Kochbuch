@@ -1,0 +1,92 @@
+{
+  "id": "long-island-ice-tea-auf-der-basis-der-originalversion",
+  "titel": "Long Island Ice Tea - auf der Basis der Originalversion",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Long Island Iced Tea",
+  "favorit": 2,
+  "beschreibung": "Long Island Ice Tea mit Rum, Wodka, Gin, Triple Sec, Zitrone und Orangensaft.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "rum",
+    "wodka",
+    "gin",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Rum",
+          "hinweis": "weiß"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Wodka"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Gin"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "cl",
+          "zutat": "Triple Sec"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "cl",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Cola"
+        },
+        {
+          "menge": null,
+          "einheit": "Würfel",
+          "zutat": "Eis",
+          "hinweis": "nach Bedarf"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Alle Zutaten außer der Cola mit Eis im Shaker gut schütteln.",
+    "In ein großes Glas (0,5 l) abseihen, mit Cola auffüllen und Crushed Ice dazugeben."
+  ],
+  "varianten": [
+    "Mit dem Saft einer halben Limette statt Zitrone schmeckt er weicher und näher am Original."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Long Island Ice Tea - auf der Basis der Originalversion“ von szink, chefkoch.de/rezepte/471131140679185. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 6,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/471131140679185/Long-Island-Ice-Tea-auf-der-Basis-der-Originalversion.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "caipirinha-2",
+  "titel": "Caipirinha",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Caipirinha",
+  "favorit": 2,
+  "beschreibung": "Caipirinha mit zusätzlichem Limettensirup für mehr Limettenaroma.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "cachaça",
+    "limette"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Limette",
+          "hinweis": "geachtelt"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Sirup",
+          "hinweis": "Limettensirup"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Cachaça"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eis",
+          "hinweis": "gecrusht"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "TL",
+          "zutat": "brauner Zucker",
+          "hinweis": "gehäuft"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Die Limette in Achtel schneiden und ins Glas legen.",
+    "Cachaça, Limettensirup und braunen Zucker dazugeben und alles mit einem Stößel zerdrücken.",
+    "Das Glas randvoll mit Crushed Ice füllen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Caipirinha“ von McHolle, chefkoch.de/rezepte/352371120572613. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 13,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/352371120572613/Caipirinha.html",
+    "direktlink": true
+  }
+}

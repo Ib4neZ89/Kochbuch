@@ -1,0 +1,92 @@
+{
+  "id": "bier-mojito",
+  "titel": "Bier-Mojito",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Lagerita",
+  "favorit": 2,
+  "beschreibung": "Bier-Cocktail mit weißem Rum, Limette, Pfefferminzlikör und Holunderblütensirup.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "rum",
+    "bier",
+    "minze"
+  ],
+  "allergene": [
+    "Gluten"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Rum",
+          "hinweis": "weiß"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Limettensaft",
+          "hinweis": "oder Zitronensaft"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Likör",
+          "hinweis": "Pfefferminz"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Sirup",
+          "hinweis": "Holunderblüten"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Bier",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Minze"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Pfefferminzlikör, Holunderblütensirup, Limettensaft und den weißen Rum in ein Glas von etwa 300 ml füllen.",
+    "Eiswürfel dazugeben und mit gut gekühltem Bier auffüllen.",
+    "Mit Minze garnieren."
+  ],
+  "varianten": [
+    "Stärker mit 4 cl Rum, milder in einem 500-ml-Glas mit mehr Bier."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Bier-Mojito“ von Snuffocation, chefkoch.de/rezepte/2118491341297754. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.0,
+    "stimmen": 2,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2118491341297754/Bier-Mojito.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "mai-tai-soretha",
+  "titel": "Mai Tai Soretha",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Mai Tai",
+  "favorit": 1,
+  "beschreibung": "Fruchtiger Mai Tai für zwei mit zwei Rumsorten, Amaretto, Sirupen und Multivitaminsaft.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "rum",
+    "amaretto",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "brauner Rum"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "weißer Rum"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Amaretto"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Cointreau"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Mandelsirup"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Rohrzuckersirup"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Limettensirup"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": 200.0,
+          "einheit": "ml",
+          "zutat": "Saft",
+          "hinweis": "Hohes C \"Mildes Frühstück\""
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Grenadine"
+        },
+        {
+          "menge": 8.0,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Alle Zutaten mit einigen Eiswürfeln in den Shaker geben.",
+    "Etwa 20 Sekunden kräftig schütteln.",
+    "In Cocktailgläser gießen und mit Ananas oder anderem Obst garnieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mai Tai Soretha“ von Kosubek, chefkoch.de/rezepte/3878591590169701. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 8,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3878591590169701/Mai-Tai-Soretha.html",
+    "direktlink": true
+  }
+}

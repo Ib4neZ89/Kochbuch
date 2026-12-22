@@ -1,0 +1,55 @@
+{
+  "id": "bay-breeze",
+  "titel": "Bay Breeze",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Bay Breeze",
+  "favorit": 1,
+  "beschreibung": "Fruchtiger Wodka-Highball mit Cranberry- und Ananassaft.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "wodka",
+    "cranberry",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4.5,
+          "einheit": "cl",
+          "zutat": "Wodka"
+        },
+        {
+          "menge": 9.0,
+          "einheit": "cl",
+          "zutat": "Cranberrysaft"
+        },
+        {
+          "menge": 4.5,
+          "einheit": "cl",
+          "zutat": "Ananassaft"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ein Highballglas bis oben mit Eis füllen.",
+    "Wodka und die beiden Säfte hineingeben und einmal durchrühren.",
+    "Nach Wunsch eine Limettenscheibe dazu."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Bay Breeze“, https://www.maltwhisky.de/bay-breeze/. Schritte in eigenen Worten."
+}

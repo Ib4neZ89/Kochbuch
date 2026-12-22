@@ -1,0 +1,71 @@
+{
+  "id": "gin-fizz-2",
+  "titel": "Gin Fizz",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Gin Fizz",
+  "favorit": 1,
+  "beschreibung": "Gin Fizz im Original: Gin, Zitrone und Zuckersirup, mit Soda aufgefüllt.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "gin",
+    "zitrone"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6.0,
+          "einheit": "Würfel",
+          "zutat": "Eis"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Läuterzucker",
+          "hinweis": "Zuckersirup"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Gin"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mineralwasser"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gin, Zuckersirup und Zitronensaft mit Eis kurz schütteln.",
+    "In ein Longdrinkglas gießen, bis oben mit Sodawasser auffüllen und umrühren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Gin Fizz“ von simone2, chefkoch.de/rezepte/620281162282043. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 15,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/620281162282043/Gin-Fizz.html",
+    "direktlink": true
+  }
+}

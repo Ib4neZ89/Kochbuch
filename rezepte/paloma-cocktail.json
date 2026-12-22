@@ -1,0 +1,61 @@
+{
+  "id": "paloma-cocktail",
+  "titel": "Paloma Cocktail",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Paloma",
+  "favorit": 1,
+  "beschreibung": "Mexikanischer Longdrink aus Tequila, Limette und Grapefruitlimonade.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "tequila",
+    "grapefruit"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6.0,
+          "einheit": "cl",
+          "zutat": "Tequila",
+          "hinweis": "weiß"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "cl",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Flasche",
+          "zutat": "Grapefruitlimonade"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Prise",
+          "zutat": "Meersalz",
+          "hinweis": "optional für einen Salzrand"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ein Longdrinkglas randvoll mit Eis füllen, Tequila und Limettensaft hineingeben.",
+    "Mit Grapefruitlimonade auffüllen und kurz verrühren.",
+    "Nach Wunsch mit Limettenscheibe und Salzrand servieren."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Paloma Cocktail“, https://www.maltwhisky.de/paloma-cocktail/. Schritte in eigenen Worten."
+}

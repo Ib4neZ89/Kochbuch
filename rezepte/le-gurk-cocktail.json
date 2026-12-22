@@ -1,0 +1,67 @@
+{
+  "id": "le-gurk-cocktail",
+  "titel": "Le Gurk Cocktail",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Le Gurk",
+  "favorit": 2,
+  "beschreibung": "Frischer Gin-Cocktail mit Gurke, Apfelsaft, Zitrone und Holunderblüte.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 4,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "gin",
+    "gurke",
+    "holunder"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Gin"
+        },
+        {
+          "menge": 4.0,
+          "einheit": "cl",
+          "zutat": "Apfelsaft",
+          "hinweis": "naturtrüb"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Zitronensaft",
+          "hinweis": "frisch gepresst"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Holunderblütensirup"
+        },
+        {
+          "menge": 0.125,
+          "einheit": "",
+          "zutat": "Salatgurke"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gin, Apfelsaft, Zitronensaft und Holunderblütensirup in den Shaker geben, das Gurkenstück leicht andrücken.",
+    "Mit Eis auffüllen und 15–20 Sekunden kräftig schütteln.",
+    "Durch ein Barsieb auf Eis ins Longdrinkglas abseihen und mit einem Gurkenschnitz servieren."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Le Gurk Cocktail“, https://www.maltwhisky.de/le-gurk-cocktail/. Schritte in eigenen Worten."
+}

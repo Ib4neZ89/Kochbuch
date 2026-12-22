@@ -1,0 +1,53 @@
+{
+  "id": "scotch-coconut-highball",
+  "titel": "Scotch Coconut Highball",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Scotch Coconut Highball",
+  "beschreibung": "Leichter Highball aus Scotch Whisky, Kokoswasser und Limette.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "whisky",
+    "kokos"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 5.0,
+          "einheit": "cl",
+          "zutat": "Scotch Whisky"
+        },
+        {
+          "menge": 15.0,
+          "einheit": "cl",
+          "zutat": "Kokoswasser"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "cl",
+          "zutat": "Limettensaft"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ein Glas mit Eis füllen, Whisky und Limettensaft hineingeben.",
+    "Mit Kokoswasser auffüllen und kurz verrühren.",
+    "Nach Wunsch mit einer Limettenspalte servieren."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Scotch Coconut Highball“, https://www.maltwhisky.de/scotch-coconut-highball/. Schritte in eigenen Worten."
+}

@@ -1,0 +1,73 @@
+{
+  "id": "negroni",
+  "titel": "Negroni",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Negroni",
+  "favorit": 2,
+  "beschreibung": "Kleiner Negroni aus je 2 cl Gin, Campari und rotem Wermut.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "gin",
+    "campari",
+    "aperitif"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Gin"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Campari"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Wermut",
+          "hinweis": "roter (Martini Rosso)"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "",
+          "zutat": "Orange"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eis",
+          "hinweis": "etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gin, Campari und Wermut zu gleichen Teilen auf Eis ins Glas geben und sanft rühren.",
+    "Eine Orangenscheibe dazugeben."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Negroni“ von Cocktailqueen, chefkoch.de/rezepte/2597481408003993. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 2,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2597481408003993/Negroni.html",
+    "direktlink": true
+  }
+}

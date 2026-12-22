@@ -1,0 +1,72 @@
+{
+  "id": "safer-sex-on-the-beach",
+  "titel": "(Safer) Sex on the Beach",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "gericht": "Sex on the Beach alkoholfrei",
+  "favorit": 2,
+  "beschreibung": "Schnell gerührt: Ananas, Pfirsich und Preiselbeersirup auf Eis, ganz ohne Alkohol.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 2,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "ananas",
+    "pfirsich",
+    "party"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 9.0,
+          "einheit": "cl",
+          "zutat": "Ananassaft"
+        },
+        {
+          "menge": 6.0,
+          "einheit": "cl",
+          "zutat": "Pfirsichsaft"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "cl",
+          "zutat": "Sirup",
+          "hinweis": "Preiselbeersirup"
+        },
+        {
+          "menge": 3.0,
+          "einheit": "",
+          "zutat": "Eis",
+          "hinweis": "Würfel"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Scheibe",
+          "zutat": "Ananas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ananassaft, Pfirsichsaft und Preiselbeersirup über ein paar Eiswürfel ins Longdrinkglas gießen.",
+    "Kurz umrühren und mit einer Ananasscheibe und Strohhalm servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „(Safer) Sex on the Beach“ von Pink_22, chefkoch.de/rezepte/1705391279276580. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.0,
+    "stimmen": 4,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1705391279276580/Safer-Sex-on-the-Beach.html",
+    "direktlink": true
+  }
+}

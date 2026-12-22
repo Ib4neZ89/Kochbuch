@@ -1,0 +1,57 @@
+{
+  "id": "dark-and-stormy-2",
+  "titel": "Dark and Stormy",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Dark and Stormy",
+  "favorit": 1,
+  "beschreibung": "Brauner Rum, der über Ginger Beer und Limette schwebt – ein Highball mit Farbverlauf.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "longdrink",
+    "rum",
+    "ingwer"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6.0,
+          "einheit": "cl",
+          "zutat": "brauner Rum",
+          "hinweis": "z. B. Goslings Black Seal Rum"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Limettensaft",
+          "hinweis": "frisch gepresst"
+        },
+        {
+          "menge": 15.0,
+          "einheit": "cl",
+          "zutat": "Ginger Beer",
+          "hinweis": "als Filler"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ein Highballglas mit Eis füllen, Limettensaft und Ginger Beer hineingeben.",
+    "Den braunen Rum langsam über einen Löffelrücken obenauf laufen lassen, damit er eine dunkle Schicht bildet.",
+    "Nach Wunsch mit einer Limettenscheibe servieren."
+  ],
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Dark and Stormy“, https://www.maltwhisky.de/dark-and-stormy/. Schritte in eigenen Worten."
+}

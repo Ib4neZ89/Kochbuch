@@ -1,0 +1,87 @@
+{
+  "id": "mai-tai",
+  "titel": "Mai Tai",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Mai Tai",
+  "favorit": 2,
+  "beschreibung": "Mai Tai mit braunem Rum, Orangenlikör, Limette und Mandelsirup auf Crushed Ice.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "rum",
+    "mandel"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Crushed Ice"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        },
+        {
+          "menge": 6.0,
+          "einheit": "cl",
+          "zutat": "Rum",
+          "hinweis": "braun"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "cl",
+          "zutat": "Cointreau"
+        },
+        {
+          "menge": 2.0,
+          "einheit": "cl",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "cl",
+          "zutat": "Mandelsirup"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "cl",
+          "zutat": "Zuckersirup"
+        },
+        {
+          "menge": 1.0,
+          "einheit": "Zweig",
+          "zutat": "Minze"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Einen Tumbler mit Crushed Ice füllen und beiseitestellen.",
+    "Rum, Orangenlikör, Limettensaft, Mandel- und Zuckersirup mit Eiswürfeln im Shaker gut schütteln.",
+    "Auf das Crushed Ice abseihen und mit einem Minzzweig garnieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mai Tai“ von NatuerlichLecker, chefkoch.de/rezepte/3140671467622815. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 5,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3140671467622815/Mai-Tai.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "mango-margarita-on-the-rocks",
+  "titel": "Mango-Margarita on the Rocks",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+  ],
+  "gericht": "Margarita",
+  "favorit": 2,
+  "beschreibung": "Mango-Margarita auf Eis mit Salzrand.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "tequila",
+    "mango"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 45.0,
+          "einheit": "ml",
+          "zutat": "Tequila",
+          "hinweis": "weißer"
+        },
+        {
+          "menge": 15.0,
+          "einheit": "ml",
+          "zutat": "Triple Sec"
+        },
+        {
+          "menge": 125.0,
+          "einheit": "ml",
+          "zutat": "Mangosaft"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "zutat": "Limette",
+          "hinweis": "den Saft davon"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel",
+          "hinweis": "einige"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz",
+          "hinweis": "etwas; Margarita Salz"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Das Glas im Gefrierfach vorkühlen.",
+    "Tequila, Triple Sec, Mango- und Limettensaft mit Eis kräftig schütteln.",
+    "Den Glasrand mit der ausgedrückten Limette anfeuchten und in Salz tauchen, den Drink hineinseihen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mango-Margarita on the Rocks“ von Watzfrau, chefkoch.de/rezepte/3669851552702121. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 5,
+    "stand": "22.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3669851552702121/Mango-Margarita-on-the-Rocks.html",
+    "direktlink": true
+  }
+}
