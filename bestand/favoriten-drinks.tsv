@@ -1,0 +1,82 @@
+# Favorisierung Drinks durch den Benutzer, übermittelt von der Session „Chefkoch Datenabruf“ am 22.12.2026.
+# Gericht | Platz (1-3 = favorit, 4 und - = ohne Kennzeichnung) | Chefkoch-ID oder Adresse | Titel | Bereich laut Benutzer
+Piña Colada	1	2556331400060550	Pina Colada	Cocktails und Longdrinks
+Piña Colada	2	658471167644625	Pina Colada Bowle	Cocktails und Longdrinks
+Sex on the Beach	1	1735441282561856	Sex on the Beach	Cocktails und Longdrinks
+Sex on the Beach	2	122841052818254	Sex on the Beach	Cocktails und Longdrinks
+Sex on the Beach	3	243801098107809	Sex on the beach shooter	Cocktails und Longdrinks
+Long Island Iced Tea	1	319431113748875	Long Island Ice Tea	Cocktails und Longdrinks
+Long Island Iced Tea	2	471131140679185	Long Island Ice Tea - auf der Basis der Originalversion	Cocktails und Longdrinks
+Long Island Iced Tea	3	2559691400623771	Long Island Iced Tea	Cocktails und Longdrinks
+Caipirinha	1	6971800010	Caipirinha	Cocktails und Longdrinks
+Caipirinha	2	352371120572613	Caipirinha	Cocktails und Longdrinks
+Caipirinha	3	1155901221811881	Caipirinha	Cocktails und Longdrinks
+Mai Tai	1	3878591590169701	Mai Tai Soretha	Cocktails und Longdrinks
+Mai Tai	2	3140671467622815	Mai Tai	Cocktails und Longdrinks
+Mai Tai	3	59731021882324	Mai Tai	Cocktails und Longdrinks
+Margarita	1	25751006176638	Erdbeer-Margarita	Cocktails und Longdrinks
+Margarita	2	3669851552702121	Mango-Margarita on the Rocks	Cocktails und Longdrinks
+Margarita	3	1570731264589246	Strawberry - Margarita	Cocktails und Longdrinks
+Whiskey Sour	1	1191261224953261	Whisky Sour	Cocktails und Longdrinks
+Whiskey Sour	2	1896981309159014	Southern Comfort Sour	Cocktails und Longdrinks
+Tequila Sunrise	1	133061057229337	Tequila Sunrise	Cocktails und Longdrinks
+Tequila Sunrise	2	1410001245844935	Tequila Sunrise Bowle	Cocktails und Longdrinks
+Cuba Libre	1	198201083776458	Cuba Libre	Cocktails und Longdrinks
+Vodka Lemon	1	https://www.maltwhisky.de/wodka-lemon/	Wodka Lemon	Cocktails und Longdrinks
+Le Gurk	1	2685441421178423	Gin Tonic Gurke à la Julienne	Cocktails und Longdrinks
+Le Gurk	2	https://www.maltwhisky.de/le-gurk-cocktail/	Le Gurk Cocktail	Cocktails und Longdrinks
+Pimm’s Cup No. 1	1	1244191229350913	Pimm's	Cocktails und Longdrinks
+Whiskey Tonic	1	https://www.maltwhisky.de/whisky-tonic/	Whisky Tonic	Cocktails und Longdrinks
+Whiskey Tonic	2	2899311442254955	Whisky-Cola Longdrink	Cocktails und Longdrinks
+Gin Fizz	1	620281162282043	Gin Fizz	Cocktails und Longdrinks
+Gin Fizz	2	383661124898874	Gin Fizz	Cocktails und Longdrinks
+Gin Tonic	1	620441162298092	Gin Tonic	Cocktails und Longdrinks
+Gin Tonic	2	https://www.maltwhisky.de/gin-tonic/	Gin Tonic	Cocktails und Longdrinks
+Gin Tonic	3	3144261468166977	Gin Tonic meets Grenadine	Cocktails und Longdrinks
+Dark and Stormy	1	https://www.maltwhisky.de/dark-and-stormy/	Dark and Stormy	Cocktails und Longdrinks
+Dark and Stormy	2	3174811472494273	Dark and Stormy	Cocktails und Longdrinks
+Bloody Mary	1	https://www.maltwhisky.de/bloody-mary/	Bloody Mary	Cocktails und Longdrinks
+Bloody Mary	2	452081137684252	Bloody Mary	Cocktails und Longdrinks
+Suffering Bastard	-	https://www.maltwhisky.de/suffering-bastard/	Suffering Bastard	Cocktails und Longdrinks
+Passion Fruit Mojito	1	https://www.maltwhisky.de/passion-fruit-mojito/	Passion Fruit Mojito	Cocktails und Longdrinks
+Passion Fruit Mojito	2	2571551402648710	Erdbeer-Mojito	Cocktails und Longdrinks
+Passion Fruit Mojito	3	2402401379666694	Maracuja Mojito	Cocktails und Longdrinks
+Passion Fruit Mojito	4	2588431406280788	Himbeer-Mojito	Cocktails und Longdrinks
+Lagerita	1	https://www.maltwhisky.de/lagerita-cocktail/	Lagerita Cocktail	Cocktails und Longdrinks
+Lagerita	2	2118491341297754	Bier-Mojito	Cocktails und Longdrinks
+Klassischer Mojito	1	1163331222441467	Mojito	Cocktails und Longdrinks
+Klassischer Mojito	2	2126521342101729	Mojito	Cocktails und Longdrinks
+Scotch Coconut Highball	-	https://www.maltwhisky.de/scotch-coconut-highball/	Scotch Coconut Highball	Cocktails und Longdrinks
+Paloma	1	https://www.maltwhisky.de/paloma-cocktail/	Paloma Cocktail	Cocktails und Longdrinks
+Batanga	-	https://www.maltwhisky.de/batanga/	Batanga	Cocktails und Longdrinks
+Bay Breeze	1	https://www.maltwhisky.de/bay-breeze/	Bay Breeze	Cocktails und Longdrinks
+Bay Breeze	2	2035061329810690	Wodka Cranberry	Cocktails und Longdrinks
+Stone Cold Larceny	-	https://www.maltwhisky.de/stone-cold-larceny/	Stone Cold Larceny	Cocktails und Longdrinks
+Bourbon Strawberry Iced Tea	-	https://www.maltwhisky.de/bourbon-strawberry-iced-tea/	Bourbon Strawberry Iced Tea	Cocktails und Longdrinks
+Cocktail Florida	1	3531651527337741	Alkoholfreier Cocktail Florida	Alkoholfrei
+Cocktail Florida	2	1057881211022161	Sonnenaufgang	Alkoholfrei
+Cocktail Florida	3	3121351465285598	St. Kitts - alkoholfreier Cocktail	Alkoholfrei
+Cocktail Florida	4	2343631372882243	Alkoholfreier Cocktail mit Kräuterlimonade	Alkoholfrei
+Ipanema	1	1352881240037873	Ipanema	Alkoholfrei
+Ipanema	2	471251140702692	Ipanema	Alkoholfrei
+Ipanema	3	1040671209110651	Ipanema-Bowle	Alkoholfrei
+Orange Splash	1	1956171318339640	Orange Splash (alkoholfrei)	Alkoholfrei
+Mosquito	1	1788751289138933	Mosquito	Alkoholfrei
+Sunrise	1	1057881211022161	Sonnenaufgang	Alkoholfrei
+Sunrise	2	3162401470724215	Driver Sunrise	Alkoholfrei
+Virgin Mojito	1	1788751289138933	Mosquito	Alkoholfrei
+Virgin Mojito	2	https://www.lecker.de/mango-mojito-alkoholfrei-79439.html	Mango-Mojito (alkoholfrei)	Alkoholfrei
+Virgin Mojito	3	3348061497598632	Virgin Mojito	Alkoholfrei
+Virgin Colada	1	1646291272279177	Virgin Colada mit Sahne	Alkoholfrei
+Virgin Colada	2	3140701467623738	Virgin Colada	Alkoholfrei
+Virgin Moscow Mule	1	2350401373802829	Moscow Mule	Alkoholfrei
+Virgin Moscow Mule	2	2535071397144231	Moscow Mule	Alkoholfrei
+Virgin Moscow Mule	3	2655051416931109	Alkoholfreies Ginger Beer	Alkoholfrei
+Virgin Caipirinha	1	1181121224223512	Caipirinha - Bowle free	Alkoholfrei
+Virgin Caipirinha	2	3715621562341433	Caipirinha alkoholfrei	Alkoholfrei
+Virgin Caipirinha	3	1761071285775132	Caipirinha (alkoholfrei)	Alkoholfrei
+Negroni alkoholfrei	1	3171411472021946	Negroni	Alkoholfrei
+Negroni alkoholfrei	2	2597481408003993	Negroni	Alkoholfrei
+Negroni alkoholfrei	3	https://www.lecker.de/cranberry-negroni-alkoholfrei-133328.html	Cranberry Negroni (alkoholfrei)	Alkoholfrei
+Sex on the Beach alkoholfrei	1	2466331388526193	Sex On The Road	Alkoholfrei
+Sex on the Beach alkoholfrei	2	1705391279276580	(Safer) Sex on the Beach	Alkoholfrei

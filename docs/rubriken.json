@@ -1980,8 +1980,8 @@
     "party"
    ],
    "chefkochId": "3531651527337741",
-   "gericht": "Alkoholfreier Cocktail Florida",
-   "favorit": null
+   "gericht": "Cocktail Florida",
+   "favorit": 1
   },
   {
    "id": "ipanema",
@@ -1995,7 +1995,7 @@
    ],
    "chefkochId": "1352881240037873",
    "gericht": "Ipanema",
-   "favorit": null
+   "favorit": 1
   },
   {
    "id": "cuba-libre",
@@ -2008,7 +2008,7 @@
    "schnellfilter": [],
    "chefkochId": "198201083776458",
    "gericht": "Cuba Libre",
-   "favorit": null
+   "favorit": 1
   },
   {
    "id": "long-island-ice-tea",
@@ -2022,8 +2022,8 @@
     "party"
    ],
    "chefkochId": "319431113748875",
-   "gericht": "Long Island Ice Tea",
-   "favorit": null
+   "gericht": "Long Island Iced Tea",
+   "favorit": 1
   },
   {
    "id": "pina-colada",
@@ -2037,8 +2037,8 @@
     "party"
    ],
    "chefkochId": "2556331400060550",
-   "gericht": "Pina Colada",
-   "favorit": null
+   "gericht": "Piña Colada",
+   "favorit": 1
   },
   {
    "id": "sex-on-the-beach",
@@ -2053,7 +2053,7 @@
    ],
    "chefkochId": "1735441282561856",
    "gericht": "Sex on the Beach",
-   "favorit": null
+   "favorit": 1
   },
   {
    "id": "solero-cocktail",
@@ -2083,7 +2083,7 @@
    ],
    "chefkochId": "133061057229337",
    "gericht": "Tequila Sunrise",
-   "favorit": null
+   "favorit": 1
   },
   {
    "id": "caipirinha-bowle",
