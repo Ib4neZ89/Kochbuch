@@ -2463,7 +2463,7 @@
     "direktlink": true
    },
    "art": "rezept",
-   "gerichtN": 3,
+   "gerichtN": 2,
    "rs": 2,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
@@ -2536,7 +2536,7 @@
     "direktlink": true
    },
    "art": "rezept",
-   "gerichtN": 3,
+   "gerichtN": 2,
    "rs": 2,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
@@ -2618,7 +2618,7 @@
     "direktlink": true
    },
    "art": "rezept",
-   "gerichtN": 3,
+   "gerichtN": 4,
    "rs": 0,
    "rubrik": "Alkoholfrei",
    "herkunft": "Chefkoch"
@@ -2631,7 +2631,6 @@
     "Alkoholfrei"
    ],
    "gericht": "Virgin Caipirinha",
-   "favorit": 3,
    "beschreibung": "Die schnellste Virgin Caipirinha: Limette mit Schale, brauner Zucker, Eis und Ginger Ale.",
    "portionen": 1,
    "einheitPortion": "Glas",
@@ -2690,7 +2689,7 @@
     "direktlink": true
    },
    "art": "rezept",
-   "gerichtN": 3,
+   "gerichtN": 4,
    "rs": 0,
    "rubrik": "Alkoholfrei",
    "herkunft": "Chefkoch"
@@ -2770,7 +2769,7 @@
     "direktlink": true
    },
    "art": "rezept",
-   "gerichtN": 3,
+   "gerichtN": 4,
    "rs": 1,
    "rubrik": "Alkoholfrei › Bowlen",
    "herkunft": "Chefkoch"
@@ -2880,10 +2879,9 @@
    "titel": "Caipirinha",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Alkoholfrei"
    ],
-   "gericht": "Caipirinha",
+   "gericht": "Virgin Caipirinha",
    "favorit": 3,
    "beschreibung": "Caipirinha-Variante mit Ginger Ale statt Cachaça – mild und erfrischend.",
    "portionen": 1,
@@ -2895,6 +2893,7 @@
    },
    "schwierigkeit": "simpel",
    "tags": [
+    "alkoholfrei",
     "limette",
     "ginger ale"
    ],
@@ -2942,9 +2941,9 @@
     "direktlink": true
    },
    "art": "rezept",
-   "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "gerichtN": 4,
+   "rs": 0,
+   "rubrik": "Alkoholfrei",
    "herkunft": "Chefkoch"
   },
   {

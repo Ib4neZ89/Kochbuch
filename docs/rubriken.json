@@ -2026,6 +2026,18 @@
    "favorit": 1
   },
   {
+   "id": "caipirinha",
+   "titel": "Caipirinha",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1155901221811881",
+   "gericht": "Virgin Caipirinha",
+   "favorit": 3
+  },
+  {
    "id": "caipirinha-alkoholfrei",
    "titel": "Caipirinha (alkoholfrei)",
    "kapitel": "Drinks",
@@ -2035,7 +2047,7 @@
    "schnellfilter": [],
    "chefkochId": "1761071285775132",
    "gericht": "Virgin Caipirinha",
-   "favorit": 3
+   "favorit": null
   },
   {
    "id": "caipirinha-alkoholfrei-2",
@@ -2368,19 +2380,6 @@
    "chefkochId": "6971800010",
    "gericht": "Caipirinha",
    "favorit": 1
-  },
-  {
-   "id": "caipirinha",
-   "titel": "Caipirinha",
-   "kapitel": "Drinks",
-   "gruppe": [
-    "Alkoholhaltig",
-    "Cocktails und Longdrinks"
-   ],
-   "schnellfilter": [],
-   "chefkochId": "1155901221811881",
-   "gericht": "Caipirinha",
-   "favorit": 3
   },
   {
    "id": "cuba-libre",

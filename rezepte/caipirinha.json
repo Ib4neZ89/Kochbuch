@@ -3,10 +3,9 @@
   "titel": "Caipirinha",
   "kapitel": "Drinks",
   "gruppe": [
-    "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Alkoholfrei"
   ],
-  "gericht": "Caipirinha",
+  "gericht": "Virgin Caipirinha",
   "favorit": 3,
   "beschreibung": "Caipirinha-Variante mit Ginger Ale statt Cachaça – mild und erfrischend.",
   "portionen": 1,
@@ -18,6 +17,7 @@
   },
   "schwierigkeit": "simpel",
   "tags": [
+    "alkoholfrei",
     "limette",
     "ginger ale"
   ],
