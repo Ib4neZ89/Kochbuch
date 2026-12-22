@@ -67,5 +67,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2899311442254955/Whisky-Cola-Longdrink.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/whisky-cola-longdrink.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

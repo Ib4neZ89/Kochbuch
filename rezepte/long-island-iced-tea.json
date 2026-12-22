@@ -94,5 +94,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2559691400623771/Long-Island-Iced-Tea.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/long-island-iced-tea.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

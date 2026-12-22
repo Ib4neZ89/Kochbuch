@@ -70,5 +70,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3171411472021946/Negroni.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/negroni-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

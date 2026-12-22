@@ -63,5 +63,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2685441421178423/Gin-Tonic-Gurke-a-la-Julienne.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gin-tonic-gurke-a-la-julienne.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

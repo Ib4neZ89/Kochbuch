@@ -67,5 +67,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3121351465285598/St-Kitts-alkoholfreier-Cocktail.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/st-kitts-alkoholfreier-cocktail.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

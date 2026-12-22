@@ -616,6 +616,12 @@
     "url": "https://www.chefkoch.de/rezepte/2655051416931109/Alkoholfreies-Ginger-Beer.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/alkoholfreies-ginger-beer.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 1,
    "rs": 0,
@@ -2228,6 +2234,12 @@
     "url": "https://www.chefkoch.de/rezepte/452081137684252/Bloody-Mary.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/bloody-mary.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 2,
    "rs": 11,
@@ -2522,6 +2534,12 @@
     "url": "https://www.chefkoch.de/rezepte/352371120572613/Caipirinha.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/caipirinha-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 2,
    "rs": 12,
@@ -2684,6 +2702,12 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3715621562341433/Caipirinha-alkoholfrei.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/caipirinha-alkoholfrei-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept",
    "gerichtN": 4,
@@ -3510,6 +3534,12 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3174811472494273/Dark-and-Stormy.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/dark-and-stormy.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept",
    "gerichtN": 2,
@@ -4539,6 +4569,12 @@
     "url": "https://www.chefkoch.de/rezepte/3162401470724215/Driver-Sunrise.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/driver-sunrise.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 2,
    "rs": 5,
@@ -4634,6 +4670,12 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/25751006176638/Erdbeer-Margarita.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/erdbeer-margarita.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept",
    "gerichtN": 3,
@@ -4740,6 +4782,12 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2571551402648710/Erdbeer-Mojito.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/erdbeer-mojito.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept",
    "gerichtN": 4,
@@ -6808,6 +6856,12 @@
     "url": "https://www.chefkoch.de/rezepte/383661124898874/Gin-Fizz.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/gin-fizz.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 2,
    "rs": 14,
@@ -6950,6 +7004,12 @@
     "url": "https://www.chefkoch.de/rezepte/2685441421178423/Gin-Tonic-Gurke-a-la-Julienne.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/gin-tonic-gurke-a-la-julienne.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 2,
    "rs": 18,
@@ -7024,6 +7084,12 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3144261468166977/Gin-Tonic-meets-Grenadine.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/gin-tonic-meets-grenadine.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept",
    "gerichtN": 3,
@@ -9768,6 +9834,12 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2588431406280788/Himbeer-Mojito.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/himbeer-mojito.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept",
    "gerichtN": 4,
@@ -12583,6 +12655,12 @@
     "url": "https://www.chefkoch.de/rezepte/471131140679185/Long-Island-Ice-Tea-auf-der-Basis-der-Originalversion.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/long-island-ice-tea-auf-der-basis-der-originalversion.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 3,
    "rs": 19,
@@ -12795,6 +12873,12 @@
     "url": "https://www.chefkoch.de/rezepte/2559691400623771/Long-Island-Iced-Tea.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/long-island-iced-tea.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 3,
    "rs": 19,
@@ -13001,6 +13085,12 @@
     "url": "https://www.chefkoch.de/rezepte/3878591590169701/Mai-Tai-Soretha.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/mai-tai-soretha.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 3,
    "rs": 20,
@@ -13094,6 +13184,12 @@
     "url": "https://www.chefkoch.de/rezepte/3140671467622815/Mai-Tai.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/mai-tai.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 3,
    "rs": 20,
@@ -13179,6 +13275,12 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3669851552702121/Mango-Margarita-on-the-Rocks.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/mango-margarita-on-the-rocks.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept",
    "gerichtN": 3,
@@ -14471,6 +14573,12 @@
     "url": "https://www.chefkoch.de/rezepte/2535071397144231/Moscow-Mule.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/moscow-mule-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 2,
    "rs": 22,
@@ -14877,6 +14985,12 @@
     "url": "https://www.chefkoch.de/rezepte/3171411472021946/Negroni.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/negroni-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 2,
    "rs": 23,
@@ -14955,6 +15069,12 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2597481408003993/Negroni.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/negroni.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept",
    "gerichtN": 2,
@@ -22807,6 +22927,12 @@
     "url": "https://www.chefkoch.de/rezepte/3121351465285598/St-Kitts-alkoholfreier-Cocktail.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/st-kitts-alkoholfreier-cocktail.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 3,
    "rs": 2,
@@ -25406,6 +25532,12 @@
     "url": "https://www.chefkoch.de/rezepte/3140701467623738/Virgin-Colada.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/virgin-colada.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 2,
    "rs": 7,
@@ -25496,6 +25628,12 @@
     "url": "https://www.chefkoch.de/rezepte/3348061497598632/Virgin-Mojito.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/virgin-mojito.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "gerichtN": 3,
    "rs": 8,
@@ -25572,6 +25710,12 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2899311442254955/Whisky-Cola-Longdrink.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/whisky-cola-longdrink.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept",
    "gerichtN": 2,

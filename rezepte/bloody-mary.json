@@ -88,5 +88,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/452081137684252/Bloody-Mary.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/bloody-mary.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

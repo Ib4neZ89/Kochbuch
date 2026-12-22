@@ -68,5 +68,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3174811472494273/Dark-and-Stormy.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/dark-and-stormy.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

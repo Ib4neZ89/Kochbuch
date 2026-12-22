@@ -72,5 +72,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2655051416931109/Alkoholfreies-Ginger-Beer.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/alkoholfreies-ginger-beer.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

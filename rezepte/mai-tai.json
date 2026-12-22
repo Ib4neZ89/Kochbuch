@@ -83,5 +83,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3140671467622815/Mai-Tai.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/mai-tai.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

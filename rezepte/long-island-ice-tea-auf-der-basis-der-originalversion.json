@@ -88,5 +88,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/471131140679185/Long-Island-Ice-Tea-auf-der-Basis-der-Originalversion.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/long-island-ice-tea-auf-der-basis-der-originalversion.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }
