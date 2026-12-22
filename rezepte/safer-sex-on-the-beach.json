@@ -68,5 +68,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1705391279276580/Safer-Sex-on-the-Beach.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/safer-sex-on-the-beach.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

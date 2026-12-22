@@ -66,5 +66,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/243801098107809/Sex-on-the-beach-shooter.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/sex-on-the-beach-shooter.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

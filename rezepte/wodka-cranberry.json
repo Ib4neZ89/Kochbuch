@@ -69,5 +69,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2035061329810690/Wodka-Cranberry.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/wodka-cranberry.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

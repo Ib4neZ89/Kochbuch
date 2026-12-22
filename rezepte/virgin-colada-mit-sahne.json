@@ -85,5 +85,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1646291272279177/Virgin-Colada-mit-Sahne.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/virgin-colada-mit-sahne.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

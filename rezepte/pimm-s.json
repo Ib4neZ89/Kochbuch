@@ -85,5 +85,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1244191229350913/Pimm-s.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/pimm-s.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

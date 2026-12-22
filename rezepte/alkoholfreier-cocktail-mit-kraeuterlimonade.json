@@ -72,5 +72,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2343631372882243/Alkoholfreier-Cocktail-mit-Kraeuterlimonade.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/alkoholfreier-cocktail-mit-kraeuterlimonade.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

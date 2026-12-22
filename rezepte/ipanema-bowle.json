@@ -68,5 +68,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1040671209110651/Ipanema-Bowle.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/ipanema-bowle.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

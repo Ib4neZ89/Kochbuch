@@ -70,5 +70,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1788751289138933/Mosquito.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/mosquito.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

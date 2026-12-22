@@ -79,5 +79,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1163331222441467/Mojito.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/mojito.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -69,5 +69,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1191261224953261/Whisky-Sour.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/whisky-sour.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

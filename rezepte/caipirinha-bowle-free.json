@@ -71,5 +71,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1181121224223512/Caipirinha-Bowle-free.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/caipirinha-bowle-free.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

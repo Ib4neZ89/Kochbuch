@@ -83,5 +83,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1956171318339640/Orange-Splash-alkoholfrei.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/orange-splash-alkoholfrei.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }
