@@ -137,6 +137,19 @@ let gpfad = [];
 const ANSICHTEN = { liste: 'Liste', kacheln: 'Kacheln', kompakt: 'Kompakt', galerie: 'Galerie (Bilder)' };
 let ansicht = ANSICHTEN[lsGet('ansicht', 'liste')] ? lsGet('ansicht', 'liste') : 'liste';
 let spalten = [0, 1, 2, 3, 4, 5, 6].includes(lsGet('spalten', 0)) ? lsGet('spalten', 0) : 0; // 0 = automatisch
+// Mindestbreite je Spalte, damit Texte lesbar bleiben; reicht die Breite nicht, werden es weniger Spalten (Hinweis neben der Auswahl)
+const MIN_SPALTE = { liste: 300, kompakt: 280, kacheln: 135, galerie: 110 };
+function spaltenAnwenden() {
+  let max = 6;
+  app.querySelectorAll('.kap.sp').forEach(el => {
+    const n = Math.max(1, Math.min(spalten, Math.floor((el.clientWidth + 18) / (MIN_SPALTE[ansicht] + 18))));
+    max = Math.min(max, n);
+    el.style.gridTemplateColumns = `repeat(${n}, minmax(0, 1fr))`;
+  });
+  const h = document.getElementById('spHinweis');
+  if (h) h.textContent = spalten && max < spalten ? `hier höchstens ${max}` : '';
+}
+addEventListener('resize', () => { if (app.querySelector('.kap.sp')) spaltenAnwenden(); });
 function gruppenLeisten() {
   if (filter === 'Alle') return '';
   const pfade = [...new Set(daten.eintraege.filter(x => x.kapitel === filter && x.rubrik).sort((a, b) => (a.rs || 0) - (b.rs || 0)).map(x => x.rubrik))].map(r => r.split(' › '));
@@ -194,7 +207,7 @@ function liste() {
   <div class="kacheln">${['Alle', ...daten.kapitel].map(k => { const n = k === 'Alle' ? daten.eintraege.length : daten.eintraege.filter(x => x.kapitel === k).length, ck = (daten.chefkochAnzahl || {})[k];
     return `<button class="kachel${n ? '' : ' leer'}" data-k="${esc(k)}" aria-pressed="${k === filter}"><span class="ic" aria-hidden="true">${kapIcon(k)}</span><b>${esc(k)}</b><small>${(() => { const r = daten.eintraege.filter(x => (k === 'Alle' || x.kapitel === k) && x.art === 'rezept').length, w = n - r; return n ? [r ? r + (r === 1 ? ' Rezept' : ' Rezepte') : '', w ? w + (w === 1 ? ' Wissensseite' : ' Wissensseiten') : ''].filter(Boolean).join(' · ') : 'noch leer'; })()}</small></button>`; }).join('')}</div>
   ${gruppenLeisten()}
-  <div class="ansichtwahl"><label for="ansicht">Ansicht</label><select id="ansicht">${Object.entries(ANSICHTEN).map(([k, t]) => `<option value="${k}"${k === ansicht ? ' selected' : ''}>${t}</option>`).join('')}</select><label for="spalten">Spalten</label><select id="spalten">${[0, 1, 2, 3, 4, 5, 6].map(n => `<option value="${n}"${n === spalten ? ' selected' : ''}>${n || 'Auto'}</option>`).join('')}</select></div>
+  <div class="ansichtwahl"><label for="ansicht">Ansicht</label><select id="ansicht">${Object.entries(ANSICHTEN).map(([k, t]) => `<option value="${k}"${k === ansicht ? ' selected' : ''}>${t}</option>`).join('')}</select><label for="spalten">Spalten</label><select id="spalten">${[0, 1, 2, 3, 4, 5, 6].map(n => `<option value="${n}"${n === spalten ? ' selected' : ''}>${n || 'Auto'}</option>`).join('')}</select><span id="spHinweis" class="sphinweis"></span></div>
   <div class="chips filter"><button class="chip" id="fFav" aria-pressed="${nurFav}">★ Gemerkt</button>${SCHNELL.filter(w => daten.eintraege.some(x => (x.tags || []).some(t => norm(t) === norm(w)))).map(w => `<button class="chip" data-w="${esc(w)}" aria-pressed="${stichwort === w}">${esc(w)}</button>`).join('')}${[30, 60].map(m => `<button class="chip" data-z="${m}" aria-pressed="${maxZeit === m}">bis ${m} min</button>`).join('')}${alleAllergene.map(a => `<button class="chip" data-a="${esc(a)}" aria-pressed="${ohne.has(a)}">ohne ${esc(a)}</button>`).join('')}</div>
   ${ohne.size ? '<p class="hinweis">Rezepte ohne hinterlegte Allergene sind ausgeblendet.</p>' : ''}
   <details class="vorrat" ${vorrat ? 'open' : ''}><summary>Was kann ich kochen?</summary><label for="vorrat">Was ist da? Zutaten mit Komma trennen. Salz, Pfeffer, Zucker, Öl und Wasser zählen als Vorrat.</label><input class="suche" id="vorrat" placeholder="z. B. Hähnchen, Paprika, Reis" value="${esc(vorrat)}"></details>`;
@@ -215,6 +228,7 @@ function liste() {
   v.addEventListener('input', () => { vorrat = v.value; const pos = v.selectionStart; liste(); fokus('vorrat', pos); });
   app.querySelectorAll('.kachel[data-k]').forEach(c => c.addEventListener('click', () => { filter = c.dataset.k; gpfad = []; liste(); const gl = app.querySelector('.gleiste'); gl ? hinScrollen(gl, false) : hinScrollen(app.querySelector('.kap'), false); }));
   fotosEinsetzen(app);
+  spaltenAnwenden();
   document.getElementById('ansicht').onchange = e => { ansicht = e.target.value; lsSet('ansicht', ansicht); liste(); };
   document.getElementById('spalten').onchange = e => { spalten = +e.target.value; lsSet('spalten', spalten); liste(); };
   const gl = app.querySelector('.gleiste'); if (gl) gl.style.top = (document.querySelector('.top')?.offsetHeight || 0) + 'px';

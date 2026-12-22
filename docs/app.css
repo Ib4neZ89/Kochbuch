@@ -152,9 +152,24 @@ h1 .favbadge{font-size:13px}
 .ansichtwahl label+select+label{margin-left:8px}
 .kap.sp{display:grid;column-gap:18px;align-items:start}.kap.sp.ans-kacheln,.kap.sp.ans-galerie{gap:14px}
 .kap.sp>:not(.eintrag){grid-column:1/-1}
-.kap.sp-1{grid-template-columns:repeat(1,minmax(0,1fr))}
-.kap.sp-2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.kap.sp-3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.kap.sp-4{grid-template-columns:repeat(4,minmax(0,1fr))}
-.kap.sp-5{grid-template-columns:repeat(5,minmax(0,1fr))}
-.kap.sp-6{grid-template-columns:repeat(6,minmax(0,1fr))}
+/* Durchgang 1 der Prüfung: Umbrüche, mehrspaltige Liste, Handy-Proportionen */
+.eintrag b,.eintrag p{overflow-wrap:break-word;hyphens:auto}
+.kap.sp.ans-liste .eintrag{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:12px;align-items:start;padding:12px 4px}
+.kap.sp.ans-liste .eintrag>span:last-child{grid-column:2;white-space:normal}
+.kap.sp.ans-liste .eintrag p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.kap.sp-1.ans-liste .eintrag{display:flex}
+@media (max-width:600px){
+ .ans-kacheln{grid-template-columns:repeat(auto-fill,minmax(135px,1fr));gap:10px}
+ .ans-kacheln .eintrag b{font-size:15px}.ans-kacheln .eintrag p{font-size:13px}
+ .kap.sp-3,.kap.sp-4,.kap.sp-5, .kap.ans-galerie.sp-3,.kap.ans-galerie.sp-4,.kap.ans-galerie.sp-5,.kap.ans-galerie.sp-6{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .kap.sp.ans-liste .eintrag{grid-template-columns:40px minmax(0,1fr);column-gap:8px}
+ .kap.sp.ans-liste .mini{width:40px;height:40px}
+ .kap.sp.ans-liste .eintrag b{font-size:15px}.kap.sp.ans-liste .eintrag p{font-size:13px}
+}
+.sphinweis{font-size:12px;color:var(--mut)}.sphinweis:empty{display:none}
+.kap.sp.ans-kompakt .eintrag{display:grid;grid-template-columns:34px minmax(0,1fr) auto;column-gap:10px}
+.ans-galerie .txt b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ans-kacheln .eintrag b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ans-galerie .favbadge{position:absolute;top:8px;left:8px;margin:0;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.ans-galerie .mini:not(.hat){align-items:flex-start;padding-top:18%}
+.ans-galerie .eintrag:has(.mini) .txt{top:0;display:flex;flex-direction:column;justify-content:flex-end;padding:8px;background:linear-gradient(transparent 45%,rgba(0,0,0,.75))}
