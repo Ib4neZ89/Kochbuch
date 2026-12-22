@@ -80,3 +80,11 @@ Negroni alkoholfrei	2	2597481408003993	Negroni	Alkoholfrei
 Negroni alkoholfrei	3	https://www.lecker.de/cranberry-negroni-alkoholfrei-133328.html	Cranberry Negroni (alkoholfrei)	Alkoholfrei
 Sex on the Beach alkoholfrei	1	2466331388526193	Sex On The Road	Alkoholfrei
 Sex on the Beach alkoholfrei	2	1705391279276580	(Safer) Sex on the Beach	Alkoholfrei
+# Entscheidungen Benutzer (22.12.2026) zur Umsetzung im Kochbuch:
+# - Moscow Mule (2350401373802829, 2535071397144231) und Negroni (3171411472021946, 2597481408003993) enthalten Alkohol:
+#   eigene Gerichte „Moscow Mule“ (Platz 1, 2) und „Negroni“ (Platz 1, 2) unter Alkoholhaltig › Cocktails und Longdrinks.
+#   Verbleibend: „Virgin Moscow Mule“ = Alkoholfreies Ginger Beer (Platz 1); „Negroni alkoholfrei“ = Cranberry Negroni (Platz 1).
+# - Doppelte zusammengelegt: „Mosquito“ und „Virgin Mojito“ = ein Gericht „Virgin Mojito“ (Mosquito 1, Mango-Mojito 2, Virgin Mojito 3);
+#   „Sonnenaufgang“ nur bei „Sunrise“ (1, Driver Sunrise 2); „Cocktail Florida“: Florida 1, St. Kitts 2, Kräuterlimonade 3.
+# - Rezepte von maltwhisky.de und lecker.de liest die Session „Chefkoch Datenabruf“ mit aus.
+# - Bowlen (Pina Colada Bowle, Tequila Sunrise Bowle, Ipanema-Bowle, Caipirinha-Bowle free) stehen in der Gruppe Bowlen, zählen aber zu ihrem Gericht.
