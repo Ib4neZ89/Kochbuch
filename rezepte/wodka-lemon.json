@@ -51,5 +51,11 @@
     "Ein Longdrinkglas mit Eis füllen und den Wodka hineingeben.",
     "Bitter Lemon angießen und eine Zitronenscheibe dazugeben."
   ],
-  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Wodka Lemon“, https://www.maltwhisky.de/wodka-lemon/. Schritte in eigenen Worten."
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Wodka Lemon“, https://www.maltwhisky.de/wodka-lemon/. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/wodka-lemon.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

@@ -67,5 +67,11 @@
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/620281162282043/Gin-Fizz.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gin-fizz-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

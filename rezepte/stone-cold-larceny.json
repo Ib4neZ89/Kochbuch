@@ -50,5 +50,11 @@
     "Viel Eis ins Longdrinkglas geben, Bourbon und Apfelsaft dazu und etwa 10 Sekunden rühren.",
     "Mit Ginger Beer auffüllen und nach Wunsch mit einem Apfelschnitz servieren."
   ],
-  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Stone Cold Larceny“, https://www.maltwhisky.de/stone-cold-larceny/. Schritte in eigenen Worten."
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Stone Cold Larceny“, https://www.maltwhisky.de/stone-cold-larceny/. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/stone-cold-larceny.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

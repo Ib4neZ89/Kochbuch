@@ -63,5 +63,11 @@
     "Mit Eis auffüllen und 15–20 Sekunden kräftig schütteln.",
     "Durch ein Barsieb auf Eis ins Longdrinkglas abseihen und mit einem Gurkenschnitz servieren."
   ],
-  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Le Gurk Cocktail“, https://www.maltwhisky.de/le-gurk-cocktail/. Schritte in eigenen Worten."
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Le Gurk Cocktail“, https://www.maltwhisky.de/le-gurk-cocktail/. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/le-gurk-cocktail.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

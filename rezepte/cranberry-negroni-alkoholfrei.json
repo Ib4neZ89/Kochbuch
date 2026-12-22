@@ -76,5 +76,11 @@
     "Zwei Gläser mit Eis füllen und den Mix aufteilen.",
     "Mit dem alkoholfreien Bitter auffüllen, mit Cranberries und einem Salbeiblatt garnieren."
   ],
-  "quelle": "Auswahl des Benutzers, Rezept von lecker.de: „Cranberry Negroni (alkoholfrei)“, https://www.lecker.de/cranberry-negroni-alkoholfrei-133328.html. Schritte in eigenen Worten."
+  "quelle": "Auswahl des Benutzers, Rezept von lecker.de: „Cranberry Negroni (alkoholfrei)“, https://www.lecker.de/cranberry-negroni-alkoholfrei-133328.html. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/cranberry-negroni-alkoholfrei.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

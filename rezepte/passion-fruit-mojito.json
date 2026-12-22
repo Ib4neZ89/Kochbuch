@@ -62,5 +62,11 @@
     "Rum dazugeben und das Glas mit Crushed Ice füllen.",
     "Mit Soda aufgießen und nach Wunsch garnieren."
   ],
-  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Passion Fruit Mojito“, https://www.maltwhisky.de/passion-fruit-mojito/. Schritte in eigenen Worten."
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Passion Fruit Mojito“, https://www.maltwhisky.de/passion-fruit-mojito/. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/passion-fruit-mojito.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

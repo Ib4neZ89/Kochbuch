@@ -82,5 +82,11 @@
     "Mit Worcestershiresauce, Tabasco, Salz und Pfeffer würzen.",
     "Etwa 15 Sekunden sanft schütteln, auf Eis ins Longdrinkglas abseihen und mit einer Selleriestange servieren."
   ],
-  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Bloody Mary“, https://www.maltwhisky.de/bloody-mary/. Schritte in eigenen Worten."
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Bloody Mary“, https://www.maltwhisky.de/bloody-mary/. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/bloody-mary-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

@@ -60,5 +60,11 @@
     "Mango, Limettensaft und etwa 12 Minzblätter im Mixer fein pürieren.",
     "Das Püree auf zwei Gläser verteilen, je ca. 200 ml kaltes Mineralwasser aufgießen, Eiswürfel und einen Minzzweig dazugeben."
   ],
-  "quelle": "Auswahl des Benutzers, Rezept von lecker.de: „Mango-Mojito (alkoholfrei)“, https://www.lecker.de/mango-mojito-alkoholfrei-79439.html. Schritte in eigenen Worten."
+  "quelle": "Auswahl des Benutzers, Rezept von lecker.de: „Mango-Mojito (alkoholfrei)“, https://www.lecker.de/mango-mojito-alkoholfrei-79439.html. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/mango-mojito-alkoholfrei.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

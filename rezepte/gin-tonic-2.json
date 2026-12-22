@@ -53,5 +53,11 @@
     "Tonic angießen und einmal behutsam umrühren.",
     "Nach Wunsch mit einer Zitronenscheibe servieren."
   ],
-  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Gin Tonic“, https://www.maltwhisky.de/gin-tonic/. Schritte in eigenen Worten."
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Gin Tonic“, https://www.maltwhisky.de/gin-tonic/. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/gin-tonic-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

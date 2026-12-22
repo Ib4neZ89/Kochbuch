@@ -51,5 +51,11 @@
     "Wodka und die beiden Säfte hineingeben und einmal durchrühren.",
     "Nach Wunsch eine Limettenscheibe dazu."
   ],
-  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Bay Breeze“, https://www.maltwhisky.de/bay-breeze/. Schritte in eigenen Worten."
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Bay Breeze“, https://www.maltwhisky.de/bay-breeze/. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/bay-breeze.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

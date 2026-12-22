@@ -53,5 +53,11 @@
     "Den braunen Rum langsam über einen Löffelrücken obenauf laufen lassen, damit er eine dunkle Schicht bildet.",
     "Nach Wunsch mit einer Limettenscheibe servieren."
   ],
-  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Dark and Stormy“, https://www.maltwhisky.de/dark-and-stormy/. Schritte in eigenen Worten."
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Dark and Stormy“, https://www.maltwhisky.de/dark-and-stormy/. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/dark-and-stormy-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

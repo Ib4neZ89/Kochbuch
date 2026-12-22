@@ -49,5 +49,11 @@
     "Mit Kokoswasser auffüllen und kurz verrühren.",
     "Nach Wunsch mit einer Limettenspalte servieren."
   ],
-  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Scotch Coconut Highball“, https://www.maltwhisky.de/scotch-coconut-highball/. Schritte in eigenen Worten."
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Scotch Coconut Highball“, https://www.maltwhisky.de/scotch-coconut-highball/. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/scotch-coconut-highball.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

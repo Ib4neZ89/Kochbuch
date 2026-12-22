@@ -61,5 +61,11 @@
     "In ein Longdrinkglas mit Eis abseihen.",
     "Mit Ginger Beer aufgießen und nach Wunsch mit Minze garnieren."
   ],
-  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Suffering Bastard“, https://www.maltwhisky.de/suffering-bastard/. Schritte in eigenen Worten."
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Suffering Bastard“, https://www.maltwhisky.de/suffering-bastard/. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/suffering-bastard.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

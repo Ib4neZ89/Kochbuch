@@ -57,5 +57,11 @@
     "Mit Grapefruitlimonade auffüllen und kurz verrühren.",
     "Nach Wunsch mit Limettenscheibe und Salzrand servieren."
   ],
-  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Paloma Cocktail“, https://www.maltwhisky.de/paloma-cocktail/. Schritte in eigenen Worten."
+  "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Paloma Cocktail“, https://www.maltwhisky.de/paloma-cocktail/. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/paloma-cocktail.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }
