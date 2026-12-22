@@ -135,5 +135,11 @@
     "url": "https://www.chefkoch.de/rezepte/2033501329494843/Spitzkohl-Curry.html",
     "direktlink": true
   },
-  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Spitzkohl-Curry“ von ars_vivendi, chefkoch.de/rezepte/2033501329494843. Schritte in eigenen Worten."
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Spitzkohl-Curry“ von ars_vivendi, chefkoch.de/rezepte/2033501329494843. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/spitzkohl-curry.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

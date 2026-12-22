@@ -130,5 +130,11 @@
     "url": "https://www.chefkoch.de/rezepte/839211188979028/Rehkeule-mit-Rotweinsauce.html",
     "direktlink": true
   },
-  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule mit Rotweinsauce“ von hacki2106, chefkoch.de/rezepte/839211188979028. Schritte in eigenen Worten."
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule mit Rotweinsauce“ von hacki2106, chefkoch.de/rezepte/839211188979028. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/rehkeule-mit-rotweinsauce.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

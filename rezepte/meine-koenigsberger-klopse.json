@@ -128,5 +128,11 @@
     "url": "https://www.chefkoch.de/rezepte/27131006360850/Meine-Koenigsberger-Klopse.html",
     "direktlink": true
   },
-  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Meine Königsberger Klopse“ von Dine, chefkoch.de/rezepte/27131006360850. Schritte in eigenen Worten."
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Meine Königsberger Klopse“ von Dine, chefkoch.de/rezepte/27131006360850. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/meine-koenigsberger-klopse.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

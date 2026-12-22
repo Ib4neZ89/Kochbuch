@@ -161,5 +161,11 @@
     "url": "https://www.chefkoch.de/rezepte/3274371486501413/Veganes-Soja-Chicken-Korma.html",
     "direktlink": true
   },
-  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Veganes Soja-\"Chicken\"-Korma“ von Aerenchym, chefkoch.de/rezepte/3274371486501413. Schritte in eigenen Worten."
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Veganes Soja-\"Chicken\"-Korma“ von Aerenchym, chefkoch.de/rezepte/3274371486501413. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/veganes-soja-chicken-korma.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }

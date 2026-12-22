@@ -78,5 +78,11 @@
     "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3531651527337741/Alkoholfreier-Cocktail-Florida.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/alkoholfreier-cocktail-florida.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -138,6 +138,12 @@
     "url": "https://www.chefkoch.de/rezepte/158471069424602/Advents-Tiramisu.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/advents-tiramisu.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 0,
    "rubrik": "Tiramisu",
@@ -417,6 +423,12 @@
     "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3531651527337741/Alkoholfreier-Cocktail-Florida.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/alkoholfreier-cocktail-florida.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept",
    "rs": 0,
@@ -1066,6 +1078,12 @@
     "url": "https://www.chefkoch.de/rezepte/3243021482585422/Apfel-Spekulatius-Dessert.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/apfel-spekulatius-dessert.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 1,
    "rubrik": "Weitere",
@@ -1684,6 +1702,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Bratnudeln mit Rindfleisch“ von Engelmietz, chefkoch.de/rezepte/959951201595332. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/bratnudeln-mit-rindfleisch.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 2,
    "rubrik": "Nudeln und Reis",
@@ -1775,6 +1799,12 @@
     "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/51231018085747/Caipirinha-Bowle.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/caipirinha-bowle.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept",
    "rs": 3,
@@ -3143,6 +3173,12 @@
     "url": "https://www.chefkoch.de/rezepte/86171033890906/Erdbeerlimes.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/erdbeerlimes.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 4,
    "rubrik": "Alkoholhaltig › Liköre",
@@ -3917,6 +3953,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Gebratene Nudeln“ von niciha, chefkoch.de/rezepte/63051022929691. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/gebratene-nudeln.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 2,
    "rubrik": "Nudeln und Reis",
@@ -4679,6 +4721,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Gemüse nach Gonbao-Art“ von zuiko, chefkoch.de/rezepte/3676711553884546. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/gemuese-nach-gonbao-art.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 1,
    "rubrik": "Wok und Pfanne",
@@ -6670,6 +6718,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Hähnchen-Ananas-Curry mit Reis“ von Hot-as-Hell, chefkoch.de/rezepte/1069361212490339. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/haehnchen-ananas-curry-mit-reis.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 0,
    "rubrik": "Currys",
@@ -6962,6 +7016,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Hähnchen süßsauer wie im Chinarestaurant“ von NatuerlichLecker, chefkoch.de/rezepte/2826671434712499. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/haehnchen-suesssauer-wie-im-chinarestaurant.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 1,
    "rubrik": "Wok und Pfanne",
@@ -7564,6 +7624,12 @@
     "url": "https://www.chefkoch.de/rezepte/1352881240037873/Ipanema.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/ipanema.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 0,
    "rubrik": "Alkoholfrei",
@@ -8091,6 +8157,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Japanischer gegrillter Lachs mit Teriyakisauce“ von Shimone, chefkoch.de/rezepte/322641114240712. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/japanischer-gegrillter-lachs-mit-teriyakisauce.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 1,
    "rubrik": "Wok und Pfanne",
@@ -9751,6 +9823,12 @@
     "url": "https://www.chefkoch.de/rezepte/319431113748875/Long-Island-Ice-Tea.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/long-island-ice-tea.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 1,
    "rubrik": "Alkoholhaltig › Cocktails",
@@ -10323,6 +10401,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Meine Königsberger Klopse“ von Dine, chefkoch.de/rezepte/27131006360850. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/meine-koenigsberger-klopse.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 9,
    "rubrik": "Hackfleisch",
@@ -12768,6 +12852,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Pikante Thai-Suppe mit Kokos und Hühnchen“ von mila_d, chefkoch.de/rezepte/1651831272990064. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/pikante-thai-suppe-mit-kokos-und-huehnchen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 3,
    "rubrik": "Suppen",
@@ -12867,6 +12957,12 @@
     "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2556331400060550/Pina-Colada.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/pina-colada.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept",
    "rs": 1,
@@ -13718,6 +13814,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Ramen – Japanische Nudelsuppe mit Hühnerbrühe und Schweinefilet“ von dynamind, chefkoch.de/rezepte/1804511291817891. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/ramen-japanische-nudelsuppe-mit-huehnerbruehe-und-schweinefi.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 3,
    "rubrik": "Suppen",
@@ -13869,6 +13971,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule aus dem Gänsebräter nach Veras Art“ von nanou5, chefkoch.de/rezepte/1828461296416957. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/rehkeule-aus-dem-gaensebraeter-nach-veras-art.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 12,
    "rubrik": "Wild › Reh › Rehkeule",
@@ -14016,6 +14124,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule in Backpflaumensoße“ von mellig, chefkoch.de/rezepte/894391194947094. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/rehkeule-in-backpflaumensosse.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 12,
    "rubrik": "Wild › Reh › Rehkeule",
@@ -14154,6 +14268,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule mit Rotweinsauce“ von hacki2106, chefkoch.de/rezepte/839211188979028. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/rehkeule-mit-rotweinsauce.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 12,
    "rubrik": "Wild › Reh › Rehkeule",
@@ -14369,6 +14489,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehrücken ausgelöst“ von schrat, chefkoch.de/rezepte/485281142608656. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/rehruecken-ausgeloest.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 11,
    "rubrik": "Wild › Reh",
@@ -16355,6 +16481,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Schweinefleisch süßsauer“ von Seide, chefkoch.de/rezepte/44421015087957. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/schweinefleisch-suesssauer.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 1,
    "rubrik": "Wok und Pfanne",
@@ -16562,6 +16694,12 @@
     "url": "https://www.chefkoch.de/rezepte/1735441282561856/Sex-on-the-Beach.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/sex-on-the-beach.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 2,
    "rubrik": "Alkoholhaltig › Longdrinks",
@@ -16653,6 +16791,12 @@
     "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/629891163497995/Solero-Cocktail.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/solero-cocktail.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept",
    "rs": 2,
@@ -17083,6 +17227,12 @@
     "url": "https://www.chefkoch.de/rezepte/2942901446564053/Spekulatius.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/spekulatius.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 0,
    "herkunft": "Chefkoch"
@@ -17225,6 +17375,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Spitzkohl-Curry“ von ars_vivendi, chefkoch.de/rezepte/2033501329494843. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/spitzkohl-curry.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 0,
    "rubrik": "Currys",
@@ -17839,6 +17995,12 @@
     "stand": "20.12.2026",
     "url": "https://www.chefkoch.de/rezepte/133061057229337/Tequila-Sunrise.html",
     "direktlink": true
+   },
+   "bild": {
+    "datei": "bilder/tequila-sunrise.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
    },
    "art": "rezept",
    "rs": 2,
@@ -18593,6 +18755,12 @@
     "url": "https://www.chefkoch.de/rezepte/1499261255443923/Tiramisu-mit-Spekulatius-und-Himbeeren.html",
     "direktlink": true
    },
+   "bild": {
+    "datei": "bilder/tiramisu-mit-spekulatius-und-himbeeren.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 0,
    "rubrik": "Tiramisu",
@@ -18812,6 +18980,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Udon Nudeln mit Rindfleisch, Pak Choi und Röstzwiebeln“ von felix_scheel_1, chefkoch.de/rezepte/4437081783602919. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/udon-nudeln-mit-rindfleisch-pak-choi-und-roestzwiebeln.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 2,
    "rubrik": "Nudeln und Reis",
@@ -19128,6 +19302,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch): „Veganes Soja-\"Chicken\"-Korma“ von Aerenchym, chefkoch.de/rezepte/3274371486501413. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/veganes-soja-chicken-korma.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 0,
    "rubrik": "Currys",
@@ -19407,6 +19587,12 @@
     "direktlink": true
    },
    "quelle": "Chefkoch-Sammlung des Benutzers (Fleischgerichte): „Wildschweingulasch“ von petraehm, chefkoch.de/rezepte/1498571255339854. Schritte in eigenen Worten.",
+   "bild": {
+    "datei": "bilder/wildschweingulasch.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+   },
    "art": "rezept",
    "rs": 14,
    "rubrik": "Wild › Wildschwein",

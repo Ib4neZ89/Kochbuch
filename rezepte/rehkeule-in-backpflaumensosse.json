@@ -139,5 +139,11 @@
     "url": "https://www.chefkoch.de/rezepte/894391194947094/Rehkeule-in-Backpflaumensosse.html",
     "direktlink": true
   },
-  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule in Backpflaumensoße“ von mellig, chefkoch.de/rezepte/894391194947094. Schritte in eigenen Worten."
+  "quelle": "Chefkoch-Sammlung des Benutzers (Braten): „Rehkeule in Backpflaumensoße“ von mellig, chefkoch.de/rezepte/894391194947094. Schritte in eigenen Worten.",
+  "bild": {
+    "datei": "bilder/rehkeule-in-backpflaumensosse.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
 }
