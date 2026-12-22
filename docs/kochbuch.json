@@ -1807,7 +1807,7 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 3,
+   "rs": 2,
    "rubrik": "Alkoholhaltig › Bowlen",
    "herkunft": "Chefkoch"
   },
@@ -1965,7 +1965,7 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Longdrinks"
+    "Cocktails und Longdrinks"
    ],
    "beschreibung": "Klassischer Longdrink aus Rum, Limette und Cola, auf Eis serviert.",
    "portionen": 2,
@@ -2047,8 +2047,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Longdrinks",
+   "rs": 1,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
   {
@@ -3180,7 +3180,7 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 4,
+   "rs": 3,
    "rubrik": "Alkoholhaltig › Liköre",
    "herkunft": "Chefkoch"
   },
@@ -9736,7 +9736,7 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails"
+    "Cocktails und Longdrinks"
    ],
    "beschreibung": "Starker Longdrink aus fünf Spirituosen, Limette und Cola – schmeckt nach Eistee, enthält aber keinen.",
    "portionen": 1,
@@ -9831,7 +9831,7 @@
    },
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Alkoholhaltig › Cocktails",
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
   {
@@ -12869,7 +12869,7 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails"
+    "Cocktails und Longdrinks"
    ],
    "beschreibung": "Cremiger Karibik-Klassiker aus weißem Rum, Kokos und Ananassaft, kräftig geschüttelt.",
    "portionen": 1,
@@ -12966,7 +12966,7 @@
    },
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Alkoholhaltig › Cocktails",
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
   {
@@ -16603,7 +16603,7 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Longdrinks"
+    "Cocktails und Longdrinks"
    ],
    "beschreibung": "Fruchtiger Wodka-Cocktail mit Pfirsichlikör und drei Säften; die Grenadine bildet unten einen roten Grund.",
    "portionen": 1,
@@ -16701,8 +16701,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Longdrinks",
+   "rs": 1,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
   {
@@ -16711,7 +16711,7 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Longdrinks"
+    "Cocktails und Longdrinks"
    ],
    "beschreibung": "Erinnert an das bekannte Fruchteis: Maracuja und Orange mit einem Hauch Vanille und wenig Wodka.",
    "portionen": 1,
@@ -16799,8 +16799,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Longdrinks",
+   "rs": 1,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
   {
@@ -17930,7 +17930,7 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Longdrinks"
+    "Cocktails und Longdrinks"
    ],
    "beschreibung": "Tequila und Orangensaft auf Eis, darin sinkt die Grenadine nach unten und malt den Sonnenaufgang ins Glas.",
    "portionen": 1,
@@ -18003,8 +18003,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Longdrinks",
+   "rs": 1,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
   {

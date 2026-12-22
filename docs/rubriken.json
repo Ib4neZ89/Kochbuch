@@ -187,8 +187,7 @@
    "rezepte": 10,
    "gruppen": [
     "Alkoholfrei",
-    "Alkoholhaltig › Cocktails",
-    "Alkoholhaltig › Longdrinks",
+    "Alkoholhaltig › Cocktails und Longdrinks",
     "Alkoholhaltig › Bowlen",
     "Alkoholhaltig › Liköre"
    ],
@@ -198,8 +197,7 @@
     "Alkoholfrei/Eistee",
     "Alkoholfrei/Smoothies und Shakes",
     "Alkoholhaltig",
-    "Alkoholhaltig/Cocktails",
-    "Alkoholhaltig/Longdrinks",
+    "Alkoholhaltig/Cocktails und Longdrinks",
     "Alkoholhaltig/Bowlen",
     "Alkoholhaltig/Liköre",
     "Alkoholhaltig/Punsch und Glühwein"
@@ -1732,12 +1730,23 @@
    "chefkochId": "1352881240037873"
   },
   {
+   "id": "cuba-libre",
+   "titel": "Cuba Libre",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails und Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "198201083776458"
+  },
+  {
    "id": "long-island-ice-tea",
    "titel": "Long Island Ice Tea",
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails"
+    "Cocktails und Longdrinks"
    ],
    "schnellfilter": [
     "party"
@@ -1750,7 +1759,7 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails"
+    "Cocktails und Longdrinks"
    ],
    "schnellfilter": [
     "party"
@@ -1758,23 +1767,12 @@
    "chefkochId": "2556331400060550"
   },
   {
-   "id": "cuba-libre",
-   "titel": "Cuba Libre",
-   "kapitel": "Drinks",
-   "gruppe": [
-    "Alkoholhaltig",
-    "Longdrinks"
-   ],
-   "schnellfilter": [],
-   "chefkochId": "198201083776458"
-  },
-  {
    "id": "sex-on-the-beach",
    "titel": "Sex on the Beach",
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Longdrinks"
+    "Cocktails und Longdrinks"
    ],
    "schnellfilter": [
     "party"
@@ -1787,7 +1785,7 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Longdrinks"
+    "Cocktails und Longdrinks"
    ],
    "schnellfilter": [
     "party"
@@ -1800,7 +1798,7 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Longdrinks"
+    "Cocktails und Longdrinks"
    ],
    "schnellfilter": [
     "party"
