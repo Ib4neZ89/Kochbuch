@@ -246,7 +246,11 @@
    "gericht": "Aioli",
    "art": "rezept",
    "gerichtN": 3,
+   "gruppe": [
+    "Aioli"
+   ],
    "rs": 0,
+   "rubrik": "Aioli",
    "herkunft": "Chefkoch"
   },
   {
@@ -346,7 +350,11 @@
    "gericht": "Aioli",
    "art": "rezept",
    "gerichtN": 3,
+   "gruppe": [
+    "Aioli"
+   ],
    "rs": 0,
+   "rubrik": "Aioli",
    "herkunft": "Chefkoch"
   },
   {
@@ -354,7 +362,8 @@
    "titel": "Alkoholfreier Cocktail Florida",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Cocktail Florida"
    ],
    "beschreibung": "Fruchtiger Mix aus Orange, Ananas und Zitrone, mit Grenadine rot gefärbt – ganz ohne Alkohol.",
    "portionen": 1,
@@ -440,8 +449,8 @@
    "favorit": 1,
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 2,
+   "rubrik": "Alkoholfrei › Cocktail Florida",
    "herkunft": "Chefkoch"
   },
   {
@@ -449,7 +458,8 @@
    "titel": "Alkoholfreier Cocktail mit Kräuterlimonade",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Cocktail Florida"
    ],
    "gericht": "Cocktail Florida",
    "favorit": 3,
@@ -521,8 +531,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 2,
+   "rubrik": "Alkoholfrei › Cocktail Florida",
    "herkunft": "Chefkoch"
   },
   {
@@ -1332,7 +1342,7 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Batanga“, https://www.maltwhisky.de/batanga/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 1,
-   "rs": 2,
+   "rs": 9,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Sonstige"
   },
@@ -1441,7 +1451,11 @@
    "gericht": "Bauerntopf",
    "art": "rezept",
    "gerichtN": 2,
+   "gruppe": [
+    "Bauerntopf"
+   ],
    "rs": 0,
+   "rubrik": "Bauerntopf",
    "herkunft": "Chefkoch"
   },
   {
@@ -1566,7 +1580,11 @@
    "gericht": "Bauerntopf",
    "art": "rezept",
    "gerichtN": 2,
+   "gruppe": [
+    "Bauerntopf"
+   ],
    "rs": 0,
+   "rubrik": "Bauerntopf",
    "herkunft": "Chefkoch"
   },
   {
@@ -1575,7 +1593,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Bay Breeze"
    ],
    "gericht": "Bay Breeze",
    "favorit": 1,
@@ -1625,8 +1644,8 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Bay Breeze“, https://www.maltwhisky.de/bay-breeze/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 10,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Bay Breeze",
    "herkunft": "Sonstige"
   },
   {
@@ -1903,7 +1922,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Lagerita"
    ],
    "gericht": "Lagerita",
    "favorit": 2,
@@ -1990,8 +2010,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 17,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Lagerita",
    "herkunft": "Chefkoch"
   },
   {
@@ -2000,7 +2020,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Bloody Mary"
    ],
    "gericht": "Bloody Mary",
    "favorit": 1,
@@ -2081,8 +2102,8 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Bloody Mary“, https://www.maltwhisky.de/bloody-mary/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 11,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Bloody Mary",
    "herkunft": "Sonstige"
   },
   {
@@ -2091,7 +2112,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Bloody Mary"
    ],
    "gericht": "Bloody Mary",
    "favorit": 2,
@@ -2178,8 +2200,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 11,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Bloody Mary",
    "herkunft": "Chefkoch"
   },
   {
@@ -2251,7 +2273,7 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Bourbon Strawberry Iced Tea“, https://www.maltwhisky.de/bourbon-strawberry-iced-tea/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 1,
-   "rs": 2,
+   "rs": 9,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Sonstige"
   },
@@ -2260,7 +2282,8 @@
    "titel": "Bratnudeln mit Rindfleisch",
    "kapitel": "Asiatisch",
    "gruppe": [
-    "Nudeln und Reis"
+    "Nudeln und Reis",
+    "Gebratene Nudeln"
    ],
    "tags": [
     "nudeln",
@@ -2384,8 +2407,8 @@
    "gericht": "Gebratene Nudeln",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Nudeln und Reis",
+   "rs": 4,
+   "rubrik": "Nudeln und Reis › Gebratene Nudeln",
    "herkunft": "Chefkoch"
   },
   {
@@ -2394,7 +2417,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Caipirinha"
    ],
    "gericht": "Caipirinha",
    "favorit": 2,
@@ -2464,8 +2488,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 12,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Caipirinha",
    "herkunft": "Chefkoch"
   },
   {
@@ -2474,7 +2498,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Caipirinha"
    ],
    "gericht": "Caipirinha",
    "favorit": 1,
@@ -2537,8 +2562,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 12,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Caipirinha",
    "herkunft": "Chefkoch"
   },
   {
@@ -2546,7 +2571,8 @@
    "titel": "Caipirinha alkoholfrei",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Virgin Caipirinha"
    ],
    "gericht": "Virgin Caipirinha",
    "favorit": 2,
@@ -2619,8 +2645,8 @@
    },
    "art": "rezept",
    "gerichtN": 4,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 6,
+   "rubrik": "Alkoholfrei › Virgin Caipirinha",
    "herkunft": "Chefkoch"
   },
   {
@@ -2628,7 +2654,8 @@
    "titel": "Caipirinha (alkoholfrei)",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Virgin Caipirinha"
    ],
    "gericht": "Virgin Caipirinha",
    "beschreibung": "Die schnellste Virgin Caipirinha: Limette mit Schale, brauner Zucker, Eis und Ginger Ale.",
@@ -2690,8 +2717,8 @@
    },
    "art": "rezept",
    "gerichtN": 4,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 6,
+   "rubrik": "Alkoholfrei › Virgin Caipirinha",
    "herkunft": "Chefkoch"
   },
   {
@@ -2870,7 +2897,7 @@
    "art": "rezept",
    "gericht": "Caipirinha-Bowle",
    "gerichtN": 1,
-   "rs": 3,
+   "rs": 28,
    "rubrik": "Alkoholhaltig › Bowlen",
    "herkunft": "Chefkoch"
   },
@@ -2879,7 +2906,8 @@
    "titel": "Caipirinha",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Virgin Caipirinha"
    ],
    "gericht": "Virgin Caipirinha",
    "favorit": 3,
@@ -2942,8 +2970,8 @@
    },
    "art": "rezept",
    "gerichtN": 4,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 6,
+   "rubrik": "Alkoholfrei › Virgin Caipirinha",
    "herkunft": "Chefkoch"
   },
   {
@@ -3272,7 +3300,7 @@
    "favorit": 1,
    "art": "rezept",
    "gerichtN": 1,
-   "rs": 2,
+   "rs": 9,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
@@ -3282,7 +3310,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Dark and Stormy"
    ],
    "gericht": "Dark and Stormy",
    "favorit": 1,
@@ -3334,8 +3363,8 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Dark and Stormy“, https://www.maltwhisky.de/dark-and-stormy/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 13,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Dark and Stormy",
    "herkunft": "Sonstige"
   },
   {
@@ -3344,7 +3373,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Dark and Stormy"
    ],
    "gericht": "Dark and Stormy",
    "favorit": 2,
@@ -3411,8 +3441,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 13,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Dark and Stormy",
    "herkunft": "Chefkoch"
   },
   {
@@ -3998,7 +4028,8 @@
    "art": "rezept",
    "gericht": "Die echte Sauce Bolognese",
    "gerichtN": 1,
-   "rs": 0,
+   "rs": 1,
+   "rubrik": "Weitere",
    "herkunft": "Chefkoch"
   },
   {
@@ -4218,7 +4249,11 @@
    "gericht": "Aioli",
    "art": "rezept",
    "gerichtN": 3,
+   "gruppe": [
+    "Aioli"
+   ],
    "rs": 0,
+   "rubrik": "Aioli",
    "herkunft": "Chefkoch"
   },
   {
@@ -4365,7 +4400,8 @@
    "titel": "Driver Sunrise",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Sunrise"
    ],
    "gericht": "Sunrise",
    "favorit": 2,
@@ -4433,8 +4469,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 5,
+   "rubrik": "Alkoholfrei › Sunrise",
    "herkunft": "Chefkoch"
   },
   {
@@ -4443,7 +4479,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Margarita"
    ],
    "gericht": "Margarita",
    "favorit": 1,
@@ -4528,8 +4565,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 21,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Margarita",
    "herkunft": "Chefkoch"
   },
   {
@@ -4538,7 +4575,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Passion Fruit Mojito"
    ],
    "gericht": "Passion Fruit Mojito",
    "favorit": 2,
@@ -4633,8 +4671,8 @@
    },
    "art": "rezept",
    "gerichtN": 4,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 24,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Passion Fruit Mojito",
    "herkunft": "Chefkoch"
   },
   {
@@ -4839,7 +4877,7 @@
    "art": "rezept",
    "gericht": "Erdbeerlimes",
    "gerichtN": 1,
-   "rs": 4,
+   "rs": 29,
    "rubrik": "Alkoholhaltig › Liköre",
    "herkunft": "Chefkoch"
   },
@@ -5507,7 +5545,8 @@
    "titel": "Gebratene Nudeln",
    "kapitel": "Asiatisch",
    "gruppe": [
-    "Nudeln und Reis"
+    "Nudeln und Reis",
+    "Gebratene Nudeln"
    ],
    "tags": [
     "nudeln",
@@ -5629,8 +5668,8 @@
    "gericht": "Gebratene Nudeln",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Nudeln und Reis",
+   "rs": 4,
+   "rubrik": "Nudeln und Reis › Gebratene Nudeln",
    "herkunft": "Chefkoch"
   },
   {
@@ -6407,7 +6446,7 @@
    "art": "rezept",
    "gericht": "Gemüse nach Gonbao-Art",
    "gerichtN": 1,
-   "rs": 1,
+   "rs": 2,
    "rubrik": "Wok und Pfanne",
    "herkunft": "Chefkoch"
   },
@@ -6551,7 +6590,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Gin Fizz"
    ],
    "gericht": "Gin Fizz",
    "favorit": 1,
@@ -6617,8 +6657,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 14,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Gin Fizz",
    "herkunft": "Chefkoch"
   },
   {
@@ -6627,7 +6667,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Gin Fizz"
    ],
    "gericht": "Gin Fizz",
    "favorit": 2,
@@ -6691,8 +6732,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 14,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Gin Fizz",
    "herkunft": "Chefkoch"
   },
   {
@@ -6701,7 +6742,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Gin Tonic"
    ],
    "gericht": "Gin Tonic",
    "favorit": 2,
@@ -6753,8 +6795,8 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Gin Tonic“, https://www.maltwhisky.de/gin-tonic/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 15,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Gin Tonic",
    "herkunft": "Sonstige"
   },
   {
@@ -6763,7 +6805,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Le Gurk"
    ],
    "gericht": "Le Gurk",
    "favorit": 1,
@@ -6825,8 +6868,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 18,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Le Gurk",
    "herkunft": "Chefkoch"
   },
   {
@@ -6835,7 +6878,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Gin Tonic"
    ],
    "gericht": "Gin Tonic",
    "favorit": 3,
@@ -6899,8 +6943,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 15,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Gin Tonic",
    "herkunft": "Chefkoch"
   },
   {
@@ -6909,7 +6953,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Gin Tonic"
    ],
    "gericht": "Gin Tonic",
    "favorit": 1,
@@ -6977,8 +7022,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 15,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Gin Tonic",
    "herkunft": "Chefkoch"
   },
   {
@@ -7221,7 +7266,8 @@
    "art": "rezept",
    "gericht": "Griechisches Tzatziki",
    "gerichtN": 1,
-   "rs": 0,
+   "rs": 3,
+   "rubrik": "Weitere",
    "herkunft": "Chefkoch"
   },
   {
@@ -8158,8 +8204,11 @@
    "gericht": "Hack-Lauch-Suppe",
    "art": "rezept",
    "gerichtN": 2,
+   "gruppe": [
+    "Hack-Lauch-Suppe"
+   ],
    "rs": 2,
-   "rubrik": "Weitere",
+   "rubrik": "Hack-Lauch-Suppe",
    "herkunft": "Chefkoch"
   },
   {
@@ -9034,7 +9083,7 @@
    "art": "rezept",
    "gericht": "Hähnchen-Curry-Lauch-Suppe",
    "gerichtN": 1,
-   "rs": 2,
+   "rs": 3,
    "rubrik": "Weitere",
    "herkunft": "Chefkoch"
   },
@@ -9172,7 +9221,7 @@
    "art": "rezept",
    "gericht": "Hähnchen süßsauer wie im Chinarestaurant",
    "gerichtN": 1,
-   "rs": 1,
+   "rs": 2,
    "rubrik": "Wok und Pfanne",
    "herkunft": "Chefkoch"
   },
@@ -9554,7 +9603,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Passion Fruit Mojito"
    ],
    "gericht": "Passion Fruit Mojito",
    "beschreibung": "Himbeer-Mojito für zwei mit TK-Himbeeren, Limette, Minze und weißem Rum.",
@@ -9631,8 +9681,8 @@
    },
    "art": "rezept",
    "gerichtN": 4,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 24,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Passion Fruit Mojito",
    "herkunft": "Chefkoch"
   },
   {
@@ -9785,7 +9835,7 @@
    "art": "rezept",
    "gericht": "Hirsch - Schmorbraten",
    "gerichtN": 1,
-   "rs": 13,
+   "rs": 15,
    "rubrik": "Wild › Hirsch",
    "herkunft": "Chefkoch"
   },
@@ -9794,7 +9844,8 @@
    "titel": "Ipanema",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Ipanema"
    ],
    "gericht": "Ipanema",
    "favorit": 2,
@@ -9868,8 +9919,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 3,
+   "rubrik": "Alkoholfrei › Ipanema",
    "herkunft": "Chefkoch"
   },
   {
@@ -9954,7 +10005,8 @@
    "titel": "Ipanema",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Ipanema"
    ],
    "beschreibung": "Alkoholfreier Cocktail mit zerdrückter Limette, braunem Zucker, Maracujasaft und Ginger Ale.",
    "portionen": 1,
@@ -10038,8 +10090,8 @@
    "favorit": 1,
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 3,
+   "rubrik": "Alkoholfrei › Ipanema",
    "herkunft": "Chefkoch"
   },
   {
@@ -10579,7 +10631,7 @@
    "art": "rezept",
    "gericht": "Japanischer gegrillter Lachs mit Teriyakisauce",
    "gerichtN": 1,
-   "rs": 1,
+   "rs": 2,
    "rubrik": "Wok und Pfanne",
    "herkunft": "Chefkoch"
   },
@@ -10714,8 +10766,11 @@
    "gericht": "Hack-Lauch-Suppe",
    "art": "rezept",
    "gerichtN": 2,
+   "gruppe": [
+    "Hack-Lauch-Suppe"
+   ],
    "rs": 2,
-   "rubrik": "Weitere",
+   "rubrik": "Hack-Lauch-Suppe",
    "herkunft": "Chefkoch"
   },
   {
@@ -10881,7 +10936,8 @@
    "art": "rezept",
    "gericht": "Käsekuchen mit Kirschen und Streuseln",
    "gerichtN": 1,
-   "rs": 0,
+   "rs": 1,
+   "rubrik": "Weitere",
    "herkunft": "Chefkoch"
   },
   {
@@ -11380,13 +11436,14 @@
     "urheber": "ChatGPT"
    },
    "gruppe": [
-    "Hackfleisch"
+    "Hackfleisch",
+    "Königsberger Klopse"
    ],
    "gericht": "Königsberger Klopse",
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 9,
-   "rubrik": "Hackfleisch",
+   "rs": 12,
+   "rubrik": "Hackfleisch › Königsberger Klopse",
    "herkunft": "Chefkoch"
   },
   {
@@ -11529,13 +11586,14 @@
     "urheber": "ChatGPT"
    },
    "gruppe": [
-    "Hackfleisch"
+    "Hackfleisch",
+    "Königsberger Klopse"
    ],
    "gericht": "Königsberger Klopse",
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 9,
-   "rubrik": "Hackfleisch",
+   "rs": 12,
+   "rubrik": "Hackfleisch › Königsberger Klopse",
    "herkunft": "Chefkoch"
   },
   {
@@ -11683,7 +11741,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Lagerita"
    ],
    "gericht": "Lagerita",
    "favorit": 1,
@@ -11749,8 +11808,8 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Lagerita Cocktail“, https://www.maltwhisky.de/lagerita-cocktail/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 17,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Lagerita",
    "herkunft": "Sonstige"
   },
   {
@@ -12133,7 +12192,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Le Gurk"
    ],
    "gericht": "Le Gurk",
    "favorit": 2,
@@ -12195,8 +12255,8 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Le Gurk Cocktail“, https://www.maltwhisky.de/le-gurk-cocktail/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 18,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Le Gurk",
    "herkunft": "Sonstige"
   },
   {
@@ -12310,7 +12370,11 @@
    "gericht": "Salatdressing",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 0,
+   "gruppe": [
+    "Salatdressing"
+   ],
+   "rs": 1,
+   "rubrik": "Salatdressing",
    "herkunft": "Chefkoch"
   },
   {
@@ -12319,7 +12383,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Long Island Iced Tea"
    ],
    "gericht": "Long Island Iced Tea",
    "favorit": 2,
@@ -12406,8 +12471,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 19,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Long Island Iced Tea",
    "herkunft": "Chefkoch"
   },
   {
@@ -12416,7 +12481,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Long Island Iced Tea"
    ],
    "beschreibung": "Starker Longdrink aus fünf Spirituosen, Limette und Cola – schmeckt nach Eistee, enthält aber keinen.",
    "portionen": 1,
@@ -12513,8 +12579,8 @@
    "favorit": 1,
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 19,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Long Island Iced Tea",
    "herkunft": "Chefkoch"
   },
   {
@@ -12523,7 +12589,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Long Island Iced Tea"
    ],
    "gericht": "Long Island Iced Tea",
    "favorit": 3,
@@ -12616,8 +12683,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 19,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Long Island Iced Tea",
    "herkunft": "Chefkoch"
   },
   {
@@ -12626,7 +12693,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Mai Tai"
    ],
    "gericht": "Mai Tai",
    "favorit": 3,
@@ -12706,8 +12774,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 20,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Mai Tai",
    "herkunft": "Chefkoch"
   },
   {
@@ -12716,7 +12784,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Mai Tai"
    ],
    "gericht": "Mai Tai",
    "favorit": 1,
@@ -12814,8 +12883,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 20,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Mai Tai",
    "herkunft": "Chefkoch"
   },
   {
@@ -12824,7 +12893,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Mai Tai"
    ],
    "gericht": "Mai Tai",
    "favorit": 2,
@@ -12906,8 +12976,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 20,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Mai Tai",
    "herkunft": "Chefkoch"
   },
   {
@@ -12916,7 +12986,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Margarita"
    ],
    "gericht": "Margarita",
    "favorit": 2,
@@ -12991,8 +13062,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 21,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Margarita",
    "herkunft": "Chefkoch"
   },
   {
@@ -13000,7 +13071,8 @@
    "titel": "Mango-Mojito (alkoholfrei)",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Virgin Mojito"
    ],
    "gericht": "Virgin Mojito",
    "favorit": 2,
@@ -13060,8 +13132,8 @@
    "quelle": "Auswahl des Benutzers, Rezept von lecker.de: „Mango-Mojito (alkoholfrei)“, https://www.lecker.de/mango-mojito-alkoholfrei-79439.html. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 8,
+   "rubrik": "Alkoholfrei › Virgin Mojito",
    "herkunft": "Sonstige"
   },
   {
@@ -13070,7 +13142,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Passion Fruit Mojito"
    ],
    "gericht": "Passion Fruit Mojito",
    "favorit": 3,
@@ -13164,8 +13237,8 @@
    },
    "art": "rezept",
    "gerichtN": 4,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 24,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Passion Fruit Mojito",
    "herkunft": "Chefkoch"
   },
   {
@@ -13615,7 +13688,8 @@
    "titel": "Meine Königsberger Klopse",
    "kapitel": "Fleisch",
    "gruppe": [
-    "Hackfleisch"
+    "Hackfleisch",
+    "Königsberger Klopse"
    ],
    "tags": [
     "klopse",
@@ -13750,8 +13824,8 @@
    "gericht": "Königsberger Klopse",
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 9,
-   "rubrik": "Hackfleisch",
+   "rs": 12,
+   "rubrik": "Hackfleisch › Königsberger Klopse",
    "herkunft": "Chefkoch"
   },
   {
@@ -13875,7 +13949,11 @@
    "gericht": "Möhren untereinander",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 0,
+   "gruppe": [
+    "Möhren untereinander"
+   ],
+   "rs": 1,
+   "rubrik": "Möhren untereinander",
    "herkunft": "Chefkoch"
   },
   {
@@ -13974,7 +14052,11 @@
    "gericht": "Möhren untereinander",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 0,
+   "gruppe": [
+    "Möhren untereinander"
+   ],
+   "rs": 1,
+   "rubrik": "Möhren untereinander",
    "herkunft": "Chefkoch"
   },
   {
@@ -13983,7 +14065,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Klassischer Mojito"
    ],
    "gericht": "Klassischer Mojito",
    "favorit": 2,
@@ -14065,8 +14148,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 16,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Klassischer Mojito",
    "herkunft": "Chefkoch"
   },
   {
@@ -14075,7 +14158,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Klassischer Mojito"
    ],
    "gericht": "Klassischer Mojito",
    "favorit": 1,
@@ -14153,8 +14237,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 16,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Klassischer Mojito",
    "herkunft": "Chefkoch"
   },
   {
@@ -14163,7 +14247,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Moscow Mule"
    ],
    "gericht": "Moscow Mule",
    "favorit": 2,
@@ -14244,8 +14329,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 22,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Moscow Mule",
    "herkunft": "Chefkoch"
   },
   {
@@ -14254,7 +14339,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Moscow Mule"
    ],
    "gericht": "Moscow Mule",
    "favorit": 1,
@@ -14333,8 +14419,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 22,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Moscow Mule",
    "herkunft": "Chefkoch"
   },
   {
@@ -14342,7 +14428,8 @@
    "titel": "Mosquito",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Virgin Mojito"
    ],
    "gericht": "Virgin Mojito",
    "favorit": 1,
@@ -14412,8 +14499,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 8,
+   "rubrik": "Alkoholfrei › Virgin Mojito",
    "herkunft": "Chefkoch"
   },
   {
@@ -14566,7 +14653,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Negroni"
    ],
    "gericht": "Negroni",
    "favorit": 1,
@@ -14635,8 +14723,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 23,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Negroni",
    "herkunft": "Chefkoch"
   },
   {
@@ -14645,7 +14733,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Negroni"
    ],
    "gericht": "Negroni",
    "favorit": 2,
@@ -14713,8 +14802,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 23,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Negroni",
    "herkunft": "Chefkoch"
   },
   {
@@ -15452,7 +15541,11 @@
    "gericht": "Nussecken",
    "art": "rezept",
    "gerichtN": 2,
+   "gruppe": [
+    "Nussecken"
+   ],
    "rs": 0,
+   "rubrik": "Nussecken",
    "herkunft": "Chefkoch"
   },
   {
@@ -15619,7 +15712,11 @@
    "gericht": "Nussecken",
    "art": "rezept",
    "gerichtN": 2,
+   "gruppe": [
+    "Nussecken"
+   ],
    "rs": 0,
+   "rubrik": "Nussecken",
    "herkunft": "Chefkoch"
   },
   {
@@ -15778,7 +15875,8 @@
    "art": "rezept",
    "gericht": "Nutella - Kirsch - Käsekuchen",
    "gerichtN": 1,
-   "rs": 0,
+   "rs": 1,
+   "rubrik": "Weitere",
    "herkunft": "Chefkoch"
   },
   {
@@ -15882,13 +15980,14 @@
     "urheber": "ChatGPT"
    },
    "gruppe": [
-    "Hackfleisch"
+    "Hackfleisch",
+    "Frikadellen"
    ],
    "gericht": "Frikadellen",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 9,
-   "rubrik": "Hackfleisch",
+   "rs": 11,
+   "rubrik": "Hackfleisch › Frikadellen",
    "herkunft": "Chefkoch"
   },
   {
@@ -16051,13 +16150,14 @@
     "urheber": "ChatGPT"
    },
    "gruppe": [
-    "Hackfleisch"
+    "Hackfleisch",
+    "Frikadellen"
    ],
    "gericht": "Frikadellen",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 9,
-   "rubrik": "Hackfleisch",
+   "rs": 11,
+   "rubrik": "Hackfleisch › Frikadellen",
    "herkunft": "Chefkoch"
   },
   {
@@ -16214,7 +16314,7 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Paloma Cocktail“, https://www.maltwhisky.de/paloma-cocktail/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 1,
-   "rs": 2,
+   "rs": 9,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Sonstige"
   },
@@ -16567,7 +16667,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Passion Fruit Mojito"
    ],
    "gericht": "Passion Fruit Mojito",
    "favorit": 1,
@@ -16628,8 +16729,8 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Passion Fruit Mojito“, https://www.maltwhisky.de/passion-fruit-mojito/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 4,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 24,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Passion Fruit Mojito",
    "herkunft": "Sonstige"
   },
   {
@@ -16758,7 +16859,11 @@
    "gericht": "Arrabbiata",
    "art": "rezept",
    "gerichtN": 2,
+   "gruppe": [
+    "Arrabbiata"
+   ],
    "rs": 0,
+   "rubrik": "Arrabbiata",
    "herkunft": "Chefkoch"
   },
   {
@@ -17060,7 +17165,7 @@
    "art": "rezept",
    "gericht": "Pikante Thai-Suppe mit Kokos und Hühnchen",
    "gerichtN": 1,
-   "rs": 3,
+   "rs": 5,
    "rubrik": "Suppen",
    "herkunft": "Chefkoch"
   },
@@ -17154,7 +17259,7 @@
    },
    "art": "rezept",
    "gerichtN": 1,
-   "rs": 2,
+   "rs": 9,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
@@ -17235,7 +17340,7 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 3,
+   "rs": 28,
    "rubrik": "Alkoholhaltig › Bowlen",
    "herkunft": "Chefkoch"
   },
@@ -17344,7 +17449,7 @@
    "favorit": 1,
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
+   "rs": 9,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
@@ -18212,7 +18317,7 @@
    "art": "rezept",
    "gericht": "Ramen – Japanische Nudelsuppe mit Hühnerbrühe und Schweinefilet",
    "gerichtN": 1,
-   "rs": 3,
+   "rs": 5,
    "rubrik": "Suppen",
    "herkunft": "Chefkoch"
   },
@@ -18371,7 +18476,7 @@
    "art": "rezept",
    "gericht": "Rehkeule",
    "gerichtN": 3,
-   "rs": 12,
+   "rs": 14,
    "rubrik": "Wild › Reh › Rehkeule",
    "herkunft": "Chefkoch"
   },
@@ -18526,7 +18631,7 @@
    "art": "rezept",
    "gericht": "Rehkeule",
    "gerichtN": 3,
-   "rs": 12,
+   "rs": 14,
    "rubrik": "Wild › Reh › Rehkeule",
    "herkunft": "Chefkoch"
   },
@@ -18672,7 +18777,7 @@
    "art": "rezept",
    "gericht": "Rehkeule",
    "gerichtN": 3,
-   "rs": 12,
+   "rs": 14,
    "rubrik": "Wild › Reh › Rehkeule",
    "herkunft": "Chefkoch"
   },
@@ -18895,7 +19000,7 @@
    "art": "rezept",
    "gericht": "Rehrücken ausgelöst",
    "gerichtN": 1,
-   "rs": 11,
+   "rs": 13,
    "rubrik": "Wild › Reh",
    "herkunft": "Chefkoch"
   },
@@ -19987,7 +20092,8 @@
    "titel": "(Safer) Sex on the Beach",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Sex on the Beach alkoholfrei"
    ],
    "gericht": "Sex on the Beach alkoholfrei",
    "favorit": 2,
@@ -20055,8 +20161,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 4,
+   "rubrik": "Alkoholfrei › Sex on the Beach alkoholfrei",
    "herkunft": "Chefkoch"
   },
   {
@@ -20161,7 +20267,11 @@
    "gericht": "Salatdressing",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 0,
+   "gruppe": [
+    "Salatdressing"
+   ],
+   "rs": 1,
+   "rubrik": "Salatdressing",
    "herkunft": "Chefkoch"
   },
   {
@@ -20992,7 +21102,7 @@
    "art": "rezept",
    "gericht": "Schweinefleisch süßsauer",
    "gerichtN": 1,
-   "rs": 1,
+   "rs": 2,
    "rubrik": "Wok und Pfanne",
    "herkunft": "Chefkoch"
   },
@@ -21157,7 +21267,7 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Scotch Coconut Highball“, https://www.maltwhisky.de/scotch-coconut-highball/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 1,
-   "rs": 2,
+   "rs": 9,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Sonstige"
   },
@@ -21167,7 +21277,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Sex on the Beach"
    ],
    "gericht": "Sex on the Beach",
    "favorit": 2,
@@ -21240,8 +21351,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 25,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Sex on the Beach",
    "herkunft": "Chefkoch"
   },
   {
@@ -21250,7 +21361,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Sex on the Beach"
    ],
    "gericht": "Sex on the Beach",
    "favorit": 3,
@@ -21315,8 +21427,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 25,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Sex on the Beach",
    "herkunft": "Chefkoch"
   },
   {
@@ -21325,7 +21437,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Sex on the Beach"
    ],
    "beschreibung": "Fruchtiger Wodka-Cocktail mit Pfirsichlikör und drei Säften; die Grenadine bildet unten einen roten Grund.",
    "portionen": 1,
@@ -21426,8 +21539,8 @@
    "favorit": 1,
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 25,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Sex on the Beach",
    "herkunft": "Chefkoch"
   },
   {
@@ -21435,7 +21548,8 @@
    "titel": "Sex On The Road",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Sex on the Beach alkoholfrei"
    ],
    "gericht": "Sex on the Beach alkoholfrei",
    "favorit": 1,
@@ -21515,8 +21629,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 4,
+   "rubrik": "Alkoholfrei › Sex on the Beach alkoholfrei",
    "herkunft": "Chefkoch"
   },
   {
@@ -21615,7 +21729,7 @@
    "art": "rezept",
    "gericht": "Solero - Cocktail",
    "gerichtN": 1,
-   "rs": 2,
+   "rs": 9,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
@@ -21624,7 +21738,8 @@
    "titel": "Sonnenaufgang",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Sunrise"
    ],
    "gericht": "Sunrise",
    "favorit": 1,
@@ -21689,8 +21804,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 5,
+   "rubrik": "Alkoholfrei › Sunrise",
    "herkunft": "Chefkoch"
   },
   {
@@ -21803,7 +21918,11 @@
    "gericht": "Sour Cream",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 0,
+   "gruppe": [
+    "Sour Cream"
+   ],
+   "rs": 2,
+   "rubrik": "Sour Cream",
    "herkunft": "Chefkoch"
   },
   {
@@ -21915,7 +22034,11 @@
    "gericht": "Sour Cream",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 0,
+   "gruppe": [
+    "Sour Cream"
+   ],
+   "rs": 2,
+   "rubrik": "Sour Cream",
    "herkunft": "Chefkoch"
   },
   {
@@ -21924,7 +22047,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Whiskey Sour"
    ],
    "gericht": "Whiskey Sour",
    "favorit": 2,
@@ -22010,8 +22134,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 26,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Whiskey Sour",
    "herkunft": "Chefkoch"
   },
   {
@@ -22113,7 +22237,8 @@
    "art": "rezept",
    "gericht": "Spaghetti Carbonara",
    "gerichtN": 1,
-   "rs": 0,
+   "rs": 1,
+   "rubrik": "Weitere",
    "herkunft": "Chefkoch"
   },
   {
@@ -22228,7 +22353,8 @@
    "art": "rezept",
    "gericht": "Spekulatius",
    "gerichtN": 1,
-   "rs": 0,
+   "rs": 1,
+   "rubrik": "Weitere",
    "herkunft": "Chefkoch"
   },
   {
@@ -22387,7 +22513,8 @@
    "titel": "St. Kitts - alkoholfreier Cocktail",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Cocktail Florida"
    ],
    "gericht": "Cocktail Florida",
    "favorit": 2,
@@ -22454,8 +22581,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 2,
+   "rubrik": "Alkoholfrei › Cocktail Florida",
    "herkunft": "Chefkoch"
   },
   {
@@ -22513,7 +22640,7 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Stone Cold Larceny“, https://www.maltwhisky.de/stone-cold-larceny/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 1,
-   "rs": 2,
+   "rs": 9,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Sonstige"
   },
@@ -22660,7 +22787,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Margarita"
    ],
    "gericht": "Margarita",
    "favorit": 3,
@@ -22752,8 +22880,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 21,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Margarita",
    "herkunft": "Chefkoch"
   },
   {
@@ -22859,7 +22987,11 @@
    "gericht": "Arrabbiata",
    "art": "rezept",
    "gerichtN": 2,
+   "gruppe": [
+    "Arrabbiata"
+   ],
    "rs": 0,
+   "rubrik": "Arrabbiata",
    "herkunft": "Chefkoch"
   },
   {
@@ -23108,7 +23240,7 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Suffering Bastard“, https://www.maltwhisky.de/suffering-bastard/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 1,
-   "rs": 2,
+   "rs": 9,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Sonstige"
   },
@@ -23320,7 +23452,7 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 3,
+   "rs": 28,
    "rubrik": "Alkoholhaltig › Bowlen",
    "herkunft": "Chefkoch"
   },
@@ -23406,7 +23538,7 @@
    "favorit": 1,
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
+   "rs": 9,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
   },
@@ -23564,13 +23696,14 @@
     "urheber": "ChatGPT"
    },
    "gruppe": [
-    "Currys"
+    "Currys",
+    "Thai-Curry"
    ],
    "gericht": "Thai-Curry",
    "art": "rezept",
    "gerichtN": 4,
-   "rs": 0,
-   "rubrik": "Currys",
+   "rs": 1,
+   "rubrik": "Currys › Thai-Curry",
    "herkunft": "Chefkoch"
   },
   {
@@ -23756,13 +23889,14 @@
     "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
    },
    "gruppe": [
-    "Currys"
+    "Currys",
+    "Thai-Curry"
    ],
    "gericht": "Thai-Curry",
    "art": "rezept",
    "gerichtN": 4,
-   "rs": 0,
-   "rubrik": "Currys",
+   "rs": 1,
+   "rubrik": "Currys › Thai-Curry",
    "herkunft": "Chefkoch"
   },
   {
@@ -23909,13 +24043,14 @@
     "urheber": "ChatGPT"
    },
    "gruppe": [
-    "Currys"
+    "Currys",
+    "Thai-Curry"
    ],
    "gericht": "Thai-Curry",
    "art": "rezept",
    "gerichtN": 4,
-   "rs": 0,
-   "rubrik": "Currys",
+   "rs": 1,
+   "rubrik": "Currys › Thai-Curry",
    "herkunft": "Chefkoch"
   },
   {
@@ -24058,13 +24193,14 @@
     "urheber": "ChatGPT"
    },
    "gruppe": [
-    "Currys"
+    "Currys",
+    "Thai-Curry"
    ],
    "gericht": "Thai-Curry",
    "art": "rezept",
    "gerichtN": 4,
-   "rs": 0,
-   "rubrik": "Currys",
+   "rs": 1,
+   "rubrik": "Currys › Thai-Curry",
    "herkunft": "Chefkoch"
   },
   {
@@ -24404,7 +24540,7 @@
    "art": "rezept",
    "gericht": "Udon Nudeln mit Rindfleisch, Pak Choi und Röstzwiebeln",
    "gerichtN": 1,
-   "rs": 2,
+   "rs": 3,
    "rubrik": "Nudeln und Reis",
    "herkunft": "Chefkoch"
   },
@@ -24850,7 +24986,8 @@
    "titel": "Virgin Colada mit Sahne",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Virgin Colada"
    ],
    "gericht": "Virgin Colada",
    "favorit": 1,
@@ -24935,8 +25072,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 7,
+   "rubrik": "Alkoholfrei › Virgin Colada",
    "herkunft": "Chefkoch"
   },
   {
@@ -24944,7 +25081,8 @@
    "titel": "Virgin Colada",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Virgin Colada"
    ],
    "gericht": "Virgin Colada",
    "favorit": 2,
@@ -25012,8 +25150,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 7,
+   "rubrik": "Alkoholfrei › Virgin Colada",
    "herkunft": "Chefkoch"
   },
   {
@@ -25021,7 +25159,8 @@
    "titel": "Virgin Mojito",
    "kapitel": "Drinks",
    "gruppe": [
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Virgin Mojito"
    ],
    "gericht": "Virgin Mojito",
    "favorit": 3,
@@ -25101,8 +25240,8 @@
    },
    "art": "rezept",
    "gerichtN": 3,
-   "rs": 0,
-   "rubrik": "Alkoholfrei",
+   "rs": 8,
+   "rubrik": "Alkoholfrei › Virgin Mojito",
    "herkunft": "Chefkoch"
   },
   {
@@ -25111,7 +25250,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Whiskey Tonic"
    ],
    "gericht": "Whiskey Tonic",
    "favorit": 2,
@@ -25177,8 +25317,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 27,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Whiskey Tonic",
    "herkunft": "Chefkoch"
   },
   {
@@ -25187,7 +25327,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Whiskey Sour"
    ],
    "gericht": "Whiskey Sour",
    "favorit": 1,
@@ -25255,8 +25396,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 26,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Whiskey Sour",
    "herkunft": "Chefkoch"
   },
   {
@@ -25265,7 +25406,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Whiskey Tonic"
    ],
    "gericht": "Whiskey Tonic",
    "favorit": 1,
@@ -25315,8 +25457,8 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Whisky Tonic“, https://www.maltwhisky.de/whisky-tonic/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 27,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Whiskey Tonic",
    "herkunft": "Sonstige"
   },
   {
@@ -25493,7 +25635,7 @@
    "art": "rezept",
    "gericht": "Wildschweingulasch",
    "gerichtN": 1,
-   "rs": 14,
+   "rs": 16,
    "rubrik": "Wild › Wildschwein",
    "herkunft": "Chefkoch"
   },
@@ -25503,7 +25645,8 @@
    "kapitel": "Drinks",
    "gruppe": [
     "Alkoholhaltig",
-    "Cocktails und Longdrinks"
+    "Cocktails und Longdrinks",
+    "Bay Breeze"
    ],
    "gericht": "Bay Breeze",
    "favorit": 2,
@@ -25571,8 +25714,8 @@
    },
    "art": "rezept",
    "gerichtN": 2,
-   "rs": 2,
-   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
+   "rs": 10,
+   "rubrik": "Alkoholhaltig › Cocktails und Longdrinks › Bay Breeze",
    "herkunft": "Chefkoch"
   },
   {
@@ -25631,7 +25774,7 @@
    "quelle": "Auswahl des Benutzers, Rezept von maltwhisky.de: „Wodka Lemon“, https://www.maltwhisky.de/wodka-lemon/. Schritte in eigenen Worten.",
    "art": "rezept",
    "gerichtN": 1,
-   "rs": 2,
+   "rs": 9,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Sonstige"
   },
@@ -25763,7 +25906,8 @@
    "art": "rezept",
    "gericht": "Zucchini-Carbonara",
    "gerichtN": 1,
-   "rs": 0,
+   "rs": 1,
+   "rubrik": "Weitere",
    "herkunft": "Chefkoch"
   },
   {

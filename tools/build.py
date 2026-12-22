@@ -59,6 +59,16 @@ def gerichte_setzen(eintraege):
         if any(p not in (1, 2, 3) for p in plaetze) or len(plaetze) != len(set(plaetze)):
             sys.exit(f"Favoriten für Gericht {g!r} ({k}) ungültig: Plätze {plaetze} (erlaubt 1-3, je Platz einmal)")
         for x in l: x["gerichtN"] = len(l)
+    # Untergruppe je Gericht: Gibt es in einer Gruppe 2 oder mehr Rezepte desselben Gerichts, bekommen sie
+    # eine eigene Untergruppe mit dem Namen des Gerichts (Anweisung Benutzer, 22.12.2026). Entfällt, wenn die Gruppe
+    # selbst schon das Gericht ist (GERICHT_GRUPPEN).
+    je_gruppe = {}
+    for x in eintraege:
+        if x.get("art") != "rezept": continue
+        je_gruppe.setdefault((x["kapitel"], tuple(x.get("gruppe") or ()), x["gericht"]), []).append(x)
+    for (k, gr, g), l in je_gruppe.items():
+        if len(l) < 2 or "/".join((k,) + gr) in GERICHT_GRUPPEN or (gr and gr[-1] == g): continue
+        for x in l: x["gruppe"] = list(gr) + [g]
 
 def gruppen_sortieren(eintraege):
     """Setzt rubrik (Anzeigetext der Gruppe) und rs (Sortierrang der Gruppe im Kapitel)."""
