@@ -123,7 +123,7 @@ function vorratsTreffer(r, begriffe) {
 // Schnellfilter: Gerichtsart und Küche (Rezept-tags); erscheinen nur, wenn ein Rezept das Stichwort trägt
 const SCHNELL = ['Braten', 'Gulasch', 'Rouladen', 'Hack', 'Wild', 'Festtag', 'Party', 'Beilage', 'Thai', 'Chinesisch', 'Japanisch', 'Indisch', 'Vietnamesisch', 'Koreanisch'];
 let stichwort = '';
-// Gewählter Pfad in der Gruppenleiste (Kapitel › Gruppe › Untergruppe); die Liste bleibt vollständig, die Auswahl springt zur Stelle
+// Gewählter Pfad in der Gruppenleiste (Kapitel › Gruppe › Untergruppe); wirkt als Filter (Anweisung Benutzer, 22.12.2026)
 let gpfad = [];
 function gruppenLeisten() {
   if (filter === 'Alle') return '';
@@ -168,7 +168,9 @@ function liste() {
   const begriffe = vorrat.split(/[,;\n]+/).map(t => norm(t.trim())).filter(t => t.length >= 3);
   const favs = nimm('fav');
   const alleAllergene = [...new Set(daten.eintraege.flatMap(x => x.allergene || []))].sort();
+  const gziel = filter !== 'Alle' && gpfad.length ? gpfad.join(' › ') : '';
   const treffer = daten.eintraege.filter(x => (filter === 'Alle' || x.kapitel === filter)
+    && (!gziel || x.rubrik === gziel || (x.rubrik || '').startsWith(gziel + ' › '))
     && (!q || norm(JSON.stringify([x.titel, x.untertitel, x.beschreibung, x.tags, x.zutaten])).includes(q))
     && (!nurFav || favs.includes(x.id))
     && (!stichwort || (x.tags || []).some(t => norm(t) === norm(stichwort)))
@@ -202,7 +204,7 @@ function liste() {
   fotosEinsetzen(app);
   const gl = app.querySelector('.gleiste'); if (gl) gl.style.top = (document.querySelector('.top')?.offsetHeight || 0) + 'px';
   app.querySelectorAll('.gruppen .chip[aria-pressed=true]').forEach(c => { const row = c.parentElement; if (c.offsetLeft + c.offsetWidth > row.clientWidth) row.scrollLeft = c.offsetLeft - 16; });
-  app.querySelectorAll('.gruppen .chip[data-g]').forEach(c => c.addEventListener('click', () => { const i = +c.closest('.gruppen').dataset.ebene; gpfad = gpfad[i] === c.dataset.g ? gpfad.slice(0, i) : [...gpfad.slice(0, i), c.dataset.g]; liste(); zurGruppe(); }));
+  app.querySelectorAll('.gruppen .chip[data-g]').forEach(c => c.addEventListener('click', () => { const i = +c.closest('.gruppen').dataset.ebene; gpfad = gpfad[i] === c.dataset.g ? gpfad.slice(0, i) : [...gpfad.slice(0, i), c.dataset.g]; liste(); hinScrollen(app.querySelector('.gleiste'), false); }));
   app.querySelectorAll('.chip[data-w]').forEach(c => c.addEventListener('click', () => { stichwort = stichwort === c.dataset.w ? '' : c.dataset.w; liste(); }));
   app.querySelectorAll('.chip[data-z]').forEach(c => c.addEventListener('click', () => { maxZeit = maxZeit === +c.dataset.z ? 0 : +c.dataset.z; liste(); }));
   app.querySelectorAll('.chip[data-a]').forEach(c => c.addEventListener('click', () => { ohne.has(c.dataset.a) ? ohne.delete(c.dataset.a) : ohne.add(c.dataset.a); liste(); }));
