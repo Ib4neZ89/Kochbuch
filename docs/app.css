@@ -129,3 +129,32 @@ td:last-child,th:last-child{text-align:right;white-space:nowrap}
 .favbadge.f1{background:var(--acc);color:#fff;border-color:var(--acc)}
 h1 .favbadge{font-size:13px}
 .gerichte{margin-top:22px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}.gerichte h3{margin:0 0 6px;font-size:15px;color:var(--acc)}.gerichte ul{margin:0;padding-left:18px}.gerichte li{margin:3px 0}
+.ansichtwahl{display:flex;justify-content:flex-end;align-items:center;gap:8px;margin-top:10px;font:14px Inter,system-ui,sans-serif;color:var(--mut)}
+.ansichtwahl select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px;min-height:36px}
+.ans-kacheln,.ans-galerie{display:grid;gap:14px;align-items:start}
+.ans-kacheln{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.ans-galerie{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.ans-kacheln>:not(.eintrag),.ans-galerie>:not(.eintrag){grid-column:1/-1;margin-bottom:0}
+.ans-kacheln .eintrag{flex-direction:column;align-items:stretch;gap:6px;border:1px solid var(--line);border-radius:14px;padding:0 0 12px;background:var(--card);overflow:hidden;height:100%}
+.ans-kacheln .mini{width:100%;height:auto;aspect-ratio:4/3;border-radius:0;font-size:40px}
+.ans-kacheln .txt,.ans-kacheln .eintrag>span:last-child{padding:0 12px}
+.ans-kacheln .eintrag b{font-size:16px}
+.ans-kacheln .eintrag p{font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ans-kompakt .eintrag{padding:6px 4px}.ans-kompakt .eintrag p{display:none}.ans-kompakt .eintrag b{font-size:16px}
+.ans-kompakt .mini{width:34px;height:34px;border-radius:8px;font-size:18px}
+.ans-galerie .eintrag{position:relative;display:block;padding:0;border:0;border-radius:12px;overflow:hidden;background:var(--soft)}
+.ans-galerie .mini{width:100%;height:auto;aspect-ratio:1;border-radius:0;font-size:44px}
+.ans-galerie .txt{position:absolute;left:0;right:0;bottom:0;padding:28px 8px 8px;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.ans-galerie .txt b{color:#fff;font-size:14px;line-height:1.25}
+.ans-galerie .txt p,.ans-galerie .eintrag>span:last-child{display:none}
+.ans-galerie .eintrag:not(:has(.mini)) .txt{position:static;background:none;padding:12px}.ans-galerie .eintrag:not(:has(.mini)) .txt b{color:var(--ink)}
+.ans-kacheln .mini.hat,.ans-galerie .mini.hat,.ans-kompakt .mini.hat{font-size:0}
+.ansichtwahl label+select+label{margin-left:8px}
+.kap.sp{display:grid;column-gap:18px;align-items:start}.kap.sp.ans-kacheln,.kap.sp.ans-galerie{gap:14px}
+.kap.sp>:not(.eintrag){grid-column:1/-1}
+.kap.sp-1{grid-template-columns:repeat(1,minmax(0,1fr))}
+.kap.sp-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kap.sp-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.kap.sp-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kap.sp-5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.kap.sp-6{grid-template-columns:repeat(6,minmax(0,1fr))}
