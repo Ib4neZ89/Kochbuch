@@ -145,6 +145,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Tiramisu",
+   "gerichtN": 5,
    "rs": 0,
    "rubrik": "Tiramisu",
    "herkunft": "Chefkoch"
@@ -241,7 +243,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Aioli",
    "art": "rezept",
+   "gerichtN": 3,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -339,7 +343,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Aioli",
    "art": "rezept",
+   "gerichtN": 3,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -431,6 +437,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Alkoholfreier Cocktail Florida",
+   "gerichtN": 1,
    "rs": 0,
    "rubrik": "Alkoholfrei",
    "herkunft": "Chefkoch"
@@ -591,6 +599,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Alt-Wiener Apfelstrudel",
+   "gerichtN": 1,
    "rs": 1,
    "rubrik": "Weitere",
    "herkunft": "Chefkoch"
@@ -707,6 +717,8 @@
     "Nudelaufläufe"
    ],
    "art": "rezept",
+   "gericht": "Nudelauflauf",
+   "gerichtN": 7,
    "rs": 0,
    "rubrik": "Nudelaufläufe",
    "herkunft": "Chefkoch"
@@ -941,6 +953,8 @@
     "Rouladen"
    ],
    "art": "rezept",
+   "gericht": "Rinderrouladen",
+   "gerichtN": 4,
    "rs": 1,
    "rubrik": "Rind › Rouladen",
    "herkunft": "Chefkoch"
@@ -1085,6 +1099,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Apfel-Spekulatius-Dessert",
+   "gerichtN": 1,
    "rs": 1,
    "rubrik": "Weitere",
    "herkunft": "Chefkoch"
@@ -1191,7 +1207,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Bauerntopf",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -1314,7 +1332,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Bauerntopf",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -1455,6 +1475,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Tiramisu",
+   "gerichtN": 5,
    "rs": 0,
    "rubrik": "Tiramisu",
    "herkunft": "Chefkoch"
@@ -1578,6 +1600,8 @@
     "Nudelaufläufe"
    ],
    "art": "rezept",
+   "gericht": "Nudelauflauf",
+   "gerichtN": 7,
    "rs": 0,
    "rubrik": "Nudelaufläufe",
    "herkunft": "Chefkoch"
@@ -1708,7 +1732,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Gebratene Nudeln",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 2,
    "rubrik": "Nudeln und Reis",
    "herkunft": "Chefkoch"
@@ -1807,6 +1833,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Caipirinha-Bowle",
+   "gerichtN": 1,
    "rs": 2,
    "rubrik": "Alkoholhaltig › Bowlen",
    "herkunft": "Chefkoch"
@@ -1955,6 +1983,8 @@
     "Nudelaufläufe"
    ],
    "art": "rezept",
+   "gericht": "Nudelauflauf",
+   "gerichtN": 7,
    "rs": 0,
    "rubrik": "Nudelaufläufe",
    "herkunft": "Chefkoch"
@@ -2047,6 +2077,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Cuba Libre",
+   "gerichtN": 1,
    "rs": 1,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
@@ -2212,6 +2244,8 @@
     "Gulaschsuppen"
    ],
    "art": "rezept",
+   "gericht": "Gulaschsuppe",
+   "gerichtN": 4,
    "rs": 0,
    "rubrik": "Gulaschsuppen",
    "herkunft": "Chefkoch"
@@ -2344,6 +2378,8 @@
     "Teige"
    ],
    "art": "rezept",
+   "gericht": "Pizzateig",
+   "gerichtN": 3,
    "rs": 0,
    "rubrik": "Teige",
    "herkunft": "Chefkoch"
@@ -2473,6 +2509,8 @@
     "Pizzabrötchen"
    ],
    "art": "rezept",
+   "gericht": "Pizzabrötchen",
+   "gerichtN": 3,
    "rs": 2,
    "rubrik": "Pizzabrötchen",
    "herkunft": "Chefkoch"
@@ -2626,6 +2664,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Die echte Sauce Bolognese",
+   "gerichtN": 1,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -2759,6 +2799,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Die perfekten Hamburgerbrötchen",
+   "gerichtN": 1,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -2841,7 +2883,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Aioli",
    "art": "rezept",
+   "gerichtN": 3,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -2978,6 +3022,8 @@
     "Rouladen"
    ],
    "art": "rezept",
+   "gericht": "Rinderrouladen",
+   "gerichtN": 4,
    "rs": 1,
    "rubrik": "Rind › Rouladen",
    "herkunft": "Chefkoch"
@@ -3090,6 +3136,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Tiramisu",
+   "gerichtN": 5,
    "rs": 0,
    "rubrik": "Tiramisu",
    "herkunft": "Chefkoch"
@@ -3180,6 +3228,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Erdbeerlimes",
+   "gerichtN": 1,
    "rs": 3,
    "rubrik": "Alkoholhaltig › Liköre",
    "herkunft": "Chefkoch"
@@ -3371,6 +3421,8 @@
     "Gans und Ente"
    ],
    "art": "rezept",
+   "gericht": "Gänsebraten",
+   "gerichtN": 2,
    "rs": 8,
    "rubrik": "Geflügel › Gans und Ente",
    "herkunft": "Chefkoch"
@@ -3534,6 +3586,8 @@
     "Filet"
    ],
    "art": "rezept",
+   "gericht": "Filettopf",
+   "gerichtN": 1,
    "rs": 3,
    "rubrik": "Schwein › Filet",
    "herkunft": "Chefkoch"
@@ -3706,6 +3760,8 @@
     "Flammkuchen"
    ],
    "art": "rezept",
+   "gericht": "Flammkuchen",
+   "gerichtN": 2,
    "rs": 3,
    "rubrik": "Flammkuchen",
    "herkunft": "Chefkoch"
@@ -3831,6 +3887,8 @@
     "Gans und Ente"
    ],
    "art": "rezept",
+   "gericht": "Gänsebraten",
+   "gerichtN": 2,
    "rs": 8,
    "rubrik": "Geflügel › Gans und Ente",
    "herkunft": "Chefkoch"
@@ -3959,7 +4017,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Gebratene Nudeln",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 2,
    "rubrik": "Nudeln und Reis",
    "herkunft": "Chefkoch"
@@ -4074,6 +4134,8 @@
     "hinweis": "Symbolbild von Wikimedia Commons, verkleinert"
    },
    "art": "rezept",
+   "gericht": "Heller Geflügelfond",
+   "gerichtN": 1,
    "rs": 0,
    "herkunft": "Eigenes Rezept"
   },
@@ -4251,6 +4313,8 @@
     "Hähnchen"
    ],
    "art": "rezept",
+   "gericht": "Gefüllte Bärlauch-Hähnchen-Rouladen",
+   "gerichtN": 1,
    "rs": 5,
    "rubrik": "Geflügel › Hähnchen",
    "herkunft": "Chefkoch"
@@ -4424,6 +4488,8 @@
     "Pute"
    ],
    "art": "rezept",
+   "gericht": "Putenbraten",
+   "gerichtN": 4,
    "rs": 7,
    "rubrik": "Geflügel › Pute",
    "herkunft": "Chefkoch"
@@ -4576,6 +4642,8 @@
     "Pute"
    ],
    "art": "rezept",
+   "gericht": "Putenbraten",
+   "gerichtN": 4,
    "rs": 7,
    "rubrik": "Geflügel › Pute",
    "herkunft": "Chefkoch"
@@ -4728,6 +4796,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Gemüse nach Gonbao-Art",
+   "gerichtN": 1,
    "rs": 1,
    "rubrik": "Wok und Pfanne",
    "herkunft": "Chefkoch"
@@ -4860,6 +4930,8 @@
     "Braten"
    ],
    "art": "rezept",
+   "gericht": "Rinderbraten",
+   "gerichtN": 5,
    "rs": 0,
    "rubrik": "Rind › Braten",
    "herkunft": "Chefkoch"
@@ -4997,6 +5069,8 @@
     "Gemüse"
    ],
    "art": "rezept",
+   "gericht": "Griechischer Zucchini-Auflauf mit Feta",
+   "gerichtN": 1,
    "rs": 2,
    "rubrik": "Gemüse",
    "herkunft": "Chefkoch"
@@ -5100,6 +5174,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Griechisches Tzatziki",
+   "gerichtN": 1,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -5274,6 +5350,8 @@
     "Gulaschsuppen"
    ],
    "art": "rezept",
+   "gericht": "Gulaschsuppe",
+   "gerichtN": 4,
    "rs": 0,
    "rubrik": "Gulaschsuppen",
    "herkunft": "Chefkoch"
@@ -5469,6 +5547,8 @@
     "Gulaschsuppen"
    ],
    "art": "rezept",
+   "gericht": "Gulaschsuppe",
+   "gerichtN": 4,
    "rs": 0,
    "rubrik": "Gulaschsuppen",
    "herkunft": "Chefkoch"
@@ -5622,6 +5702,8 @@
     "Gulaschsuppen"
    ],
    "art": "rezept",
+   "gericht": "Gulaschsuppe",
+   "gerichtN": 4,
    "rs": 0,
    "rubrik": "Gulaschsuppen",
    "herkunft": "Chefkoch"
@@ -5676,6 +5758,8 @@
     "Gewürzmischungen"
    ],
    "art": "rezept",
+   "gericht": "Gyros-Gewürz: Fertigmischungen",
+   "gerichtN": 1,
    "rs": 0,
    "rubrik": "Gewürzmischungen",
    "herkunft": "Herstellerangaben"
@@ -5776,6 +5860,8 @@
     "Gewürzmischungen"
    ],
    "art": "rezept",
+   "gericht": "Gyros-Gewürz selber machen",
+   "gerichtN": 1,
    "rs": 0,
    "rubrik": "Gewürzmischungen",
    "herkunft": "essen-und-trinken.de"
@@ -5906,6 +5992,8 @@
     "Gyros"
    ],
    "art": "rezept",
+   "gericht": "Gyros",
+   "gerichtN": 4,
    "rs": 4,
    "rubrik": "Schwein › Gyros",
    "herkunft": "Chefkoch"
@@ -6022,7 +6110,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Hack-Lauch-Suppe",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 2,
    "rubrik": "Weitere",
    "herkunft": "Chefkoch"
@@ -6165,6 +6255,8 @@
     "Hackbraten"
    ],
    "art": "rezept",
+   "gericht": "Hackbraten",
+   "gerichtN": 5,
    "rs": 10,
    "rubrik": "Hackfleisch › Hackbraten",
    "herkunft": "Chefkoch"
@@ -6295,6 +6387,8 @@
     "Hackbraten"
    ],
    "art": "rezept",
+   "gericht": "Hackbraten",
+   "gerichtN": 5,
    "rs": 10,
    "rubrik": "Hackfleisch › Hackbraten",
    "herkunft": "Chefkoch"
@@ -6427,6 +6521,8 @@
     "Hackbraten"
    ],
    "art": "rezept",
+   "gericht": "Hackbraten",
+   "gerichtN": 5,
    "rs": 10,
    "rubrik": "Hackfleisch › Hackbraten",
    "herkunft": "Chefkoch"
@@ -6586,6 +6682,8 @@
     "Hackbraten"
    ],
    "art": "rezept",
+   "gericht": "Hackbraten",
+   "gerichtN": 5,
    "rs": 10,
    "rubrik": "Hackfleisch › Hackbraten",
    "herkunft": "Chefkoch"
@@ -6725,6 +6823,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Hähnchen-Ananas-Curry mit Reis",
+   "gerichtN": 1,
    "rs": 0,
    "rubrik": "Currys",
    "herkunft": "Chefkoch"
@@ -6887,6 +6987,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Hähnchen-Curry-Lauch-Suppe",
+   "gerichtN": 1,
    "rs": 2,
    "rubrik": "Weitere",
    "herkunft": "Chefkoch"
@@ -7023,6 +7125,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Hähnchen süßsauer wie im Chinarestaurant",
+   "gerichtN": 1,
    "rs": 1,
    "rubrik": "Wok und Pfanne",
    "herkunft": "Chefkoch"
@@ -7132,6 +7236,8 @@
     "Keulen und Schenkel"
    ],
    "art": "rezept",
+   "gericht": "Hähnchenkeulen",
+   "gerichtN": 5,
    "rs": 6,
    "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel",
    "herkunft": "Chefkoch"
@@ -7273,6 +7379,8 @@
     "Keulen und Schenkel"
    ],
    "art": "rezept",
+   "gericht": "Hähnchenkeulen",
+   "gerichtN": 5,
    "rs": 6,
    "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel",
    "herkunft": "Chefkoch"
@@ -7389,6 +7497,8 @@
     "Keulen und Schenkel"
    ],
    "art": "rezept",
+   "gericht": "Hähnchenkeulen",
+   "gerichtN": 5,
    "rs": 6,
    "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel",
    "herkunft": "Chefkoch"
@@ -7541,6 +7651,8 @@
     "Hirsch"
    ],
    "art": "rezept",
+   "gericht": "Hirsch - Schmorbraten",
+   "gerichtN": 1,
    "rs": 13,
    "rubrik": "Wild › Hirsch",
    "herkunft": "Chefkoch"
@@ -7631,6 +7743,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Ipanema",
+   "gerichtN": 1,
    "rs": 0,
    "rubrik": "Alkoholfrei",
    "herkunft": "Chefkoch"
@@ -7765,6 +7879,8 @@
     "Nudelsalate"
    ],
    "art": "rezept",
+   "gericht": "Nudelsalat",
+   "gerichtN": 4,
    "rs": 0,
    "rubrik": "Nudelsalate",
    "herkunft": "Chefkoch"
@@ -7868,6 +7984,8 @@
     "Teige"
    ],
    "art": "rezept",
+   "gericht": "Pizzateig",
+   "gerichtN": 3,
    "rs": 0,
    "rubrik": "Teige",
    "herkunft": "Chefkoch"
@@ -8036,6 +8154,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Jägerschnitzel - Auflauf",
+   "gerichtN": 1,
    "rs": 3,
    "rubrik": "Weitere",
    "herkunft": "Chefkoch"
@@ -8164,6 +8284,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Japanischer gegrillter Lachs mit Teriyakisauce",
+   "gerichtN": 1,
    "rs": 1,
    "rubrik": "Wok und Pfanne",
    "herkunft": "Chefkoch"
@@ -8296,7 +8418,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Hack-Lauch-Suppe",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 2,
    "rubrik": "Weitere",
    "herkunft": "Chefkoch"
@@ -8462,6 +8586,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Käsekuchen mit Kirschen und Streuseln",
+   "gerichtN": 1,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -8616,6 +8742,8 @@
     "Schwein"
    ],
    "art": "rezept",
+   "gericht": "Klassisches Jägerschnitzel",
+   "gerichtN": 1,
    "rs": 2,
    "rubrik": "Schwein",
    "herkunft": "Chefkoch"
@@ -8739,6 +8867,8 @@
     "Keulen und Schenkel"
    ],
    "art": "rezept",
+   "gericht": "Hähnchenkeulen",
+   "gerichtN": 5,
    "rs": 6,
    "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel",
    "herkunft": "Chefkoch"
@@ -8959,7 +9089,9 @@
    "gruppe": [
     "Hackfleisch"
    ],
+   "gericht": "Königsberger Klopse",
    "art": "rezept",
+   "gerichtN": 3,
    "rs": 9,
    "rubrik": "Hackfleisch",
    "herkunft": "Chefkoch"
@@ -9106,7 +9238,9 @@
    "gruppe": [
     "Hackfleisch"
    ],
+   "gericht": "Königsberger Klopse",
    "art": "rezept",
+   "gerichtN": 3,
    "rs": 9,
    "rubrik": "Hackfleisch",
    "herkunft": "Chefkoch"
@@ -9244,6 +9378,8 @@
     "Keulen und Schenkel"
    ],
    "art": "rezept",
+   "gericht": "Hähnchenkeulen",
+   "gerichtN": 5,
    "rs": 6,
    "rubrik": "Geflügel › Hähnchen › Keulen und Schenkel",
    "herkunft": "Chefkoch"
@@ -9428,6 +9564,8 @@
     "Lasagne"
    ],
    "art": "rezept",
+   "gericht": "Lasagne",
+   "gerichtN": 3,
    "rs": 1,
    "rubrik": "Lasagne",
    "herkunft": "Chefkoch"
@@ -9614,6 +9752,8 @@
     "Lasagne"
    ],
    "art": "rezept",
+   "gericht": "Lasagne",
+   "gerichtN": 3,
    "rs": 1,
    "rubrik": "Lasagne",
    "herkunft": "Chefkoch"
@@ -9726,7 +9866,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Salatdressing",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -9830,6 +9972,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Long Island Ice Tea",
+   "gerichtN": 1,
    "rs": 1,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
@@ -9956,6 +10100,8 @@
     "Pute"
    ],
    "art": "rezept",
+   "gericht": "Putenbraten",
+   "gerichtN": 4,
    "rs": 7,
    "rubrik": "Geflügel › Pute",
    "herkunft": "Chefkoch"
@@ -10123,6 +10269,8 @@
     "Hackbraten"
    ],
    "art": "rezept",
+   "gericht": "Hackbraten",
+   "gerichtN": 5,
    "rs": 10,
    "rubrik": "Hackfleisch › Hackbraten",
    "herkunft": "Chefkoch"
@@ -10266,6 +10414,8 @@
     "Nudelsalate"
    ],
    "art": "rezept",
+   "gericht": "Nudelsalat",
+   "gerichtN": 4,
    "rs": 0,
    "rubrik": "Nudelsalate",
    "herkunft": "Chefkoch"
@@ -10407,7 +10557,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Königsberger Klopse",
    "art": "rezept",
+   "gerichtN": 3,
    "rs": 9,
    "rubrik": "Hackfleisch",
    "herkunft": "Chefkoch"
@@ -10530,7 +10682,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Möhren untereinander",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -10627,7 +10781,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Möhren untereinander",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -10769,6 +10925,8 @@
     "Nudelsalate"
    ],
    "art": "rezept",
+   "gericht": "Nudelsalat",
+   "gerichtN": 4,
    "rs": 0,
    "rubrik": "Nudelsalate",
    "herkunft": "Chefkoch"
@@ -10934,6 +11092,8 @@
     "Nudelaufläufe"
    ],
    "art": "rezept",
+   "gericht": "Nudelauflauf",
+   "gerichtN": 7,
    "rs": 0,
    "rubrik": "Nudelaufläufe",
    "herkunft": "Chefkoch"
@@ -11069,6 +11229,8 @@
     "Nudelaufläufe"
    ],
    "art": "rezept",
+   "gericht": "Nudelauflauf",
+   "gerichtN": 7,
    "rs": 0,
    "rubrik": "Nudelaufläufe",
    "herkunft": "Chefkoch"
@@ -11192,6 +11354,8 @@
     "Nudelaufläufe"
    ],
    "art": "rezept",
+   "gericht": "Nudelauflauf",
+   "gerichtN": 7,
    "rs": 0,
    "rubrik": "Nudelaufläufe",
    "herkunft": "Chefkoch"
@@ -11348,6 +11512,8 @@
     "Nudelsalate"
    ],
    "art": "rezept",
+   "gericht": "Nudelsalat",
+   "gerichtN": 4,
    "rs": 0,
    "rubrik": "Nudelsalate",
    "herkunft": "Chefkoch"
@@ -11497,7 +11663,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Nussecken",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -11662,7 +11830,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Nussecken",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -11820,6 +11990,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Nutella - Kirsch - Käsekuchen",
+   "gerichtN": 1,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -11926,7 +12098,9 @@
    "gruppe": [
     "Hackfleisch"
    ],
+   "gericht": "Frikadellen",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 9,
    "rubrik": "Hackfleisch",
    "herkunft": "Chefkoch"
@@ -12093,7 +12267,9 @@
    "gruppe": [
     "Hackfleisch"
    ],
+   "gericht": "Frikadellen",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 9,
    "rubrik": "Hackfleisch",
    "herkunft": "Chefkoch"
@@ -12241,6 +12417,8 @@
     "Partysuppen"
    ],
    "art": "rezept",
+   "gericht": "Partysuppe",
+   "gerichtN": 3,
    "rs": 1,
    "rubrik": "Partysuppen",
    "herkunft": "Chefkoch"
@@ -12433,6 +12611,8 @@
     "Partysuppen"
    ],
    "art": "rezept",
+   "gericht": "Partysuppe",
+   "gerichtN": 3,
    "rs": 1,
    "rubrik": "Partysuppen",
    "herkunft": "Chefkoch"
@@ -12560,7 +12740,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Arrabbiata",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -12692,6 +12874,8 @@
     "Gyros"
    ],
    "art": "rezept",
+   "gericht": "Gyros",
+   "gerichtN": 4,
    "rs": 4,
    "rubrik": "Schwein › Gyros",
    "herkunft": "Chefkoch"
@@ -12859,6 +13043,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Pikante Thai-Suppe mit Kokos und Hühnchen",
+   "gerichtN": 1,
    "rs": 3,
    "rubrik": "Suppen",
    "herkunft": "Chefkoch"
@@ -12965,6 +13151,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Pina Colada",
+   "gerichtN": 1,
    "rs": 1,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
@@ -13139,6 +13327,8 @@
     "Partysuppen"
    ],
    "art": "rezept",
+   "gericht": "Partysuppe",
+   "gerichtN": 3,
    "rs": 1,
    "rubrik": "Partysuppen",
    "herkunft": "Chefkoch"
@@ -13244,6 +13434,8 @@
     "Pizzabrötchen"
    ],
    "art": "rezept",
+   "gericht": "Pizzabrötchen",
+   "gerichtN": 3,
    "rs": 2,
    "rubrik": "Pizzabrötchen",
    "herkunft": "Chefkoch"
@@ -13335,6 +13527,8 @@
     "Teige"
    ],
    "art": "rezept",
+   "gericht": "Pizzateig",
+   "gerichtN": 3,
    "rs": 0,
    "rubrik": "Teige",
    "herkunft": "Eigenes Rezept"
@@ -13481,6 +13675,8 @@
     "Schwein"
    ],
    "art": "rezept",
+   "gericht": "Pulled Pork vom Grill",
+   "gerichtN": 1,
    "rs": 2,
    "rubrik": "Schwein",
    "herkunft": "Eigenes Rezept"
@@ -13609,6 +13805,8 @@
     "Pute"
    ],
    "art": "rezept",
+   "gericht": "Putenbraten",
+   "gerichtN": 4,
    "rs": 7,
    "rubrik": "Geflügel › Pute",
    "herkunft": "Chefkoch"
@@ -13821,6 +14019,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Ramen – Japanische Nudelsuppe mit Hühnerbrühe und Schweinefilet",
+   "gerichtN": 1,
    "rs": 3,
    "rubrik": "Suppen",
    "herkunft": "Chefkoch"
@@ -13978,6 +14178,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Rehkeule",
+   "gerichtN": 3,
    "rs": 12,
    "rubrik": "Wild › Reh › Rehkeule",
    "herkunft": "Chefkoch"
@@ -14131,6 +14333,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Rehkeule",
+   "gerichtN": 3,
    "rs": 12,
    "rubrik": "Wild › Reh › Rehkeule",
    "herkunft": "Chefkoch"
@@ -14275,6 +14479,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Rehkeule",
+   "gerichtN": 3,
    "rs": 12,
    "rubrik": "Wild › Reh › Rehkeule",
    "herkunft": "Chefkoch"
@@ -14496,6 +14702,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Rehrücken ausgelöst",
+   "gerichtN": 1,
    "rs": 11,
    "rubrik": "Wild › Reh",
    "herkunft": "Chefkoch"
@@ -14609,6 +14817,8 @@
     "Braten"
    ],
    "art": "rezept",
+   "gericht": "Rinderbraten",
+   "gerichtN": 5,
    "rs": 0,
    "rubrik": "Rind › Braten",
    "herkunft": "Chefkoch"
@@ -14751,6 +14961,8 @@
     "Braten"
    ],
    "art": "rezept",
+   "gericht": "Rinderbraten",
+   "gerichtN": 5,
    "rs": 0,
    "rubrik": "Rind › Braten",
    "herkunft": "Chefkoch"
@@ -14886,6 +15098,8 @@
     "Braten"
    ],
    "art": "rezept",
+   "gericht": "Rinderbraten",
+   "gerichtN": 5,
    "rs": 0,
    "rubrik": "Rind › Braten",
    "herkunft": "Chefkoch"
@@ -15028,6 +15242,8 @@
     "Braten"
    ],
    "art": "rezept",
+   "gericht": "Rinderbraten",
+   "gerichtN": 5,
    "rs": 0,
    "rubrik": "Rind › Braten",
    "herkunft": "Chefkoch"
@@ -15277,6 +15493,8 @@
     "Gyros"
    ],
    "art": "rezept",
+   "gericht": "Gyros",
+   "gerichtN": 4,
    "rs": 4,
    "rubrik": "Schwein › Gyros",
    "herkunft": "Chefkoch"
@@ -15428,6 +15646,8 @@
     "Rouladen"
    ],
    "art": "rezept",
+   "gericht": "Rinderrouladen",
+   "gerichtN": 4,
    "rs": 1,
    "rubrik": "Rind › Rouladen",
    "herkunft": "Chefkoch"
@@ -15565,6 +15785,8 @@
     "Rouladen"
    ],
    "art": "rezept",
+   "gericht": "Rinderrouladen",
+   "gerichtN": 4,
    "rs": 1,
    "rubrik": "Rind › Rouladen",
    "herkunft": "Chefkoch"
@@ -15668,7 +15890,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Salatdressing",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -15807,6 +16031,8 @@
     "Hackfleisch"
    ],
    "art": "rezept",
+   "gericht": "Schinken-Hack-Rouladen",
+   "gerichtN": 1,
    "rs": 9,
    "rubrik": "Hackfleisch",
    "herkunft": "Chefkoch"
@@ -15942,6 +16168,8 @@
     "Pizza und Calzone"
    ],
    "art": "rezept",
+   "gericht": "Schnelle Calzone",
+   "gerichtN": 1,
    "rs": 1,
    "rubrik": "Pizza und Calzone",
    "herkunft": "Chefkoch"
@@ -16069,6 +16297,8 @@
     "Flammkuchen"
    ],
    "art": "rezept",
+   "gericht": "Flammkuchen",
+   "gerichtN": 2,
    "rs": 3,
    "rubrik": "Flammkuchen",
    "herkunft": "Chefkoch"
@@ -16174,6 +16404,8 @@
     "Schwein"
    ],
    "art": "rezept",
+   "gericht": "Schnitzel nach Wiener Art",
+   "gerichtN": 1,
    "rs": 2,
    "rubrik": "Schwein",
    "herkunft": "Chefkoch"
@@ -16294,6 +16526,8 @@
     "Filet"
    ],
    "art": "rezept",
+   "gericht": "Schweinefilet im Speckmantel",
+   "gerichtN": 1,
    "rs": 3,
    "rubrik": "Schwein › Filet",
    "herkunft": "Chefkoch"
@@ -16488,6 +16722,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Schweinefleisch süßsauer",
+   "gerichtN": 1,
    "rs": 1,
    "rubrik": "Wok und Pfanne",
    "herkunft": "Chefkoch"
@@ -16593,6 +16829,8 @@
     "Filet"
    ],
    "art": "rezept",
+   "gericht": "Schweinemedaillons im Speckmantel",
+   "gerichtN": 1,
    "rs": 3,
    "rubrik": "Schwein › Filet",
    "herkunft": "Chefkoch"
@@ -16701,6 +16939,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Sex on the Beach",
+   "gerichtN": 1,
    "rs": 1,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
@@ -16799,6 +17039,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Solero - Cocktail",
+   "gerichtN": 1,
    "rs": 1,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
@@ -16910,7 +17152,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Sour Cream",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -17020,7 +17264,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Sour Cream",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -17121,6 +17367,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Spaghetti Carbonara",
+   "gerichtN": 1,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -17234,6 +17482,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Spekulatius",
+   "gerichtN": 1,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -17382,6 +17632,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Spitzkohl-Curry",
+   "gerichtN": 1,
    "rs": 0,
    "rubrik": "Currys",
    "herkunft": "Chefkoch"
@@ -17517,6 +17769,8 @@
     "Nudelaufläufe"
    ],
    "art": "rezept",
+   "gericht": "Nudelauflauf",
+   "gerichtN": 7,
    "rs": 0,
    "rubrik": "Nudelaufläufe",
    "herkunft": "Chefkoch"
@@ -17621,7 +17875,9 @@
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
    },
+   "gericht": "Arrabbiata",
    "art": "rezept",
+   "gerichtN": 2,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -17799,6 +18055,8 @@
     "Gyros"
    ],
    "art": "rezept",
+   "gericht": "Gyros",
+   "gerichtN": 4,
    "rs": 4,
    "rubrik": "Schwein › Gyros",
    "herkunft": "Chefkoch"
@@ -17920,6 +18178,8 @@
     "Pizzabrötchen"
    ],
    "art": "rezept",
+   "gericht": "Pizzabrötchen",
+   "gerichtN": 3,
    "rs": 2,
    "rubrik": "Pizzabrötchen",
    "herkunft": "Chefkoch"
@@ -18003,6 +18263,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Tequila Sunrise",
+   "gerichtN": 1,
    "rs": 1,
    "rubrik": "Alkoholhaltig › Cocktails und Longdrinks",
    "herkunft": "Chefkoch"
@@ -18163,7 +18425,9 @@
    "gruppe": [
     "Currys"
    ],
+   "gericht": "Thai-Curry",
    "art": "rezept",
+   "gerichtN": 4,
    "rs": 0,
    "rubrik": "Currys",
    "herkunft": "Chefkoch"
@@ -18353,7 +18617,9 @@
    "gruppe": [
     "Currys"
    ],
+   "gericht": "Thai-Curry",
    "art": "rezept",
+   "gerichtN": 4,
    "rs": 0,
    "rubrik": "Currys",
    "herkunft": "Chefkoch"
@@ -18504,7 +18770,9 @@
    "gruppe": [
     "Currys"
    ],
+   "gericht": "Thai-Curry",
    "art": "rezept",
+   "gerichtN": 4,
    "rs": 0,
    "rubrik": "Currys",
    "herkunft": "Chefkoch"
@@ -18651,7 +18919,9 @@
    "gruppe": [
     "Currys"
    ],
+   "gericht": "Thai-Curry",
    "art": "rezept",
+   "gerichtN": 4,
    "rs": 0,
    "rubrik": "Currys",
    "herkunft": "Chefkoch"
@@ -18762,6 +19032,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Tiramisu",
+   "gerichtN": 5,
    "rs": 0,
    "rubrik": "Tiramisu",
    "herkunft": "Chefkoch"
@@ -18865,6 +19137,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Tiramisu",
+   "gerichtN": 5,
    "rs": 0,
    "rubrik": "Tiramisu",
    "herkunft": "Chefkoch"
@@ -18987,6 +19261,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Udon Nudeln mit Rindfleisch, Pak Choi und Röstzwiebeln",
+   "gerichtN": 1,
    "rs": 2,
    "rubrik": "Nudeln und Reis",
    "herkunft": "Chefkoch"
@@ -19134,6 +19410,8 @@
     "Schwein"
    ],
    "art": "rezept",
+   "gericht": "Ungarisches Gulasch - Pörkölt",
+   "gerichtN": 1,
    "rs": 2,
    "rubrik": "Schwein",
    "herkunft": "Chefkoch"
@@ -19309,6 +19587,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Veganes Soja-\"Chicken\"-Korma",
+   "gerichtN": 1,
    "rs": 0,
    "rubrik": "Currys",
    "herkunft": "Chefkoch"
@@ -19419,6 +19699,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Vegetarische Frikadellen (Bouletten)",
+   "gerichtN": 1,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -19594,6 +19876,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Wildschweingulasch",
+   "gerichtN": 1,
    "rs": 14,
    "rubrik": "Wild › Wildschwein",
    "herkunft": "Chefkoch"
@@ -19724,6 +20008,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
+   "gericht": "Zucchini-Carbonara",
+   "gerichtN": 1,
    "rs": 0,
    "herkunft": "Chefkoch"
   },
@@ -19882,6 +20168,8 @@
     "Lasagne"
    ],
    "art": "rezept",
+   "gericht": "Lasagne",
+   "gerichtN": 3,
    "rs": 1,
    "rubrik": "Lasagne",
    "herkunft": "Chefkoch"

@@ -227,7 +227,9 @@
    "kapitel": "Grundlagen",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": null
+   "chefkochId": null,
+   "gericht": "Heller Geflügelfond",
+   "favorit": null
   },
   {
    "id": "italienischer-nudelsalat-mit-getrockneten-tomaten-und-schafs",
@@ -240,7 +242,9 @@
     "party",
     "beilage"
    ],
-   "chefkochId": "1706171279364205"
+   "chefkochId": "1706171279364205",
+   "gericht": "Nudelsalat",
+   "favorit": null
   },
   {
    "id": "mediterraner-nudelsalat-mit-rucola",
@@ -253,7 +257,9 @@
     "beilage",
     "party"
    ],
-   "chefkochId": "2193241351950873"
+   "chefkochId": "2193241351950873",
+   "gericht": "Nudelsalat",
+   "favorit": null
   },
   {
    "id": "murmels-nudelsalat",
@@ -266,7 +272,9 @@
     "party",
     "beilage"
    ],
-   "chefkochId": "700651172648139"
+   "chefkochId": "700651172648139",
+   "gericht": "Nudelsalat",
+   "favorit": null
   },
   {
    "id": "nudelsalat-auf-italienisch",
@@ -279,7 +287,9 @@
     "beilage",
     "party"
    ],
-   "chefkochId": "291451108168834"
+   "chefkochId": "291451108168834",
+   "gericht": "Nudelsalat",
+   "favorit": null
   },
   {
    "id": "deftige-gulaschsuppe",
@@ -291,7 +301,9 @@
    "schnellfilter": [
     "gulasch"
    ],
-   "chefkochId": "2183131350572745"
+   "chefkochId": "2183131350572745",
+   "gericht": "Gulaschsuppe",
+   "favorit": null
   },
   {
    "id": "gulaschsuppe",
@@ -303,7 +315,9 @@
    "schnellfilter": [
     "gulasch"
    ],
-   "chefkochId": "37871012745778"
+   "chefkochId": "37871012745778",
+   "gericht": "Gulaschsuppe",
+   "favorit": null
   },
   {
    "id": "gulaschsuppe-budapester-art",
@@ -315,7 +329,9 @@
    "schnellfilter": [
     "gulasch"
    ],
-   "chefkochId": "718181174489024"
+   "chefkochId": "718181174489024",
+   "gericht": "Gulaschsuppe",
+   "favorit": null
   },
   {
    "id": "gulaschsuppe-a-la-tick",
@@ -327,7 +343,9 @@
    "schnellfilter": [
     "gulasch"
    ],
-   "chefkochId": "1496221254923514"
+   "chefkochId": "1496221254923514",
+   "gericht": "Gulaschsuppe",
+   "favorit": null
   },
   {
    "id": "partysuppe-a-la-karin",
@@ -340,7 +358,9 @@
     "party",
     "hack"
    ],
-   "chefkochId": "18471004448751"
+   "chefkochId": "18471004448751",
+   "gericht": "Partysuppe",
+   "favorit": null
   },
   {
    "id": "partysuppe-a-la-maike",
@@ -353,7 +373,9 @@
     "party",
     "hack"
    ],
-   "chefkochId": "2250411360273296"
+   "chefkochId": "2250411360273296",
+   "gericht": "Partysuppe",
+   "favorit": null
   },
   {
    "id": "pizza-partysuppe",
@@ -366,7 +388,9 @@
     "party",
     "hack"
    ],
-   "chefkochId": "331421115936199"
+   "chefkochId": "331421115936199",
+   "gericht": "Partysuppe",
+   "favorit": null
   },
   {
    "id": "hack-kaese-porree-suppe",
@@ -376,7 +400,9 @@
    "schnellfilter": [
     "hack"
    ],
-   "chefkochId": "289401107788179"
+   "chefkochId": "289401107788179",
+   "gericht": "Hack-Lauch-Suppe",
+   "favorit": null
   },
   {
    "id": "haehnchen-curry-lauch-suppe",
@@ -384,7 +410,9 @@
    "kapitel": "Suppen",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "2997561452604004"
+   "chefkochId": "2997561452604004",
+   "gericht": "Hähnchen-Curry-Lauch-Suppe",
+   "favorit": null
   },
   {
    "id": "kaese-lauch-suppe-mit-hackfleisch",
@@ -394,7 +422,9 @@
    "schnellfilter": [
     "hack"
    ],
-   "chefkochId": "982031203667502"
+   "chefkochId": "982031203667502",
+   "gericht": "Hack-Lauch-Suppe",
+   "favorit": null
   },
   {
    "id": "bauerntopf-2",
@@ -402,7 +432,9 @@
    "kapitel": "Eintöpfe",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "792041182582750"
+   "chefkochId": "792041182582750",
+   "gericht": "Bauerntopf",
+   "favorit": null
   },
   {
    "id": "bauerntopf",
@@ -410,7 +442,9 @@
    "kapitel": "Eintöpfe",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "1385291243604216"
+   "chefkochId": "1385291243604216",
+   "gericht": "Bauerntopf",
+   "favorit": null
   },
   {
    "id": "moehren-untereinander",
@@ -420,7 +454,9 @@
    "schnellfilter": [
     "beilage"
    ],
-   "chefkochId": "818171186324031"
+   "chefkochId": "818171186324031",
+   "gericht": "Möhren untereinander",
+   "favorit": null
   },
   {
    "id": "moehren-und-kartoffeln-untereinander-rheinische-art",
@@ -430,7 +466,9 @@
    "schnellfilter": [
     "beilage"
    ],
-   "chefkochId": "3279831487181417"
+   "chefkochId": "3279831487181417",
+   "gericht": "Möhren untereinander",
+   "favorit": null
   },
   {
    "id": "geschmorter-rinderbraten-in-suess-saurer-himbeersosse",
@@ -443,7 +481,9 @@
    "schnellfilter": [
     "braten"
    ],
-   "chefkochId": "283141106596939"
+   "chefkochId": "283141106596939",
+   "gericht": "Rinderbraten",
+   "favorit": null
   },
   {
    "id": "rinderbraten-in-rotwein",
@@ -456,7 +496,9 @@
    "schnellfilter": [
     "braten"
    ],
-   "chefkochId": "145521062946066"
+   "chefkochId": "145521062946066",
+   "gericht": "Rinderbraten",
+   "favorit": null
   },
   {
    "id": "rinderbraten-mit-balsamico-rotwein-sauce",
@@ -469,7 +511,9 @@
    "schnellfilter": [
     "braten"
    ],
-   "chefkochId": "735451176154623"
+   "chefkochId": "735451176154623",
+   "gericht": "Rinderbraten",
+   "favorit": null
   },
   {
    "id": "rinderbraten-mit-rotweinsauce",
@@ -482,7 +526,9 @@
    "schnellfilter": [
     "braten"
    ],
-   "chefkochId": "476301141570256"
+   "chefkochId": "476301141570256",
+   "gericht": "Rinderbraten",
+   "favorit": null
   },
   {
    "id": "rinderbraten-ganz-einfach",
@@ -495,7 +541,9 @@
    "schnellfilter": [
     "braten"
    ],
-   "chefkochId": "179991078060438"
+   "chefkochId": "179991078060438",
+   "gericht": "Rinderbraten",
+   "favorit": null
   },
   {
    "id": "annas-rouladen-mit-seidenkloessen",
@@ -508,7 +556,9 @@
    "schnellfilter": [
     "rouladen"
    ],
-   "chefkochId": "512261146932016"
+   "chefkochId": "512261146932016",
+   "gericht": "Rinderrouladen",
+   "favorit": null
   },
   {
    "id": "dornfelder-rouladen-im-roemertopf",
@@ -521,7 +571,9 @@
    "schnellfilter": [
     "rouladen"
    ],
-   "chefkochId": "780111181115318"
+   "chefkochId": "780111181115318",
+   "gericht": "Rinderrouladen",
+   "favorit": null
   },
   {
    "id": "rouladen",
@@ -534,7 +586,9 @@
    "schnellfilter": [
     "rouladen"
    ],
-   "chefkochId": "1693561277708713"
+   "chefkochId": "1693561277708713",
+   "gericht": "Rinderrouladen",
+   "favorit": null
   },
   {
    "id": "rouladen-in-rotweinsauce",
@@ -547,7 +601,9 @@
    "schnellfilter": [
     "rouladen"
    ],
-   "chefkochId": "1788311289063407"
+   "chefkochId": "1788311289063407",
+   "gericht": "Rinderrouladen",
+   "favorit": null
   },
   {
    "id": "klassisches-jaegerschnitzel",
@@ -557,7 +613,9 @@
     "Schwein"
    ],
    "schnellfilter": [],
-   "chefkochId": "787141182064101"
+   "chefkochId": "787141182064101",
+   "gericht": "Klassisches Jägerschnitzel",
+   "favorit": null
   },
   {
    "id": "pulled-pork",
@@ -569,7 +627,9 @@
    "schnellfilter": [
     "braten"
    ],
-   "chefkochId": null
+   "chefkochId": null,
+   "gericht": "Pulled Pork vom Grill",
+   "favorit": null
   },
   {
    "id": "schnitzel-nach-wiener-art",
@@ -579,7 +639,9 @@
     "Schwein"
    ],
    "schnellfilter": [],
-   "chefkochId": "348901120046726"
+   "chefkochId": "348901120046726",
+   "gericht": "Schnitzel nach Wiener Art",
+   "favorit": null
   },
   {
    "id": "ungarisches-gulasch-poerkoelt",
@@ -591,7 +653,9 @@
    "schnellfilter": [
     "gulasch"
    ],
-   "chefkochId": "736011176204394"
+   "chefkochId": "736011176204394",
+   "gericht": "Ungarisches Gulasch - Pörkölt",
+   "favorit": null
   },
   {
    "id": "filettopf",
@@ -602,7 +666,9 @@
     "Filet"
    ],
    "schnellfilter": [],
-   "chefkochId": "1342761239096947"
+   "chefkochId": "1342761239096947",
+   "gericht": "Filettopf",
+   "favorit": null
   },
   {
    "id": "schweinefilet-im-speckmantel",
@@ -613,7 +679,9 @@
     "Filet"
    ],
    "schnellfilter": [],
-   "chefkochId": "585741157724044"
+   "chefkochId": "585741157724044",
+   "gericht": "Schweinefilet im Speckmantel",
+   "favorit": null
   },
   {
    "id": "schweinemedaillons-im-speckmantel",
@@ -624,7 +692,9 @@
     "Filet"
    ],
    "schnellfilter": [],
-   "chefkochId": "110581046354145"
+   "chefkochId": "110581046354145",
+   "gericht": "Schweinemedaillons im Speckmantel",
+   "favorit": null
   },
   {
    "id": "gyros-selber-machen",
@@ -635,7 +705,9 @@
     "Gyros"
    ],
    "schnellfilter": [],
-   "chefkochId": "2826591434709897"
+   "chefkochId": "2826591434709897",
+   "gericht": "Gyros",
+   "favorit": null
   },
   {
    "id": "pfannengyros",
@@ -646,7 +718,9 @@
     "Gyros"
    ],
    "schnellfilter": [],
-   "chefkochId": null
+   "chefkochId": null,
+   "gericht": "Gyros",
+   "favorit": null
   },
   {
    "id": "roros-gyros-im-fladenbrot-mit-tzatzki-zwiebeln-und-krautsala",
@@ -657,7 +731,9 @@
     "Gyros"
    ],
    "schnellfilter": [],
-   "chefkochId": "1847051299163308"
+   "chefkochId": "1847051299163308",
+   "gericht": "Gyros",
+   "favorit": null
   },
   {
    "id": "studenten-gyros",
@@ -668,7 +744,9 @@
     "Gyros"
    ],
    "schnellfilter": [],
-   "chefkochId": null
+   "chefkochId": null,
+   "gericht": "Gyros",
+   "favorit": null
   },
   {
    "id": "gefuellte-baerlauch-haehnchen-rouladen",
@@ -681,7 +759,9 @@
    "schnellfilter": [
     "rouladen"
    ],
-   "chefkochId": "2139421343796769"
+   "chefkochId": "2139421343796769",
+   "gericht": "Gefüllte Bärlauch-Hähnchen-Rouladen",
+   "favorit": null
   },
   {
    "id": "haehnchenkeulen-mit-rosmarinkartoffeln",
@@ -693,7 +773,9 @@
     "Keulen und Schenkel"
    ],
    "schnellfilter": [],
-   "chefkochId": "61941022503309"
+   "chefkochId": "61941022503309",
+   "gericht": "Hähnchenkeulen",
+   "favorit": null
   },
   {
    "id": "haehnchenkeulen-vom-blech",
@@ -707,7 +789,9 @@
    "schnellfilter": [
     "party"
    ],
-   "chefkochId": "61631022410820"
+   "chefkochId": "61631022410820",
+   "gericht": "Hähnchenkeulen",
+   "favorit": null
   },
   {
    "id": "haehnchenschenkel-vom-blech",
@@ -719,7 +803,9 @@
     "Keulen und Schenkel"
    ],
    "schnellfilter": [],
-   "chefkochId": "462291139297376"
+   "chefkochId": "462291139297376",
+   "gericht": "Hähnchenkeulen",
+   "favorit": null
   },
   {
    "id": "knusprige-haehnchenkeulen-aus-dem-ofen",
@@ -731,7 +817,9 @@
     "Keulen und Schenkel"
    ],
    "schnellfilter": [],
-   "chefkochId": "1190931224943708"
+   "chefkochId": "1190931224943708",
+   "gericht": "Hähnchenkeulen",
+   "favorit": null
   },
   {
    "id": "kuerbis-kartoffeln-und-haehnchenschenkel-aus-dem-backofen",
@@ -743,7 +831,9 @@
     "Keulen und Schenkel"
    ],
    "schnellfilter": [],
-   "chefkochId": "1960641318942082"
+   "chefkochId": "1960641318942082",
+   "gericht": "Hähnchenkeulen",
+   "favorit": null
   },
   {
    "id": "gefuellter-putenbraten-mit-kraeuter-kruste",
@@ -757,7 +847,9 @@
     "braten",
     "festtag"
    ],
-   "chefkochId": "584421157607417"
+   "chefkochId": "584421157607417",
+   "gericht": "Putenbraten",
+   "favorit": null
   },
   {
    "id": "gefuellter-putenbraten-italienischer-art",
@@ -771,7 +863,9 @@
     "braten",
     "festtag"
    ],
-   "chefkochId": "1978201321011604"
+   "chefkochId": "1978201321011604",
+   "gericht": "Putenbraten",
+   "favorit": null
   },
   {
    "id": "marinierter-putenbraten",
@@ -784,7 +878,9 @@
    "schnellfilter": [
     "braten"
    ],
-   "chefkochId": "1237351228661122"
+   "chefkochId": "1237351228661122",
+   "gericht": "Putenbraten",
+   "favorit": null
   },
   {
    "id": "putenbraten-easy-going",
@@ -797,7 +893,9 @@
    "schnellfilter": [
     "braten"
    ],
-   "chefkochId": "1658451273913371"
+   "chefkochId": "1658451273913371",
+   "gericht": "Putenbraten",
+   "favorit": null
   },
   {
    "id": "festliche-martins-oder-weihnachtsgans",
@@ -811,7 +909,9 @@
     "braten",
     "festtag"
    ],
-   "chefkochId": "480971142175241"
+   "chefkochId": "480971142175241",
+   "gericht": "Gänsebraten",
+   "favorit": null
   },
   {
    "id": "gaensebraten-mit-niedrigtemperatur",
@@ -825,7 +925,9 @@
     "braten",
     "festtag"
    ],
-   "chefkochId": "2289641365082506"
+   "chefkochId": "2289641365082506",
+   "gericht": "Gänsebraten",
+   "favorit": null
   },
   {
    "id": "koenigsberger-klopse-2",
@@ -837,7 +939,9 @@
    "schnellfilter": [
     "hack"
    ],
-   "chefkochId": "1998981323763212"
+   "chefkochId": "1998981323763212",
+   "gericht": "Königsberger Klopse",
+   "favorit": null
   },
   {
    "id": "koenigsberger-klopse",
@@ -849,7 +953,9 @@
    "schnellfilter": [
     "hack"
    ],
-   "chefkochId": "133841057646212"
+   "chefkochId": "133841057646212",
+   "gericht": "Königsberger Klopse",
+   "favorit": null
   },
   {
    "id": "meine-koenigsberger-klopse",
@@ -861,7 +967,9 @@
    "schnellfilter": [
     "hack"
    ],
-   "chefkochId": "27131006360850"
+   "chefkochId": "27131006360850",
+   "gericht": "Königsberger Klopse",
+   "favorit": null
   },
   {
    "id": "ofen-frikadellen",
@@ -873,7 +981,9 @@
    "schnellfilter": [
     "hack"
    ],
-   "chefkochId": "841101189258657"
+   "chefkochId": "841101189258657",
+   "gericht": "Frikadellen",
+   "favorit": null
   },
   {
    "id": "omas-beste-frikadellen",
@@ -885,7 +995,9 @@
    "schnellfilter": [
     "hack"
    ],
-   "chefkochId": "819141186405890"
+   "chefkochId": "819141186405890",
+   "gericht": "Frikadellen",
+   "favorit": null
   },
   {
    "id": "schinken-hack-rouladen",
@@ -898,7 +1010,9 @@
     "rouladen",
     "hack"
    ],
-   "chefkochId": "28301007038522"
+   "chefkochId": "28301007038522",
+   "gericht": "Schinken-Hack-Rouladen",
+   "favorit": null
   },
   {
    "id": "hackbraten-auf-italienische-art",
@@ -912,7 +1026,9 @@
     "braten",
     "hack"
    ],
-   "chefkochId": "509691146579678"
+   "chefkochId": "509691146579678",
+   "gericht": "Hackbraten",
+   "favorit": null
   },
   {
    "id": "hackbraten-mit-kartoffeln-in-sahne",
@@ -926,7 +1042,9 @@
     "braten",
     "hack"
    ],
-   "chefkochId": "113791047818079"
+   "chefkochId": "113791047818079",
+   "gericht": "Hackbraten",
+   "favorit": null
   },
   {
    "id": "hackbraten-supersaftig",
@@ -940,7 +1058,9 @@
     "braten",
     "hack"
    ],
-   "chefkochId": "1170311223132029"
+   "chefkochId": "1170311223132029",
+   "gericht": "Hackbraten",
+   "favorit": null
   },
   {
    "id": "hackbraten-roulade-mit-spinat",
@@ -954,7 +1074,9 @@
     "braten",
     "hack"
    ],
-   "chefkochId": "111041046526210"
+   "chefkochId": "111041046526210",
+   "gericht": "Hackbraten",
+   "favorit": null
   },
   {
    "id": "mediterraner-hackbraten-mit-oregano-kartoffeln",
@@ -968,7 +1090,9 @@
     "braten",
     "hack"
    ],
-   "chefkochId": "489351143030325"
+   "chefkochId": "489351143030325",
+   "gericht": "Hackbraten",
+   "favorit": null
   },
   {
    "id": "rehruecken-ausgeloest",
@@ -983,7 +1107,9 @@
     "braten",
     "festtag"
    ],
-   "chefkochId": "485281142608656"
+   "chefkochId": "485281142608656",
+   "gericht": "Rehrücken ausgelöst",
+   "favorit": null
   },
   {
    "id": "rehkeule-aus-dem-gaensebraeter-nach-veras-art",
@@ -999,7 +1125,9 @@
     "braten",
     "festtag"
    ],
-   "chefkochId": "1828461296416957"
+   "chefkochId": "1828461296416957",
+   "gericht": "Rehkeule",
+   "favorit": null
   },
   {
    "id": "rehkeule-in-backpflaumensosse",
@@ -1015,7 +1143,9 @@
     "braten",
     "festtag"
    ],
-   "chefkochId": "894391194947094"
+   "chefkochId": "894391194947094",
+   "gericht": "Rehkeule",
+   "favorit": null
   },
   {
    "id": "rehkeule-mit-rotweinsauce",
@@ -1031,7 +1161,9 @@
     "braten",
     "festtag"
    ],
-   "chefkochId": "839211188979028"
+   "chefkochId": "839211188979028",
+   "gericht": "Rehkeule",
+   "favorit": null
   },
   {
    "id": "hirsch-schmorbraten",
@@ -1046,7 +1178,9 @@
     "braten",
     "festtag"
    ],
-   "chefkochId": "1210421226822263"
+   "chefkochId": "1210421226822263",
+   "gericht": "Hirsch - Schmorbraten",
+   "favorit": null
   },
   {
    "id": "wildschweingulasch",
@@ -1060,7 +1194,9 @@
     "wild",
     "gulasch"
    ],
-   "chefkochId": "1498571255339854"
+   "chefkochId": "1498571255339854",
+   "gericht": "Wildschweingulasch",
+   "favorit": null
   },
   {
    "id": "haehnchen-ananas-curry-mit-reis",
@@ -1070,7 +1206,9 @@
     "Currys"
    ],
    "schnellfilter": [],
-   "chefkochId": "1069361212490339"
+   "chefkochId": "1069361212490339",
+   "gericht": "Hähnchen-Ananas-Curry mit Reis",
+   "favorit": null
   },
   {
    "id": "thai-curry-huhn-erdnuss",
@@ -1082,7 +1220,9 @@
    "schnellfilter": [
     "thai"
    ],
-   "chefkochId": "460771139185700"
+   "chefkochId": "460771139185700",
+   "gericht": "Thai-Curry",
+   "favorit": null
   },
   {
    "id": "spitzkohl-curry",
@@ -1092,7 +1232,9 @@
     "Currys"
    ],
    "schnellfilter": [],
-   "chefkochId": "2033501329494843"
+   "chefkochId": "2033501329494843",
+   "gericht": "Spitzkohl-Curry",
+   "favorit": null
   },
   {
    "id": "thai-curry",
@@ -1104,7 +1246,9 @@
    "schnellfilter": [
     "thai"
    ],
-   "chefkochId": "1310151235807321"
+   "chefkochId": "1310151235807321",
+   "gericht": "Thai-Curry",
+   "favorit": null
   },
   {
    "id": "thai-curry-erdnuss-kokos-huehnchen",
@@ -1116,7 +1260,9 @@
    "schnellfilter": [
     "thai"
    ],
-   "chefkochId": "1804951291896974"
+   "chefkochId": "1804951291896974",
+   "gericht": "Thai-Curry",
+   "favorit": null
   },
   {
    "id": "thai-red-curry-fuer-mehrere-variationen",
@@ -1128,7 +1274,9 @@
    "schnellfilter": [
     "thai"
    ],
-   "chefkochId": "992101204469611"
+   "chefkochId": "992101204469611",
+   "gericht": "Thai-Curry",
+   "favorit": null
   },
   {
    "id": "veganes-soja-chicken-korma",
@@ -1140,7 +1288,9 @@
    "schnellfilter": [
     "indisch"
    ],
-   "chefkochId": "3274371486501413"
+   "chefkochId": "3274371486501413",
+   "gericht": "Veganes Soja-\"Chicken\"-Korma",
+   "favorit": null
   },
   {
    "id": "gemuese-nach-gonbao-art",
@@ -1152,7 +1302,9 @@
    "schnellfilter": [
     "chinesisch"
    ],
-   "chefkochId": "3676711553884546"
+   "chefkochId": "3676711553884546",
+   "gericht": "Gemüse nach Gonbao-Art",
+   "favorit": null
   },
   {
    "id": "haehnchen-suesssauer-wie-im-chinarestaurant",
@@ -1164,7 +1316,9 @@
    "schnellfilter": [
     "chinesisch"
    ],
-   "chefkochId": "2826671434712499"
+   "chefkochId": "2826671434712499",
+   "gericht": "Hähnchen süßsauer wie im Chinarestaurant",
+   "favorit": null
   },
   {
    "id": "japanischer-gegrillter-lachs-mit-teriyakisauce",
@@ -1176,7 +1330,9 @@
    "schnellfilter": [
     "japanisch"
    ],
-   "chefkochId": "322641114240712"
+   "chefkochId": "322641114240712",
+   "gericht": "Japanischer gegrillter Lachs mit Teriyakisauce",
+   "favorit": null
   },
   {
    "id": "schweinefleisch-suesssauer",
@@ -1188,7 +1344,9 @@
    "schnellfilter": [
     "chinesisch"
    ],
-   "chefkochId": "44421015087957"
+   "chefkochId": "44421015087957",
+   "gericht": "Schweinefleisch süßsauer",
+   "favorit": null
   },
   {
    "id": "bratnudeln-mit-rindfleisch",
@@ -1200,7 +1358,9 @@
    "schnellfilter": [
     "chinesisch"
    ],
-   "chefkochId": "959951201595332"
+   "chefkochId": "959951201595332",
+   "gericht": "Gebratene Nudeln",
+   "favorit": null
   },
   {
    "id": "gebratene-nudeln",
@@ -1212,7 +1372,9 @@
    "schnellfilter": [
     "chinesisch"
    ],
-   "chefkochId": "63051022929691"
+   "chefkochId": "63051022929691",
+   "gericht": "Gebratene Nudeln",
+   "favorit": null
   },
   {
    "id": "udon-nudeln-mit-rindfleisch-pak-choi-und-roestzwiebeln",
@@ -1224,7 +1386,9 @@
    "schnellfilter": [
     "japanisch"
    ],
-   "chefkochId": "4437081783602919"
+   "chefkochId": "4437081783602919",
+   "gericht": "Udon Nudeln mit Rindfleisch, Pak Choi und Röstzwiebeln",
+   "favorit": null
   },
   {
    "id": "pikante-thai-suppe-mit-kokos-und-huehnchen",
@@ -1236,7 +1400,9 @@
    "schnellfilter": [
     "thai"
    ],
-   "chefkochId": "1651831272990064"
+   "chefkochId": "1651831272990064",
+   "gericht": "Pikante Thai-Suppe mit Kokos und Hühnchen",
+   "favorit": null
   },
   {
    "id": "ramen-japanische-nudelsuppe-mit-huehnerbruehe-und-schweinefi",
@@ -1248,7 +1414,9 @@
    "schnellfilter": [
     "japanisch"
    ],
-   "chefkochId": "1804511291817891"
+   "chefkochId": "1804511291817891",
+   "gericht": "Ramen – Japanische Nudelsuppe mit Hühnerbrühe und Schweinefilet",
+   "favorit": null
   },
   {
    "id": "die-echte-sauce-bolognese",
@@ -1256,7 +1424,9 @@
    "kapitel": "Pasta",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "772011180069862"
+   "chefkochId": "772011180069862",
+   "gericht": "Die echte Sauce Bolognese",
+   "favorit": null
   },
   {
    "id": "penne-al-arrabbiata-vegetarisch",
@@ -1264,7 +1434,9 @@
    "kapitel": "Pasta",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "416831132103003"
+   "chefkochId": "416831132103003",
+   "gericht": "Arrabbiata",
+   "favorit": null
   },
   {
    "id": "spaghetti-carbonara",
@@ -1272,7 +1444,9 @@
    "kapitel": "Pasta",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "1491131254215808"
+   "chefkochId": "1491131254215808",
+   "gericht": "Spaghetti Carbonara",
+   "favorit": null
   },
   {
    "id": "studenten-arrabiata",
@@ -1280,7 +1454,9 @@
    "kapitel": "Pasta",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "979411203499119"
+   "chefkochId": "979411203499119",
+   "gericht": "Arrabbiata",
+   "favorit": null
   },
   {
    "id": "zucchini-carbonara",
@@ -1288,7 +1464,9 @@
    "kapitel": "Pasta",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "2520671395239756"
+   "chefkochId": "2520671395239756",
+   "gericht": "Zucchini-Carbonara",
+   "favorit": null
   },
   {
    "id": "der-beste-pizzateig",
@@ -1298,7 +1476,9 @@
     "Teige"
    ],
    "schnellfilter": [],
-   "chefkochId": "1151011221381450"
+   "chefkochId": "1151011221381450",
+   "gericht": "Pizzateig",
+   "favorit": null
   },
   {
    "id": "italienischer-pizzateig",
@@ -1308,7 +1488,9 @@
     "Teige"
    ],
    "schnellfilter": [],
-   "chefkochId": "716331174378295"
+   "chefkochId": "716331174378295",
+   "gericht": "Pizzateig",
+   "favorit": null
   },
   {
    "id": "pizzateig-neapolitanisch",
@@ -1318,7 +1500,9 @@
     "Teige"
    ],
    "schnellfilter": [],
-   "chefkochId": null
+   "chefkochId": null,
+   "gericht": "Pizzateig",
+   "favorit": null
   },
   {
    "id": "schnelle-calzone",
@@ -1328,7 +1512,9 @@
     "Pizza und Calzone"
    ],
    "schnellfilter": [],
-   "chefkochId": "1074391213109303"
+   "chefkochId": "1074391213109303",
+   "gericht": "Schnelle Calzone",
+   "favorit": null
   },
   {
    "id": "die-besten-pizzabroetchen-aller-zeiten",
@@ -1340,7 +1526,9 @@
    "schnellfilter": [
     "party"
    ],
-   "chefkochId": "740511176724575"
+   "chefkochId": "740511176724575",
+   "gericht": "Pizzabrötchen",
+   "favorit": null
   },
   {
    "id": "pizzabroetchen-aufstrich",
@@ -1352,7 +1540,9 @@
    "schnellfilter": [
     "party"
    ],
-   "chefkochId": "643891165491889"
+   "chefkochId": "643891165491889",
+   "gericht": "Pizzabrötchen",
+   "favorit": null
   },
   {
    "id": "superschnelle-pizzabroetchen",
@@ -1364,7 +1554,9 @@
    "schnellfilter": [
     "party"
    ],
-   "chefkochId": "432351134416557"
+   "chefkochId": "432351134416557",
+   "gericht": "Pizzabrötchen",
+   "favorit": null
   },
   {
    "id": "flammkuchen-elsaesser-art-suess-oder-herzhaft",
@@ -1374,7 +1566,9 @@
     "Flammkuchen"
    ],
    "schnellfilter": [],
-   "chefkochId": "1108021216887354"
+   "chefkochId": "1108021216887354",
+   "gericht": "Flammkuchen",
+   "favorit": null
   },
   {
    "id": "schneller-flammkuchen",
@@ -1384,7 +1578,9 @@
     "Flammkuchen"
    ],
    "schnellfilter": [],
-   "chefkochId": "1107291216818673"
+   "chefkochId": "1107291216818673",
+   "gericht": "Flammkuchen",
+   "favorit": null
   },
   {
    "id": "angeliques-schneller-nudelauflauf",
@@ -1394,7 +1590,9 @@
     "Nudelaufläufe"
    ],
    "schnellfilter": [],
-   "chefkochId": "432071134395796"
+   "chefkochId": "432071134395796",
+   "gericht": "Nudelauflauf",
+   "favorit": null
   },
   {
    "id": "bester-vegetarischer-nudelauflauf",
@@ -1404,7 +1602,9 @@
     "Nudelaufläufe"
    ],
    "schnellfilter": [],
-   "chefkochId": "802701184066929"
+   "chefkochId": "802701184066929",
+   "gericht": "Nudelauflauf",
+   "favorit": null
   },
   {
    "id": "cremiger-nudelauflauf-mit-tomaten-und-mozzarella",
@@ -1414,7 +1614,9 @@
     "Nudelaufläufe"
    ],
    "schnellfilter": [],
-   "chefkochId": "2352371374010722"
+   "chefkochId": "2352371374010722",
+   "gericht": "Nudelauflauf",
+   "favorit": null
   },
   {
    "id": "nudelauflauf-hawaii",
@@ -1424,7 +1626,9 @@
     "Nudelaufläufe"
    ],
    "schnellfilter": [],
-   "chefkochId": "1777461287662469"
+   "chefkochId": "1777461287662469",
+   "gericht": "Nudelauflauf",
+   "favorit": null
   },
   {
    "id": "nudelauflauf-bolognese",
@@ -1436,7 +1640,9 @@
    "schnellfilter": [
     "hack"
    ],
-   "chefkochId": "1522151257432676"
+   "chefkochId": "1522151257432676",
+   "gericht": "Nudelauflauf",
+   "favorit": null
   },
   {
    "id": "nudelauflauf-mit-spinat-und-lachs",
@@ -1446,7 +1652,9 @@
     "Nudelaufläufe"
    ],
    "schnellfilter": [],
-   "chefkochId": "97851038758685"
+   "chefkochId": "97851038758685",
+   "gericht": "Nudelauflauf",
+   "favorit": null
   },
   {
    "id": "strassburger-auflauf",
@@ -1458,7 +1666,9 @@
    "schnellfilter": [
     "hack"
    ],
-   "chefkochId": "701911172819472"
+   "chefkochId": "701911172819472",
+   "gericht": "Nudelauflauf",
+   "favorit": null
   },
   {
    "id": "lasagne",
@@ -1468,7 +1678,9 @@
     "Lasagne"
    ],
    "schnellfilter": [],
-   "chefkochId": "745721177147257"
+   "chefkochId": "745721177147257",
+   "gericht": "Lasagne",
+   "favorit": null
   },
   {
    "id": "lasagne-bolognese",
@@ -1480,7 +1692,9 @@
    "schnellfilter": [
     "hack"
    ],
-   "chefkochId": "1112181217260303"
+   "chefkochId": "1112181217260303",
+   "gericht": "Lasagne",
+   "favorit": null
   },
   {
    "id": "zucchini-lasagne",
@@ -1490,7 +1704,9 @@
     "Lasagne"
    ],
    "schnellfilter": [],
-   "chefkochId": "1616691268862802"
+   "chefkochId": "1616691268862802",
+   "gericht": "Lasagne",
+   "favorit": null
   },
   {
    "id": "griechischer-zucchini-auflauf-mit-feta",
@@ -1500,7 +1716,9 @@
     "Gemüse"
    ],
    "schnellfilter": [],
-   "chefkochId": "2419101381852132"
+   "chefkochId": "2419101381852132",
+   "gericht": "Griechischer Zucchini-Auflauf mit Feta",
+   "favorit": null
   },
   {
    "id": "jaegerschnitzel-auflauf",
@@ -1508,7 +1726,9 @@
    "kapitel": "Aufläufe",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "202441085579469"
+   "chefkochId": "202441085579469",
+   "gericht": "Jägerschnitzel - Auflauf",
+   "favorit": null
   },
   {
    "id": "vegetarische-frikadellen-bouletten",
@@ -1516,7 +1736,9 @@
    "kapitel": "Vegetarisch",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "2039111330296118"
+   "chefkochId": "2039111330296118",
+   "gericht": "Vegetarische Frikadellen (Bouletten)",
+   "favorit": null
   },
   {
    "id": "aioli-2",
@@ -1524,7 +1746,9 @@
    "kapitel": "Dips, Dressings und Soßen",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "812781185518622"
+   "chefkochId": "812781185518622",
+   "gericht": "Aioli",
+   "favorit": null
   },
   {
    "id": "aioli",
@@ -1532,7 +1756,9 @@
    "kapitel": "Dips, Dressings und Soßen",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "372401122971871"
+   "chefkochId": "372401122971871",
+   "gericht": "Aioli",
+   "favorit": null
   },
   {
    "id": "die-wohl-schnellste-aioli-der-welt",
@@ -1540,7 +1766,9 @@
    "kapitel": "Dips, Dressings und Soßen",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "1572031264751267"
+   "chefkochId": "1572031264751267",
+   "gericht": "Aioli",
+   "favorit": null
   },
   {
    "id": "griechisches-tzatziki",
@@ -1548,7 +1776,9 @@
    "kapitel": "Dips, Dressings und Soßen",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "769981179843344"
+   "chefkochId": "769981179843344",
+   "gericht": "Griechisches Tzatziki",
+   "favorit": null
   },
   {
    "id": "leckeres-salatdressing-fuer-alle-blattsalate",
@@ -1556,7 +1786,9 @@
    "kapitel": "Dips, Dressings und Soßen",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "1894371308556487"
+   "chefkochId": "1894371308556487",
+   "gericht": "Salatdressing",
+   "favorit": null
   },
   {
    "id": "salatdressing",
@@ -1564,7 +1796,9 @@
    "kapitel": "Dips, Dressings und Soßen",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "1622011269419762"
+   "chefkochId": "1622011269419762",
+   "gericht": "Salatdressing",
+   "favorit": null
   },
   {
    "id": "sour-cream",
@@ -1572,7 +1806,9 @@
    "kapitel": "Dips, Dressings und Soßen",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "63881023445091"
+   "chefkochId": "63881023445091",
+   "gericht": "Sour Cream",
+   "favorit": null
   },
   {
    "id": "sour-cream-nach-steakhaus-art",
@@ -1580,7 +1816,9 @@
    "kapitel": "Dips, Dressings und Soßen",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "1123911218705089"
+   "chefkochId": "1123911218705089",
+   "gericht": "Sour Cream",
+   "favorit": null
   },
   {
    "id": "die-perfekten-hamburgerbroetchen",
@@ -1588,7 +1826,9 @@
    "kapitel": "Teig- und Backwaren",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "2642351415194117"
+   "chefkochId": "2642351415194117",
+   "gericht": "Die perfekten Hamburgerbrötchen",
+   "favorit": null
   },
   {
    "id": "kaesekuchen-mit-kirschen-und-streuseln",
@@ -1596,7 +1836,9 @@
    "kapitel": "Kuchen und Teilchen",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "1459701250865109"
+   "chefkochId": "1459701250865109",
+   "gericht": "Käsekuchen mit Kirschen und Streuseln",
+   "favorit": null
   },
   {
    "id": "nussecken-2",
@@ -1604,7 +1846,9 @@
    "kapitel": "Kuchen und Teilchen",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "43751014909800"
+   "chefkochId": "43751014909800",
+   "gericht": "Nussecken",
+   "favorit": null
   },
   {
    "id": "nussecken",
@@ -1612,7 +1856,9 @@
    "kapitel": "Kuchen und Teilchen",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "1256021231072628"
+   "chefkochId": "1256021231072628",
+   "gericht": "Nussecken",
+   "favorit": null
   },
   {
    "id": "nutella-kirsch-kaesekuchen",
@@ -1620,7 +1866,9 @@
    "kapitel": "Kuchen und Teilchen",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "1702781279004284"
+   "chefkochId": "1702781279004284",
+   "gericht": "Nutella - Kirsch - Käsekuchen",
+   "favorit": null
   },
   {
    "id": "spekulatius",
@@ -1630,7 +1878,9 @@
    "schnellfilter": [
     "festtag"
    ],
-   "chefkochId": "2942901446564053"
+   "chefkochId": "2942901446564053",
+   "gericht": "Spekulatius",
+   "favorit": null
   },
   {
    "id": "advents-tiramisu",
@@ -1642,7 +1892,9 @@
    "schnellfilter": [
     "festtag"
    ],
-   "chefkochId": "158471069424602"
+   "chefkochId": "158471069424602",
+   "gericht": "Tiramisu",
+   "favorit": null
   },
   {
    "id": "beeren-tiramisu",
@@ -1652,7 +1904,9 @@
     "Tiramisu"
    ],
    "schnellfilter": [],
-   "chefkochId": "106951044973410"
+   "chefkochId": "106951044973410",
+   "gericht": "Tiramisu",
+   "favorit": null
   },
   {
    "id": "erdbeer-tiramisu",
@@ -1662,7 +1916,9 @@
     "Tiramisu"
    ],
    "schnellfilter": [],
-   "chefkochId": "1033988711441"
+   "chefkochId": "1033988711441",
+   "gericht": "Tiramisu",
+   "favorit": null
   },
   {
    "id": "tiramisu",
@@ -1672,7 +1928,9 @@
     "Tiramisu"
    ],
    "schnellfilter": [],
-   "chefkochId": "145211062852561"
+   "chefkochId": "145211062852561",
+   "gericht": "Tiramisu",
+   "favorit": null
   },
   {
    "id": "tiramisu-mit-spekulatius-und-himbeeren",
@@ -1684,7 +1942,9 @@
    "schnellfilter": [
     "festtag"
    ],
-   "chefkochId": "1499261255443923"
+   "chefkochId": "1499261255443923",
+   "gericht": "Tiramisu",
+   "favorit": null
   },
   {
    "id": "alt-wiener-apfelstrudel",
@@ -1692,7 +1952,9 @@
    "kapitel": "Desserts",
    "gruppe": [],
    "schnellfilter": [],
-   "chefkochId": "1550611262213964"
+   "chefkochId": "1550611262213964",
+   "gericht": "Alt-Wiener Apfelstrudel",
+   "favorit": null
   },
   {
    "id": "apfel-spekulatius-dessert",
@@ -1703,7 +1965,9 @@
     "festtag",
     "party"
    ],
-   "chefkochId": "3243021482585422"
+   "chefkochId": "3243021482585422",
+   "gericht": "Apfel-Spekulatius-Dessert",
+   "favorit": null
   },
   {
    "id": "alkoholfreier-cocktail-florida",
@@ -1715,7 +1979,9 @@
    "schnellfilter": [
     "party"
    ],
-   "chefkochId": "3531651527337741"
+   "chefkochId": "3531651527337741",
+   "gericht": "Alkoholfreier Cocktail Florida",
+   "favorit": null
   },
   {
    "id": "ipanema",
@@ -1727,7 +1993,9 @@
    "schnellfilter": [
     "party"
    ],
-   "chefkochId": "1352881240037873"
+   "chefkochId": "1352881240037873",
+   "gericht": "Ipanema",
+   "favorit": null
   },
   {
    "id": "cuba-libre",
@@ -1738,7 +2006,9 @@
     "Cocktails und Longdrinks"
    ],
    "schnellfilter": [],
-   "chefkochId": "198201083776458"
+   "chefkochId": "198201083776458",
+   "gericht": "Cuba Libre",
+   "favorit": null
   },
   {
    "id": "long-island-ice-tea",
@@ -1751,7 +2021,9 @@
    "schnellfilter": [
     "party"
    ],
-   "chefkochId": "319431113748875"
+   "chefkochId": "319431113748875",
+   "gericht": "Long Island Ice Tea",
+   "favorit": null
   },
   {
    "id": "pina-colada",
@@ -1764,7 +2036,9 @@
    "schnellfilter": [
     "party"
    ],
-   "chefkochId": "2556331400060550"
+   "chefkochId": "2556331400060550",
+   "gericht": "Pina Colada",
+   "favorit": null
   },
   {
    "id": "sex-on-the-beach",
@@ -1777,7 +2051,9 @@
    "schnellfilter": [
     "party"
    ],
-   "chefkochId": "1735441282561856"
+   "chefkochId": "1735441282561856",
+   "gericht": "Sex on the Beach",
+   "favorit": null
   },
   {
    "id": "solero-cocktail",
@@ -1790,7 +2066,9 @@
    "schnellfilter": [
     "party"
    ],
-   "chefkochId": "629891163497995"
+   "chefkochId": "629891163497995",
+   "gericht": "Solero - Cocktail",
+   "favorit": null
   },
   {
    "id": "tequila-sunrise",
@@ -1803,7 +2081,9 @@
    "schnellfilter": [
     "party"
    ],
-   "chefkochId": "133061057229337"
+   "chefkochId": "133061057229337",
+   "gericht": "Tequila Sunrise",
+   "favorit": null
   },
   {
    "id": "caipirinha-bowle",
@@ -1816,7 +2096,9 @@
    "schnellfilter": [
     "party"
    ],
-   "chefkochId": "51231018085747"
+   "chefkochId": "51231018085747",
+   "gericht": "Caipirinha-Bowle",
+   "favorit": null
   },
   {
    "id": "erdbeerlimes",
@@ -1829,7 +2111,9 @@
    "schnellfilter": [
     "party"
    ],
-   "chefkochId": "86171033890906"
+   "chefkochId": "86171033890906",
+   "gericht": "Erdbeerlimes",
+   "favorit": null
   },
   {
    "id": "gyros-gewuerz-selber-machen",
@@ -1839,7 +2123,9 @@
     "Gewürzmischungen"
    ],
    "schnellfilter": [],
-   "chefkochId": null
+   "chefkochId": null,
+   "gericht": "Gyros-Gewürz selber machen",
+   "favorit": null
   },
   {
    "id": "gyros-gewuerz-fertigmischungen",
@@ -1849,7 +2135,9 @@
     "Gewürzmischungen"
    ],
    "schnellfilter": [],
-   "chefkochId": null
+   "chefkochId": null,
+   "gericht": "Gyros-Gewürz: Fertigmischungen",
+   "favorit": null
   }
  ]
 }

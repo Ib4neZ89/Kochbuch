@@ -65,3 +65,9 @@ Suche über Titel und Zutaten, Filter nach Kapitel, Portionsrechner, Kochmodus (
 - KI-generierte Symbolbilder (ChatGPT, über die Session „ChatGPT Prompt Expert“) liegen auf dem Branch `chatgpt-bilder` unter `chatgpt/rezeptbilder/<id>.jpg`; Übernahme mit `git fetch origin chatgpt-bilder && python3 tools/bilder_uebernehmen.py`, danach `python3 tools/build.py`. Sie sind in App und PDF als „KI-generiertes Symbolbild (ChatGPT)“ gekennzeichnet (Feld `bild.ki`).
 - Kapitel-Icons: `docs/icons/<name>.png` (96 px, aus `chatgpt/kapitel-icons/` auf dem Branch `chatgpt-bilder`, KI-generiert); Zuordnung in `docs/app.js` (`ICON_DATEI`), Emoji nur noch als Ersatz.
 - Eigene Fotos lassen sich je Rezept hochladen; sie bleiben nur im Browser des Geräts (IndexedDB) und haben Vorrang.
+
+## Favoriten je Gericht
+
+- `gericht` (optional): Name des Gerichts, wenn mehrere Rezepte dasselbe Gericht sind und nicht in einer Gericht-Gruppe stehen (z. B. „Aioli“, „Nussecken“). Ohne Angabe gilt die unterste Gruppe, wenn sie in `GERICHT_GRUPPEN` (`tools/build.py`) steht, sonst der Titel.
+- `favorit` (optional): 1, 2 oder 3 = Rangfolge innerhalb des Gerichts. Die App zeigt 🥇 Favorit / 🥈 Platz 2 / 🥉 Platz 3, sortiert danach und listet auf jeder Rezeptseite die anderen Rezepte desselben Gerichts.
+- `docs/rubriken.json` enthält je Rezept `gericht` und `favorit`.

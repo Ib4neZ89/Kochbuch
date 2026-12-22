@@ -123,6 +123,14 @@ function vorratsTreffer(r, begriffe) {
 // Schnellfilter: Gerichtsart und Küche (Rezept-tags); erscheinen nur, wenn ein Rezept das Stichwort trägt
 const SCHNELL = ['Braten', 'Gulasch', 'Rouladen', 'Hack', 'Wild', 'Festtag', 'Party', 'Beilage', 'Thai', 'Chinesisch', 'Japanisch', 'Indisch', 'Vietnamesisch', 'Koreanisch'];
 let stichwort = '';
+// Favoriten je Gericht (Feld favorit 1-3 im Rezept, aus dem Repo; Entscheidung Benutzer 22.12.2026)
+const FAV_TEXT = { 1: '🥇 Favorit', 2: '🥈 Platz 2', 3: '🥉 Platz 3' };
+const favBadge = x => x.favorit && x.gerichtN > 1 ? ` <span class="favbadge f${x.favorit}">${FAV_TEXT[x.favorit]}</span>` : '';
+function gerichtListe(r) {
+  if (!r.gericht || !(r.gerichtN > 1)) return '';
+  const l = daten.eintraege.filter(x => x.gericht === r.gericht && x.kapitel === r.kapitel).sort((a, b) => (a.favorit || 9) - (b.favorit || 9) || a.titel.localeCompare(b.titel, 'de'));
+  return `<section class="gerichte"><h3>Rezepte für „${esc(r.gericht)}“ (${l.length})</h3><ul>${l.map(x => `<li>${x.id === r.id ? `<b>${esc(x.titel)}</b> (dieses)` : `<a href="#${esc(x.id)}">${esc(x.titel)}</a>`}${x.favorit ? ` <span class="favbadge f${x.favorit}">${FAV_TEXT[x.favorit]}</span>` : ''}</li>`).join('')}</ul></section>`;
+}
 // Gewählter Pfad in der Gruppenleiste (Kapitel › Gruppe › Untergruppe); wirkt als Filter (Anweisung Benutzer, 22.12.2026)
 let gpfad = [];
 function gruppenLeisten() {
@@ -176,7 +184,7 @@ function liste() {
     && (!stichwort || (x.tags || []).some(t => norm(t) === norm(stichwort)))
     && (!maxZeit || (x.art === 'rezept' && gesamt(x) && gesamt(x) <= maxZeit))
     && (!ohne.size || (x.art === 'rezept' && x.allergene && !x.allergene.some(a => ohne.has(a)))));
-  const zeile = x => `<a class="eintrag" href="#${esc(x.id)}">${x.art === 'rezept' ? `<span class="mini" data-foto="${esc(x.id)}"${x.bild ? ` data-bild="${esc(x.bild.datei)}"` : ''} aria-hidden="true">${ICONS[x.kapitel] || ''}</span>` : ''}<div class="txt"><b>${favs.includes(x.id) ? '<span class="stern">★</span> ' : ''}${esc(x.titel)}</b><p>${x.chefkoch ? `<span class="st">★ ${String(x.chefkoch.bewertung).replace('.', ',')}</span> · ` : ''}${esc(x.beschreibung || '')}</p></div><span>${x.art === 'rezept' ? esc(dauer(gesamt(x))) : 'Wissen'}</span></a>`;
+  const zeile = x => `<a class="eintrag" href="#${esc(x.id)}">${x.art === 'rezept' ? `<span class="mini" data-foto="${esc(x.id)}"${x.bild ? ` data-bild="${esc(x.bild.datei)}"` : ''} aria-hidden="true">${ICONS[x.kapitel] || ''}</span>` : ''}<div class="txt"><b>${favs.includes(x.id) ? '<span class="stern">★</span> ' : ''}${esc(x.titel)}${favBadge(x)}</b><p>${x.chefkoch ? `<span class="st">★ ${String(x.chefkoch.bewertung).replace('.', ',')}</span> · ` : ''}${esc(x.beschreibung || '')}</p></div><span>${x.art === 'rezept' ? esc(dauer(gesamt(x))) : 'Wissen'}</span></a>`;
   let html = `<h1>Unser Kochbuch</h1><p class="sub">${daten.eintraege.filter(x => x.art === 'rezept').length} Rezepte · Stand ${esc(daten.stand)}</p>
   <input class="suche" id="suche" type="search" placeholder="Rezept oder Zutat suchen …" value="${esc(suche)}" aria-label="Suche">
   <div class="kacheln">${['Alle', ...daten.kapitel].map(k => { const n = k === 'Alle' ? daten.eintraege.length : daten.eintraege.filter(x => x.kapitel === k).length, ck = (daten.chefkochAnzahl || {})[k];
@@ -191,7 +199,7 @@ function liste() {
   }
   if (!treffer.length) html += `<p class="leer">Nichts gefunden. Anderen Begriff versuchen oder Filter zurücksetzen.</p>`;
   for (const k of daten.kapitel) {
-    const t = treffer.filter(x => x.kapitel === k).sort((a, b) => (a.rs || 0) - (b.rs || 0) || a.titel.localeCompare(b.titel, 'de'));
+    const t = treffer.filter(x => x.kapitel === k).sort((a, b) => (a.rs || 0) - (b.rs || 0) || (a.gericht || a.titel).localeCompare(b.gericht || b.titel, 'de') || (a.favorit || 9) - (b.favorit || 9) || a.titel.localeCompare(b.titel, 'de'));
     if (t.length) html += `<section class="kap"><h2>${esc(k)}</h2>${kapDetail(k)}${t.map((x, n) => (x.rubrik && x.rubrik !== t[n - 1]?.rubrik ? `<h3 class="rubrik" data-r="${esc(x.rubrik)}">${esc(x.rubrik)}</h3>` : '') + zeile(x)).join('')}</section>`;
   }
   app.innerHTML = html;
@@ -221,7 +229,7 @@ function rezept(r) {
     const nw = r.naehrwerte;
     app.innerHTML = `<a class="zurueck" href="#">← Alle Rezepte</a>
     <div class="hero" data-foto="${esc(r.id)}"><label class="fotoknopf">📷 <span>Foto hinzufügen</span><input type="file" accept="image/*" id="fotoWahl" hidden></label><button class="fotoknopf weg" id="fotoWeg" hidden>Eigenes Foto entfernen</button></div><div id="nachweis">${bildNachweis(r.bild)}</div>
-    <h1>${esc(r.titel)}</h1>${r.untertitel ? `<p class="untertitel">${esc(r.untertitel)}</p>` : ''}
+    <h1>${esc(r.titel)}${favBadge(r)}</h1>${r.untertitel ? `<p class="untertitel">${esc(r.untertitel)}</p>` : ''}
     ${r.chefkoch ? `<p class="bewertung"><span class="sterne" aria-label="${String(r.chefkoch.bewertung).replace('.', ',')} von 5 Sternen">${sterne(r.chefkoch.bewertung)}</span> <b>${String(r.chefkoch.bewertung).replace('.', ',')}</b> <span>(${r.chefkoch.stimmen.toLocaleString('de-DE')} Stimmen bei Chefkoch${r.chefkoch.topRezept ? ' · Top-Rezept' : ''})</span></p>` : ''}<p class="intro">${esc(r.beschreibung || '')}</p>
     <div class="leiste">${leiste.map(([a, b]) => `<div><span>${esc(a)}</span><b>${esc(b)}</b></div>`).join('')}</div>
     <div class="aktionen">
@@ -234,6 +242,7 @@ function rezept(r) {
     ${r.warum ? `<div class="box"><h4>Warum es funktioniert</h4><p>${esc(r.warum)}</p></div>` : ''}
     ${r.tipps?.length ? `<div class="box"><h4>Tipps</h4><ul>${r.tipps.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
     ${r.varianten?.length ? `<div class="box"><h4>Varianten</h4><ul>${r.varianten.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
+    ${gerichtListe(r)}
     ${nw ? `<h3 class="nwkopf">Nährwerte pro Portion</h3><div class="naehrwerte">${[['Energie', nw.kcal, 'kcal'], ['Eiweiß', nw.eiweiss, 'g'], ['Fett', nw.fett, 'g'], ['Kohlenhydrate', nw.kohlenhydrate, 'g']].filter(x => x[1] != null).map(([a, b, c]) => `<div><b>${String(b).replace('.', ',')} ${c}</b><span>${a}</span></div>`).join('')}</div>${nw.quelle ? `<p class="quelle">${esc(nw.quelle)}</p>` : ''}` : ''}
     <div class="box eigen"><h4>Meine Notizen</h4><textarea id="notiz" rows="3" placeholder="z. B. weniger Currypaste, Kinder mochten es">${esc(lsGet('notiz-' + r.id, ''))}</textarea>
     <p class="gekocht">${(() => { const g = nimm('gekocht-' + r.id); return g.length ? `Gekocht: ${g.length}×, zuletzt am ${esc(g[g.length - 1])}` : 'Noch nicht gekocht.'; })()} <button class="btn klein" id="gekocht">Heute gekocht</button></p></div>

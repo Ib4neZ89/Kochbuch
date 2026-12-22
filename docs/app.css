@@ -125,3 +125,7 @@ td:last-child,th:last-child{text-align:right;white-space:nowrap}
 .gruppen .chip{min-height:36px;padding:7px 12px;font-size:13px}
 .gruppen .chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
 .gleiste{position:sticky;z-index:4;background:var(--bg);padding:2px 0 6px;margin:0 -2px}
+.favbadge{display:inline-block;vertical-align:middle;margin-left:6px;font:600 11px/1.6 Inter,system-ui,sans-serif;padding:0 7px;border-radius:9px;background:var(--soft);color:var(--ink);border:1px solid var(--line);white-space:nowrap}
+.favbadge.f1{background:var(--acc);color:#fff;border-color:var(--acc)}
+h1 .favbadge{font-size:13px}
+.gerichte{margin-top:22px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}.gerichte h3{margin:0 0 6px;font-size:15px;color:var(--acc)}.gerichte ul{margin:0;padding-left:18px}.gerichte li{margin:3px 0}

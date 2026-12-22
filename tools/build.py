@@ -32,6 +32,34 @@ GRUPPEN = {
     "Gewürze": ["Gewürzmischungen"],
 }
 
+# Gruppen, die ein einzelnes Gericht sind: Rezepte darin gelten als Varianten desselben Gerichts (Favoriten Platz 1-3).
+# In anderen Gruppen ist jedes Rezept ein eigenes Gericht; gleiche Gerichte dort über das Feld "gericht" im Rezept zusammenfassen.
+# (Entscheidung Benutzer, 22.12.2026)
+GERICHT_GRUPPEN = {
+    "Desserts/Tiramisu": "Tiramisu", "Fleisch/Rind/Braten": "Rinderbraten", "Fleisch/Rind/Rouladen": "Rinderrouladen",
+    "Fleisch/Schwein/Gyros": "Gyros", "Fleisch/Hackfleisch/Hackbraten": "Hackbraten", "Fleisch/Wild/Reh/Rehkeule": "Rehkeule",
+    "Fleisch/Geflügel/Pute": "Putenbraten", "Fleisch/Geflügel/Gans und Ente": "Gänsebraten",
+    "Fleisch/Geflügel/Hähnchen/Keulen und Schenkel": "Hähnchenkeulen", "Aufläufe/Lasagne": "Lasagne",
+    "Aufläufe/Nudelaufläufe": "Nudelauflauf", "Pizza/Teige": "Pizzateig", "Pizza/Flammkuchen": "Flammkuchen",
+    "Pizza/Pizzabrötchen": "Pizzabrötchen", "Salat/Nudelsalate": "Nudelsalat", "Suppen/Gulaschsuppen": "Gulaschsuppe",
+    "Suppen/Partysuppen": "Partysuppe",
+}
+
+def gerichte_setzen(eintraege):
+    """Setzt gericht (Name) und gerichtN (Zahl der Rezepte dieses Gerichts); prüft favorit (1-3, je Gericht eindeutig)."""
+    for x in eintraege:
+        if x.get("art") != "rezept": continue
+        pfad = "/".join([x["kapitel"]] + list(x.get("gruppe") or []))
+        x["gericht"] = x.get("gericht") or GERICHT_GRUPPEN.get(pfad) or x["titel"]
+    zahl = {}
+    for x in eintraege:
+        if x.get("gericht"): zahl.setdefault((x["kapitel"], x["gericht"]), []).append(x)
+    for (k, g), l in zahl.items():
+        plaetze = [x["favorit"] for x in l if x.get("favorit")]
+        if any(p not in (1, 2, 3) for p in plaetze) or len(plaetze) != len(set(plaetze)):
+            sys.exit(f"Favoriten für Gericht {g!r} ({k}) ungültig: Plätze {plaetze} (erlaubt 1-3, je Platz einmal)")
+        for x in l: x["gerichtN"] = len(l)
+
 def gruppen_sortieren(eintraege):
     """Setzt rubrik (Anzeigetext der Gruppe) und rs (Sortierrang der Gruppe im Kapitel)."""
     for k in KAPITEL:
@@ -163,7 +191,8 @@ def rubriken_schreiben(eintraege, stand):
     for x in sorted([x for x in eintraege if x["art"] == "rezept"], key=lambda x: (KAPITEL.index(x["kapitel"]), x.get("rs", 0), x["titel"])):
         m = _re.search(r"/rezepte/(\d+)/", (x.get("chefkoch") or {}).get("url", ""))
         zuordnung.append({"id": x["id"], "titel": x["titel"], "kapitel": x["kapitel"], "gruppe": x.get("gruppe", []),
-                          "schnellfilter": [t for t in x.get("tags", []) if t.lower() in SCHNELLFILTER], "chefkochId": m.group(1) if m else None})
+                          "schnellfilter": [t for t in x.get("tags", []) if t.lower() in SCHNELLFILTER], "chefkochId": m.group(1) if m else None,
+                          "gericht": x.get("gericht"), "favorit": x.get("favorit")})
     daten = {"stand": stand, "hinweis": "Erzeugt von tools/build.py aus rezepte/*.json. Kapitel > Gruppe > Untergruppe; Gruppe als Pfad. Schnellfilter sind Stichworte quer zu den Kapiteln.",
              "schnellfilter": sorted(SCHNELLFILTER), "kapitel": kap, "zuordnung": zuordnung}
     json.dump(daten, open(os.path.join(ROOT, "docs", "rubriken.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -172,6 +201,7 @@ SCHNELLFILTER = {"braten", "gulasch", "rouladen", "hack", "wild", "festtag", "pa
 
 def main():
     eintraege = lade("rezepte", "rezept") + lade("wissen", "wissen")
+    gerichte_setzen(eintraege)
     gruppen_sortieren(eintraege)
     for x in eintraege:  # Herkunft für die Detailansicht
         q = x.get("quelle", "")
