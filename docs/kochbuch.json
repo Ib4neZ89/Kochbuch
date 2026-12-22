@@ -419,7 +419,7 @@
     "direktlink": true
    },
    "art": "rezept",
-   "rs": 2,
+   "rs": 0,
    "rubrik": "Alkoholfrei",
    "herkunft": "Chefkoch"
   },
@@ -1694,7 +1694,8 @@
    "titel": "Caipirinha-Bowle",
    "kapitel": "Drinks",
    "gruppe": [
-    "Mit Alkohol"
+    "Alkoholhaltig",
+    "Bowlen"
    ],
    "beschreibung": "Große Partybowle nach Caipirinha-Art mit Limetten, Melonenkugeln, Cachaça und Sekt; die Limetten-Eiswürfel werden am Vortag vorbereitet.",
    "portionen": 1,
@@ -1776,8 +1777,8 @@
     "direktlink": true
    },
    "art": "rezept",
-   "rs": 0,
-   "rubrik": "Mit Alkohol",
+   "rs": 3,
+   "rubrik": "Alkoholhaltig › Bowlen",
    "herkunft": "Chefkoch"
   },
   {
@@ -1933,8 +1934,8 @@
    "titel": "Cuba Libre",
    "kapitel": "Drinks",
    "gruppe": [
-    "Mit Alkohol",
-    "Cocktails"
+    "Alkoholhaltig",
+    "Longdrinks"
    ],
    "beschreibung": "Klassischer Longdrink aus Rum, Limette und Cola, auf Eis serviert.",
    "portionen": 2,
@@ -2016,8 +2017,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 1,
-   "rubrik": "Mit Alkohol › Cocktails",
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Longdrinks",
    "herkunft": "Chefkoch"
   },
   {
@@ -3068,7 +3069,8 @@
    "titel": "Erdbeerlimes",
    "kapitel": "Drinks",
    "gruppe": [
-    "Mit Alkohol"
+    "Alkoholhaltig",
+    "Liköre"
    ],
    "beschreibung": "Selbst gemachter Erdbeerlikör aus pürierten Früchten, Zuckersirup, Zitrone und Wodka – gekühlt auf Eis servieren.",
    "portionen": 1,
@@ -3142,8 +3144,8 @@
     "direktlink": true
    },
    "art": "rezept",
-   "rs": 0,
-   "rubrik": "Mit Alkohol",
+   "rs": 4,
+   "rubrik": "Alkoholhaltig › Liköre",
    "herkunft": "Chefkoch"
   },
   {
@@ -7563,7 +7565,7 @@
     "direktlink": true
    },
    "art": "rezept",
-   "rs": 2,
+   "rs": 0,
    "rubrik": "Alkoholfrei",
    "herkunft": "Chefkoch"
   },
@@ -9661,7 +9663,7 @@
    "titel": "Long Island Ice Tea",
    "kapitel": "Drinks",
    "gruppe": [
-    "Mit Alkohol",
+    "Alkoholhaltig",
     "Cocktails"
    ],
    "beschreibung": "Starker Longdrink aus fünf Spirituosen, Limette und Cola – schmeckt nach Eistee, enthält aber keinen.",
@@ -9751,7 +9753,7 @@
    },
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Mit Alkohol › Cocktails",
+   "rubrik": "Alkoholhaltig › Cocktails",
    "herkunft": "Chefkoch"
   },
   {
@@ -12776,7 +12778,7 @@
    "titel": "Pina Colada",
    "kapitel": "Drinks",
    "gruppe": [
-    "Mit Alkohol",
+    "Alkoholhaltig",
     "Cocktails"
    ],
    "beschreibung": "Cremiger Karibik-Klassiker aus weißem Rum, Kokos und Ananassaft, kräftig geschüttelt.",
@@ -12868,7 +12870,7 @@
    },
    "art": "rezept",
    "rs": 1,
-   "rubrik": "Mit Alkohol › Cocktails",
+   "rubrik": "Alkoholhaltig › Cocktails",
    "herkunft": "Chefkoch"
   },
   {
@@ -16468,8 +16470,8 @@
    "titel": "Sex on the Beach",
    "kapitel": "Drinks",
    "gruppe": [
-    "Mit Alkohol",
-    "Cocktails"
+    "Alkoholhaltig",
+    "Longdrinks"
    ],
    "beschreibung": "Fruchtiger Wodka-Cocktail mit Pfirsichlikör und drei Säften; die Grenadine bildet unten einen roten Grund.",
    "portionen": 1,
@@ -16561,8 +16563,8 @@
     "direktlink": true
    },
    "art": "rezept",
-   "rs": 1,
-   "rubrik": "Mit Alkohol › Cocktails",
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Longdrinks",
    "herkunft": "Chefkoch"
   },
   {
@@ -16570,8 +16572,8 @@
    "titel": "Solero - Cocktail",
    "kapitel": "Drinks",
    "gruppe": [
-    "Mit Alkohol",
-    "Cocktails"
+    "Alkoholhaltig",
+    "Longdrinks"
    ],
    "beschreibung": "Erinnert an das bekannte Fruchteis: Maracuja und Orange mit einem Hauch Vanille und wenig Wodka.",
    "portionen": 1,
@@ -16653,8 +16655,8 @@
     "direktlink": true
    },
    "art": "rezept",
-   "rs": 1,
-   "rubrik": "Mit Alkohol › Cocktails",
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Longdrinks",
    "herkunft": "Chefkoch"
   },
   {
@@ -17771,8 +17773,8 @@
    "titel": "Tequila Sunrise",
    "kapitel": "Drinks",
    "gruppe": [
-    "Mit Alkohol",
-    "Cocktails"
+    "Alkoholhaltig",
+    "Longdrinks"
    ],
    "beschreibung": "Tequila und Orangensaft auf Eis, darin sinkt die Grenadine nach unten und malt den Sonnenaufgang ins Glas.",
    "portionen": 1,
@@ -17839,8 +17841,8 @@
     "direktlink": true
    },
    "art": "rezept",
-   "rs": 1,
-   "rubrik": "Mit Alkohol › Cocktails",
+   "rs": 2,
+   "rubrik": "Alkoholhaltig › Longdrinks",
    "herkunft": "Chefkoch"
   },
   {

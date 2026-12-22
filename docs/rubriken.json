@@ -186,14 +186,23 @@
    "kapitel": "Drinks",
    "rezepte": 10,
    "gruppen": [
-    "Mit Alkohol",
-    "Mit Alkohol › Cocktails",
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Alkoholhaltig › Cocktails",
+    "Alkoholhaltig › Longdrinks",
+    "Alkoholhaltig › Bowlen",
+    "Alkoholhaltig › Liköre"
    ],
    "angelegteGruppen": [
-    "Mit Alkohol",
-    "Mit Alkohol/Cocktails",
-    "Alkoholfrei"
+    "Alkoholfrei",
+    "Alkoholfrei/Limonaden",
+    "Alkoholfrei/Eistee",
+    "Alkoholfrei/Smoothies und Shakes",
+    "Alkoholhaltig",
+    "Alkoholhaltig/Cocktails",
+    "Alkoholhaltig/Longdrinks",
+    "Alkoholhaltig/Bowlen",
+    "Alkoholhaltig/Liköre",
+    "Alkoholhaltig/Punsch und Glühwein"
    ]
   },
   {
@@ -1699,106 +1708,6 @@
    "chefkochId": "3243021482585422"
   },
   {
-   "id": "caipirinha-bowle",
-   "titel": "Caipirinha-Bowle",
-   "kapitel": "Drinks",
-   "gruppe": [
-    "Mit Alkohol"
-   ],
-   "schnellfilter": [
-    "party"
-   ],
-   "chefkochId": "51231018085747"
-  },
-  {
-   "id": "erdbeerlimes",
-   "titel": "Erdbeerlimes",
-   "kapitel": "Drinks",
-   "gruppe": [
-    "Mit Alkohol"
-   ],
-   "schnellfilter": [
-    "party"
-   ],
-   "chefkochId": "86171033890906"
-  },
-  {
-   "id": "cuba-libre",
-   "titel": "Cuba Libre",
-   "kapitel": "Drinks",
-   "gruppe": [
-    "Mit Alkohol",
-    "Cocktails"
-   ],
-   "schnellfilter": [],
-   "chefkochId": "198201083776458"
-  },
-  {
-   "id": "long-island-ice-tea",
-   "titel": "Long Island Ice Tea",
-   "kapitel": "Drinks",
-   "gruppe": [
-    "Mit Alkohol",
-    "Cocktails"
-   ],
-   "schnellfilter": [
-    "party"
-   ],
-   "chefkochId": "319431113748875"
-  },
-  {
-   "id": "pina-colada",
-   "titel": "Pina Colada",
-   "kapitel": "Drinks",
-   "gruppe": [
-    "Mit Alkohol",
-    "Cocktails"
-   ],
-   "schnellfilter": [
-    "party"
-   ],
-   "chefkochId": "2556331400060550"
-  },
-  {
-   "id": "sex-on-the-beach",
-   "titel": "Sex on the Beach",
-   "kapitel": "Drinks",
-   "gruppe": [
-    "Mit Alkohol",
-    "Cocktails"
-   ],
-   "schnellfilter": [
-    "party"
-   ],
-   "chefkochId": "1735441282561856"
-  },
-  {
-   "id": "solero-cocktail",
-   "titel": "Solero - Cocktail",
-   "kapitel": "Drinks",
-   "gruppe": [
-    "Mit Alkohol",
-    "Cocktails"
-   ],
-   "schnellfilter": [
-    "party"
-   ],
-   "chefkochId": "629891163497995"
-  },
-  {
-   "id": "tequila-sunrise",
-   "titel": "Tequila Sunrise",
-   "kapitel": "Drinks",
-   "gruppe": [
-    "Mit Alkohol",
-    "Cocktails"
-   ],
-   "schnellfilter": [
-    "party"
-   ],
-   "chefkochId": "133061057229337"
-  },
-  {
    "id": "alkoholfreier-cocktail-florida",
    "titel": "Alkoholfreier Cocktail Florida",
    "kapitel": "Drinks",
@@ -1821,6 +1730,108 @@
     "party"
    ],
    "chefkochId": "1352881240037873"
+  },
+  {
+   "id": "long-island-ice-tea",
+   "titel": "Long Island Ice Tea",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "319431113748875"
+  },
+  {
+   "id": "pina-colada",
+   "titel": "Pina Colada",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Cocktails"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "2556331400060550"
+  },
+  {
+   "id": "cuba-libre",
+   "titel": "Cuba Libre",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Longdrinks"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "198201083776458"
+  },
+  {
+   "id": "sex-on-the-beach",
+   "titel": "Sex on the Beach",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "1735441282561856"
+  },
+  {
+   "id": "solero-cocktail",
+   "titel": "Solero - Cocktail",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "629891163497995"
+  },
+  {
+   "id": "tequila-sunrise",
+   "titel": "Tequila Sunrise",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Longdrinks"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "133061057229337"
+  },
+  {
+   "id": "caipirinha-bowle",
+   "titel": "Caipirinha-Bowle",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Bowlen"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "51231018085747"
+  },
+  {
+   "id": "erdbeerlimes",
+   "titel": "Erdbeerlimes",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholhaltig",
+    "Liköre"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "86171033890906"
   },
   {
    "id": "gyros-gewuerz-selber-machen",

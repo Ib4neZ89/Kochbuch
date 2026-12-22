@@ -26,7 +26,9 @@ GRUPPEN = {
     "Aufläufe": ["Nudelaufläufe", "Lasagne", "Gemüse"],
     "Pizza": ["Teige", "Pizza und Calzone", "Pizzabrötchen", "Flammkuchen"],
     "Desserts": ["Tiramisu"],
-    "Drinks": ["Mit Alkohol", "Mit Alkohol/Cocktails", "Alkoholfrei"],
+    "Drinks": ["Alkoholfrei", "Alkoholfrei/Limonaden", "Alkoholfrei/Eistee", "Alkoholfrei/Smoothies und Shakes",
+               "Alkoholhaltig", "Alkoholhaltig/Cocktails", "Alkoholhaltig/Longdrinks", "Alkoholhaltig/Bowlen", "Alkoholhaltig/Liköre", "Alkoholhaltig/Punsch und Glühwein"],
+    # Drinks nach den Getränke-Kategorien von Chefkoch (Entscheidung Benutzer, 22.12.2026); leere Gruppen erscheinen nicht
     "Gewürze": ["Gewürzmischungen"],
 }
 
