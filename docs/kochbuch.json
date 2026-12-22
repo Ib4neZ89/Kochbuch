@@ -1,5 +1,5 @@
 {
- "stand": "20.12.2026",
+ "stand": "22.12.2026",
  "kapitel": [
   "Grundlagen",
   "Salat",
@@ -22,9 +22,9 @@
  "chefkochAnzahl": {
   "Asiatisch": 16,
   "Aufläufe": 12,
-  "Desserts": 4,
+  "Desserts": 5,
   "Dips, Dressings und Soßen": 8,
-  "Drinks": 1,
+  "Drinks": 9,
   "Eintöpfe": 4,
   "Fleisch": 46,
   "Kuchen und Teilchen": 4,
@@ -36,6 +36,113 @@
   "Vegetarisch": 1
  },
  "eintraege": [
+  {
+   "id": "advents-tiramisu",
+   "titel": "Advents-Tiramisu",
+   "kapitel": "Desserts",
+   "gruppe": [
+    "Tiramisu"
+   ],
+   "beschreibung": "Adventliche Schichtspeise mit Spekulatius, gemischten Beeren und einer leichten Mascarpone-Quark-Creme; zieht am besten über Nacht durch.",
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 240
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "tiramisu",
+    "dessert",
+    "spekulatius",
+    "beeren",
+    "ohne backen",
+    "festtag"
+   ],
+   "allergene": [
+    "Gluten",
+    "Milch"
+   ],
+   "naehrwerte": {
+    "kcal": 826,
+    "eiweiss": 17.4,
+    "fett": 54.3,
+    "kohlenhydrate": 66.8,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Sahne"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Mascarpone"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Magerquark"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "Pck.",
+       "zutat": "Vanillezucker"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Spekulatius"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Beeren",
+       "hinweis": "gemischt, TK"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Puderzucker",
+       "hinweis": "zum Bestäuben"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Für die Creme Mascarpone mit Quark, Zucker und Vanillearoma cremig rühren. Die Sahne separat fest aufschlagen und behutsam unterheben.",
+    "Etwa 3 EL Creme in einer eckigen Auflaufform verstreichen und mit einer Lage Spekulatius belegen.",
+    "Die Beeren noch gefroren darauf verteilen, die übrige Creme darüberstreichen und mit den restlichen Spekulatius abdecken.",
+    "Mindestens 4–5 Stunden, gern über Nacht, durchziehen lassen und zuletzt Puderzucker darübersieben."
+   ],
+   "tipps": [
+    "Mit einer Sternschablone Kakao aufstäuben – das sieht auf dem Festtagstisch besonders hübsch aus.",
+    "Gefrorene Beeren tauen in der Form auf und geben ihren Saft an die Kekse ab; deshalb eignet sich das Dessert gut zum Vorbereiten am Vortag."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Hauptsammlung): „Advents-Tiramisu“ von Dragonfly-Lady, chefkoch.de/rezepte/158471069424602. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 1005,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/158471069424602/Advents-Tiramisu.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Tiramisu",
+   "herkunft": "Chefkoch"
+  },
   {
    "id": "aioli-2",
    "titel": "Aioli",
@@ -231,6 +338,92 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "alkoholfreier-cocktail-florida",
+   "titel": "Alkoholfreier Cocktail Florida",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "beschreibung": "Fruchtiger Mix aus Orange, Ananas und Zitrone, mit Grenadine rot gefärbt – ganz ohne Alkohol.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "alkoholfrei",
+    "orange",
+    "ananas",
+    "party"
+   ],
+   "allergene": [],
+   "naehrwerte": {
+    "kcal": 134,
+    "eiweiss": 1.0,
+    "fett": 0.3,
+    "kohlenhydrate": 29.3,
+    "quelle": "laut Chefkoch, pro Glas"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 8,
+       "einheit": "cl",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": 8,
+       "einheit": "cl",
+       "zutat": "Ananassaft"
+      },
+      {
+       "menge": 2,
+       "einheit": "cl",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 2,
+       "einheit": "cl",
+       "zutat": "Grenadine"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Crushed Ice"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Die drei Säfte mit etwas Crushed Ice im Shaker gut durchschütteln.",
+    "In ein Glas gießen und die Grenadine von oben einlaufen lassen."
+   ],
+   "tipps": [
+    "Süße und Säure lassen sich über die Menge Grenadine bzw. Zitronensaft anpassen."
+   ],
+   "varianten": [
+    "Mit Alkohol: vor dem Schütteln 4 cl Rum dazugeben."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Alkoholfreier Cocktail Florida“ von suesseBiene1987, chefkoch.de/rezepte/3531651527337741. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 25,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3531651527337741/Alkoholfreier-Cocktail-Florida.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "alt-wiener-apfelstrudel",
    "titel": "Alt-Wiener Apfelstrudel",
    "kapitel": "Desserts",
@@ -386,7 +579,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0,
+   "rs": 1,
+   "rubrik": "Weitere",
    "herkunft": "Chefkoch"
   },
   {
@@ -740,6 +934,144 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "apfel-spekulatius-dessert",
+   "titel": "Apfel-Spekulatius-Dessert",
+   "kapitel": "Desserts",
+   "beschreibung": "Schichtdessert im Glas: Vanillecreme, Zimtäpfel und Spekulatiusbrösel – ideal für Gäste in der Adventszeit.",
+   "portionen": 10,
+   "einheitPortion": "Gläser",
+   "zeiten": {
+    "vorbereitung": 60,
+    "garen": 30,
+    "ruhen": 0
+   },
+   "schwierigkeit": "normal",
+   "tags": [
+    "dessert",
+    "spekulatius",
+    "apfel",
+    "zimt",
+    "im glas",
+    "festtag",
+    "party"
+   ],
+   "allergene": [
+    "Gluten",
+    "Milch"
+   ],
+   "naehrwerte": {
+    "kcal": 501,
+    "eiweiss": 10.3,
+    "fett": 33.0,
+    "kohlenhydrate": 40.8,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Magerquark"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Mascarpone"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Sahne"
+      },
+      {
+       "menge": 1,
+       "einheit": "Pck.",
+       "zutat": "Sahnesteif"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Vanilleschote",
+       "hinweis": "Mark"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "Pck.",
+       "zutat": "Vanillezucker"
+      },
+      {
+       "menge": 4,
+       "einheit": "",
+       "zutat": "Äpfel",
+       "hinweis": "groß"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Wasser",
+       "hinweis": "nach Bedarf"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "Pck.",
+       "zutat": "Bourbon-Vanillezucker"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Zimt",
+       "hinweis": "nach Belieben"
+      },
+      {
+       "menge": 30,
+       "einheit": "",
+       "zutat": "Gewürzspekulatius"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Schokodekor",
+       "hinweis": "Figuren"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Creme: Die Sahne zusammen mit dem Sahnesteif fest aufschlagen. Vanille längs aufschneiden, Mark herausschaben und mit Quark, Mascarpone, Zucker und Vanillezucker glatt rühren. Zum Schluss die Sahne unterziehen.",
+    "Äpfel: schälen und fein würfeln. Zusammen mit wenig Wasser, 1 EL Zucker, dem Bourbon-Vanillepäckchen und Zimt nach Geschmack im Topf einkochen, bis der Saft verdampft und ein stückiges Kompott entstanden ist. Etwas abkühlen lassen.",
+    "Die Spekulatius in einem verschlossenen Gefrierbeutel mit dem Nudelholz zu Bröseln zerkleinern.",
+    "In jedes Glas etwa 2 EL Creme geben, darauf Apfelkompott, dann 1–2 EL Creme und eine gut 3 cm hohe Bröselschicht. Mit der restlichen Creme abschließen.",
+    "Mit den übrigen Bröseln bestreuen und je Glas eine Schokofigur hineinstecken."
+   ],
+   "varianten": [
+    "Statt der Äpfel Beeren einschichten oder mit Schokostreuseln verzieren; wer Vanille mag, nimmt mehr davon."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Hauptsammlung): „Apfel-Spekulatius-Dessert“ von Kathrin180889, chefkoch.de/rezepte/3243021482585422. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 172,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3243021482585422/Apfel-Spekulatius-Dessert.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Weitere",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "bauerntopf-2",
    "titel": "Bauerntopf",
    "kapitel": "Eintöpfe",
@@ -972,6 +1304,9 @@
    "id": "beeren-tiramisu",
    "titel": "Beeren Tiramisu",
    "kapitel": "Desserts",
+   "gruppe": [
+    "Tiramisu"
+   ],
    "beschreibung": "Tiramisu mit in Karamell-Rotwein-Sirup gewendeten Brombeeren, Mascarponecreme und Löffelbiskuits, mit karamellisierten Mandeln bestreut.",
    "portionen": 6,
    "einheitPortion": "Portionen",
@@ -1103,6 +1438,7 @@
    },
    "art": "rezept",
    "rs": 0,
+   "rubrik": "Tiramisu",
    "herkunft": "Chefkoch"
   },
   {
@@ -1354,6 +1690,97 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "caipirinha-bowle",
+   "titel": "Caipirinha-Bowle",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol"
+   ],
+   "beschreibung": "Große Partybowle nach Caipirinha-Art mit Limetten, Melonenkugeln, Cachaça und Sekt; die Limetten-Eiswürfel werden am Vortag vorbereitet.",
+   "portionen": 1,
+   "einheitPortion": "Bowle",
+   "zeiten": {
+    "vorbereitung": 20,
+    "garen": 0,
+    "ruhen": 180
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "bowle",
+    "cachaça",
+    "limette",
+    "melone",
+    "sekt",
+    "party"
+   ],
+   "allergene": [],
+   "naehrwerte": {
+    "kcal": 3275,
+    "eiweiss": 12.4,
+    "fett": 21.3,
+    "kohlenhydrate": 374.9,
+    "quelle": "laut Chefkoch, für die ganze Bowle"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 12,
+       "einheit": "",
+       "zutat": "Limetten"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "l",
+       "zutat": "Mineralwasser",
+       "hinweis": "eiskalt"
+      },
+      {
+       "menge": 1,
+       "einheit": "",
+       "zutat": "Honigmelone"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "brauner Zucker"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Cachaça",
+       "hinweis": "Zuckerrohrschnaps"
+      },
+      {
+       "menge": 2,
+       "einheit": "Flaschen",
+       "zutat": "Sekt",
+       "hinweis": "trocken, eiskalt"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Am Vortag die Eiswürfel ansetzen: Drei Limetten fein abreiben, fünf bis sechs weitere auspressen (ergibt etwa 100 ml). Abrieb, Saft und 300 ml Wasser verrühren, in Eiswürfelformen gießen und über Nacht ins Gefrierfach stellen.",
+    "Die Melone halbieren, entkernen und mit einem Kugelausstecher Kugeln herauslösen.",
+    "Sechs Limetten achteln und im Bowlegefäß zusammen mit dem Zucker kräftig stampfen. Melonenkugeln und Cachaça zufügen, abdecken und rund drei Stunden kalt stellen.",
+    "Erst beim Servieren Wasser und Sekt angießen und die gefrorenen Limettenwürfel dazugeben."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Caipirinha-Bowle“ von Perle, chefkoch.de/rezepte/51231018085747. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1035,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/51231018085747/Caipirinha-Bowle.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Mit Alkohol",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "cremiger-nudelauflauf-mit-tomaten-und-mozzarella",
    "titel": "Cremiger Nudelauflauf mit Tomaten und Mozzarella",
    "kapitel": "Aufläufe",
@@ -1505,6 +1932,10 @@
    "id": "cuba-libre",
    "titel": "Cuba Libre",
    "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+   ],
    "beschreibung": "Klassischer Longdrink aus Rum, Limette und Cola, auf Eis serviert.",
    "portionen": 2,
    "einheitPortion": "Portionen",
@@ -1585,7 +2016,8 @@
     "urheber": "ChatGPT"
    },
    "art": "rezept",
-   "rs": 0,
+   "rs": 1,
+   "rubrik": "Mit Alkohol › Cocktails",
    "herkunft": "Chefkoch"
   },
   {
@@ -2523,6 +2955,9 @@
    "id": "erdbeer-tiramisu",
    "titel": "Erdbeer-Tiramisu",
    "kapitel": "Desserts",
+   "gruppe": [
+    "Tiramisu"
+   ],
    "beschreibung": "Fruchtiges Tiramisu mit frischen Erdbeeren, Mascarponecreme und Orangenlikör, geschichtet in einer Schale.",
    "portionen": 6,
    "einheitPortion": "Portionen",
@@ -2625,6 +3060,90 @@
    },
    "art": "rezept",
    "rs": 0,
+   "rubrik": "Tiramisu",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "erdbeerlimes",
+   "titel": "Erdbeerlimes",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol"
+   ],
+   "beschreibung": "Selbst gemachter Erdbeerlikör aus pürierten Früchten, Zuckersirup, Zitrone und Wodka – gekühlt auf Eis servieren.",
+   "portionen": 1,
+   "einheitPortion": "Ansatz (ca. 3 l)",
+   "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "likör",
+    "erdbeeren",
+    "wodka",
+    "selbstgemacht",
+    "geschenk",
+    "party"
+   ],
+   "allergene": [],
+   "naehrwerte": {
+    "kcal": 4760,
+    "eiweiss": 16.3,
+    "fett": 9.0,
+    "kohlenhydrate": 705.1,
+    "quelle": "laut Chefkoch, für den ganzen Ansatz"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 1.5,
+       "einheit": "kg",
+       "zutat": "Erdbeeren"
+      },
+      {
+       "menge": 600,
+       "einheit": "g",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 400,
+       "einheit": "ml",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 600,
+       "einheit": "ml",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 700,
+       "einheit": "ml",
+       "zutat": "Wodka"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Erdbeeren putzen und mit dem Stabmixer fein zerkleinern.",
+    "Für den Sirup Wasser und Zucker zusammen aufkochen, bis keine Kristalle mehr zu sehen sind; dann auskühlen lassen.",
+    "Den kalten Sirup mit Zitronensaft und Wodka unter das Fruchtpüree rühren.",
+    "In saubere Flaschen füllen und im Kühlschrank aufbewahren. Eiskalt über Eis ausschenken."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Erdbeerlimes“, chefkoch.de/rezepte/86171033890906. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 748,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/86171033890906/Erdbeerlimes.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Mit Alkohol",
    "herkunft": "Chefkoch"
   },
   {
@@ -6965,6 +7484,90 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "ipanema",
+   "titel": "Ipanema",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "beschreibung": "Alkoholfreier Cocktail mit zerdrückter Limette, braunem Zucker, Maracujasaft und Ginger Ale.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "alkoholfrei",
+    "maracuja",
+    "limette",
+    "party"
+   ],
+   "allergene": [],
+   "naehrwerte": {
+    "kcal": 244,
+    "eiweiss": 1.0,
+    "fett": 11.8,
+    "kohlenhydrate": 32.2,
+    "quelle": "laut Chefkoch, pro Glas"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 0.5,
+       "einheit": "",
+       "zutat": "Limette"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Rohrzucker",
+       "hinweis": "braun"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Maracujasaft",
+       "hinweis": "zum Auffüllen"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Ginger Ale",
+       "hinweis": "zum Auffüllen"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Crushed Ice"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Die halbe Limette in zwei Stücke teilen, ins Glas legen und mit einem Stößel kräftig andrücken, bis der Saft austritt.",
+    "Braunen Zucker und Crushed Ice dazugeben.",
+    "Zu gleichen Teilen Maracujasaft und Ginger Ale angießen, bis das Glas voll ist, und kurz durchrühren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Ipanema“ von Twinkle86, chefkoch.de/rezepte/1352881240037873. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 150,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1352881240037873/Ipanema.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "rs": 2,
+   "rubrik": "Alkoholfrei",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "italienischer-nudelsalat-mit-getrockneten-tomaten-und-schafs",
    "titel": "Italienischer Nudelsalat mit getrockneten Tomaten und Schafskäse",
    "kapitel": "Salat",
@@ -9051,6 +9654,104 @@
    },
    "art": "rezept",
    "rs": 0,
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "long-island-ice-tea",
+   "titel": "Long Island Ice Tea",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+   ],
+   "beschreibung": "Starker Longdrink aus fünf Spirituosen, Limette und Cola – schmeckt nach Eistee, enthält aber keinen.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "longdrink",
+    "wodka",
+    "rum",
+    "gin",
+    "tequila",
+    "party"
+   ],
+   "allergene": [],
+   "naehrwerte": {
+    "kcal": 382,
+    "eiweiss": 0.9,
+    "fett": 11.3,
+    "kohlenhydrate": 27.5,
+    "quelle": "laut Chefkoch, pro Glas"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 1.5,
+       "einheit": "cl",
+       "zutat": "Wodka"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "cl",
+       "zutat": "weißer Rum"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "cl",
+       "zutat": "Tequila"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "cl",
+       "zutat": "Gin"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "cl",
+       "zutat": "Cointreau"
+      },
+      {
+       "menge": 2,
+       "einheit": "cl",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 14,
+       "einheit": "cl",
+       "zutat": "Cola"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Crushed Ice"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ein großes Glas mit Crushed Ice füllen.",
+    "Alle Spirituosen, Limettensaft und Cola hineingießen, einmal kurz umrühren und gut gekühlt servieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Long Island Ice Tea“ von woltera, chefkoch.de/rezepte/319431113748875. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 36,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/319431113748875/Long-Island-Ice-Tea.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Mit Alkohol › Cocktails",
    "herkunft": "Chefkoch"
   },
   {
@@ -12068,6 +12769,106 @@
    "art": "rezept",
    "rs": 3,
    "rubrik": "Suppen",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "pina-colada",
+   "titel": "Pina Colada",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+   ],
+   "beschreibung": "Cremiger Karibik-Klassiker aus weißem Rum, Kokos und Ananassaft, kräftig geschüttelt.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "rum",
+    "kokos",
+    "ananas",
+    "party"
+   ],
+   "allergene": [
+    "Milch"
+   ],
+   "naehrwerte": {
+    "kcal": 331,
+    "eiweiss": 1.0,
+    "fett": 6.5,
+    "kohlenhydrate": 25.6,
+    "quelle": "laut Chefkoch, pro Glas"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 6,
+       "einheit": "cl",
+       "zutat": "weißer Rum"
+      },
+      {
+       "menge": 2,
+       "einheit": "cl",
+       "zutat": "Kokoslikör"
+      },
+      {
+       "menge": 10,
+       "einheit": "cl",
+       "zutat": "Ananassaft"
+      },
+      {
+       "menge": 2,
+       "einheit": "cl",
+       "zutat": "Schlagsahne"
+      },
+      {
+       "menge": 4,
+       "einheit": "cl",
+       "zutat": "Kokosmilch"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "frische Früchte",
+       "hinweis": "zum Garnieren"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Alle flüssigen Zutaten und den Zucker in einen Shaker füllen.",
+    "Gut verschließen und kräftig schütteln, bis alles schaumig verbunden ist.",
+    "Ein Glas mit Eis füllen, den Cocktail darauf abseihen und den Glasrand mit Obststücken dekorieren."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Pina Colada“, chefkoch.de/rezepte/2556331400060550. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 31,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2556331400060550/Pina-Colada.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Mit Alkohol › Cocktails",
    "herkunft": "Chefkoch"
   },
   {
@@ -15663,6 +16464,200 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "sex-on-the-beach",
+   "titel": "Sex on the Beach",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+   ],
+   "beschreibung": "Fruchtiger Wodka-Cocktail mit Pfirsichlikör und drei Säften; die Grenadine bildet unten einen roten Grund.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "longdrink",
+    "wodka",
+    "pfirsich",
+    "party"
+   ],
+   "allergene": [],
+   "naehrwerte": {
+    "kcal": 215,
+    "eiweiss": 0.5,
+    "fett": 0.2,
+    "kohlenhydrate": 19.5,
+    "quelle": "laut Chefkoch, pro Glas"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 4,
+       "einheit": "cl",
+       "zutat": "Wodka"
+      },
+      {
+       "menge": 2,
+       "einheit": "cl",
+       "zutat": "Pfirsichlikör"
+      },
+      {
+       "menge": 2,
+       "einheit": "cl",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 4,
+       "einheit": "cl",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": 2,
+       "einheit": "cl",
+       "zutat": "Ananassaft"
+      },
+      {
+       "menge": 1,
+       "einheit": "cl",
+       "zutat": "Grenadine"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Crushed Ice",
+       "hinweis": "etwas"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Früchte",
+       "hinweis": "zum Garnieren"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Wodka, Pfirsichlikör und die drei Säfte im Shaker gut durchschütteln.",
+    "Ein Longdrinkglas zum Teil mit Crushed Ice füllen und die Grenadine darüberträufeln.",
+    "Den Shakerinhalt langsam darübergießen: Das Eis hält die Schichten auseinander, so entsteht ein Farbverlauf mit etwas Schaum. Mit Früchten garnieren."
+   ],
+   "varianten": [
+    "Alles zusammen verrühren ergibt einen gleichmäßig rosafarbenen Drink."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Sex on the Beach“ von jese, chefkoch.de/rezepte/1735441282561856. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.3,
+    "stimmen": 17,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1735441282561856/Sex-on-the-Beach.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Mit Alkohol › Cocktails",
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "solero-cocktail",
+   "titel": "Solero - Cocktail",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+   ],
+   "beschreibung": "Erinnert an das bekannte Fruchteis: Maracuja und Orange mit einem Hauch Vanille und wenig Wodka.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "longdrink",
+    "wodka",
+    "maracuja",
+    "vanille",
+    "party"
+   ],
+   "allergene": [],
+   "naehrwerte": {
+    "kcal": 96,
+    "eiweiss": 0.7,
+    "fett": 0.3,
+    "kohlenhydrate": 11.9,
+    "quelle": "laut Chefkoch, pro Glas"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 5,
+       "einheit": "cl",
+       "zutat": "Maracujasaft"
+      },
+      {
+       "menge": 3,
+       "einheit": "cl",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Vanillesirup",
+       "hinweis": "unbedingt nehmen"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "cl",
+       "zutat": "Wodka"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eis",
+       "hinweis": "Würfel oder crushed, nach Belieben"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Säfte, Vanillesirup und Wodka verrühren.",
+    "In ein Longdrinkglas gießen, nach Belieben Eis dazugeben und servieren."
+   ],
+   "tipps": [
+    "Der Vanillesirup macht den typischen Geschmack aus – nicht weglassen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Solero - Cocktail“ von svenjahasti, chefkoch.de/rezepte/629891163497995. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 219,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/629891163497995/Solero-Cocktail.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Mit Alkohol › Cocktails",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "sour-cream-nach-steakhaus-art",
    "titel": "Sour Cream nach Steakhaus Art",
    "kapitel": "Dips, Dressings und Soßen",
@@ -15978,6 +16973,113 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
+   },
+   "art": "rezept",
+   "rs": 0,
+   "herkunft": "Chefkoch"
+  },
+  {
+   "id": "spekulatius",
+   "titel": "Spekulatius",
+   "kapitel": "Kuchen und Teilchen",
+   "beschreibung": "Knusprige Gewürzkekse mit gemahlenen Mandeln, in der Spekulatiusform ausgerollt – ergibt rund 60 Stück.",
+   "portionen": 60,
+   "einheitPortion": "Stück",
+   "zeiten": {
+    "vorbereitung": 40,
+    "garen": 10,
+    "ruhen": 30
+   },
+   "schwierigkeit": "normal",
+   "tags": [
+    "plätzchen",
+    "weihnachten",
+    "gebäck",
+    "backen",
+    "mandeln",
+    "festtag"
+   ],
+   "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch",
+    "Schalenfrüchte"
+   ],
+   "naehrwerte": {
+    "kcal": 82,
+    "eiweiss": 1.5,
+    "fett": 3.9,
+    "kohlenhydrate": 10.4,
+    "quelle": "laut Chefkoch, pro Stück (umgerechnet)"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Mehl"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Backpulver",
+       "hinweis": "gestrichen"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "Pck.",
+       "zutat": "Spekulatiusgewürz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 2,
+       "einheit": "",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Butter",
+       "hinweis": "weich"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "gemahlene Mandeln"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Mehl",
+       "hinweis": "für Form und Messer"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Die trockenen Zutaten (Mehl, Mandeln, Backpulver) vermengen. Danach Butter, Eier, Zucker, Gewürzmischung und eine Prise Salz zugeben und mit dem Handrührgerät glatt kneten. Den Teig eine halbe Stunde kühlen.",
+    "Den Ofen auf 180 °C Ober-/Unterhitze vorheizen. Die Spekulatiusform je nach Material leicht fetten und mit Mehl ausstäuben.",
+    "Den Teig portionsweise mit dem Rollholz in die Form drücken und Überstand mit einem bemehlten Messer abstreifen.",
+    "Silikonformen mitsamt Teig backen; Holzmodel stürzen und die Kekse auf ein mit Backpapier belegtes Blech setzen. Etwa 10 Minuten backen."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Hauptsammlung): „Spekulatius“ von Chefkoch-Video, chefkoch.de/rezepte/2942901446564053. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 217,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2942901446564053/Spekulatius.html",
+    "direktlink": true
    },
    "art": "rezept",
    "rs": 0,
@@ -16665,6 +17767,83 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "tequila-sunrise",
+   "titel": "Tequila Sunrise",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+   ],
+   "beschreibung": "Tequila und Orangensaft auf Eis, darin sinkt die Grenadine nach unten und malt den Sonnenaufgang ins Glas.",
+   "portionen": 1,
+   "einheitPortion": "Glas",
+   "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "cocktail",
+    "longdrink",
+    "tequila",
+    "orange",
+    "party"
+   ],
+   "allergene": [],
+   "naehrwerte": {
+    "kcal": 311,
+    "eiweiss": 1.9,
+    "fett": 11.2,
+    "kohlenhydrate": 26.2,
+    "quelle": "laut Chefkoch, pro Glas"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 4,
+       "einheit": "cl",
+       "zutat": "Tequila",
+       "hinweis": "weiß"
+      },
+      {
+       "menge": 15,
+       "einheit": "cl",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": 1,
+       "einheit": "cl",
+       "zutat": "Grenadine"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Eiswürfel"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Ein Longdrinkglas mit Eiswürfeln füllen, den Tequila darübergießen und mit Orangensaft aufgießen.",
+    "Zum Schluss die Grenadine hineinlaufen lassen. Sie sinkt nach unten; höchstens einmal kurz umrühren, damit der rot-orange Verlauf sichtbar bleibt."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Tequila Sunrise“, chefkoch.de/rezepte/133061057229337. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 56,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/133061057229337/Tequila-Sunrise.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "rs": 1,
+   "rubrik": "Mit Alkohol › Cocktails",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "thai-curry-erdnuss-kokos-huehnchen",
    "titel": "Thai Curry Erdnuss-Kokos-Hühnchen",
    "kapitel": "Asiatisch",
@@ -17314,9 +18493,116 @@
    "herkunft": "Chefkoch"
   },
   {
+   "id": "tiramisu-mit-spekulatius-und-himbeeren",
+   "titel": "Tiramisu mit Spekulatius und Himbeeren",
+   "kapitel": "Desserts",
+   "gruppe": [
+    "Tiramisu"
+   ],
+   "beschreibung": "Winterliches Tiramisu ohne Kaffee: Spekulatius und Himbeeren zwischen einer Creme aus Sahne, Mascarpone und Quark.",
+   "portionen": 4,
+   "einheitPortion": "Portionen",
+   "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 180
+   },
+   "schwierigkeit": "simpel",
+   "tags": [
+    "tiramisu",
+    "dessert",
+    "spekulatius",
+    "himbeeren",
+    "ohne backen",
+    "festtag"
+   ],
+   "allergene": [
+    "Gluten",
+    "Milch",
+    "Ei"
+   ],
+   "naehrwerte": {
+    "kcal": 1160,
+    "eiweiss": 23.1,
+    "fett": 76.7,
+    "kohlenhydrate": 93.2,
+    "quelle": "laut Chefkoch, pro Portion"
+   },
+   "zutaten": [
+    {
+     "gruppe": "",
+     "items": [
+      {
+       "menge": 330,
+       "einheit": "ml",
+       "zutat": "Schlagsahne"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Mascarpone"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Quark"
+      },
+      {
+       "menge": 90,
+       "einheit": "g",
+       "zutat": "brauner Zucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Vanillezucker"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Spekulatius"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Himbeeren",
+       "hinweis": "TK, aufgetaut und abgetropft"
+      },
+      {
+       "menge": null,
+       "einheit": "",
+       "zutat": "Kakaopulver",
+       "hinweis": "zum Bestäuben"
+      }
+     ]
+    }
+   ],
+   "schritte": [
+    "Zuerst die Sahne fest aufschlagen; anschließend Mascarpone und Quark samt braunem Zucker und Vanillearoma einarbeiten.",
+    "Den Boden einer rechteckigen Form dünn mit Creme ausstreichen und eine Lage Spekulatius darauflegen, dabei leicht in die Creme drücken. Eine Lage Himbeeren darüber verteilen.",
+    "So weiter schichten (Creme, Kekse, Beeren), bis alles aufgebraucht ist; obenauf kommt Creme.",
+    "Kakao darübersieben. Die Form ein paar Stunden in den Kühlschrank stellen – erst dann sind die Kekse schön durchgeweicht."
+   ],
+   "quelle": "Chefkoch-Sammlung des Benutzers (Desserts): „Tiramisu mit Spekulatius und Himbeeren“ von mima53, chefkoch.de/rezepte/1499261255443923. Schritte in eigenen Worten.",
+   "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 320,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1499261255443923/Tiramisu-mit-Spekulatius-und-Himbeeren.html",
+    "direktlink": true
+   },
+   "art": "rezept",
+   "rs": 0,
+   "rubrik": "Tiramisu",
+   "herkunft": "Chefkoch"
+  },
+  {
    "id": "tiramisu",
    "titel": "Tiramisu",
    "kapitel": "Desserts",
+   "gruppe": [
+    "Tiramisu"
+   ],
    "beschreibung": "Klassisches Tiramisu mit Mascarpone-Creme, Amaretto und in Kaffee getränkten Löffelbiskuits.",
    "portionen": 6,
    "einheitPortion": "Portionen",
@@ -17410,6 +18696,7 @@
    },
    "art": "rezept",
    "rs": 0,
+   "rubrik": "Tiramisu",
    "herkunft": "Chefkoch"
   },
   {

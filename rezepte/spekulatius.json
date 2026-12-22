@@ -1,0 +1,104 @@
+{
+  "id": "spekulatius",
+  "titel": "Spekulatius",
+  "kapitel": "Kuchen und Teilchen",
+  "beschreibung": "Knusprige Gewürzkekse mit gemahlenen Mandeln, in der Spekulatiusform ausgerollt – ergibt rund 60 Stück.",
+  "portionen": 60,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 40,
+    "garen": 10,
+    "ruhen": 30
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "plätzchen",
+    "weihnachten",
+    "gebäck",
+    "backen",
+    "mandeln",
+    "festtag"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch",
+    "Schalenfrüchte"
+  ],
+  "naehrwerte": {
+    "kcal": 82,
+    "eiweiss": 1.5,
+    "fett": 3.9,
+    "kohlenhydrate": 10.4,
+    "quelle": "laut Chefkoch, pro Stück (umgerechnet)"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Backpulver",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Spekulatiusgewürz"
+        },
+        {
+          "menge": 1,
+          "einheit": "Prise",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Eier"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "weich"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "gemahlene Mandeln"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mehl",
+          "hinweis": "für Form und Messer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Die trockenen Zutaten (Mehl, Mandeln, Backpulver) vermengen. Danach Butter, Eier, Zucker, Gewürzmischung und eine Prise Salz zugeben und mit dem Handrührgerät glatt kneten. Den Teig eine halbe Stunde kühlen.",
+    "Den Ofen auf 180 °C Ober-/Unterhitze vorheizen. Die Spekulatiusform je nach Material leicht fetten und mit Mehl ausstäuben.",
+    "Den Teig portionsweise mit dem Rollholz in die Form drücken und Überstand mit einem bemehlten Messer abstreifen.",
+    "Silikonformen mitsamt Teig backen; Holzmodel stürzen und die Kekse auf ein mit Backpapier belegtes Blech setzen. Etwa 10 Minuten backen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Hauptsammlung): „Spekulatius“ von Chefkoch-Video, chefkoch.de/rezepte/2942901446564053. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 217,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2942901446564053/Spekulatius.html",
+    "direktlink": true
+  }
+}

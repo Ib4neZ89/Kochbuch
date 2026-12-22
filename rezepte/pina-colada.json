@@ -1,0 +1,96 @@
+{
+  "id": "pina-colada",
+  "titel": "Pina Colada",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+  ],
+  "beschreibung": "Cremiger Karibik-Klassiker aus weißem Rum, Kokos und Ananassaft, kräftig geschüttelt.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "rum",
+    "kokos",
+    "ananas",
+    "party"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 331,
+    "eiweiss": 1.0,
+    "fett": 6.5,
+    "kohlenhydrate": 25.6,
+    "quelle": "laut Chefkoch, pro Glas"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6,
+          "einheit": "cl",
+          "zutat": "weißer Rum"
+        },
+        {
+          "menge": 2,
+          "einheit": "cl",
+          "zutat": "Kokoslikör"
+        },
+        {
+          "menge": 10,
+          "einheit": "cl",
+          "zutat": "Ananassaft"
+        },
+        {
+          "menge": 2,
+          "einheit": "cl",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 4,
+          "einheit": "cl",
+          "zutat": "Kokosmilch"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "frische Früchte",
+          "hinweis": "zum Garnieren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Alle flüssigen Zutaten und den Zucker in einen Shaker füllen.",
+    "Gut verschließen und kräftig schütteln, bis alles schaumig verbunden ist.",
+    "Ein Glas mit Eis füllen, den Cocktail darauf abseihen und den Glasrand mit Obststücken dekorieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Pina Colada“, chefkoch.de/rezepte/2556331400060550. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 31,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2556331400060550/Pina-Colada.html",
+    "direktlink": true
+  }
+}

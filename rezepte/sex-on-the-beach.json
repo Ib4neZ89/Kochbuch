@@ -1,0 +1,98 @@
+{
+  "id": "sex-on-the-beach",
+  "titel": "Sex on the Beach",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+  ],
+  "beschreibung": "Fruchtiger Wodka-Cocktail mit Pfirsichlikör und drei Säften; die Grenadine bildet unten einen roten Grund.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "longdrink",
+    "wodka",
+    "pfirsich",
+    "party"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 215,
+    "eiweiss": 0.5,
+    "fett": 0.2,
+    "kohlenhydrate": 19.5,
+    "quelle": "laut Chefkoch, pro Glas"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "cl",
+          "zutat": "Wodka"
+        },
+        {
+          "menge": 2,
+          "einheit": "cl",
+          "zutat": "Pfirsichlikör"
+        },
+        {
+          "menge": 2,
+          "einheit": "cl",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 4,
+          "einheit": "cl",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 2,
+          "einheit": "cl",
+          "zutat": "Ananassaft"
+        },
+        {
+          "menge": 1,
+          "einheit": "cl",
+          "zutat": "Grenadine"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Crushed Ice",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Früchte",
+          "hinweis": "zum Garnieren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Wodka, Pfirsichlikör und die drei Säfte im Shaker gut durchschütteln.",
+    "Ein Longdrinkglas zum Teil mit Crushed Ice füllen und die Grenadine darüberträufeln.",
+    "Den Shakerinhalt langsam darübergießen: Das Eis hält die Schichten auseinander, so entsteht ein Farbverlauf mit etwas Schaum. Mit Früchten garnieren."
+  ],
+  "varianten": [
+    "Alles zusammen verrühren ergibt einen gleichmäßig rosafarbenen Drink."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Sex on the Beach“ von jese, chefkoch.de/rezepte/1735441282561856. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.3,
+    "stimmen": 17,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1735441282561856/Sex-on-the-Beach.html",
+    "direktlink": true
+  }
+}

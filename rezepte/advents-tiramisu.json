@@ -1,0 +1,103 @@
+{
+  "id": "advents-tiramisu",
+  "titel": "Advents-Tiramisu",
+  "kapitel": "Desserts",
+  "gruppe": [
+    "Tiramisu"
+  ],
+  "beschreibung": "Adventliche Schichtspeise mit Spekulatius, gemischten Beeren und einer leichten Mascarpone-Quark-Creme; zieht am besten über Nacht durch.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 240
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "tiramisu",
+    "dessert",
+    "spekulatius",
+    "beeren",
+    "ohne backen",
+    "festtag"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 826,
+    "eiweiss": 17.4,
+    "fett": 54.3,
+    "kohlenhydrate": 66.8,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Mascarpone"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Magerquark"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillezucker"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Spekulatius"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Beeren",
+          "hinweis": "gemischt, TK"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Puderzucker",
+          "hinweis": "zum Bestäuben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Für die Creme Mascarpone mit Quark, Zucker und Vanillearoma cremig rühren. Die Sahne separat fest aufschlagen und behutsam unterheben.",
+    "Etwa 3 EL Creme in einer eckigen Auflaufform verstreichen und mit einer Lage Spekulatius belegen.",
+    "Die Beeren noch gefroren darauf verteilen, die übrige Creme darüberstreichen und mit den restlichen Spekulatius abdecken.",
+    "Mindestens 4–5 Stunden, gern über Nacht, durchziehen lassen und zuletzt Puderzucker darübersieben."
+  ],
+  "tipps": [
+    "Mit einer Sternschablone Kakao aufstäuben – das sieht auf dem Festtagstisch besonders hübsch aus.",
+    "Gefrorene Beeren tauen in der Form auf und geben ihren Saft an die Kekse ab; deshalb eignet sich das Dessert gut zum Vorbereiten am Vortag."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Hauptsammlung): „Advents-Tiramisu“ von Dragonfly-Lady, chefkoch.de/rezepte/158471069424602. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 1005,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/158471069424602/Advents-Tiramisu.html",
+    "direktlink": true
+  }
+}

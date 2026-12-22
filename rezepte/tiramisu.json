@@ -2,6 +2,9 @@
   "id": "tiramisu",
   "titel": "Tiramisu",
   "kapitel": "Desserts",
+  "gruppe": [
+    "Tiramisu"
+  ],
   "beschreibung": "Klassisches Tiramisu mit Mascarpone-Creme, Amaretto und in Kaffee getränkten Löffelbiskuits.",
   "portionen": 6,
   "einheitPortion": "Portionen",

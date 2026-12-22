@@ -1,0 +1,134 @@
+{
+  "id": "apfel-spekulatius-dessert",
+  "titel": "Apfel-Spekulatius-Dessert",
+  "kapitel": "Desserts",
+  "beschreibung": "Schichtdessert im Glas: Vanillecreme, Zimtäpfel und Spekulatiusbrösel – ideal für Gäste in der Adventszeit.",
+  "portionen": 10,
+  "einheitPortion": "Gläser",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "dessert",
+    "spekulatius",
+    "apfel",
+    "zimt",
+    "im glas",
+    "festtag",
+    "party"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "naehrwerte": {
+    "kcal": 501,
+    "eiweiss": 10.3,
+    "fett": 33.0,
+    "kohlenhydrate": 40.8,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Magerquark"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Mascarpone"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Sahnesteif"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Vanilleschote",
+          "hinweis": "Mark"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillezucker"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Äpfel",
+          "hinweis": "groß"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Wasser",
+          "hinweis": "nach Bedarf"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Bourbon-Vanillezucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zimt",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 30,
+          "einheit": "",
+          "zutat": "Gewürzspekulatius"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Schokodekor",
+          "hinweis": "Figuren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Creme: Die Sahne zusammen mit dem Sahnesteif fest aufschlagen. Vanille längs aufschneiden, Mark herausschaben und mit Quark, Mascarpone, Zucker und Vanillezucker glatt rühren. Zum Schluss die Sahne unterziehen.",
+    "Äpfel: schälen und fein würfeln. Zusammen mit wenig Wasser, 1 EL Zucker, dem Bourbon-Vanillepäckchen und Zimt nach Geschmack im Topf einkochen, bis der Saft verdampft und ein stückiges Kompott entstanden ist. Etwas abkühlen lassen.",
+    "Die Spekulatius in einem verschlossenen Gefrierbeutel mit dem Nudelholz zu Bröseln zerkleinern.",
+    "In jedes Glas etwa 2 EL Creme geben, darauf Apfelkompott, dann 1–2 EL Creme und eine gut 3 cm hohe Bröselschicht. Mit der restlichen Creme abschließen.",
+    "Mit den übrigen Bröseln bestreuen und je Glas eine Schokofigur hineinstecken."
+  ],
+  "varianten": [
+    "Statt der Äpfel Beeren einschichten oder mit Schokostreuseln verzieren; wer Vanille mag, nimmt mehr davon."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Hauptsammlung): „Apfel-Spekulatius-Dessert“ von Kathrin180889, chefkoch.de/rezepte/3243021482585422. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 172,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3243021482585422/Apfel-Spekulatius-Dessert.html",
+    "direktlink": true
+  }
+}

@@ -1,5 +1,5 @@
 {
- "stand": "20.12.2026",
+ "stand": "22.12.2026",
  "hinweis": "Erzeugt von tools/build.py aus rezepte/*.json. Kapitel > Gruppe > Untergruppe; Gruppe als Pfad. Schnellfilter sind Stichworte quer zu den Kapiteln.",
  "schnellfilter": [
   "beilage",
@@ -168,21 +168,33 @@
   },
   {
    "kapitel": "Kuchen und Teilchen",
-   "rezepte": 4,
+   "rezepte": 5,
    "gruppen": [],
    "angelegteGruppen": []
   },
   {
    "kapitel": "Desserts",
-   "rezepte": 4,
-   "gruppen": [],
-   "angelegteGruppen": []
+   "rezepte": 7,
+   "gruppen": [
+    "Tiramisu"
+   ],
+   "angelegteGruppen": [
+    "Tiramisu"
+   ]
   },
   {
    "kapitel": "Drinks",
-   "rezepte": 1,
-   "gruppen": [],
-   "angelegteGruppen": []
+   "rezepte": 10,
+   "gruppen": [
+    "Mit Alkohol",
+    "Mit Alkohol › Cocktails",
+    "Alkoholfrei"
+   ],
+   "angelegteGruppen": [
+    "Mit Alkohol",
+    "Mit Alkohol/Cocktails",
+    "Alkoholfrei"
+   ]
   },
   {
    "kapitel": "Gewürze",
@@ -1604,6 +1616,70 @@
    "chefkochId": "1702781279004284"
   },
   {
+   "id": "spekulatius",
+   "titel": "Spekulatius",
+   "kapitel": "Kuchen und Teilchen",
+   "gruppe": [],
+   "schnellfilter": [
+    "festtag"
+   ],
+   "chefkochId": "2942901446564053"
+  },
+  {
+   "id": "advents-tiramisu",
+   "titel": "Advents-Tiramisu",
+   "kapitel": "Desserts",
+   "gruppe": [
+    "Tiramisu"
+   ],
+   "schnellfilter": [
+    "festtag"
+   ],
+   "chefkochId": "158471069424602"
+  },
+  {
+   "id": "beeren-tiramisu",
+   "titel": "Beeren Tiramisu",
+   "kapitel": "Desserts",
+   "gruppe": [
+    "Tiramisu"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "106951044973410"
+  },
+  {
+   "id": "erdbeer-tiramisu",
+   "titel": "Erdbeer-Tiramisu",
+   "kapitel": "Desserts",
+   "gruppe": [
+    "Tiramisu"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1033988711441"
+  },
+  {
+   "id": "tiramisu",
+   "titel": "Tiramisu",
+   "kapitel": "Desserts",
+   "gruppe": [
+    "Tiramisu"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "145211062852561"
+  },
+  {
+   "id": "tiramisu-mit-spekulatius-und-himbeeren",
+   "titel": "Tiramisu mit Spekulatius und Himbeeren",
+   "kapitel": "Desserts",
+   "gruppe": [
+    "Tiramisu"
+   ],
+   "schnellfilter": [
+    "festtag"
+   ],
+   "chefkochId": "1499261255443923"
+  },
+  {
    "id": "alt-wiener-apfelstrudel",
    "titel": "Alt-Wiener Apfelstrudel",
    "kapitel": "Desserts",
@@ -1612,36 +1688,139 @@
    "chefkochId": "1550611262213964"
   },
   {
-   "id": "beeren-tiramisu",
-   "titel": "Beeren Tiramisu",
+   "id": "apfel-spekulatius-dessert",
+   "titel": "Apfel-Spekulatius-Dessert",
    "kapitel": "Desserts",
    "gruppe": [],
-   "schnellfilter": [],
-   "chefkochId": "106951044973410"
+   "schnellfilter": [
+    "festtag",
+    "party"
+   ],
+   "chefkochId": "3243021482585422"
   },
   {
-   "id": "erdbeer-tiramisu",
-   "titel": "Erdbeer-Tiramisu",
-   "kapitel": "Desserts",
-   "gruppe": [],
-   "schnellfilter": [],
-   "chefkochId": "1033988711441"
+   "id": "caipirinha-bowle",
+   "titel": "Caipirinha-Bowle",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "51231018085747"
   },
   {
-   "id": "tiramisu",
-   "titel": "Tiramisu",
-   "kapitel": "Desserts",
-   "gruppe": [],
-   "schnellfilter": [],
-   "chefkochId": "145211062852561"
+   "id": "erdbeerlimes",
+   "titel": "Erdbeerlimes",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "86171033890906"
   },
   {
    "id": "cuba-libre",
    "titel": "Cuba Libre",
    "kapitel": "Drinks",
-   "gruppe": [],
+   "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+   ],
    "schnellfilter": [],
    "chefkochId": "198201083776458"
+  },
+  {
+   "id": "long-island-ice-tea",
+   "titel": "Long Island Ice Tea",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "319431113748875"
+  },
+  {
+   "id": "pina-colada",
+   "titel": "Pina Colada",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "2556331400060550"
+  },
+  {
+   "id": "sex-on-the-beach",
+   "titel": "Sex on the Beach",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "1735441282561856"
+  },
+  {
+   "id": "solero-cocktail",
+   "titel": "Solero - Cocktail",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "629891163497995"
+  },
+  {
+   "id": "tequila-sunrise",
+   "titel": "Tequila Sunrise",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "133061057229337"
+  },
+  {
+   "id": "alkoholfreier-cocktail-florida",
+   "titel": "Alkoholfreier Cocktail Florida",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "3531651527337741"
+  },
+  {
+   "id": "ipanema",
+   "titel": "Ipanema",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei"
+   ],
+   "schnellfilter": [
+    "party"
+   ],
+   "chefkochId": "1352881240037873"
   },
   {
    "id": "gyros-gewuerz-selber-machen",

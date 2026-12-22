@@ -2,6 +2,9 @@
   "id": "beeren-tiramisu",
   "titel": "Beeren Tiramisu",
   "kapitel": "Desserts",
+  "gruppe": [
+    "Tiramisu"
+  ],
   "beschreibung": "Tiramisu mit in Karamell-Rotwein-Sirup gewendeten Brombeeren, Mascarponecreme und Löffelbiskuits, mit karamellisierten Mandeln bestreut.",
   "portionen": 6,
   "einheitPortion": "Portionen",

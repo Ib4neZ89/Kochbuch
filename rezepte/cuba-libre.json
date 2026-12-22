@@ -2,6 +2,10 @@
   "id": "cuba-libre",
   "titel": "Cuba Libre",
   "kapitel": "Drinks",
+  "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+  ],
   "beschreibung": "Klassischer Longdrink aus Rum, Limette und Cola, auf Eis serviert.",
   "portionen": 2,
   "einheitPortion": "Portionen",

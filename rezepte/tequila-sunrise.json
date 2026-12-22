@@ -1,0 +1,73 @@
+{
+  "id": "tequila-sunrise",
+  "titel": "Tequila Sunrise",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+  ],
+  "beschreibung": "Tequila und Orangensaft auf Eis, darin sinkt die Grenadine nach unten und malt den Sonnenaufgang ins Glas.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "longdrink",
+    "tequila",
+    "orange",
+    "party"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 311,
+    "eiweiss": 1.9,
+    "fett": 11.2,
+    "kohlenhydrate": 26.2,
+    "quelle": "laut Chefkoch, pro Glas"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "cl",
+          "zutat": "Tequila",
+          "hinweis": "weiß"
+        },
+        {
+          "menge": 15,
+          "einheit": "cl",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 1,
+          "einheit": "cl",
+          "zutat": "Grenadine"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eiswürfel"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ein Longdrinkglas mit Eiswürfeln füllen, den Tequila darübergießen und mit Orangensaft aufgießen.",
+    "Zum Schluss die Grenadine hineinlaufen lassen. Sie sinkt nach unten; höchstens einmal kurz umrühren, damit der rot-orange Verlauf sichtbar bleibt."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Tequila Sunrise“, chefkoch.de/rezepte/133061057229337. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 56,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/133061057229337/Tequila-Sunrise.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "long-island-ice-tea",
+  "titel": "Long Island Ice Tea",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+  ],
+  "beschreibung": "Starker Longdrink aus fünf Spirituosen, Limette und Cola – schmeckt nach Eistee, enthält aber keinen.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "longdrink",
+    "wodka",
+    "rum",
+    "gin",
+    "tequila",
+    "party"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 382,
+    "eiweiss": 0.9,
+    "fett": 11.3,
+    "kohlenhydrate": 27.5,
+    "quelle": "laut Chefkoch, pro Glas"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.5,
+          "einheit": "cl",
+          "zutat": "Wodka"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "cl",
+          "zutat": "weißer Rum"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "cl",
+          "zutat": "Tequila"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "cl",
+          "zutat": "Gin"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "cl",
+          "zutat": "Cointreau"
+        },
+        {
+          "menge": 2,
+          "einheit": "cl",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": 14,
+          "einheit": "cl",
+          "zutat": "Cola"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Crushed Ice"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ein großes Glas mit Crushed Ice füllen.",
+    "Alle Spirituosen, Limettensaft und Cola hineingießen, einmal kurz umrühren und gut gekühlt servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Long Island Ice Tea“ von woltera, chefkoch.de/rezepte/319431113748875. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 36,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/319431113748875/Long-Island-Ice-Tea.html",
+    "direktlink": true
+  }
+}

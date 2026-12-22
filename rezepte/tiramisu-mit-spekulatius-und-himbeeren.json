@@ -1,0 +1,100 @@
+{
+  "id": "tiramisu-mit-spekulatius-und-himbeeren",
+  "titel": "Tiramisu mit Spekulatius und Himbeeren",
+  "kapitel": "Desserts",
+  "gruppe": [
+    "Tiramisu"
+  ],
+  "beschreibung": "Winterliches Tiramisu ohne Kaffee: Spekulatius und Himbeeren zwischen einer Creme aus Sahne, Mascarpone und Quark.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 180
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "tiramisu",
+    "dessert",
+    "spekulatius",
+    "himbeeren",
+    "ohne backen",
+    "festtag"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Ei"
+  ],
+  "naehrwerte": {
+    "kcal": 1160,
+    "eiweiss": 23.1,
+    "fett": 76.7,
+    "kohlenhydrate": 93.2,
+    "quelle": "laut Chefkoch, pro Portion"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 330,
+          "einheit": "ml",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Mascarpone"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Quark"
+        },
+        {
+          "menge": 90,
+          "einheit": "g",
+          "zutat": "brauner Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Vanillezucker"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Spekulatius"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Himbeeren",
+          "hinweis": "TK, aufgetaut und abgetropft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kakaopulver",
+          "hinweis": "zum Bestäuben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zuerst die Sahne fest aufschlagen; anschließend Mascarpone und Quark samt braunem Zucker und Vanillearoma einarbeiten.",
+    "Den Boden einer rechteckigen Form dünn mit Creme ausstreichen und eine Lage Spekulatius darauflegen, dabei leicht in die Creme drücken. Eine Lage Himbeeren darüber verteilen.",
+    "So weiter schichten (Creme, Kekse, Beeren), bis alles aufgebraucht ist; obenauf kommt Creme.",
+    "Kakao darübersieben. Die Form ein paar Stunden in den Kühlschrank stellen – erst dann sind die Kekse schön durchgeweicht."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Desserts): „Tiramisu mit Spekulatius und Himbeeren“ von mima53, chefkoch.de/rezepte/1499261255443923. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 320,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1499261255443923/Tiramisu-mit-Spekulatius-und-Himbeeren.html",
+    "direktlink": true
+  }
+}

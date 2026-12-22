@@ -2,6 +2,9 @@
   "id": "erdbeer-tiramisu",
   "titel": "Erdbeer-Tiramisu",
   "kapitel": "Desserts",
+  "gruppe": [
+    "Tiramisu"
+  ],
   "beschreibung": "Fruchtiges Tiramisu mit frischen Erdbeeren, Mascarponecreme und Orangenlikör, geschichtet in einer Schale.",
   "portionen": 6,
   "einheitPortion": "Portionen",

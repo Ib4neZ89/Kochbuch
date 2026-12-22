@@ -1,0 +1,88 @@
+{
+  "id": "solero-cocktail",
+  "titel": "Solero - Cocktail",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Mit Alkohol",
+    "Cocktails"
+  ],
+  "beschreibung": "Erinnert an das bekannte Fruchteis: Maracuja und Orange mit einem Hauch Vanille und wenig Wodka.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "longdrink",
+    "wodka",
+    "maracuja",
+    "vanille",
+    "party"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 96,
+    "eiweiss": 0.7,
+    "fett": 0.3,
+    "kohlenhydrate": 11.9,
+    "quelle": "laut Chefkoch, pro Glas"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 5,
+          "einheit": "cl",
+          "zutat": "Maracujasaft"
+        },
+        {
+          "menge": 3,
+          "einheit": "cl",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Vanillesirup",
+          "hinweis": "unbedingt nehmen"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "cl",
+          "zutat": "Wodka"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eis",
+          "hinweis": "Würfel oder crushed, nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Säfte, Vanillesirup und Wodka verrühren.",
+    "In ein Longdrinkglas gießen, nach Belieben Eis dazugeben und servieren."
+  ],
+  "tipps": [
+    "Der Vanillesirup macht den typischen Geschmack aus – nicht weglassen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Solero - Cocktail“ von svenjahasti, chefkoch.de/rezepte/629891163497995. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 219,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/629891163497995/Solero-Cocktail.html",
+    "direktlink": true
+  }
+}

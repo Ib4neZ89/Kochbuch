@@ -1,0 +1,79 @@
+{
+  "id": "erdbeerlimes",
+  "titel": "Erdbeerlimes",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Mit Alkohol"
+  ],
+  "beschreibung": "Selbst gemachter Erdbeerlikör aus pürierten Früchten, Zuckersirup, Zitrone und Wodka – gekühlt auf Eis servieren.",
+  "portionen": 1,
+  "einheitPortion": "Ansatz (ca. 3 l)",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "likör",
+    "erdbeeren",
+    "wodka",
+    "selbstgemacht",
+    "geschenk",
+    "party"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 4760,
+    "eiweiss": 16.3,
+    "fett": 9.0,
+    "kohlenhydrate": 705.1,
+    "quelle": "laut Chefkoch, für den ganzen Ansatz"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.5,
+          "einheit": "kg",
+          "zutat": "Erdbeeren"
+        },
+        {
+          "menge": 600,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 400,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 600,
+          "einheit": "ml",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 700,
+          "einheit": "ml",
+          "zutat": "Wodka"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Erdbeeren putzen und mit dem Stabmixer fein zerkleinern.",
+    "Für den Sirup Wasser und Zucker zusammen aufkochen, bis keine Kristalle mehr zu sehen sind; dann auskühlen lassen.",
+    "Den kalten Sirup mit Zitronensaft und Wodka unter das Fruchtpüree rühren.",
+    "In saubere Flaschen füllen und im Kühlschrank aufbewahren. Eiskalt über Eis ausschenken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Erdbeerlimes“, chefkoch.de/rezepte/86171033890906. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 748,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/86171033890906/Erdbeerlimes.html",
+    "direktlink": true
+  }
+}

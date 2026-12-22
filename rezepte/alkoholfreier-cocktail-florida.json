@@ -1,0 +1,82 @@
+{
+  "id": "alkoholfreier-cocktail-florida",
+  "titel": "Alkoholfreier Cocktail Florida",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "beschreibung": "Fruchtiger Mix aus Orange, Ananas und Zitrone, mit Grenadine rot gefärbt – ganz ohne Alkohol.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "alkoholfrei",
+    "orange",
+    "ananas",
+    "party"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 134,
+    "eiweiss": 1.0,
+    "fett": 0.3,
+    "kohlenhydrate": 29.3,
+    "quelle": "laut Chefkoch, pro Glas"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 8,
+          "einheit": "cl",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 8,
+          "einheit": "cl",
+          "zutat": "Ananassaft"
+        },
+        {
+          "menge": 2,
+          "einheit": "cl",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 2,
+          "einheit": "cl",
+          "zutat": "Grenadine"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Crushed Ice"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Die drei Säfte mit etwas Crushed Ice im Shaker gut durchschütteln.",
+    "In ein Glas gießen und die Grenadine von oben einlaufen lassen."
+  ],
+  "tipps": [
+    "Süße und Säure lassen sich über die Menge Grenadine bzw. Zitronensaft anpassen."
+  ],
+  "varianten": [
+    "Mit Alkohol: vor dem Schütteln 4 cl Rum dazugeben."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Alkoholfreier Cocktail Florida“ von suesseBiene1987, chefkoch.de/rezepte/3531651527337741. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 25,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3531651527337741/Alkoholfreier-Cocktail-Florida.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "caipirinha-bowle",
+  "titel": "Caipirinha-Bowle",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Mit Alkohol"
+  ],
+  "beschreibung": "Große Partybowle nach Caipirinha-Art mit Limetten, Melonenkugeln, Cachaça und Sekt; die Limetten-Eiswürfel werden am Vortag vorbereitet.",
+  "portionen": 1,
+  "einheitPortion": "Bowle",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 0,
+    "ruhen": 180
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "bowle",
+    "cachaça",
+    "limette",
+    "melone",
+    "sekt",
+    "party"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 3275,
+    "eiweiss": 12.4,
+    "fett": 21.3,
+    "kohlenhydrate": 374.9,
+    "quelle": "laut Chefkoch, für die ganze Bowle"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 12,
+          "einheit": "",
+          "zutat": "Limetten"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "l",
+          "zutat": "Mineralwasser",
+          "hinweis": "eiskalt"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Honigmelone"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "brauner Zucker"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Cachaça",
+          "hinweis": "Zuckerrohrschnaps"
+        },
+        {
+          "menge": 2,
+          "einheit": "Flaschen",
+          "zutat": "Sekt",
+          "hinweis": "trocken, eiskalt"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Am Vortag die Eiswürfel ansetzen: Drei Limetten fein abreiben, fünf bis sechs weitere auspressen (ergibt etwa 100 ml). Abrieb, Saft und 300 ml Wasser verrühren, in Eiswürfelformen gießen und über Nacht ins Gefrierfach stellen.",
+    "Die Melone halbieren, entkernen und mit einem Kugelausstecher Kugeln herauslösen.",
+    "Sechs Limetten achteln und im Bowlegefäß zusammen mit dem Zucker kräftig stampfen. Melonenkugeln und Cachaça zufügen, abdecken und rund drei Stunden kalt stellen.",
+    "Erst beim Servieren Wasser und Sekt angießen und die gefrorenen Limettenwürfel dazugeben."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Caipirinha-Bowle“ von Perle, chefkoch.de/rezepte/51231018085747. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1035,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/51231018085747/Caipirinha-Bowle.html",
+    "direktlink": true
+  }
+}

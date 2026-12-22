@@ -1,0 +1,80 @@
+{
+  "id": "ipanema",
+  "titel": "Ipanema",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei"
+  ],
+  "beschreibung": "Alkoholfreier Cocktail mit zerdrückter Limette, braunem Zucker, Maracujasaft und Ginger Ale.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "cocktail",
+    "alkoholfrei",
+    "maracuja",
+    "limette",
+    "party"
+  ],
+  "allergene": [],
+  "naehrwerte": {
+    "kcal": 244,
+    "eiweiss": 1.0,
+    "fett": 11.8,
+    "kohlenhydrate": 32.2,
+    "quelle": "laut Chefkoch, pro Glas"
+  },
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "zutat": "Limette"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Rohrzucker",
+          "hinweis": "braun"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Maracujasaft",
+          "hinweis": "zum Auffüllen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Ginger Ale",
+          "hinweis": "zum Auffüllen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Crushed Ice"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Die halbe Limette in zwei Stücke teilen, ins Glas legen und mit einem Stößel kräftig andrücken, bis der Saft austritt.",
+    "Braunen Zucker und Crushed Ice dazugeben.",
+    "Zu gleichen Teilen Maracujasaft und Ginger Ale angießen, bis das Glas voll ist, und kurz durchrühren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Ipanema“ von Twinkle86, chefkoch.de/rezepte/1352881240037873. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 150,
+    "stand": "20.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1352881240037873/Ipanema.html",
+    "direktlink": true
+  }
+}
