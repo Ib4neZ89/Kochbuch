@@ -120,3 +120,8 @@ td:last-child,th:last-child{text-align:right;white-space:nowrap}
 .fotoknopf[hidden]{display:none}
 
 .kapdetail{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--mut);margin:0 0 8px}.kapdetail summary{cursor:pointer;font-size:12px;display:inline-block;padding:2px 0}.kapdetail p{margin:6px 0}.kapdetail h4{font-size:12px;margin:8px 0 2px;color:var(--ink,inherit)}.kapdetail ul{margin:0;padding-left:18px}
+.gruppen{background:var(--soft);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:12px;padding:8px 10px;margin-top:10px}
+.gruppen+.gruppen{margin-top:6px;margin-left:14px}
+.gruppen .chip{min-height:36px;padding:7px 12px;font-size:13px}
+.gruppen .chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.gleiste{position:sticky;z-index:4;background:var(--bg);padding:2px 0 6px;margin:0 -2px}

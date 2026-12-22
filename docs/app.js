@@ -123,6 +123,31 @@ function vorratsTreffer(r, begriffe) {
 // Schnellfilter: Gerichtsart und Küche (Rezept-tags); erscheinen nur, wenn ein Rezept das Stichwort trägt
 const SCHNELL = ['Braten', 'Gulasch', 'Rouladen', 'Hack', 'Wild', 'Festtag', 'Party', 'Beilage', 'Thai', 'Chinesisch', 'Japanisch', 'Indisch', 'Vietnamesisch', 'Koreanisch'];
 let stichwort = '';
+// Gewählter Pfad in der Gruppenleiste (Kapitel › Gruppe › Untergruppe); die Liste bleibt vollständig, die Auswahl springt zur Stelle
+let gpfad = [];
+function gruppenLeisten() {
+  if (filter === 'Alle') return '';
+  const pfade = [...new Set(daten.eintraege.filter(x => x.kapitel === filter && x.rubrik).sort((a, b) => (a.rs || 0) - (b.rs || 0)).map(x => x.rubrik))].map(r => r.split(' › '));
+  if (!pfade.length) return '';
+  let html = '';
+  for (let i = 0; i <= gpfad.length; i++) {
+    const kinder = [];
+    for (const p of pfade) if (p.length > i && gpfad.slice(0, i).every((g, j) => p[j] === g) && !kinder.includes(p[i])) kinder.push(p[i]);
+    if (!kinder.length) break;
+    html += `<div class="chips gruppen" role="group" aria-label="${i ? 'Untergruppen von ' + esc(gpfad[i - 1]) : 'Gruppen in ' + esc(filter)}" data-ebene="${i}">${kinder.map(g => `<button class="chip" data-g="${esc(g)}" aria-pressed="${gpfad[i] === g}">${esc(g)}</button>`).join('')}</div>`;
+  }
+  return html ? `<div class="gleiste">${html}</div>` : '';
+}
+// Scrollt so, dass das Ziel direkt unter Kopfzeile und Gruppenleiste (beide bleiben oben stehen) beginnt
+function hinScrollen(el, mitLeiste = true) {
+  if (!el) return;
+  const kopf = document.querySelector('.top')?.offsetHeight || 0, leiste = mitLeiste ? (app.querySelector('.gleiste')?.offsetHeight || 0) : 0;
+  window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - kopf - leiste - 8, behavior: 'smooth' });
+}
+function zurGruppe() {
+  const ziel = gpfad.join(' › ');
+  hinScrollen(ziel ? [...app.querySelectorAll('h3.rubrik')].find(e => e.dataset.r === ziel || e.dataset.r.startsWith(ziel + ' › ')) : app.querySelector('.kap'));
+}
 // Detailansicht je Kapitel (aufklappbar): Anzahl je Gruppe, Herkunft der Rezepte und Bilder
 function kapDetail(k) {
   const alle = daten.eintraege.filter(x => x.kapitel === k);
@@ -154,6 +179,7 @@ function liste() {
   <input class="suche" id="suche" type="search" placeholder="Rezept oder Zutat suchen …" value="${esc(suche)}" aria-label="Suche">
   <div class="kacheln">${['Alle', ...daten.kapitel].map(k => { const n = k === 'Alle' ? daten.eintraege.length : daten.eintraege.filter(x => x.kapitel === k).length, ck = (daten.chefkochAnzahl || {})[k];
     return `<button class="kachel${n ? '' : ' leer'}" data-k="${esc(k)}" aria-pressed="${k === filter}"><span class="ic" aria-hidden="true">${kapIcon(k)}</span><b>${esc(k)}</b><small>${(() => { const r = daten.eintraege.filter(x => (k === 'Alle' || x.kapitel === k) && x.art === 'rezept').length, w = n - r; return n ? [r ? r + (r === 1 ? ' Rezept' : ' Rezepte') : '', w ? w + (w === 1 ? ' Wissensseite' : ' Wissensseiten') : ''].filter(Boolean).join(' · ') : 'noch leer'; })()}</small></button>`; }).join('')}</div>
+  ${gruppenLeisten()}
   <div class="chips filter"><button class="chip" id="fFav" aria-pressed="${nurFav}">★ Gemerkt</button>${SCHNELL.filter(w => daten.eintraege.some(x => (x.tags || []).some(t => norm(t) === norm(w)))).map(w => `<button class="chip" data-w="${esc(w)}" aria-pressed="${stichwort === w}">${esc(w)}</button>`).join('')}${[30, 60].map(m => `<button class="chip" data-z="${m}" aria-pressed="${maxZeit === m}">bis ${m} min</button>`).join('')}${alleAllergene.map(a => `<button class="chip" data-a="${esc(a)}" aria-pressed="${ohne.has(a)}">ohne ${esc(a)}</button>`).join('')}</div>
   ${ohne.size ? '<p class="hinweis">Rezepte ohne hinterlegte Allergene sind ausgeblendet.</p>' : ''}
   <details class="vorrat" ${vorrat ? 'open' : ''}><summary>Was kann ich kochen?</summary><label for="vorrat">Was ist da? Zutaten mit Komma trennen. Salz, Pfeffer, Zucker, Öl und Wasser zählen als Vorrat.</label><input class="suche" id="vorrat" placeholder="z. B. Hähnchen, Paprika, Reis" value="${esc(vorrat)}"></details>`;
@@ -164,7 +190,7 @@ function liste() {
   if (!treffer.length) html += `<p class="leer">Nichts gefunden. Anderen Begriff versuchen oder Filter zurücksetzen.</p>`;
   for (const k of daten.kapitel) {
     const t = treffer.filter(x => x.kapitel === k).sort((a, b) => (a.rs || 0) - (b.rs || 0) || a.titel.localeCompare(b.titel, 'de'));
-    if (t.length) html += `<section class="kap"><h2>${esc(k)}</h2>${kapDetail(k)}${t.map((x, n) => (x.rubrik && x.rubrik !== t[n - 1]?.rubrik ? `<h3 class="rubrik">${esc(x.rubrik)}</h3>` : '') + zeile(x)).join('')}</section>`;
+    if (t.length) html += `<section class="kap"><h2>${esc(k)}</h2>${kapDetail(k)}${t.map((x, n) => (x.rubrik && x.rubrik !== t[n - 1]?.rubrik ? `<h3 class="rubrik" data-r="${esc(x.rubrik)}">${esc(x.rubrik)}</h3>` : '') + zeile(x)).join('')}</section>`;
   }
   app.innerHTML = html;
   const fokus = (id, v) => { const n = document.getElementById(id); n.focus(); n.setSelectionRange(v, v); };
@@ -172,8 +198,11 @@ function liste() {
   s.addEventListener('input', () => { suche = s.value; const pos = s.selectionStart; liste(); fokus('suche', pos); });
   const v = document.getElementById('vorrat');
   v.addEventListener('input', () => { vorrat = v.value; const pos = v.selectionStart; liste(); fokus('vorrat', pos); });
-  app.querySelectorAll('.kachel[data-k]').forEach(c => c.addEventListener('click', () => { filter = c.dataset.k; liste(); document.querySelector('.kap')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
+  app.querySelectorAll('.kachel[data-k]').forEach(c => c.addEventListener('click', () => { filter = c.dataset.k; gpfad = []; liste(); const gl = app.querySelector('.gleiste'); gl ? hinScrollen(gl, false) : hinScrollen(app.querySelector('.kap'), false); }));
   fotosEinsetzen(app);
+  const gl = app.querySelector('.gleiste'); if (gl) gl.style.top = (document.querySelector('.top')?.offsetHeight || 0) + 'px';
+  app.querySelectorAll('.gruppen .chip[aria-pressed=true]').forEach(c => { const row = c.parentElement; if (c.offsetLeft + c.offsetWidth > row.clientWidth) row.scrollLeft = c.offsetLeft - 16; });
+  app.querySelectorAll('.gruppen .chip[data-g]').forEach(c => c.addEventListener('click', () => { const i = +c.closest('.gruppen').dataset.ebene; gpfad = gpfad[i] === c.dataset.g ? gpfad.slice(0, i) : [...gpfad.slice(0, i), c.dataset.g]; liste(); zurGruppe(); }));
   app.querySelectorAll('.chip[data-w]').forEach(c => c.addEventListener('click', () => { stichwort = stichwort === c.dataset.w ? '' : c.dataset.w; liste(); }));
   app.querySelectorAll('.chip[data-z]').forEach(c => c.addEventListener('click', () => { maxZeit = maxZeit === +c.dataset.z ? 0 : +c.dataset.z; liste(); }));
   app.querySelectorAll('.chip[data-a]').forEach(c => c.addEventListener('click', () => { ohne.has(c.dataset.a) ? ohne.delete(c.dataset.a) : ohne.add(c.dataset.a); liste(); }));
