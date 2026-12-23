@@ -46,7 +46,7 @@ GERICHT_GRUPPEN = {
 }
 
 def gerichte_setzen(eintraege):
-    """Setzt gericht (Name) und gerichtN (Zahl der Rezepte dieses Gerichts); prüft favorit (1-3, je Gericht eindeutig)."""
+    """Setzt gericht (Name) und gerichtN (Zahl der Rezepte dieses Gerichts); prüft favorit (ganze Zahl ab 1, je Gericht eindeutig)."""
     for x in eintraege:
         if x.get("art") != "rezept": continue
         pfad = "/".join([x["kapitel"]] + list(x.get("gruppe") or []))
@@ -56,8 +56,8 @@ def gerichte_setzen(eintraege):
         if x.get("gericht"): zahl.setdefault((x["kapitel"], x["gericht"]), []).append(x)
     for (k, g), l in zahl.items():
         plaetze = [x["favorit"] for x in l if x.get("favorit")]
-        if any(p not in (1, 2, 3) for p in plaetze) or len(plaetze) != len(set(plaetze)):
-            sys.exit(f"Favoriten für Gericht {g!r} ({k}) ungültig: Plätze {plaetze} (erlaubt 1-3, je Platz einmal)")
+        if any(not isinstance(p, int) or p < 1 for p in plaetze) or len(plaetze) != len(set(plaetze)):
+            sys.exit(f"Favoriten für Gericht {g!r} ({k}) ungültig: Plätze {plaetze} (erlaubt ab 1, je Platz einmal)")
         for x in l: x["gerichtN"] = len(l)
     # Untergruppe je Gericht: Gibt es in einer Gruppe 2 oder mehr Rezepte desselben Gerichts, bekommen sie
     # eine eigene Untergruppe mit dem Namen des Gerichts (Anweisung Benutzer, 22.12.2026). Entfällt, wenn die Gruppe

@@ -2067,7 +2067,7 @@
    "schnellfilter": [],
    "chefkochId": "2655051416931109",
    "gericht": "Virgin Moscow Mule",
-   "favorit": 1
+   "favorit": 3
   },
   {
    "id": "cranberry-negroni-alkoholfrei",
@@ -2081,7 +2081,7 @@
    ],
    "chefkochId": null,
    "gericht": "Negroni alkoholfrei",
-   "favorit": 1
+   "favorit": 3
   },
   {
    "id": "orange-splash-alkoholfrei",
@@ -2155,7 +2155,7 @@
    ],
    "chefkochId": "2343631372882243",
    "gericht": "Cocktail Florida",
-   "favorit": 3
+   "favorit": null
   },
   {
    "id": "st-kitts-alkoholfreier-cocktail",
@@ -2170,7 +2170,7 @@
    ],
    "chefkochId": "3121351465285598",
    "gericht": "Cocktail Florida",
-   "favorit": 2
+   "favorit": 3
   },
   {
    "id": "ipanema-2",

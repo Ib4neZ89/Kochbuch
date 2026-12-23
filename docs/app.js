@@ -125,11 +125,12 @@ const SCHNELL = ['Braten', 'Gulasch', 'Rouladen', 'Hack', 'Wild', 'Festtag', 'Pa
 let stichwort = '';
 // Favoriten je Gericht (Feld favorit 1-3 im Rezept, aus dem Repo; Entscheidung Benutzer 22.12.2026)
 const FAV_TEXT = { 1: '🥇 Favorit', 2: '🥈 Platz 2', 3: '🥉 Platz 3' };
-const favBadge = x => x.favorit && x.gerichtN > 1 ? ` <span class="favbadge f${x.favorit}">${FAV_TEXT[x.favorit]}</span>` : '';
+const favText = p => FAV_TEXT[p] || `Platz ${p}`;
+const favBadge = x => x.favorit && x.gerichtN > 1 ? ` <span class="favbadge f${x.favorit}">${favText(x.favorit)}</span>` : '';
 function gerichtListe(r) {
   if (!r.gericht || !(r.gerichtN > 1)) return '';
   const l = daten.eintraege.filter(x => x.gericht === r.gericht && x.kapitel === r.kapitel).sort((a, b) => (a.favorit || 9) - (b.favorit || 9) || a.titel.localeCompare(b.titel, 'de'));
-  return `<section class="gerichte"><h3>Rezepte für „${esc(r.gericht)}“ (${l.length})</h3><ul>${l.map(x => `<li>${x.id === r.id ? `<b>${esc(x.titel)}</b> (dieses)` : `<a href="#${esc(x.id)}">${esc(x.titel)}</a>`}${x.favorit ? ` <span class="favbadge f${x.favorit}">${FAV_TEXT[x.favorit]}</span>` : ''}</li>`).join('')}</ul></section>`;
+  return `<section class="gerichte"><h3>Rezepte für „${esc(r.gericht)}“ (${l.length})</h3><ul>${l.map(x => `<li>${x.id === r.id ? `<b>${esc(x.titel)}</b> (dieses)` : `<a href="#${esc(x.id)}">${esc(x.titel)}</a>`}${x.favorit ? ` <span class="favbadge f${x.favorit}">${favText(x.favorit)}</span>` : ''}</li>`).join('')}</ul></section>`;
 }
 // Gewählter Pfad in der Gruppenleiste (Kapitel › Gruppe › Untergruppe); wirkt als Filter (Anweisung Benutzer, 22.12.2026)
 let gpfad = [];
