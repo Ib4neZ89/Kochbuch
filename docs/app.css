@@ -240,6 +240,17 @@ h1 .favbadge{font-size:13px}
 .zkb:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
 @media print{.zutaten li .zk{display:none}}
 
-.zurueckzeile{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:13px}.zurueckzeile small{opacity:.75}#mengeZurueck:disabled{opacity:.45;cursor:default}
+
 .zkb:disabled,.portionen .btn:disabled{opacity:.35;cursor:default}
 .zkb:disabled:hover{border-color:var(--line);color:inherit}
+.zkopf{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 4px}.zutaten .zkopf h3{margin:0}
+.zurueckknopf{display:inline-flex;align-items:center;gap:5px;background:none;border:0;padding:4px 2px;color:var(--acc);font:500 14px/1 Inter,system-ui,sans-serif;cursor:pointer;min-height:36px}
+.zurueckknopf .ic{font-size:22px;line-height:1;font-weight:700}
+.zurueckknopf:hover:not(:disabled){text-decoration:underline}
+.zurueckknopf:disabled{opacity:.4;cursor:default}
+
+/* Plus/Minus exakt mittig: gezeichnete Striche statt Schriftzeichen */
+.portionen .btn,.zkb{display:inline-flex;align-items:center;justify-content:center;padding:0}
+.pm{display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.portionen .btn .pm{width:18px;height:18px}
+.zkb .pm{width:12px;height:12px}
