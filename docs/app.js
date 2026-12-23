@@ -13,13 +13,14 @@ const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '
 const ZAEHLBAR = ['', 'Stk', 'Stück', 'Zehe', 'Zehen', 'Dose', 'Dosen', 'Glas', 'kl. Glas', 'Bund', 'Pck.', 'Pkt.', 'Scheibe', 'Scheiben', 'Becher', 'Blatt', 'Zweig', 'Zweige', 'Stange', 'Körner', 'Kopf', 'Knolle', 'Kugel', 'Würfel', 'Tasse', 'Schälchen', 'Beutel', 'Paket', 'Rolle', 'Handvoll', 'Stiel', 'Stängel', 'Flasche', 'Msp.', 'Spritzer', 'Schuss'];
 // Schrittweite der Mengenknöpfe je Zutat in ihrer eigenen Einheit (Anweisung Benutzer, 23.12.2026)
 function schritt(i) {
-  const e = i.einheit || '', b = i.menge;
+  const e = i.einheit || '', b = i.menge, wein = /wein/i.test(i.zutat || '') && !/essig/i.test(i.zutat || '');
   if (e === 'kg') return b >= 0.5 ? 0.2 : 0.1;
   if (e === 'g') return b >= 1000 ? 100 : b >= 250 ? 50 : b >= 50 ? 10 : 5;
-  if (e === 'Liter' || e === 'l') return 0.1;
-  if (e === 'ml') return b >= 500 ? 50 : b >= 100 ? 25 : 10;
-  if (e === 'cl') return 1;
-  if (e === 'EL' || e === 'TL') return 0.5;
+  if (e === 'Liter' || e === 'l') return wein ? 0.1 : b >= 0.75 ? 0.2 : 0.1;        // Wein immer 100 ml
+  if (e === 'ml') return wein ? 100 : b >= 750 ? 200 : b >= 300 ? 100 : b >= 100 ? 50 : 10;
+  if (e === 'cl') return wein ? 10 : 1;
+  if (e === 'EL' || e === 'TL') return 0.5;                                        // halber Löffel ist abschätzbar
+  if (e === '' || e === 'Stück' || e === 'Stk') return 1;                          // Gemüse & Co. in ganzen Stücken
   return Number.isInteger(b) ? 1 : 0.5;
 }
 // Portionen mit höchstens einer Nachkommastelle, glatte Zahlen ohne
@@ -105,18 +106,11 @@ const istVorrat = z => { const n = norm(z); return /(^|\s)(salz|wasser|zucker)$/
 
 function menge(m, einheit) {
   if (m == null) return '';
-  // küchentauglich runden: Löffel, Stück und Liter auf Viertel, Gramm/Milliliter ganzzahlig (ab 100 auf 5), sonst eine Nachkommastelle
-  let r;
+  // Berechnete Werte werden „krumm“ gezeigt, nicht aufs Schrittraster gerundet (Anweisung Benutzer, 23.12.2026):
+  // g/ml ganzzahlig, unter 1 zwei Nachkommastellen, sonst eine; Nullen am Ende entfallen
   const e = einheit ?? '';
-  if (['EL', 'TL'].includes(e)) r = m < 1 ? Math.max(0.25, Math.round(m * 4) / 4) : Math.round(m * 2) / 2;  // ab 1 Löffel halbe Schritte
-  else if (['l', 'Prise'].includes(e)) r = Math.max(0.25, Math.round(m * 4) / 4);
-  else if (ZAEHLBAR.includes(e)) r = m < 1 ? Math.max(0.25, Math.round(m * 4) / 4) : m < 3 ? Math.round(m * 2) / 2 : Math.round(m);
-  else if (['g', 'ml'].includes(einheit)) r = m >= 100 ? Math.round(m / 5) * 5 : m >= 10 ? Math.round(m) : Math.round(m * 2) / 2;
-  else r = Math.round(m * 10) / 10;
-  const g = Math.trunc(r), rest = Math.round((r - g) * 100) / 100;
-  const b = (['EL', 'TL', 'Prise'].includes(e) || ZAEHLBAR.includes(e)) ? {0.25: '¼', 0.5: '½', 0.75: '¾'}[rest] : null;  // kg, Liter usw. als Dezimalzahl
-  if (b) return (g ? g : '') + b;
-  return String(r).replace('.', ',');
+  const r = ['g', 'ml'].includes(e) ? Math.round(m) : m < 1 ? Math.round(m * 100) / 100 : Math.round(m * 10) / 10;
+  return String(r || (m > 0 ? (['g', 'ml'].includes(e) ? 1 : 0.01) : 0)).replace('.', ',');
 }
 function dauer(min) {
   if (!min) return '';
