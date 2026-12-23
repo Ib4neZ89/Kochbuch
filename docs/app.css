@@ -240,6 +240,6 @@ h1 .favbadge{font-size:13px}
 .zkb:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
 @media print{.zutaten li .zk{display:none}}
 
-.zurueckzeile{margin:-2px 0 8px;font-size:13px}
+.zurueckzeile{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:13px}.zurueckzeile small{opacity:.75}#mengeZurueck:disabled{opacity:.45;cursor:default}
 .zkb:disabled,.portionen .btn:disabled{opacity:.35;cursor:default}
 .zkb:disabled:hover{border-color:var(--line);color:inherit}
