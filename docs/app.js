@@ -10,7 +10,20 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
 // Zählbares (Stück, Zehen, Gläser …) ab 3 auf ganze, darunter auf halbe Stücke runden
-const ZAEHLBAR = ['', 'Stk', 'Zehe', 'Zehen', 'Dose', 'Dosen', 'Glas', 'kl. Glas', 'Bund', 'Pck.', 'Pkt.', 'Scheibe', 'Scheiben', 'Becher', 'Blatt', 'Zweig', 'Zweige'];
+const ZAEHLBAR = ['', 'Stk', 'Stück', 'Zehe', 'Zehen', 'Dose', 'Dosen', 'Glas', 'kl. Glas', 'Bund', 'Pck.', 'Pkt.', 'Scheibe', 'Scheiben', 'Becher', 'Blatt', 'Zweig', 'Zweige', 'Stange', 'Körner', 'Kopf', 'Knolle', 'Kugel', 'Würfel', 'Tasse', 'Schälchen', 'Beutel', 'Paket', 'Rolle', 'Handvoll', 'Stiel', 'Stängel', 'Flasche', 'Msp.', 'Spritzer', 'Schuss'];
+// Schrittweite der Mengenknöpfe je Zutat in ihrer eigenen Einheit (Anweisung Benutzer, 23.12.2026)
+function schritt(i) {
+  const e = i.einheit || '', b = i.menge;
+  if (e === 'kg') return b >= 0.5 ? 0.2 : 0.1;
+  if (e === 'g') return b >= 1000 ? 100 : b >= 250 ? 50 : b >= 50 ? 10 : 5;
+  if (e === 'Liter' || e === 'l') return 0.1;
+  if (e === 'ml') return b >= 500 ? 50 : b >= 100 ? 25 : 10;
+  if (e === 'cl') return 1;
+  if (e === 'EL' || e === 'TL') return 0.5;
+  return Number.isInteger(b) ? 1 : 0.5;
+}
+// Portionen mit höchstens einer Nachkommastelle, glatte Zahlen ohne
+const portText = p => String(Math.round(p * 10) / 10).replace('.', ',');
 const nimm = id => lsGet(id, []);
 const gemerkt = id => nimm('fav').includes(id);
 
@@ -95,12 +108,13 @@ function menge(m, einheit) {
   // küchentauglich runden: Löffel, Stück und Liter auf Viertel, Gramm/Milliliter ganzzahlig (ab 100 auf 5), sonst eine Nachkommastelle
   let r;
   const e = einheit ?? '';
-  if (['EL', 'TL', 'l', 'Prise'].includes(e)) r = Math.max(0.25, Math.round(m * 4) / 4);
+  if (['EL', 'TL'].includes(e)) r = m < 1 ? Math.max(0.25, Math.round(m * 4) / 4) : Math.round(m * 2) / 2;  // ab 1 Löffel halbe Schritte
+  else if (['l', 'Prise'].includes(e)) r = Math.max(0.25, Math.round(m * 4) / 4);
   else if (ZAEHLBAR.includes(e)) r = m < 1 ? Math.max(0.25, Math.round(m * 4) / 4) : m < 3 ? Math.round(m * 2) / 2 : Math.round(m);
   else if (['g', 'ml'].includes(einheit)) r = m >= 100 ? Math.round(m / 5) * 5 : m >= 10 ? Math.round(m) : Math.round(m * 2) / 2;
   else r = Math.round(m * 10) / 10;
   const g = Math.trunc(r), rest = Math.round((r - g) * 100) / 100;
-  const b = {0.25: '¼', 0.5: '½', 0.75: '¾'}[rest];
+  const b = (['EL', 'TL', 'Prise'].includes(e) || ZAEHLBAR.includes(e)) ? {0.25: '¼', 0.5: '½', 0.75: '¾'}[rest] : null;  // kg, Liter usw. als Dezimalzahl
   if (b) return (g ? g : '') + b;
   return String(r).replace('.', ',');
 }
@@ -356,7 +370,7 @@ function rezept(r) {
       <button class="btn haupt" id="kochen">Kochmodus</button><button class="btn" id="liste">Auf die Einkaufsliste</button><a class="btn" id="todo" href="#" target="_blank" rel="noopener">An To-Do-Einkaufsliste</a>
       <button class="btn" id="merken" aria-pressed="${gemerkt(r.id)}">${gemerkt(r.id) ? '★ Gemerkt' : '☆ Merken'}</button><button class="btn" id="teilen">Teilen</button>
     </div>
-    <div class="spalten"><aside class="zutaten"><h3>Zutaten</h3><div class="portionen"><span>Für <b>${port}</b> ${esc(r.einheitPortion || 'Portionen')}</span><button class="btn" id="minus" aria-label="weniger Portionen">−</button><button class="btn" id="plus" aria-label="mehr Portionen">+</button></div>${r.zutaten.map(g => (g.gruppe ? `<h4>${esc(g.gruppe)}</h4>` : '') + `<ul>${g.items.map(i => `<li><span class="m">${esc(menge(i.menge == null ? null : i.menge * f, i.einheit))} ${esc(i.einheit)}</span><span>${esc(i.zutat)}${i.hinweis ? `<i>${esc(i.hinweis)}</i>` : ''}</span></li>`).join('')}</ul>`).join('')}${r.allergene?.length ? `<p class="allergene"><b>Allergene</b> ${r.allergene.map(esc).join(' · ')}</p>` : ''}</aside>
+    <div class="spalten"><aside class="zutaten"><h3>Zutaten</h3><div class="portionen"><span>Für <b>${portText(port)}</b> ${esc(r.einheitPortion || 'Portionen')}</span><button class="btn" id="minus" aria-label="weniger Portionen">−</button><button class="btn" id="plus" aria-label="mehr Portionen">+</button></div>${r.zutaten.map((g, gi) => (g.gruppe ? `<h4>${esc(g.gruppe)}</h4>` : '') + `<ul>${g.items.map((i, ii) => `<li><span class="m">${esc(menge(i.menge == null ? null : i.menge * f, i.einheit))} ${esc(i.einheit)}</span><span class="zt">${esc(i.zutat)}${i.hinweis ? `<i>${esc(i.hinweis)}</i>` : ''}</span>${i.menge > 0 ? `<span class="zk"><button class="zkb" data-z="${gi}-${ii}" data-d="-1" aria-label="weniger ${esc(i.zutat)}">−</button><button class="zkb" data-z="${gi}-${ii}" data-d="1" aria-label="mehr ${esc(i.zutat)}">+</button></span>` : ''}</li>`).join('')}</ul>`).join('')}${r.allergene?.length ? `<p class="allergene"><b>Allergene</b> ${r.allergene.map(esc).join(' · ')}</p>` : ''}</aside>
     <div class="zub"><h3>Zubereitung</h3><ol>${r.schritte.map((s, n) => `<li>${mitTimern(s, r.titel + ' · Schritt ' + (n + 1))}</li>`).join('')}</ol>
     <p class="hinweis">⏱ neben einer Zeitangabe startet einen Timer.</p>
     ${r.warum ? `<div class="box"><h4>Warum es funktioniert</h4><p>${esc(r.warum)}</p></div>` : ''}
@@ -368,8 +382,16 @@ function rezept(r) {
     <p class="gekocht">${(() => { const g = nimm('gekocht-' + r.id); return g.length ? `Gekocht: ${g.length}×, zuletzt am ${esc(g[g.length - 1])}` : 'Noch nicht gekocht.'; })()} <button class="btn klein" id="gekocht">Heute gekocht</button></p></div>
     ${r.quelle ? `<p class="quelle">Quelle: ${esc(r.quelle)}</p>` : ''}
     ${r.chefkoch?.url ? `<p class="cklink"><a class="btn" href="${esc(r.chefkoch.url)}" target="_blank" rel="noopener">${r.chefkoch.direktlink ? 'Rezept auf Chefkoch öffnen ↗' : 'Auf Chefkoch suchen ↗'}</a>${r.chefkoch.direktlink ? '' : '<small>Direktlink noch nicht hinterlegt</small>'}</p>` : ''}</div></div>`;
-    document.getElementById('minus').onclick = () => { if (port > 1) { port--; lsSet('port-' + r.id, port); zeichne(); } };
-    document.getElementById('plus').onclick = () => { port++; lsSet('port-' + r.id, port); zeichne(); };
+    // Portionsknöpfe springen auf die nächste ganze Portion
+    document.getElementById('minus').onclick = () => { const n = Math.ceil(port - 1e-6) - 1; if (n >= 1) { port = n; lsSet('port-' + r.id, port); zeichne(); } };
+    document.getElementById('plus').onclick = () => { port = Math.floor(port + 1e-6) + 1; lsSet('port-' + r.id, port); zeichne(); };
+    // Mengenknöpfe je Zutat: neue Menge auf das Raster der Schrittweite, alle anderen Zutaten und die Portionen ziehen mit
+    app.querySelectorAll('.zkb').forEach(k => k.onclick = () => {
+      const [gi, ii] = k.dataset.z.split('-').map(Number), i = r.zutaten[gi].items[ii], s = schritt(i), jetzt = i.menge * f;
+      const neu = Math.round((+k.dataset.d > 0 ? Math.floor(jetzt / s + 1e-6) + 1 : Math.ceil(jetzt / s - 1e-6) - 1) * s * 1000) / 1000;
+      if (neu < s - 1e-9) return;
+      port = Math.round(r.portionen * neu / i.menge * 10000) / 10000; lsSet('port-' + r.id, port); zeichne();
+    });
     document.getElementById('kochen').onclick = () => kochmodus(r, f);
     favEditorBinden(r, zeichne);
     const hero = app.querySelector('.hero');
@@ -428,7 +450,7 @@ function einkaufsliste() {
 // Nur Zutaten (Menge, Einheit, Name) – keine Hinweise, Schritte oder Tipps (Anweisung Benutzer).
 const TODO_APP = 'https://ib4nez89.github.io/To-Do-List-App/';
 function todoLink(r, port, f) {
-  const o = { rezept: r.titel, id: r.id, portionen: port, zutaten: r.zutaten.flatMap(g => g.items.map(i => {
+  const o = { rezept: r.titel, id: r.id, portionen: Math.round(port * 10) / 10, zutaten: r.zutaten.flatMap(g => g.items.map(i => {
     const m = i.menge == null ? null : Number(menge(i.menge * f, i.einheit).replace(/^(\d*)([¼½¾])$/, (_, g, b) => String((+g || 0) + {'¼': .25, '½': .5, '¾': .75}[b])).replace(',', '.'));
     return { menge: m, einheit: i.einheit || '', zutat: i.zutat };
   })) };
