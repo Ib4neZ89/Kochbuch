@@ -98,5 +98,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1131861219575913/Mediterrane-Zucchini-Pfanne.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/mediterrane-zucchini-pfanne.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

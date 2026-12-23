@@ -112,5 +112,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2347221373314359/Gemuesepfanne-vietnamesischer-Art-mit-Tofu-und-Curry-Kokos-Sauce.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gemuesepfanne-vietnamesischer-art-mit-tofu-und-curry-kokos-s.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

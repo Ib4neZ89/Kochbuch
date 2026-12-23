@@ -146,5 +146,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3008951453742414/Vietnamesische-Nudel-Bowl-mit-gebratenem-Tofu.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/vietnamesische-nudel-bowl-mit-gebratenem-tofu.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

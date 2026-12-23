@@ -176,5 +176,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1163241222432812/Vietnamesische-Sommerrollen-im-Thai-Style-Gluecksrollen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/vietnamesische-sommerrollen-im-thai-style-gluecksrollen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -150,5 +150,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/672651169533875/Orientalische-Hackfleisch-Gemuese-Pfanne-mit-Joghurt-Minzsauce.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/orientalische-hackfleisch-gemuese-pfanne-mit-joghurt-minzsau.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

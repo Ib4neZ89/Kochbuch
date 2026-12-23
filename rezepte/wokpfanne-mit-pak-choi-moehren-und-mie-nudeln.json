@@ -122,5 +122,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/4240311689261294/Wokpfanne-mit-Pak-Choi-Moehren-und-Mie-Nudeln.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/wokpfanne-mit-pak-choi-moehren-und-mie-nudeln.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

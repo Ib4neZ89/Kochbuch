@@ -121,5 +121,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/142961061488437/Gebratenes-Huehnchen-mit-Mie-Nudeln.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gebratenes-huehnchen-mit-mie-nudeln.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

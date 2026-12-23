@@ -105,5 +105,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1737351282746668/Haehnchen-Gemuese-Pfanne.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/haehnchen-gemuese-pfanne.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

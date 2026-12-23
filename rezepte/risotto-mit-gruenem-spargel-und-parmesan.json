@@ -107,5 +107,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/18711004787789/Risotto-mit-gruenem-Spargel-und-Parmesan.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/risotto-mit-gruenem-spargel-und-parmesan.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

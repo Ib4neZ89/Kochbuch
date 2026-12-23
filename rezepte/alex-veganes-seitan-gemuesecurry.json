@@ -105,5 +105,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2858651437996557/Alex-veganes-Seitan-Gemuesecurry.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/alex-veganes-seitan-gemuesecurry.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

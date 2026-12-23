@@ -129,5 +129,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1935681315135186/Vietnamesischer-Mangosalat.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/vietnamesischer-mangosalat.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

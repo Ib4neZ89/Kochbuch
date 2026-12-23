@@ -160,5 +160,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1048081209713619/Mediterrane-Gemuesepfanne-mit-Haehnchenbrustfilet.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/mediterrane-gemuesepfanne-mit-haehnchenbrustfilet.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

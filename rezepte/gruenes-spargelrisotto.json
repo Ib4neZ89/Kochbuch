@@ -125,5 +125,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3069681459501826/Gruenes-Spargelrisotto.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gruenes-spargelrisotto.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

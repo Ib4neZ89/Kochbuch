@@ -80,5 +80,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1208161226570428/Der-perfekte-Pfannkuchen-gelingt-einfach-immer.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/der-perfekte-pfannkuchen-gelingt-einfach-immer.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

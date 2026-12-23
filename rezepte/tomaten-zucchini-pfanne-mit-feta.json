@@ -79,5 +79,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2448471385667120/Tomaten-Zucchini-Pfanne-mit-Feta.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/tomaten-zucchini-pfanne-mit-feta.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

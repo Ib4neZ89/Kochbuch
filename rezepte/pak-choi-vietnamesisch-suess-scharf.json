@@ -154,5 +154,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3953891605983969/Pak-Choi-vietnamesisch-suess-scharf.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/pak-choi-vietnamesisch-suess-scharf.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

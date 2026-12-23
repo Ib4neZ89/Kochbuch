@@ -111,5 +111,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2582381405159703/Kichererbsen-Auberginen-Pfanne.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/kichererbsen-auberginen-pfanne.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

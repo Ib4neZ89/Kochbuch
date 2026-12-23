@@ -74,5 +74,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/524671148882083/Crepes.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/crepes-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

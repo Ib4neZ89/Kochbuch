@@ -112,5 +112,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2668971418975818/Gebratene-Mie-Nudeln-mit-Haehnchen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gebratene-mie-nudeln-mit-haehnchen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

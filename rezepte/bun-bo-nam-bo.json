@@ -132,5 +132,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3114031464350157/Bun-Bo-Nam-Bo.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/bun-bo-nam-bo.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

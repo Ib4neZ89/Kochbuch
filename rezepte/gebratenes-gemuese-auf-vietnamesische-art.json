@@ -143,5 +143,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/4014671616880995/Gebratenes-Gemuese-auf-vietnamesische-Art.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gebratenes-gemuese-auf-vietnamesische-art.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -152,5 +152,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2090241337612707/Rindfleisch-Nuoc-Mam.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/rindfleisch-nuoc-mam.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

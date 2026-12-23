@@ -145,5 +145,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3228981480357511/Pho-Ga.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/pho-ga.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

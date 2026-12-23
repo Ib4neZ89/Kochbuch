@@ -93,5 +93,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1882601306242244/Gebratene-Nudeln-Asia-Art.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gebratene-nudeln-asia-art.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

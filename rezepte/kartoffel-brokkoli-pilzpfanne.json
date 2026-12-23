@@ -77,5 +77,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2782391430408170/Kartoffel-Brokkoli-Pilzpfanne.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/kartoffel-brokkoli-pilzpfanne.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

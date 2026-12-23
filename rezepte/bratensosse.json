@@ -106,5 +106,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2984591451239846/Bratensosse.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/bratensosse.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }
