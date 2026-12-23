@@ -1,5 +1,5 @@
 {
- "stand": "22.12.2026",
+ "stand": "23.12.2026",
  "hinweis": "Erzeugt von tools/build.py aus rezepte/*.json. Kapitel > Gruppe > Untergruppe; Gruppe als Pfad. Schnellfilter sind Stichworte quer zu den Kapiteln.",
  "schnellfilter": [
   "beilage",
