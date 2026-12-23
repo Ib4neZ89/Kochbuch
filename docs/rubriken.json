@@ -5644,19 +5644,6 @@
    "favorit": 1
   },
   {
-   "id": "caipirinha",
-   "titel": "Caipirinha",
-   "kapitel": "Drinks",
-   "gruppe": [
-    "Alkoholfrei",
-    "Virgin Caipirinha"
-   ],
-   "schnellfilter": [],
-   "chefkochId": "1155901221811881",
-   "gericht": "Virgin Caipirinha",
-   "favorit": 3
-  },
-  {
    "id": "caipirinha-alkoholfrei",
    "titel": "Caipirinha (alkoholfrei)",
    "kapitel": "Drinks",
@@ -5683,6 +5670,19 @@
    "chefkochId": "3715621562341433",
    "gericht": "Virgin Caipirinha",
    "favorit": 2
+  },
+  {
+   "id": "caipirinha",
+   "titel": "Caipirinha ohne Alkohol",
+   "kapitel": "Drinks",
+   "gruppe": [
+    "Alkoholfrei",
+    "Virgin Caipirinha"
+   ],
+   "schnellfilter": [],
+   "chefkochId": "1155901221811881",
+   "gericht": "Virgin Caipirinha",
+   "favorit": 3
   },
   {
    "id": "virgin-colada",
