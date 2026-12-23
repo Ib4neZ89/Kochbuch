@@ -70,5 +70,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2173341348817762/Erfrischender-Himbeer-Milchshake.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/erfrischender-himbeer-milchshake.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

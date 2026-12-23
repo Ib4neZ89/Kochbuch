@@ -69,5 +69,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/527101149168187/Joghurt-Bananen-Milchshake.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/joghurt-bananen-milchshake.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

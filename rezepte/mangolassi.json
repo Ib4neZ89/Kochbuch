@@ -81,5 +81,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2287281364763361/Mangolassi.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/mangolassi.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

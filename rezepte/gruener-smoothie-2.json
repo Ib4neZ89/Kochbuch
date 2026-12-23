@@ -69,5 +69,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2826581434709764/Gruener-Smoothie.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gruener-smoothie-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

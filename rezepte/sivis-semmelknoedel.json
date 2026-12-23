@@ -96,5 +96,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/197551083658477/Sivis-Semmelknoedel.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/sivis-semmelknoedel.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -130,5 +130,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2171161348501491/Zwiebelkuchen-in-der-Muffinform.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/zwiebelkuchen-in-der-muffinform.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -65,5 +65,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/90961035458085/Pate-Brisee.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/pate-brisee.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

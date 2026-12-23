@@ -82,5 +82,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/449001137121976/Champignon-Pfeffersauce.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/champignon-pfeffersauce.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

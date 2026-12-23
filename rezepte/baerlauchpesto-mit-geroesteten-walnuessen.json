@@ -74,5 +74,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2321351370004756/Baerlauchpesto-mit-geroesteten-Walnuessen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/baerlauchpesto-mit-geroesteten-walnuessen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

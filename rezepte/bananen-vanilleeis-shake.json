@@ -67,5 +67,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/514971147440025/Bananen-Vanilleeis-Shake.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/bananen-vanilleeis-shake.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

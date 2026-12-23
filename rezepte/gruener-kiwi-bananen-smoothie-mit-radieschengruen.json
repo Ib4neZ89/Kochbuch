@@ -89,5 +89,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2301871367135390/Gruener-Kiwi-Bananen-Smoothie-mit-Radieschengruen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gruener-kiwi-bananen-smoothie-mit-radieschengruen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

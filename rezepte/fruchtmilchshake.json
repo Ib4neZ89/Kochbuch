@@ -68,5 +68,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2352661374049355/Fruchtmilchshake.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/fruchtmilchshake.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

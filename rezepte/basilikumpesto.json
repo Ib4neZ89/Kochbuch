@@ -97,5 +97,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2072361335015176/Basilikumpesto.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/basilikumpesto.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

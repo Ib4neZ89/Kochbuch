@@ -86,5 +86,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/232131094977348/Sauce-Hollandaise.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/sauce-hollandaise-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

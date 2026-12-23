@@ -98,5 +98,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/45131015253145/Zwiebelsauce.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/zwiebelsauce-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -92,5 +92,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/979531203503379/Weisse-Espresso-Panna-Cotta-mit-Himbeeren.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/weisse-espresso-panna-cotta-mit-himbeeren.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

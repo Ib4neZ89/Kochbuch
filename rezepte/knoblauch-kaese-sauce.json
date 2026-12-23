@@ -93,5 +93,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3700351558900551/Knoblauch-Kaese-Sauce.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/knoblauch-kaese-sauce.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

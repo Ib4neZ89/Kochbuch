@@ -130,5 +130,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1716851280413039/Einfacher-Zwiebelkuchen.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/einfacher-zwiebelkuchen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

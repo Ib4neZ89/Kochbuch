@@ -134,5 +134,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2636371414130583/Schwarzwaelder-Kirschtorte.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/schwarzwaelder-kirschtorte.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

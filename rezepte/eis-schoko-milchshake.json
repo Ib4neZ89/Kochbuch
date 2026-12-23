@@ -79,5 +79,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2902411442584951/Eis-Schoko-Milchshake.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/eis-schoko-milchshake.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

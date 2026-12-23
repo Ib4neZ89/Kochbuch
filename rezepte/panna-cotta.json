@@ -83,5 +83,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/589331158388576/Panna-cotta.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/panna-cotta.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

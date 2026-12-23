@@ -84,5 +84,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1034321208535798/Pfeffersosse-aus-buntem-Pfeffer.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/pfeffersosse-aus-buntem-pfeffer.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

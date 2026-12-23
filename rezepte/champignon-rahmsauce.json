@@ -143,5 +143,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3772071574607315/Champignon-Rahmsauce.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/champignon-rahmsauce.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

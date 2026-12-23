@@ -115,5 +115,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1589581266332508/Schafskaese-Zucchini-Quiche.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/schafskaese-zucchini-quiche.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -88,5 +88,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2440651384774733/Beste-Sahnesosse-der-Welt.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/beste-sahnesosse-der-welt.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

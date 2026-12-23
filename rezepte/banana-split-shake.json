@@ -74,5 +74,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2567611401888817/Banana-Split-Shake.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/banana-split-shake.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

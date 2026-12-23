@@ -110,5 +110,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/924291197795660/Blaubeertarte.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/blaubeertarte.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

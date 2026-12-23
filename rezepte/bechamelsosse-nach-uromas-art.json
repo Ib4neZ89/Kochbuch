@@ -90,5 +90,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2101321339096280/Bechamelsosse-nach-Uromas-Art.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/bechamelsosse-nach-uromas-art.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

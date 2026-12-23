@@ -77,5 +77,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/660071167826455/Johannisbeer-Vanille-Shake.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/johannisbeer-vanille-shake.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

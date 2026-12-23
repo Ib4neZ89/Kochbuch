@@ -73,5 +73,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/691621171704552/Sommer-Eis-Erdbeer-Shake.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/sommer-eis-erdbeer-shake.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

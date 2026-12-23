@@ -93,5 +93,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2517321394900816/Franzoesische-Brioche-beste-der-Welt.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/franzoesische-brioche-beste-der-welt.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

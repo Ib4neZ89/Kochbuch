@@ -80,5 +80,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/374111123199816/Kaesesosse.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/kaesesosse-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -91,5 +91,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1084201214225760/Schnelle-Pilzsauce.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/schnelle-pilzsauce.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

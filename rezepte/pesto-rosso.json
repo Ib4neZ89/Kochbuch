@@ -108,5 +108,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1924751313845153/Pesto-Rosso.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/pesto-rosso.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }

@@ -78,5 +78,11 @@
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1153081221555008/Der-perfekte-Milchreis-Grundrezept.html",
     "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/der-perfekte-milchreis-grundrezept.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
   }
 }
