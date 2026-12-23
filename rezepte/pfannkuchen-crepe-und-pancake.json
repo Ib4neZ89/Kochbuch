@@ -1,0 +1,153 @@
+{
+  "id": "pfannkuchen-crepe-und-pancake",
+  "titel": "Pfannkuchen, Crêpe und Pancake",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Pfannkuchen und Crêpes"
+  ],
+  "gericht": "Crêpes",
+  "favorit": 1,
+  "beschreibung": "Drei Teige in einem Rezept: dicke Pfannkuchen, dünne Crêpes und kleine Pancakes.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pfannkuchen",
+    "crêpes",
+    "vegetarisch",
+    "kinder"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Ei, Größe M"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 400,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 1,
+          "einheit": "Msp.",
+          "zutat": "Backpulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "zum Backen"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei, Größe M"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "zum Backen"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei, Größe M"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Backpulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "zum Backen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Pfannkuchen: Eier mit Zucker cremig schlagen, Milch einrühren, dann Salz, Mehl und Backpulver zu einem glatten Teig rühren und quellen lassen. In einer dünn geölten Pfanne je ein bis zwei Kellen Teig backen; wenden, wenn sich Bläschen zeigen (ergibt etwa acht).",
+    "Crêpes: Ei mit Zucker und Milch verquirlen, Salz und Mehl glatt einrühren und quellen lassen. Nur so viel Teig in die geölte Pfanne geben, dass der Boden bedeckt ist; nach etwa 30 Sekunden wenden und weitere 30 Sekunden backen (ergibt etwa sechs).",
+    "Pancakes: Eier mit Zucker cremig schlagen, Milch, Salz, Mehl und Backpulver einrühren; für extra Luftigkeit das Eiweiß steif schlagen und zuletzt unterheben. Kleine Kleckse bei mittlerer Hitze backen und wenden, sobald Bläschen entstehen (ergibt etwa zehn)."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Pfannkuchen und Crêpes): „Pfannkuchen, Crêpe und Pancake“, chefkoch.de/rezepte/2529831396465550. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 2056,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2529831396465550/Pfannkuchen-Crepe-und-Pancake.html",
+    "direktlink": true
+  }
+}

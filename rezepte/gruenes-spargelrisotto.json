@@ -1,0 +1,129 @@
+{
+  "id": "gruenes-spargelrisotto",
+  "titel": "Grünes Spargelrisotto",
+  "kapitel": "Vegetarisch",
+  "gruppe": [
+    "Risotto"
+  ],
+  "gericht": "Risotto",
+  "favorit": 2,
+  "beschreibung": "Risotto mit grünem Spargel, Tomate, Basilikum und Pecorino.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "risotto",
+    "spargel",
+    "vegetarisch",
+    "italienisch"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Risottoreis"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Schalotte",
+          "hinweis": "geschält"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Knoblauchzehe",
+          "hinweis": "geschält"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Olivenöl",
+          "hinweis": "kalt gepresst"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Weißwein, trockener"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 35,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Pecorino",
+          "hinweis": "oder anderer italienischer Hartkäse"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Spargel, grüner"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Balsamico, heller"
+        },
+        {
+          "menge": 10,
+          "einheit": "",
+          "zutat": "Basilikumblätter",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Fleischtomate",
+          "hinweis": "große; ca. 250 g"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Meersalz und Pfeffer",
+          "hinweis": "frisch gemahlen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Basilikumblätter",
+          "hinweis": "einige; kleine"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Schalotten sehr fein würfeln, Knoblauch hacken, Käse reiben, Brühe erhitzen. Spargelköpfe abschneiden und beiseitelegen, die Stangen schräg in Stücke und die Tomate in Würfel schneiden.",
+    "Schalotten und Knoblauch in 2 EL Olivenöl bei großer Hitze kurz anbraten, Reis zugeben und unter Rühren eine Minute rösten. Mit Wein ablöschen, verkochen lassen und leicht salzen. Auf mittlere Hitze schalten, Brühe angießen und etwa 20 Minuten offen köcheln; bei Bedarf Brühe oder Wasser nachgießen.",
+    "Spargelstücke in 1 EL Olivenöl mit Salz anbraten und bei kleiner Hitze etwa zehn Minuten im eigenen Saft dünsten. Etwas kalte Butter und die Köpfe zugeben und fünf Minuten weiterbraten.",
+    "Pfanne vom Herd nehmen, weißen Balsamico und Basilikumstreifen unterrühren, kräftig pfeffern, salzen und die Tomatenwürfel untermischen.",
+    "Butter und Pecorino in den weichen Reis rühren, bei Bedarf etwas Brühe zugeben, dann den Spargel locker untermischen. Mit Basilikum, Käsespänen und etwas Olivenöl servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Vegetarisch – Risotto): „Grünes Spargelrisotto“ von herzenswärmer, chefkoch.de/rezepte/3069681459501826. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 121,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3069681459501826/Gruenes-Spargelrisotto.html",
+    "direktlink": true
+  }
+}

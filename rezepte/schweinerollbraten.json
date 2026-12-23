@@ -1,0 +1,134 @@
+{
+  "id": "schweinerollbraten",
+  "titel": "Schweinerollbraten",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Schwein",
+    "Rollbraten"
+  ],
+  "gericht": "Rollbraten",
+  "favorit": 2,
+  "beschreibung": "Schweinerollbraten im eigenen Fett gegart, mit Honig-Weißwein-Glasur.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "braten",
+    "schwein"
+  ],
+  "allergene": [
+    "Gluten",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Rollbraten",
+          "hinweis": "vom Schwein"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Tomate"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Lorbeerblätter"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Wacholderbeere"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Koriander"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Honig"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Weißwein",
+          "hinweis": "herb"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 6,
+          "einheit": "Körner",
+          "zutat": "Pfeffer",
+          "hinweis": "grüner"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ofen auf 200 °C vorheizen und einen halben Liter Wasser in einen Bräter gießen.",
+    "Fleisch hineinlegen, Gemüse und Gewürze seitlich verteilen und 70 Minuten braten.",
+    "Braten wenden, Honig mit Weißwein dazugießen (oder den Honig aufstreichen für eine braune Kruste) und weitere 35 Minuten garen.",
+    "Ofen ausschalten und das Fleisch zehn Minuten ruhen lassen. Soße mit Mehl binden, Fleisch in Scheiben schneiden."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Schwein – Rollbraten): „Schweinerollbraten“ von Petzi113, chefkoch.de/rezepte/1109781217061711. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 74,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1109781217061711/Schweinerollbraten.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/schweinerollbraten.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

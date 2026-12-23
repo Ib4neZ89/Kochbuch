@@ -1,0 +1,134 @@
+{
+  "id": "einfacher-zwiebelkuchen",
+  "titel": "Einfacher Zwiebelkuchen",
+  "kapitel": "Teig- und Backwaren",
+  "gruppe": [
+    "Zwiebelkuchen"
+  ],
+  "gericht": "Zwiebelkuchen",
+  "favorit": 3,
+  "beschreibung": "Zwiebelkuchen vom Blech mit Speck, Eier-Sahne-Guss und Käse.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "zwiebelkuchen",
+    "herbst",
+    "party"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 450,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 220,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Butter, weiche"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Trockenhefe"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Zucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mehl für die Arbeitsfläche"
+        },
+        {
+          "menge": 800,
+          "einheit": "g",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Speck"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Käse, geriebener"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mehl, Hefe, Zucker und Salz mischen, kaltes Wasser und weiche Butter zugeben, zu einem Teig kneten und etwa 30 Minuten ruhen lassen.",
+    "Auf bemehlter Fläche blechgroß ausrollen, aufs Blech legen und die Ränder hochdrücken.",
+    "Eier mit der Sahne glatt rühren und würzen (Salz, Pfeffer, Muskat).",
+    "Zwiebeln in Streifen und Speck klein schneiden und in Butter und Öl Farbe nehmen lassen. Vom Herd nehmen, die Eiermasse unterrühren und abschmecken.",
+    "Auf dem Teig verteilen, mit Käse bestreuen und bei 200 °C Ober-/Unterhitze etwa 30 Minuten backen."
+  ],
+  "tipps": [
+    "Dazu Federweißer oder ein kühler Weißwein."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Teig- und Backwaren – Zwiebelkuchen): „Einfacher Zwiebelkuchen“ von chefkoch, chefkoch.de/rezepte/1716851280413039. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 580,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1716851280413039/Einfacher-Zwiebelkuchen.html",
+    "direktlink": true
+  }
+}

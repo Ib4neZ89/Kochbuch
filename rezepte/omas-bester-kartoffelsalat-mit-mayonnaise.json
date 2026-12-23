@@ -1,0 +1,141 @@
+{
+  "id": "omas-bester-kartoffelsalat-mit-mayonnaise",
+  "titel": "Omas bester Kartoffelsalat mit Mayonnaise",
+  "kapitel": "Salat",
+  "gruppe": [
+    "Kartoffelsalate"
+  ],
+  "gericht": "Kartoffelsalat",
+  "favorit": 4,
+  "beschreibung": "Omas Kartoffelsalat: erst mit Brühe-Essig mariniert, dann mit Eiern und guter Mayonnaise.",
+  "portionen": 8,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 40,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "salat",
+    "kartoffel",
+    "beilage",
+    "party"
+  ],
+  "allergene": [
+    "Ei",
+    "Senf"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "kg",
+          "zutat": "Kartoffeln, festkochende"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Essig",
+          "hinweis": "milder"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Senf"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Mayonnaise",
+          "hinweis": "möglichst selbst gemachte"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Ei",
+          "hinweis": "wachsweich gekochte"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fleischwurst",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Gewürzgurke",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Petersilie"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Tomate"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Gewürzgurke"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Pellkartoffeln am Vortag kochen, abgekühlt pellen und ganz abgedeckt kühl stellen.",
+    "Am nächsten Tag Eier wachsweich kochen und abkühlen lassen; nach Wunsch Gurken und Fleischwurst klein würfeln.",
+    "Kartoffeln in dünne Scheiben schneiden und mit sehr fein gehackten Zwiebeln mischen.",
+    "Brühe mit Essig, Senf, Salz, Pfeffer und Zucker aufkochen – nicht zu sauer –, etwas abkühlen lassen und über die Kartoffeln gießen. Kurz einziehen lassen, dann Eier und weitere Zutaten zugeben.",
+    "Gut durchziehen lassen und erst dann die Mayonnaise unterheben. Mit Ei, Tomate, Gurke und Petersilie garnieren."
+  ],
+  "tipps": [
+    "Je nach Kartoffelsorte wird unterschiedlich viel Brühe aufgesogen – erst weniger zugeben.",
+    "Eine gute, fette Mayonnaise ist entscheidend."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Salat – Kartoffelsalate): „Omas bester Kartoffelsalat mit Mayonnaise“ von Schwalbe, chefkoch.de/rezepte/372461122978521. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1344,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/372461122978521/Omas-bester-Kartoffelsalat-mit-Mayonnaise.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/omas-bester-kartoffelsalat-mit-mayonnaise.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

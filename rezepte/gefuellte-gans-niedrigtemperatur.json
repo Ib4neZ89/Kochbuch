@@ -1,0 +1,118 @@
+{
+  "id": "gefuellte-gans-niedrigtemperatur",
+  "titel": "Gefüllte Gans (Niedrigtemperatur)",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Geflügel",
+    "Gans und Ente",
+    "Gänsebraten"
+  ],
+  "gericht": "Gänsebraten",
+  "favorit": 4,
+  "beschreibung": "Ganze Gans mit Maronen-Apfel-Brot-Füllung, eine Stunde heiß angebraten und dann über Nacht bei 80 °C gegart.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 480,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "gans",
+    "niedrigtemperatur",
+    "festtag",
+    "weihnachten"
+  ],
+  "allergene": [
+    "Gluten",
+    "Sellerie"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Gans",
+          "hinweis": "ca. 5 kg"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stange",
+          "zutat": "Staudensellerie"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Apfel",
+          "hinweis": "säuerlich"
+        },
+        {
+          "menge": 6,
+          "einheit": "Scheibe",
+          "zutat": "Toastbrot"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Marone",
+          "hinweis": "fertig gegarte, vakuumierte"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Leber",
+          "hinweis": "Magen, Herz der Gans"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Innereien herausnehmen, säubern und fein hacken. Die Gans auswaschen und innen salzen.",
+    "Staudensellerie in feine Scheiben, Apfel und Toast in Würfel, Maronen grob und Zwiebel fein schneiden. Mit den Innereien mischen, kräftig mit Thymian, Salz und Pfeffer würzen und in die Gans füllen.",
+    "Öffnung mit Rouladennadeln und kreuzweise geschnürtem Garn schließen. Außen sparsam salzen.",
+    "Gans mit der Brust nach oben auf den Rost legen, die Fettpfanne darunter. Bei 220 °C Ober-/Unterhitze etwa eine Stunde braten, dann auf 80 °C herunterschalten und mindestens sieben Stunden weitergaren.",
+    "Ofen ausschalten und die Gans darin lassen. Vor dem Essen etwa 30 Minuten bei 180 °C aufwärmen. Die Füllung als Beilage reichen."
+  ],
+  "tipps": [
+    "Am besten mit einem Ofenthermometer prüfen, ob 80 °C wirklich erreicht werden.",
+    "Praktisch: abends in den Ofen, morgens abschalten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Geflügel – Gans und Ente – Gänsebraten): „Gefüllte Gans (Niedrigtemperatur)“ von matti, chefkoch.de/rezepte/968988529972. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 832,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/968988529972/Gefuellte-Gans-Niedrigtemperatur.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gefuellte-gans-niedrigtemperatur.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

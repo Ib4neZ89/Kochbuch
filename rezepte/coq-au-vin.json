@@ -1,0 +1,146 @@
+{
+  "id": "coq-au-vin",
+  "titel": "Coq au vin",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Coq au Vin"
+  ],
+  "gericht": "Coq au Vin",
+  "favorit": 1,
+  "beschreibung": "Coq au vin mit Hähnchenschenkeln, Cognac, Rotwein, Schalotten, Speck und Champignons.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 95,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "hähnchen",
+    "schmoren",
+    "französisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 8,
+          "einheit": "",
+          "zutat": "Hähnchenschenkel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Schalotte",
+          "hinweis": "oder kleine Zwiebeln"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Champignons",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Speck",
+          "hinweis": "durchwachsen"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Kräuter (Bouquet garni)",
+          "hinweis": "je 1 Lorbeerblatt, Zweig Thymian, Rosmarin"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Petersilie",
+          "hinweis": "glatte"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Butterschmalz"
+        },
+        {
+          "menge": 4,
+          "einheit": "cl",
+          "zutat": "Cognac"
+        },
+        {
+          "menge": 750,
+          "einheit": "ml",
+          "zutat": "Rotwein",
+          "hinweis": "kräftiger"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat",
+          "hinweis": "frisch geriebene"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Zucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Baguette"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mehl",
+          "hinweis": "etwas; zum Bestäuben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Schenkel salzen, pfeffern und dünn mehlieren. Schalotten schälen und Pilze putzen (beides ganz lassen), Speck in feine Streifen schneiden. Aus Lorbeer, Thymian, Rosmarin und Petersilienstielen ein Sträußchen binden; die Petersilienblätter aufheben.",
+    "Schalotten, Speck und Pilze in einem weiten Topf in 1 EL Butterschmalz etwa fünf Minuten braten und herausnehmen.",
+    "Im übrigen Butterschmalz die Schenkel rundum bräunen, mit Cognac ablöschen und aufkochen.",
+    "Rotwein und Kräutersträußchen zugeben, mit grob gehacktem Knoblauch, Salz, Pfeffer, Muskat und einer Prise Zucker würzen und zugedeckt etwa 1¼ Stunden sanft schmoren.",
+    "Fleisch und Kräuter herausnehmen, die Soße bei starker Hitze kräftig einkochen und abschmecken.",
+    "Schenkel zurücklegen, Schalotten, Speck und Pilze darauf verteilen und zugedeckt noch 20 Minuten garen. Mit gehackter Petersilie bestreuen."
+  ],
+  "tipps": [
+    "Dazu Weißbrot."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Geflügel – Hähnchen – Coq au Vin): „Coq au vin“ von sherbet_lemon, chefkoch.de/rezepte/62661022757799. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 374,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/62661022757799/Coq-au-vin.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/coq-au-vin.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

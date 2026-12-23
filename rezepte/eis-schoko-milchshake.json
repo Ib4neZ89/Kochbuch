@@ -1,0 +1,83 @@
+{
+  "id": "eis-schoko-milchshake",
+  "titel": "Eis-Schoko-Milchshake",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Eisshakes"
+  ],
+  "gericht": "Eisshake",
+  "favorit": 2,
+  "beschreibung": "Kalter Kakao mit einer Kugel Eis, Sahnehaube und Zimtzucker.",
+  "portionen": 2,
+  "einheitPortion": "Gläser",
+  "zeiten": {
+    "vorbereitung": 3,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "shake",
+    "eis",
+    "schokolade"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Milch",
+          "hinweis": "kalt"
+        },
+        {
+          "menge": 4,
+          "einheit": "TL",
+          "zutat": "Kakao",
+          "hinweis": "gesüßt; gehäuft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zimt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Vanilleeis",
+          "hinweis": "oder Schokoladeneis"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Sahne",
+          "hinweis": "geschlagen; gehäuft"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kalte Milch mit dem Kakaopulver verrühren und auf zwei Gläser verteilen.",
+    "Jeweils einen Löffel Eis hineingeben, einen Löffel geschlagene Sahne daraufsetzen und mit Zimt und Zucker bestreuen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Eisshakes): „Eis-Schoko-Milchshake“, chefkoch.de/rezepte/2902411442584951. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 11,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2902411442584951/Eis-Schoko-Milchshake.html",
+    "direktlink": true
+  }
+}

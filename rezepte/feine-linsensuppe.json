@@ -1,0 +1,113 @@
+{
+  "id": "feine-linsensuppe",
+  "titel": "Feine Linsensuppe",
+  "kapitel": "Eintöpfe",
+  "gruppe": [
+    "Linseneintopf"
+  ],
+  "gericht": "Linseneintopf",
+  "favorit": 3,
+  "beschreibung": "Feine Linsensuppe mit Champagnerlinsen, winzigen Gemüsewürfeln und Balsamico – leicht für den Wochenstart.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 50,
+    "garen": 35,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "linsen",
+    "leicht"
+  ],
+  "allergene": [
+    "Milch",
+    "Sellerie",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Knollensellerie"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Lauch"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Kartoffel",
+          "hinweis": "festkochend oder vorwiegend festkochend"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Linsen",
+          "hinweis": "braune Champagnerlinsen"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Rinderbrühe"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Balsamico",
+          "hinweis": "bianco"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Petersilie",
+          "hinweis": "glatte oder Schnittlauch"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Möhre, Sellerie und Lauch sehr fein würfeln, Kartoffeln in höchstens 5 mm große Würfel schneiden.",
+    "Linsen waschen und in der Gemüsebrühe 30 Minuten köcheln.",
+    "In einem zweiten Topf Butter schmelzen, Gemüse und Kartoffeln kurz anschwitzen, mit Rinderbrühe ablöschen und fünf Minuten köcheln.",
+    "Linsen untermischen, mit Essig abschmecken und mit Petersilie oder Schnittlauch bestreuen."
+  ],
+  "varianten": [
+    "Deftiger mit gewürfeltem Bauchspeck oder Mettenden."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Eintöpfe – Linseneintopf): „Feine Linsensuppe“ von schrat, chefkoch.de/rezepte/386231125240691. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1046,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/386231125240691/Feine-Linsensuppe.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/feine-linsensuppe.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

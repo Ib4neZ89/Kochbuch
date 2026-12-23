@@ -1,0 +1,82 @@
+{
+  "id": "erdbeer-bananen-smoothie-mit-haferflocken-und-joghurt",
+  "titel": "Erdbeer-Bananen-Smoothie mit Haferflocken und Joghurt",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Obst-Smoothies"
+  ],
+  "gericht": "Obst-Smoothie",
+  "favorit": 2,
+  "beschreibung": "Sättigender Smoothie mit Erdbeeren, Banane, Haferflocken und Joghurt.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "smoothie",
+    "erdbeeren",
+    "frühstück"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Erdbeeren"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Banane"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Haferflocken",
+          "hinweis": "fein"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Naturjoghurt",
+          "hinweis": "fettarm"
+        },
+        {
+          "menge": 50,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Honig"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Banane klein schneiden und mit den Erdbeeren im Mixer pürieren.",
+    "Haferflocken, Joghurt und Milch zugeben, den Honig einrühren und gut durchmixen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Obst-Smoothies): „Erdbeer-Bananen-Smoothie mit Haferflocken und Joghurt“ von hatecake, chefkoch.de/rezepte/2608681409825936. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 76,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2608681409825936/Erdbeer-Bananen-Smoothie-mit-Haferflocken-und-Joghurt.html",
+    "direktlink": true
+  }
+}

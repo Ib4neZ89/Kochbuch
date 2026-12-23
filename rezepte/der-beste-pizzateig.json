@@ -124,5 +124,7 @@
   },
   "gruppe": [
     "Teige"
-  ]
+  ],
+  "favorit": 2,
+  "gericht": "Pizzateig"
 }

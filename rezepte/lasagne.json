@@ -178,5 +178,7 @@
   },
   "gruppe": [
     "Lasagne"
-  ]
+  ],
+  "favorit": 2,
+  "gericht": "Lasagne"
 }

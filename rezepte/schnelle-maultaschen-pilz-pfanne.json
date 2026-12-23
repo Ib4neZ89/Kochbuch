@@ -1,0 +1,98 @@
+{
+  "id": "schnelle-maultaschen-pilz-pfanne",
+  "titel": "Schnelle Maultaschen-Pilz-Pfanne",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Pilzpfannen"
+  ],
+  "gericht": "Pilzpfanne",
+  "favorit": 1,
+  "beschreibung": "Gemüse-Maultaschen in Streifen, in Champignon-Weißwein-Sahnesoße erhitzt.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pfanne",
+    "pilze",
+    "maultaschen",
+    "schnell",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "Pck.",
+          "zutat": "Gemüsemaultaschen",
+          "hinweis": "à 360 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 350,
+          "einheit": "g",
+          "zutat": "Champignons"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Weißwein, trockener"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 4,
+          "einheit": "Stiel",
+          "zutat": "Petersilie"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "zutat": "Schnittlauch"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebel fein würfeln, Champignons vierteln. Zwiebel in Öl etwa drei Minuten dünsten, Pilze zugeben und weitere sechs bis acht Minuten garen.",
+    "Wein und Sahne angießen, etwas einkochen und würzen.",
+    "Petersilie hacken, Schnittlauch in Röllchen schneiden.",
+    "Maultaschen in etwa 0,5 cm breite Streifen schneiden und 10–12 Minuten in der Soße erhitzen. Mit den Kräutern bestreuen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Pilzpfannen): „Schnelle Maultaschen-Pilz-Pfanne“ von buerger, chefkoch.de/rezepte/3496881521019123. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 127,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3496881521019123/Schnelle-Maultaschen-Pilz-Pfanne.html",
+    "direktlink": true
+  }
+}

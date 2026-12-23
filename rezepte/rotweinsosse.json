@@ -1,0 +1,103 @@
+{
+  "id": "rotweinsosse",
+  "titel": "Rotweinsoße",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Rotweinsoße"
+  ],
+  "gericht": "Rotweinsoße",
+  "favorit": 1,
+  "beschreibung": "Rotweinsoße mit karamellisierten Schalotten, Rosmarin und Balsamico – ideal auf Vorrat.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "soße",
+    "rotwein"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Schalotte"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Honig"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Rosmarin"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Rotwein",
+          "hinweis": "kräftig"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Aceto Balsamico"
+        },
+        {
+          "menge": 300,
+          "einheit": "ml",
+          "zutat": "Fleischbrühe",
+          "hinweis": "kräftige für Rind und Wild oder Hühnerbrühe für Ente"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butter",
+          "hinweis": "eiskalte oder dunkler Saucenbinder"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Schalotten fein hacken. Butter mit Honig karamellisieren und die Schalotten mit Rosmarin darin glasig dünsten.",
+    "Mit Rotwein und Balsamico ablöschen, Brühe angießen und offen auf ein Drittel einkochen.",
+    "Mit Salz, Pfeffer und Zucker abschmecken und mit eiskalter Butter oder Soßenbinder binden."
+  ],
+  "tipps": [
+    "Ungebunden lässt sie sich gut einfrieren – eine gute Verwertung für Rotweinreste."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Rotweinsoße): „Rotweinsoße“ von Hobbykochen, chefkoch.de/rezepte/1963571319207969. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 280,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1963571319207969/Rotweinsosse.html",
+    "direktlink": true
+  }
+}

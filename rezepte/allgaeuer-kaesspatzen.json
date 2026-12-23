@@ -1,0 +1,111 @@
+{
+  "id": "allgaeuer-kaesspatzen",
+  "titel": "Allgäuer Kässpatzen",
+  "kapitel": "Pasta",
+  "gruppe": [
+    "Käsespätzle"
+  ],
+  "gericht": "Käsespätzle",
+  "favorit": 1,
+  "beschreibung": "Allgäuer Kässpatzen mit dreierlei Käse, schichtweise im Ofen warm gehalten, mit gebräunten Zwiebeln.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 50,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "spätzle",
+    "käse",
+    "schwäbisch",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Mehl",
+          "hinweis": "am besten Spätzlemehl, muss aber nicht"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Mineralwasser"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Emmentaler",
+          "hinweis": "Allgäuer"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Bergkäse"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Romadur",
+          "hinweis": "oder Weißlacker, evtl. mehr"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butter"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebeln in dünne Halbringe schneiden und in reichlich Butter bei mittlerer Hitze bräunen.",
+    "Mehl sieben, mit Eiern, Mineralwasser und Salz zu einem zähen Teig schlagen (von Hand oder mit dem Rührgerät), bis er Blasen wirft und schwer vom Löffel reißt; kurz ruhen lassen.",
+    "Ofen mit einer Auflaufform auf etwa 80 °C vorwärmen. Einen großen Topf Salzwasser zum Simmern bringen. Alle Käsesorten reiben und mischen.",
+    "Teig portionsweise ins Wasser hobeln. Steigen die Spätzle auf, noch etwa 30 Sekunden ziehen lassen, abschöpfen und in die Form geben; jeweils eine Lage Käse darüberstreuen. Wiederholen, bis der Teig verbraucht ist.",
+    "Mit den Zwiebeln belegt servieren."
+  ],
+  "tipps": [
+    "Dazu grüner Salat mit Vinaigrette."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pasta – Käsespätzle): „Allgäuer Kässpatzen“ von fabsl, chefkoch.de/rezepte/1279831233330574. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 322,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1279831233330574/Allgaeuer-Kaesspatzen.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/allgaeuer-kaesspatzen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "einfacher-spinat-smoothie",
+  "titel": "Einfacher Spinat-Smoothie",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Grüne Smoothies"
+  ],
+  "gericht": "Grüner Smoothie",
+  "favorit": 4,
+  "beschreibung": "Einfacher grüner Smoothie aus frischem Spinat, Orangensaft, Banane und Mandelmus.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "smoothie",
+    "grün",
+    "vegan"
+  ],
+  "allergene": [
+    "Schalenfrüchte"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Blattspinat",
+          "hinweis": "frischer"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Orangensaft",
+          "hinweis": "frisch gepresst"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Banane",
+          "hinweis": "reif"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Mandelmus"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Spinat waschen, Banane schälen.",
+    "Alle Zutaten im Mixer pürieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Grüne Smoothies): „Einfacher Spinat-Smoothie“ von anna_18, chefkoch.de/rezepte/2536801397398573. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 76,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2536801397398573/Einfacher-Spinat-Smoothie.html",
+    "direktlink": true
+  }
+}

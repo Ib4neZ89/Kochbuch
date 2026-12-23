@@ -1,0 +1,92 @@
+{
+  "id": "uromas-hefezopf",
+  "titel": "Uromas Hefezopf",
+  "kapitel": "Teig- und Backwaren",
+  "gericht": "Hefezopf",
+  "favorit": 1,
+  "beschreibung": "Uromas süßer Hefezopf mit Milch, Butter und Eiern – klassisch geflochten.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hefezopf",
+    "backen",
+    "ostern",
+    "frühstück"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 750,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Würfel",
+          "zutat": "Frischhefe"
+        },
+        {
+          "menge": 375,
+          "einheit": "ml",
+          "zutat": "Milch, lauwarme"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Milch, lauwarme",
+          "hinweis": "zum Bestreichen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mehl in eine Schüssel sieben. Hefe in 3–4 EL lauwarmer Milch mit 1 TL Zucker auflösen, in eine Mulde im Mehl geben, mit etwas Mehl verrühren und abgedeckt etwa 15 Minuten gehen lassen.",
+    "Den Vorteig mit Mehl bedecken, die übrigen Zutaten zugeben und etwa fünf Minuten auf höchster Stufe kneten. Zugedeckt gehen lassen, bis sich der Teig verdoppelt hat (etwa 45 Minuten).",
+    "Kurz durchkneten, in drei Stränge teilen, einen Zopf flechten und mit lauwarmer Milch bestreichen.",
+    "Im vorgeheizten Ofen bei 200 °C Ober-/Unterhitze 20–30 Minuten backen."
+  ],
+  "varianten": [
+    "Mit zwei Päckchen Trockenhefe statt Frischhefe; dann entfällt der Vorteig."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Teig- und Backwaren): „Uromas Hefezopf“ von Denisemama, chefkoch.de/rezepte/699761172511152. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 831,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/699761172511152/Uromas-Hefezopf.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "flammkuchen-mit-ziegenkaese-rosmarin-und-honig",
+  "titel": "Flammkuchen mit Ziegenkäse, Rosmarin und Honig",
+  "kapitel": "Pizza",
+  "gruppe": [
+    "Flammkuchen"
+  ],
+  "gericht": "Flammkuchen",
+  "favorit": 1,
+  "beschreibung": "Dünner Flammkuchen mit Crème double, Zwiebeln, Ziegenkäse und Rosmarin, mit Honig beträufelt.",
+  "portionen": 1,
+  "einheitPortion": "Portion",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "flammkuchen",
+    "ziegenkäse",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett für das Blech"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Crème double",
+          "hinweis": "oder Crème fraîche"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Ziegenweichkäse"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Rosmarin",
+          "hinweis": "frischer, fein gehackt"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Honig, flüssiger"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Aus Mehl, Öl, Wasser und Salz einen glatten Teig kneten, der nicht mehr klebt, und dünn auf einem gefetteten Blech ausrollen.",
+    "Crème double leicht salzen und aufstreichen. Zwiebeln in sehr dünnen Ringen und Ziegenkäse in Scheiben darauf verteilen und mit Rosmarin bestreuen.",
+    "Im 250 °C heißen Ofen backen, bis nach 15–20 Minuten der Rand Farbe hat und der Käse zerläuft.",
+    "Den Honig in dünnem Strahl darübergeben oder dazu reichen und sofort servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pizza – Flammkuchen): „Flammkuchen mit Ziegenkäse, Rosmarin und Honig“ von karin67, chefkoch.de/rezepte/1248831229862746. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 988,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1248831229862746/Flammkuchen-mit-Ziegenkaese-Rosmarin-und-Honig.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/flammkuchen-mit-ziegenkaese-rosmarin-und-honig.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

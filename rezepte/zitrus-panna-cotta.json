@@ -1,0 +1,108 @@
+{
+  "id": "zitrus-panna-cotta",
+  "titel": "Zitrus - Panna Cotta",
+  "kapitel": "Desserts",
+  "gruppe": [
+    "Panna cotta"
+  ],
+  "gericht": "Panna cotta",
+  "favorit": 3,
+  "beschreibung": "Zitrus-Panna-cotta mit Orangen-, Zitronen- und Limettenschale und Schmand.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "dessert",
+    "panna cotta",
+    "zitrus"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Milch",
+          "hinweis": "3,5 %"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Orange",
+          "hinweis": "Bio, die Schale"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zitrone",
+          "hinweis": "Bio, die Schale"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Limette",
+          "hinweis": "Bio, die Schale"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Zucker",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 3,
+          "einheit": "Blatt",
+          "zutat": "Gelatine"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Schmand"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Orange",
+          "hinweis": "Filets"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Minze",
+          "hinweis": "frische"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Sahne und Milch mit Zucker und den Zesten aufkochen. Gelatine einweichen.",
+    "Vom Herd ziehen, kurz warten, die ausgedrückte Gelatine einrühren und nach Wunsch durch ein feines Sieb gießen.",
+    "Schmand mit dem Schneebesen unterrühren, in Gläser oder Förmchen füllen und etwa drei Stunden kühlen.",
+    "Nach Wunsch mit Orangenfilets und Minze garnieren."
+  ],
+  "varianten": [
+    "Mit Agar-Agar statt Gelatine; dann nach Packungsangabe mit Sahne und Milch ausreichend lange kochen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Desserts – Panna cotta): „Zitrus - Panna Cotta“ von Merceile, chefkoch.de/rezepte/1730091282121837. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 166,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1730091282121837/Zitrus-Panna-Cotta.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "id": "richtig-rheinischer-sauerbraten",
+  "titel": "Richtig rheinischer Sauerbraten",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Rind",
+    "Sauerbraten"
+  ],
+  "gericht": "Sauerbraten vom Rind",
+  "favorit": 1,
+  "beschreibung": "Rheinischer Sauerbraten nach langer Beize in Rotwein und Himbeeressig, Soße mit Printen und Sultaninen.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 140,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "braten",
+    "rind",
+    "schmoren",
+    "festtag",
+    "rheinisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Rinderbraten"
+        },
+        {
+          "menge": 0.75,
+          "einheit": "Liter",
+          "zutat": "Rotwein",
+          "hinweis": "kräftiger"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Himbeeressig",
+          "hinweis": "am besten selber hergestellt"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "grob zerkleinert"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Möhre",
+          "hinweis": "grob zerkleinert"
+        },
+        {
+          "menge": 10,
+          "einheit": "",
+          "zutat": "Wacholderbeere"
+        },
+        {
+          "menge": 5,
+          "einheit": "Körner",
+          "zutat": "Piment"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Gewürznelke"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Lorbeerblätter"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 7,
+          "einheit": "",
+          "zutat": "Kräuter-Printen",
+          "hinweis": "ca. 140 g"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Rübensirup"
+        },
+        {
+          "menge": 6,
+          "einheit": "EL",
+          "zutat": "Sultaninen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Fett",
+          "hinweis": "neutrales, zum Braten"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mehl",
+          "hinweis": "evtl."
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zuckercouleur",
+          "hinweis": "evtl."
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Rotwein, Essig, Gemüse und Gewürze der Beize aufkochen, kurz sieden lassen und ganz auskühlen lassen. Den Braten darin vollständig untertauchen, gut abdecken und im Kühlschrank drei Wochen ruhen lassen.",
+    "Fleisch herausheben, die Beize durch ein Sieb abgießen und aufheben.",
+    "Den Braten trocken tupfen und in heißem Fett rundum dunkel anbraten. Gehackte Zwiebeln zugeben, salzen, pfeffern und Farbe nehmen lassen. Zerbröselte Printen, die Hälfte der Sultaninen und den Rübensirup dazugeben und kurz mitbraten.",
+    "Mit gut der Hälfte der Beize aufgießen und zugedeckt rund zwei Stunden schmoren, dabei nach und nach die übrige Beize nachgießen. Nach der langen Beize wird das Fleisch oft früher weich – rechtzeitig prüfen.",
+    "Den Braten warm stellen, die Soße pürieren und nur bei Bedarf mit angerührtem Mehl binden. Restliche Sultaninen zugeben, 15 Minuten leise köcheln, abschmecken; für eine dunklere Farbe etwas Zuckercouleur einrühren.",
+    "Fleisch in Scheiben schneiden und mit der Soße anrichten."
+  ],
+  "tipps": [
+    "Klassisch mit Rotkohl und Klößen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Rind – Sauerbraten): „Richtig rheinischer Sauerbraten“ von lametti, chefkoch.de/rezepte/937641199437984. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 577,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/937641199437984/Richtig-rheinischer-Sauerbraten.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/richtig-rheinischer-sauerbraten.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

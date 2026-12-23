@@ -1,0 +1,82 @@
+{
+  "id": "gruener-smoothie",
+  "titel": "Grüner Smoothie",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Grüne Smoothies"
+  ],
+  "gericht": "Grüner Smoothie",
+  "favorit": 1,
+  "beschreibung": "Grüner Smoothie aus Mangold oder Spinat, Banane, Apfel und etwas Kokosöl.",
+  "portionen": 2,
+  "einheitPortion": "Gläser",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "smoothie",
+    "grün",
+    "vegan"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Banane"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Apfel",
+          "hinweis": "oder Mango"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Mangold",
+          "hinweis": "oder Blattspinat"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Kokosöl"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Apfelsaft"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Alle Zutaten in den Mixer geben.",
+    "Bis zur gewünschten Konsistenz mixen; Saft und Wasser nach Geschmack anpassen."
+  ],
+  "tipps": [
+    "Das Obst ist frei wählbar; ein gutes Fett wie Kokosöl gehört dazu."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Grüne Smoothies): „Grüner Smoothie“ von Lim8, chefkoch.de/rezepte/1911801311601221. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 159,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1911801311601221/Gruener-Smoothie.html",
+    "direktlink": true
+  }
+}

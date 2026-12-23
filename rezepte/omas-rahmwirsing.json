@@ -1,0 +1,109 @@
+{
+  "id": "omas-rahmwirsing",
+  "titel": "Omas Rahmwirsing",
+  "kapitel": "Vegetarisch",
+  "gericht": "Rahmwirsing",
+  "favorit": 1,
+  "beschreibung": "Omas Rahmwirsing mit Speck und Zwiebel, in Brühe gedämpft und mit Sahne verfeinert.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "gemüse",
+    "wirsing",
+    "beilage"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "gehackt"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Stück Speck",
+          "hinweis": "fetter, ca. 100 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Wirsing",
+          "hinweis": "geputzt, feingehackt"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Fleischbrühe",
+          "hinweis": "heiß"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Natron"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 75,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Prisen Muskat"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebel, fein geschnittenen Speck und Butter bei mittlerer Hitze leicht bräunen.",
+    "Gehackten Wirsing zugeben, mit heißer Brühe auffüllen und bei mäßiger Hitze weich dämpfen; eine Prise Natron macht ihn bekömmlicher.",
+    "Mehl mit Milch glatt rühren, einrühren und kurz aufkochen. Mit Salz, Pfeffer und Muskat würzen.",
+    "Vom Herd nehmen und die Sahne unterziehen."
+  ],
+  "tipps": [
+    "Mit Speck und Fleischbrühe nicht vegetarisch – vegetarisch ohne Speck und mit Gemüsebrühe.",
+    "Dazu Salzkartoffeln und grobe Bratwurst."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Vegetarisch): „Omas Rahmwirsing“ von schmausimausi, chefkoch.de/rezepte/527741149248335. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 310,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/527741149248335/Omas-Rahmwirsing.html",
+    "direktlink": true
+  }
+}

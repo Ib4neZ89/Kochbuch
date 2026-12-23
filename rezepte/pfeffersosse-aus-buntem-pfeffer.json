@@ -1,0 +1,88 @@
+{
+  "id": "pfeffersosse-aus-buntem-pfeffer",
+  "titel": "Pfeffersoße aus buntem Pfeffer",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Pfeffersoße"
+  ],
+  "gericht": "Pfeffersoße",
+  "favorit": 2,
+  "beschreibung": "Leichte Pfeffersoße aus buntem Pfeffer, Rinderbrühe, Schalotte und Majoran.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "soße",
+    "pfeffer"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 0.25,
+          "einheit": "Liter",
+          "zutat": "Rinderbrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Schalotte"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Pfeffer",
+          "hinweis": "Körner, bunte"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Majoran"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kochsahne",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mehl",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Pfefferkörner im Mörser grob zerstoßen. Schalotte in feine Ringe schneiden und in Öl glasig dünsten, Mehl anschwitzen.",
+    "Mit Brühe ablöschen und kurz aufkochen. Kochsahne nach Geschmack, Pfeffer und Majoran zugeben und noch einmal aufkochen."
+  ],
+  "tipps": [
+    "Die Schärfe über die Pfeffermenge steuern."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Pfeffersoße): „Pfeffersoße aus buntem Pfeffer“ von schleckigekatze, chefkoch.de/rezepte/1034321208535798. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.3,
+    "stimmen": 39,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1034321208535798/Pfeffersosse-aus-buntem-Pfeffer.html",
+    "direktlink": true
+  }
+}

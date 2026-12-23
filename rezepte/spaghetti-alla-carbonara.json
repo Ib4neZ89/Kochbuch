@@ -1,0 +1,96 @@
+{
+  "id": "spaghetti-alla-carbonara",
+  "titel": "Spaghetti alla carbonara",
+  "kapitel": "Pasta",
+  "gruppe": [
+    "Spaghetti Carbonara"
+  ],
+  "gericht": "Spaghetti Carbonara",
+  "favorit": 1,
+  "beschreibung": "Römische Carbonara mit Guanciale, Eigelb und Pecorino oder Parmesan – ganz ohne Sahne.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pasta",
+    "italienisch",
+    "schnell"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Spaghettini"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Guanciale",
+          "hinweis": "oder Pancetta"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Parmesan, frisch geriebener",
+          "hinweis": "oder Pecorino, oder halb und halb"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Eigelb",
+          "hinweis": "große"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "schwarzer, frisch gemahlen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Nudelwasser aufsetzen. Eigelbe verquirlen, leicht salzen und kräftig pfeffern.",
+    "Käse reiben, etwas zum Bestreuen beiseitelegen und den Rest mit den Eigelben zu einer dicken Creme rühren. Speck in kurze, dünne Streifen schneiden. Wasser salzen und die Pasta kochen.",
+    "Olivenöl in einer großen Pfanne erhitzen, angedrückten Knoblauch und Speck darin braten (nicht zu knusprig), den Knoblauch dann entfernen.",
+    "Etwas Kochwasser abnehmen, Nudeln abgießen (nicht abschrecken) und sofort mit dem Speck und einem Schluck Kochwasser mischen. Pfanne vom Herd ziehen, die Ei-Käse-Creme zugeben und rasch unterheben.",
+    "Sofort auf warmen Tellern mit Pfeffer und dem restlichen Käse servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pasta – Spaghetti Carbonara): „Spaghetti alla carbonara“ von snoopy34, chefkoch.de/rezepte/2341781372709532. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 838,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2341781372709532/Spaghetti-alla-carbonara.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/spaghetti-alla-carbonara.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

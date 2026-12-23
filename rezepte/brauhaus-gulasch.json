@@ -1,0 +1,130 @@
+{
+  "id": "brauhaus-gulasch",
+  "titel": "Brauhaus-Gulasch",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Schwein"
+  ],
+  "gericht": "Gulasch",
+  "favorit": 1,
+  "beschreibung": "Brauhaus-Gulasch vom Schwein mit Bier, geriebener Karotte, Senf und einem Löffel Crème fraîche.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 80,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "gulasch",
+    "schwein",
+    "bier"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Senf"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Butterschmalz"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Schweinegulasch",
+          "hinweis": "Schulter oder Nacken"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Paprikapulver, edelsüßes"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große; gehackt"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe",
+          "hinweis": "gepresst"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Karotte",
+          "hinweis": "gerieben"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Senf"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Bier",
+          "hinweis": "Sorte nach Wunsch"
+        },
+        {
+          "menge": 600,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Saucenbinder",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Butterschmalz in einem weiten Topf erhitzen, das Fleisch scharf anbraten und mit Salz, Pfeffer und Paprika würzen.",
+    "Hat es Farbe und ist die Flüssigkeit verkocht, Zwiebel, Knoblauch, geriebene Karotte, Senf und Tomatenmark kurz mitbraten.",
+    "Mit Bier ablöschen und etwas einkochen lassen, dann mit der Brühe auffüllen und zugedeckt etwa eine Stunde köcheln (im Schnellkochtopf rund 35 Minuten).",
+    "Kurz vor Schluss die Crème fraîche einrühren, nach Bedarf binden und abschmecken."
+  ],
+  "tipps": [
+    "Dazu Spätzle, Reis, Kartoffelbrei oder Salzkartoffeln."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Schwein): „Brauhaus-Gulasch“ von aasoeckchen, chefkoch.de/rezepte/1113761217428134. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 2869,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1113761217428134/Brauhaus-Gulasch.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/brauhaus-gulasch.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "franzoesische-brioche-beste-der-welt",
+  "titel": "Französische Brioche, beste der Welt",
+  "kapitel": "Teig- und Backwaren",
+  "gericht": "Brioche",
+  "favorit": 1,
+  "beschreibung": "Weiche französische Brioche mit Hagelzucker – das Geheimnis ist langes Kneten.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 35,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "brioche",
+    "backen",
+    "frühstück",
+    "französisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 60,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 60,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 225,
+          "einheit": "ml",
+          "zutat": "Milch, lauwarme"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Trockenhefe"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Eigelb"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Hagelzucker"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mehl, Zucker und Trockenhefe mischen. Bei laufender Küchenmaschine (Knethaken, mittlere Stufe) lauwarme Milch, Ei, Butterstückchen und Salz zugeben und volle 20 Minuten kneten.",
+    "Eine Stunde warm gehen lassen und noch einmal drei Minuten kneten.",
+    "In eine Brioche- oder Kastenform füllen (oder zu einem kleinen Zopf flechten) und eine weitere Stunde gehen lassen. Mit Eigelb bestreichen und mit Hagelzucker bestreuen.",
+    "Bei 150 °C Ober-/Unterhitze auf mittlerer Schiene 35–40 Minuten backen."
+  ],
+  "tipps": [
+    "Der Teig ist sehr weich – von Hand kaum zu kneten.",
+    "Am besten mit Butter und Marmelade."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Teig- und Backwaren): „Französische Brioche, beste der Welt“, chefkoch.de/rezepte/2517321394900816. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 374,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2517321394900816/Franzoesische-Brioche-beste-der-Welt.html",
+    "direktlink": true
+  }
+}

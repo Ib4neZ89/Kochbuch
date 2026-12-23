@@ -1,0 +1,116 @@
+{
+  "id": "quiche-mit-spinat-feta-tomaten-und-pinienkernen",
+  "titel": "Quiche mit Spinat, Feta, Tomaten und Pinienkernen",
+  "kapitel": "Teig- und Backwaren",
+  "gruppe": [
+    "Quiche"
+  ],
+  "gericht": "Quiche",
+  "favorit": 2,
+  "beschreibung": "Blätterteig-Quiche mit Spinat, Feta, Pinienkernen und Cocktailtomaten.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 45,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "quiche",
+    "spinat",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 275,
+          "einheit": "g",
+          "zutat": "Blätterteig",
+          "hinweis": "TK"
+        },
+        {
+          "menge": 450,
+          "einheit": "g",
+          "zutat": "Spinat",
+          "hinweis": "TK"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "kleine; gehackte"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Pinienkerne"
+        },
+        {
+          "menge": 10,
+          "einheit": "",
+          "zutat": "Cocktailtomaten"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Gouda",
+          "hinweis": "etwas; geriebener"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskatnuss, frisch geriebene",
+          "hinweis": "wenig"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Feta-Käse"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butter für die Form"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Eine gebutterte 28er-Quicheform mit Blätterteig auslegen, einstechen und kalt stellen. Ofen auf 180 °C Ober-/Unterhitze vorheizen.",
+    "Pinienkerne in etwas Olivenöl leicht rösten und beiseitelegen. Zwiebel glasig dünsten, Spinat zugeben, Knoblauch dazupressen und bei kleiner Hitze auftauen lassen, bis das Wasser verdampft ist. Kräftig mit Salz, Pfeffer und Muskat würzen.",
+    "Feta würfeln und mit verquirlten Eiern (nach Wunsch etwas Sahne), Reibekäse und Pinienkernen mischen.",
+    "Spinat in die Form geben, die Eiermasse darauf verstreichen und halbierte Tomaten hineindrücken.",
+    "Auf mittlerer Schiene etwa 45 Minuten backen; zum Schluss kurz Umluft zuschalten für mehr Farbe."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Teig- und Backwaren – Quiche): „Quiche mit Spinat, Feta, Tomaten und Pinienkernen“ von shelly_we, chefkoch.de/rezepte/2801401432239694. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 678,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2801401432239694/Quiche-mit-Spinat-Feta-Tomaten-und-Pinienkernen.html",
+    "direktlink": true
+  }
+}

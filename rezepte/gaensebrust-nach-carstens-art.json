@@ -1,0 +1,104 @@
+{
+  "id": "gaensebrust-nach-carstens-art",
+  "titel": "Gänsebrust nach Carstens Art",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Geflügel",
+    "Gans und Ente",
+    "Gänsebraten"
+  ],
+  "gericht": "Gänsebraten",
+  "favorit": 3,
+  "beschreibung": "Gänsebrüste fünf Stunden bei 120 °C, erst auf Salzwasser, dann auf Äpfeln und Gemüse gegart – mit knuspriger Haut.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 300,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "gans",
+    "niedrigtemperatur",
+    "festtag"
+  ],
+  "allergene": [
+    "Gluten"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Gänsebrüste"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Äpfel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Karotte"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "zutat": "Beifuß",
+          "hinweis": "getrocknet"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Rosmarin",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Stärkemehl",
+          "hinweis": "evtl."
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ofen auf 120 °C Ober-/Unterhitze vorheizen. Gänsebrüste trocken tupfen und mit Salz, Pfeffer und Rosmarin einreiben.",
+    "In einer Form so viel Salzwasser angießen, dass die Brüste mit der Haut nach unten knapp zur Hälfte darin liegen. Beifuß darüberzupfen und 1½ Stunden garen.",
+    "Fett abschöpfen, halbierte Zwiebel, Apfelviertel und grob geschnittene Karotte ins Wasser geben (bei Bedarf auffüllen) und die Brüste mit der Haut nach oben daraufsetzen, sodass sie nicht mehr im Wasser liegen.",
+    "Weitere 3½ Stunden garen und etwa alle 30 Minuten die Haut mit Salzwasser bestreichen; gegen Ende bei Bedarf mit dem Grill nachbräunen.",
+    "Fleisch auslösen und abgedeckt im ausgeschalteten Ofen warm halten. Bratensaft entfetten, mit einigen Apfelstücken pürieren, abschmecken und nach Wunsch mit Stärke binden."
+  ],
+  "tipps": [
+    "Dazu Klöße und Apfelrotkohl."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Geflügel – Gans und Ente – Gänsebraten): „Gänsebrust nach Carstens Art“ von sonics71, chefkoch.de/rezepte/1904021310364722. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 215,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1904021310364722/Gaensebrust-nach-Carstens-Art.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gaensebrust-nach-carstens-art.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

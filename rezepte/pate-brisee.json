@@ -1,0 +1,69 @@
+{
+  "id": "pate-brisee",
+  "titel": "Pâte Brisée",
+  "kapitel": "Teig- und Backwaren",
+  "gericht": "Pâte Brisée",
+  "favorit": 1,
+  "beschreibung": "Pâte brisée: französischer Mürbeteig-Grundteig für Quiches und Tartes.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "teig",
+    "grundrezept",
+    "französisch",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 80,
+          "einheit": "ml",
+          "zutat": "Wasser",
+          "hinweis": "eiskaltes oder 1 Eigelb + 2 EL eiskaltes Wasser"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mehl sieben und mit Salz bestreuen. Butterstücke darauf verteilen, mit dem Messer zu Krümeln hacken und mit den Fingern zerreiben, bis das Mehl gebunden ist.",
+    "Nur so viel eiskaltes Wasser einkneten, dass der Teig glatt ist und nicht klebt (alternativ Eigelb mit 2 EL kaltem Wasser).",
+    "Rasch zu Kugeln formen, in Folie wickeln und mindestens eine Stunde oder über Nacht kühlen.",
+    "Je nach Rezept weiterverarbeiten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Teig- und Backwaren): „Pâte Brisée“ von ronomu, chefkoch.de/rezepte/90961035458085. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 265,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/90961035458085/Pate-Brisee.html",
+    "direktlink": true
+  }
+}

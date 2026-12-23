@@ -1,0 +1,97 @@
+{
+  "id": "knoblauch-kaese-sauce",
+  "titel": "Knoblauch-Käse-Sauce",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Käsesoße"
+  ],
+  "gericht": "Käsesoße",
+  "favorit": 1,
+  "beschreibung": "Große Portion Knoblauch-Käse-Soße aus fünf Käsesorten und Sahne – für Nudeln oder die Party.",
+  "portionen": 12,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "soße",
+    "käse",
+    "party"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 900,
+          "einheit": "g",
+          "zutat": "Schmelzkäse"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Gouda"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Emmentaler"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Bergkäse"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Gorgonzola"
+        },
+        {
+          "menge": 2,
+          "einheit": "Knolle",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 800,
+          "einheit": "g",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "frisch gemahlen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskatnuss",
+          "hinweis": "frisch gerieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Alle Käsesorten reiben oder zerkleinern, Knoblauch fein hacken.",
+    "Sahne in einem großen Topf erhitzen, ohne dass sie kocht. Schmelzkäse darin auflösen und den übrigen Käse unter ständigem Rühren portionsweise zugeben – erst nachlegen, wenn alles geschmolzen ist.",
+    "Knoblauch einrühren, mit Pfeffer und Muskat würzen und bei schwacher Hitze unter Rühren mindestens zehn Minuten ziehen lassen."
+  ],
+  "tipps": [
+    "Am nächsten Tag auch als Brotaufstrich."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Käsesoße): „Knoblauch-Käse-Sauce“ von HFK-KA, chefkoch.de/rezepte/3700351558900551. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 19,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3700351558900551/Knoblauch-Kaese-Sauce.html",
+    "direktlink": true
+  }
+}

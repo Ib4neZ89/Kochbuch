@@ -1,0 +1,74 @@
+{
+  "id": "erfrischender-himbeer-milchshake",
+  "titel": "Erfrischender Himbeer-Milchshake",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Milchshakes"
+  ],
+  "gericht": "Milchshake",
+  "favorit": 5,
+  "beschreibung": "Eiskalter Himbeer-Milchshake mit gefrorenen Beeren und einem Schuss Sahne.",
+  "portionen": 2,
+  "einheitPortion": "Gläser",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "shake",
+    "beeren"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Himbeeren",
+          "hinweis": "TK"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 400,
+          "einheit": "ml",
+          "zutat": "Milch",
+          "hinweis": "1,5 %"
+        },
+        {
+          "menge": 50,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gefrorene Himbeeren mit Milch, Zucker und Sahne in ein hohes Gefäß geben.",
+    "Mit dem Stabmixer fein pürieren."
+  ],
+  "tipps": [
+    "Mit gefrorenen Beeren wird der Shake gleich kalt; jede Beerensorte geht.",
+    "Leichter ohne Sahne."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Milchshakes): „Erfrischender Himbeer-Milchshake“ von willi_wiesel, chefkoch.de/rezepte/2173341348817762. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 16,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2173341348817762/Erfrischender-Himbeer-Milchshake.html",
+    "direktlink": true
+  }
+}

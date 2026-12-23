@@ -1,0 +1,84 @@
+{
+  "id": "pilzpfanne",
+  "titel": "Pilzpfanne",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Pilzpfannen"
+  ],
+  "gericht": "Pilzpfanne",
+  "favorit": 2,
+  "beschreibung": "Einfache Champignonpfanne mit Zwiebelringen und einem Löffel Frischkäse.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pfanne",
+    "pilze",
+    "vegetarisch",
+    "schnell"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Champignons"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butter zum Braten",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Frischkäse",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver, rosenscharfes"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Pilze putzen und halbieren oder vierteln, Zwiebel in Ringe schneiden.",
+    "Butter schmelzen, Pilze und Zwiebeln zugedeckt einige Minuten dünsten und gelegentlich rühren.",
+    "Mit Salz, Pfeffer und Paprika würzen, ein bis zwei Löffel Frischkäse in den Pilzsud rühren und zwei bis drei Minuten fertig garen."
+  ],
+  "tipps": [
+    "Mit Tzatziki oder Knoblauchsoße – oder zu Nudeln, Reis oder Kartoffeln."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Pilzpfannen): „Pilzpfanne“ von DieJaki, chefkoch.de/rezepte/1424711247330900. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 180,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1424711247330900/Pilzpfanne.html",
+    "direktlink": true
+  }
+}

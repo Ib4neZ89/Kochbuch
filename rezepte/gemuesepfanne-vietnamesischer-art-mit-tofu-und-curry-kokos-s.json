@@ -1,0 +1,116 @@
+{
+  "id": "gemuesepfanne-vietnamesischer-art-mit-tofu-und-curry-kokos-s",
+  "titel": "Gemüsepfanne vietnamesischer Art mit Tofu und Curry-Kokos-Sauce",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Currys",
+    "Vietnamesisches Curry"
+  ],
+  "gericht": "Vietnamesisches Curry",
+  "favorit": 1,
+  "beschreibung": "Vietnamesisch angehauchte Gemüsepfanne mit Kokos-Curry-Soße und knusprigem Räuchertofu.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "curry",
+    "vietnamesisch",
+    "vegetarisch",
+    "vegan"
+  ],
+  "allergene": [
+    "Milch",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "Beutel",
+          "zutat": "Reis"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Karotte"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zucchini",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Aubergine",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Räuchertofu"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sojasprossen",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Erdnüsse",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Dose Kokosmilch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Currypulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Reis kochen. Zwiebel klein schneiden und in Olivenöl anbraten. Karotten und Zucchini in Streifen schneiden, Aubergine würfeln und mitbraten; nach Wunsch Sojasprossen und Erdnüsse zugeben.",
+    "Ist das Gemüse kross, Kokosmilch angießen, kräftig mit Curry, Salz und Pfeffer würzen und leise köcheln.",
+    "Räuchertofu gewürfelt in einer zweiten Pfanne knusprig braten.",
+    "Reis unter das Gemüse mischen oder getrennt anrichten und den Tofu darüberstreuen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Currys – Vietnamesisches Curry): „Gemüsepfanne vietnamesischer Art mit Tofu und Curry-Kokos-Sauce“ von Beckocht, chefkoch.de/rezepte/2347221373314359. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 8,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2347221373314359/Gemuesepfanne-vietnamesischer-Art-mit-Tofu-und-Curry-Kokos-Sauce.html",
+    "direktlink": true
+  }
+}

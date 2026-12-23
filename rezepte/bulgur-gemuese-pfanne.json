@@ -1,0 +1,118 @@
+{
+  "id": "bulgur-gemuese-pfanne",
+  "titel": "Bulgur-Gemüse-Pfanne",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Gemüsepfannen"
+  ],
+  "gericht": "Gemüsepfanne",
+  "favorit": 5,
+  "beschreibung": "Bulgur mit gebratenem Mittelmeergemüse, Tomatenmark und Schafskäse.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pfanne",
+    "bulgur",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Bulgur"
+        },
+        {
+          "menge": 300,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße; gewürfelte"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Paprikaschote, rote"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Aubergine",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zucchini",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Schafskäse"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "auch Kräutersalz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Chilipulver",
+          "hinweis": "oder Cayennepfeffer bzw. Tabasco"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Bulgur etwa zehn Minuten in der Brühe köcheln.",
+    "Gemüse und Schafskäse mundgerecht würfeln.",
+    "Zwiebel in Olivenöl (gern vom eingelegten Käse) anbraten, Gemüse zugeben und fünf bis zehn Minuten braten.",
+    "Den gequollenen Bulgur untermischen und mit Tomatenmark, gepresstem Knoblauch, Salz, Pfeffer, Paprika und Chili würzen – wegen Brühe und Käse sparsam salzen.",
+    "Schafskäse zugeben und nur kurz erwärmen."
+  ],
+  "varianten": [
+    "Statt Bulgur gekochte Kartoffelwürfel."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Gemüsepfannen): „Bulgur-Gemüse-Pfanne“ von Francis_f87, chefkoch.de/rezepte/891641194686388. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 447,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/891641194686388/Bulgur-Gemuese-Pfanne.html",
+    "direktlink": true
+  }
+}

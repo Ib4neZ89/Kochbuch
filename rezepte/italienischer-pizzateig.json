@@ -95,5 +95,7 @@
   },
   "gruppe": [
     "Teige"
-  ]
+  ],
+  "favorit": 1,
+  "gericht": "Pizzateig"
 }

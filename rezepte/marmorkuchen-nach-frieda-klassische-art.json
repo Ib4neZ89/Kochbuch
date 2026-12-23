@@ -1,0 +1,132 @@
+{
+  "id": "marmorkuchen-nach-frieda-klassische-art",
+  "titel": "Marmorkuchen nach Frieda - klassische Art",
+  "kapitel": "Kuchen und Teilchen",
+  "gericht": "Marmorkuchen",
+  "favorit": 1,
+  "beschreibung": "Klassischer Marmorkuchen aus der Gugelhupfform mit Rum, Zitronenabrieb und lockerem Eischnee.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 60,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "kuchen",
+    "marmorkuchen",
+    "klassiker"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Butter, weiche"
+        },
+        {
+          "menge": 160,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Bourbon-Vanillezucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Msp.",
+          "zutat": "Zitronenabrieb"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Rum"
+        },
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Eigelb",
+          "hinweis": "Kl. M"
+        },
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Eiweiß",
+          "hinweis": "Kl. M"
+        },
+        {
+          "menge": 1,
+          "einheit": "Msp.",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 120,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 280,
+          "einheit": "g",
+          "zutat": "Weizenmehl Type 405"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Pck.",
+          "zutat": "Backpulver"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Milch, lauwarme"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butter",
+          "hinweis": "und Mehl für die Form"
+        },
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Kakaopulver, ungesüßtes",
+          "hinweis": "klassisches dunkles, z.B. Backkakao"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Puderzucker",
+          "hinweis": "oder Kakao-Fettglasur"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Sehr weiche Butter mit Zucker, Vanillezucker, Zitronenabrieb und Rum cremig rühren und die Eigelbe einzeln unterrühren.",
+    "Eiweiß mit einer Prise Salz halbfest schlagen und mit dem restlichen Zucker zu festem Schnee schlagen. Backpulver unter das Mehl mischen, die Milch lauwarm machen.",
+    "In drei bis vier Durchgängen abwechselnd Mehl auf die Masse sieben, etwas lauwarme Milch zugießen und Eischnee daraufgeben; alles mit einem Holzlöffel unterheben, kein Rührgerät verwenden.",
+    "Eine 22er-Gugelhupfform buttern und mehlieren, gut die Hälfte des Teigs einfüllen. Unter den Rest gesiebtes Kakaopulver rühren, auf den hellen Teig geben und mit einer Gabel spiralförmig durchziehen.",
+    "Rund eine Stunde eher hell backen (Umluft 150–160 °C oder Ober-/Unterhitze 180 °C); Stäbchenprobe machen.",
+    "Kurz in der Form abkühlen lassen und auf ein Gitter stürzen."
+  ],
+  "tipps": [
+    "Mit Puderzucker oder Schokoglasur, nach Großmutterart mit Schlagsahne."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Kuchen und Teilchen): „Marmorkuchen nach Frieda - klassische Art“, chefkoch.de/rezepte/504411145461802. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 2875,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/504411145461802/Marmorkuchen-nach-Frieda-klassische-Art.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "eingepackte-griechische-lammkeule",
+  "titel": "Eingepackte griechische Lammkeule",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Lamm",
+    "Lammkeule"
+  ],
+  "gericht": "Lammkeule",
+  "favorit": 3,
+  "beschreibung": "Griechische Lammkeule mit Knoblauch und Zitrone, fest in Papier und Folie eingepackt im eigenen Saft gegart.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 150,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "lamm",
+    "griechisch",
+    "braten"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Lammkeule",
+          "hinweis": "1,5 kg ohne Knochen"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 7,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zitrone, Saft davon"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Keule trocken tupfen, rundum kleine Schlitze schneiden und jeweils eine Knoblauchzehe mit etwas Salz und Pfeffer hineinstecken. Zitronensaft mit Olivenöl verrühren und die Keule einpinseln.",
+    "In ein großes Stück Backpapier wickeln und zusätzlich dicht in mehrere Lagen Alufolie packen.",
+    "Im vorgeheizten Ofen bei 180 °C Ober-/Unterhitze je nach Größe zwei bis 2½ Stunden garen.",
+    "Kurz ruhen lassen, vorsichtig öffnen und den Saft auffangen."
+  ],
+  "tipps": [
+    "Dazu grüne Bohnen und Thymiankartoffeln."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Lamm – Lammkeule): „Eingepackte griechische Lammkeule“ von Ingrid_R, chefkoch.de/rezepte/1326990974760. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 161,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1326990974760/Eingepackte-griechische-Lammkeule.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/eingepackte-griechische-lammkeule.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

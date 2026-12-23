@@ -1,0 +1,93 @@
+{
+  "id": "absolut-gelingsichere-sauce-nach-art-einer-bearnaise",
+  "titel": "Absolut gelingsichere Sauce nach Art einer Béarnaise",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Sauce Hollandaise"
+  ],
+  "gericht": "Sauce Hollandaise und Béarnaise",
+  "favorit": 1,
+  "beschreibung": "Gelingsichere Béarnaise-Variante aus dem Mixbecher mit Estragon, Dijonsenf und Crème fraîche.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "soße",
+    "spargel",
+    "steak"
+  ],
+  "allergene": [
+    "Ei",
+    "Milch",
+    "Senf"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Eigelb"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Dijonsenf"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Estragon",
+          "hinweis": "getrockneter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Eigelbe mit Zitronensaft, Estragon, Senf, etwas Salz, Zucker und Crème fraîche in einem hohen Gefäß glatt mixen.",
+    "Butter kurz aufkochen und bei laufendem Stabmixer langsam einlaufen lassen.",
+    "Mit Salz und Pfeffer würzen."
+  ],
+  "varianten": [
+    "Lässt man Kräuter und Senf weg, erhält man eine einfache Hollandaise."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Sauce Hollandaise): „Absolut gelingsichere Sauce nach Art einer Béarnaise“, chefkoch.de/rezepte/1073881213088404. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 908,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1073881213088404/Absolut-gelingsichere-Sauce-nach-Art-einer-Bearnaise.html",
+    "direktlink": true
+  }
+}

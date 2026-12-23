@@ -1,0 +1,130 @@
+{
+  "id": "oma-mariannes-kohlrouladen",
+  "titel": "Oma Mariannes Kohlrouladen",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Hackfleisch",
+    "Kohlrouladen"
+  ],
+  "gericht": "Kohlrouladen",
+  "favorit": 2,
+  "beschreibung": "Kohlrouladen aus doppelten Weißkohlblättern, mit Schinkenwürfeln und Kümmel angebraten und in sämiger Soße geschmort.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 45,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hack",
+    "kohl",
+    "rouladen",
+    "schmoren"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.5,
+          "einheit": "kg",
+          "zutat": "Weißkohl",
+          "hinweis": "oder Wirsing"
+        },
+        {
+          "menge": 750,
+          "einheit": "g",
+          "zutat": "Hackfleisch, gemischtes",
+          "hinweis": "oder nur Rindfleisch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Brötchen",
+          "hinweis": "vom Vortag"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Kümmel"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Rohschinkenwürfel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "oder Butterschmalz für die Pfanne"
+        },
+        {
+          "menge": 1,
+          "einheit": "Liter",
+          "zutat": "Fleischbrühe",
+          "hinweis": "oder Gemüsebrühe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Saucenbinder",
+          "hinweis": "nach Belieben; oder Speisestärke"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebel fein würfeln, Brötchen einweichen und ausdrücken, mit Hack, Ei, Salz und Pfeffer zu einem geschmeidigen Teig verkneten und kalt stellen.",
+    "Äußere Blätter und so viel Strunk wie möglich entfernen. Kohl fast mit Wasser bedecken, einmal aufkochen und bei ausgeschalteter Hitze kurz ziehen lassen. Die weichen Blätter nach und nach ablösen und die dicken Rippen flach schneiden.",
+    "Je ein großes und ein kleines Blatt übereinanderlegen, etwa zwei gehäufte Löffel Füllung daraufgeben, zu einem Päckchen rollen und verschließen.",
+    "Rouladen mit Schinkenwürfeln und Kümmel in Öl rundum bräunen und in einen weiten Topf umsetzen. Übrigen Kohl in Stücken genauso anrösten, mit Brühe auffüllen und dazugeben.",
+    "Aufkochen und etwa 45 Minuten auf kleiner Flamme schmoren. Rouladen herausnehmen, die Brühe etwas einkochen und binden, dann die Rouladen darin ziehen lassen."
+  ],
+  "tipps": [
+    "Dazu Salzkartoffeln."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Hackfleisch – Kohlrouladen): „Oma Mariannes Kohlrouladen“ von mimamutti, chefkoch.de/rezepte/2488051391283137. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 102,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2488051391283137/Oma-Mariannes-Kohlrouladen.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/oma-mariannes-kohlrouladen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

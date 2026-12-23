@@ -1,0 +1,71 @@
+{
+  "id": "mousse-au-chocolat-2",
+  "titel": "Mousse au chocolat",
+  "kapitel": "Desserts",
+  "gruppe": [
+    "Mousse au Chocolat"
+  ],
+  "gericht": "Mousse au Chocolat",
+  "favorit": 2,
+  "beschreibung": "Mousse au chocolat aus nur vier Zutaten: Zartbitterschokolade, Eier und Sahne, über Nacht gekühlt.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "dessert",
+    "schokolade",
+    "französisch"
+  ],
+  "allergene": [
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Eiweiß"
+        },
+        {
+          "menge": 2,
+          "einheit": "Becher",
+          "zutat": "Sahne",
+          "hinweis": "á 200 ml"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Eigelb"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Schokolade",
+          "hinweis": "zartbitter"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Schokolade im Wasserbad oder vorsichtig in der Mikrowelle schmelzen und etwas abkühlen lassen.",
+    "Eiweiß und Sahne getrennt steif schlagen.",
+    "Eigelb schaumig rühren und die Schokolade unterrühren – die Masse wird zäh. Je einen Löffel Eischnee und Sahne mit dem Rührgerät einarbeiten, dann den Rest vorsichtig unterheben.",
+    "Die Mousse in eine Schale geben und bis zum nächsten Tag kalt stellen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Desserts – Mousse au Chocolat): „Mousse au chocolat“ von DieliebeBeate, chefkoch.de/rezepte/950601200580264. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 301,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/950601200580264/Mousse-au-chocolat.html",
+    "direktlink": true
+  }
+}

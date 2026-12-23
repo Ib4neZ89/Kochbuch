@@ -1,0 +1,145 @@
+{
+  "id": "julies-feine-gemueselasagne",
+  "titel": "Julies feine Gemüselasagne",
+  "kapitel": "Aufläufe",
+  "gruppe": [
+    "Lasagne"
+  ],
+  "gericht": "Lasagne",
+  "favorit": 3,
+  "beschreibung": "Gemüselasagne mit Zucchini, Aubergine, Möhre und Sellerie in Käse-Schmand-Creme und Kräuter-Tomatensoße.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 35,
+    "garen": 50,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "lasagne",
+    "gemüse",
+    "vegetarisch",
+    "auflauf"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Sellerie"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zucchini",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Aubergine",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stange",
+          "zutat": "Staudensellerie",
+          "hinweis": "mit Blättern"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer, schwarzer"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Schmand",
+          "hinweis": "ersatzweise Crème fraîche oder Sauerrahm"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Käse, geriebener",
+          "hinweis": "z. B. Gouda oder Emmentaler"
+        },
+        {
+          "menge": 9,
+          "einheit": "",
+          "zutat": "Lasagneplatte"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Tomaten, passierte",
+          "hinweis": "oder gehackte"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Kräuter",
+          "hinweis": "frische, z. B. Basilikum, Petersilie, Oregano"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer, schwarzer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebel fein hacken, Möhre, Zucchini, Aubergine und Sellerie würfeln; Sellerieblätter beiseitelegen.",
+    "Gemüse in Olivenöl etwa fünf Minuten kräftig anbraten und würzen. Herd ausschalten, Schmand und 150 g Käse darin schmelzen und alles mischen.",
+    "Knoblauch sehr fein hacken, in Olivenöl andünsten, mit passierten Tomaten aufkochen, Tomatenmark einrühren und etwa zehn Minuten köcheln. Kräuter und Sellerieblätter hacken und einrühren, abschmecken.",
+    "In einer Form Gemüse, Platten und Soße schichten – mit Gemüse beginnen, mit Soße enden – und mit dem restlichen Käse bestreuen.",
+    "Bei 180 °C etwa 30 Minuten überbacken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe – Lasagne): „Julies feine Gemüselasagne“, chefkoch.de/rezepte/1143511220703880. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1450,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1143511220703880/Julies-feine-Gemueselasagne.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/julies-feine-gemueselasagne.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

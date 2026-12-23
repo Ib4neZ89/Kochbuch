@@ -1,0 +1,118 @@
+{
+  "id": "oster-lammkeule",
+  "titel": "Oster-Lammkeule",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Lamm",
+    "Lammkeule"
+  ],
+  "gericht": "Lammkeule",
+  "favorit": 4,
+  "beschreibung": "Österliche Lammkeule mit Zwiebeln, Knoblauch und Kräutern, zwei Stunden im Ofen geschmort.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 135,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "lamm",
+    "braten",
+    "festtag",
+    "ostern"
+  ],
+  "allergene": [
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.5,
+          "einheit": "kg",
+          "zutat": "Lammkeule"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Thymian",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Rosmarin",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Lorbeerblätter",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Fleischbrühe"
+        },
+        {
+          "menge": 50,
+          "einheit": "ml",
+          "zutat": "Rotwein"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl zum Braten",
+          "hinweis": "etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Keule weitgehend entfetten und rundum mit Salz, Pfeffer und Zitronensaft einreiben.",
+    "In Öl rundum anbraten, Zwiebeln und Knoblauch zugeben und Farbe nehmen lassen. Mit Brühe ablöschen und die Kräuter dazugeben.",
+    "Bei 160 °C Ober-/Unterhitze zwei Stunden im Ofen garen, dabei hin und wieder Brühe oder Rotwein darübergeben und die Keule einmal umdrehen.",
+    "Soße durchsieben, entfetten und nach Wunsch binden. Fleisch aufschneiden und in die Soße legen."
+  ],
+  "tipps": [
+    "Dazu Speckbohnen und Kartoffelklöße."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Lamm – Lammkeule): „Oster-Lammkeule“ von Pusteblume2, chefkoch.de/rezepte/466321140018235. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 116,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/466321140018235/Oster-Lammkeule.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/oster-lammkeule.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

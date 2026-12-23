@@ -1,0 +1,96 @@
+{
+  "id": "weisse-espresso-panna-cotta-mit-himbeeren",
+  "titel": "Weiße Espresso - Panna Cotta mit Himbeeren",
+  "kapitel": "Desserts",
+  "gruppe": [
+    "Panna cotta"
+  ],
+  "gericht": "Panna cotta",
+  "favorit": 2,
+  "beschreibung": "Weiße Panna cotta mit Espressoaroma aus kalt gezogenen Bohnen, auf Himbeerspiegel.",
+  "portionen": 8,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "dessert",
+    "panna cotta",
+    "italienisch",
+    "festtag"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Liter",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 6,
+          "einheit": "Blatt",
+          "zutat": "Gelatine",
+          "hinweis": "weiße"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Vanilleschote"
+        },
+        {
+          "menge": 2.5,
+          "einheit": "EL",
+          "zutat": "Kaffeebohne",
+          "hinweis": "Espressobohnen"
+        },
+        {
+          "menge": 800,
+          "einheit": "g",
+          "zutat": "Himbeeren",
+          "hinweis": "TK oder frisch"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Himbeergeist"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Sahne mit den ganzen Espressobohnen 24 Stunden im Kühlschrank ziehen lassen.",
+    "Gelatine einweichen. Sahne durchsieben (Bohnen wegwerfen) und mit Vanillemark, Schote und Zucker aufkochen. Vom Herd nehmen und die ausgedrückte Gelatine darin auflösen.",
+    "In kalt ausgespülte Förmchen füllen und mindestens fünf Stunden kühlen.",
+    "Himbeeren mit Zucker und Himbeergeist pürieren, durch ein Sieb streichen und kühlen.",
+    "Soße als Spiegel auf Teller geben und die Panna cotta daraufstürzen (Förmchen bei Bedarf kurz in heißes Wasser tauchen)."
+  ],
+  "tipps": [
+    "Schmeckt nach Espresso, bleibt aber weiß – ein schöner Überraschungseffekt."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Desserts – Panna cotta): „Weiße Espresso - Panna Cotta mit Himbeeren“ von DieKalimera, chefkoch.de/rezepte/979531203503379. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 71,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/979531203503379/Weisse-Espresso-Panna-Cotta-mit-Himbeeren.html",
+    "direktlink": true
+  }
+}

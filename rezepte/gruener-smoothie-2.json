@@ -1,0 +1,73 @@
+{
+  "id": "gruener-smoothie-2",
+  "titel": "Grüner Smoothie",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Grüne Smoothies"
+  ],
+  "gericht": "Grüner Smoothie",
+  "favorit": 2,
+  "beschreibung": "Einsteiger-Smoothie: Ananas, Banane, Kiwi und Orangensaft überdecken den Spinat.",
+  "portionen": 4,
+  "einheitPortion": "Gläser",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 5,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "smoothie",
+    "grün",
+    "vegan"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ananas"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Banane"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Kiwi"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Spinat"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ananas schälen, den Strunk entfernen und das Fruchtfleisch mit dem Orangensaft pürieren.",
+    "Bananen und Kiwis schälen, zugeben und mitpürieren.",
+    "Jungen Spinat waschen (bei großen Blättern die Stiele entfernen) und zum Schluss untermixen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Grüne Smoothies): „Grüner Smoothie“ von NatuerlichLecker, chefkoch.de/rezepte/2826581434709764. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 84,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2826581434709764/Gruener-Smoothie.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "id": "zwiebelkuchen-in-der-muffinform",
+  "titel": "Zwiebelkuchen in der Muffinform",
+  "kapitel": "Teig- und Backwaren",
+  "gruppe": [
+    "Zwiebelkuchen"
+  ],
+  "gericht": "Zwiebelkuchen",
+  "favorit": 2,
+  "beschreibung": "Zwölf kleine Zwiebelküchlein aus der Muffinform mit Speck, Thymian und Schmand-Guss.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "zwiebelkuchen",
+    "fingerfood",
+    "party",
+    "herbst"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Weizenmehl Type 405"
+        },
+        {
+          "menge": 7,
+          "einheit": "g",
+          "zutat": "Trockenhefe"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Wasser, lauwarmes"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Speck, durchwachsener"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Wasser",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "aus der Mühle"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Schmand"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat",
+          "hinweis": "frisch gerieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl für die Form"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mehl, Trockenhefe und Salz mischen, lauwarmes Wasser und Öl zugeben und kneten, bis sich der Teig vom Schüsselrand löst. Zugedeckt etwa 30 Minuten gehen lassen.",
+    "Zwiebeln in halbe Ringe schneiden oder grob würfeln. Speckwürfel bei mittlerer Hitze auslassen und herausnehmen.",
+    "Zwiebeln im Speckfett etwas Farbe nehmen lassen, Thymian und einen Schluck Wasser zugeben und zugedeckt etwa zehn Minuten weich dünsten. Speck unterheben und abkühlen lassen.",
+    "Eier mit Schmand verquirlen, würzen und mit den lauwarmen Zwiebeln mischen. Ofen auf 200 °C Ober-/Unterhitze vorheizen.",
+    "Teig in zwölf Portionen teilen, ausrollen und die gefetteten Mulden auskleiden; nach Wunsch fünf Minuten vorbacken. Füllung einfüllen, auf unterster Schiene 10–12 Minuten backen und dann vier bis sechs Minuten mit Umluft bräunen."
+  ],
+  "tipps": [
+    "Vorbacken hilft, dass der Boden durchbackt. Warm oder kalt servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Teig- und Backwaren – Zwiebelkuchen): „Zwiebelkuchen in der Muffinform“ von neriZ., chefkoch.de/rezepte/2171161348501491. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 101,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2171161348501491/Zwiebelkuchen-in-der-Muffinform.html",
+    "direktlink": true
+  }
+}

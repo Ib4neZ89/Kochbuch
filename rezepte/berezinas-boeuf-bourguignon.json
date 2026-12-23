@@ -1,0 +1,159 @@
+{
+  "id": "berezinas-boeuf-bourguignon",
+  "titel": "Berezinas Boeuf Bourguignon",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Rind",
+    "Boeuf Bourguignon"
+  ],
+  "gericht": "Boeuf Bourguignon",
+  "favorit": 3,
+  "beschreibung": "Über Nacht in Burgunder mariniertes Boeuf Bourguignon mit Speck, Perlzwiebeln und Champignons.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "rind",
+    "schmoren",
+    "französisch",
+    "festtag"
+  ],
+  "allergene": [
+    "Gluten",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.2,
+          "einheit": "kg",
+          "zutat": "Rindfleisch",
+          "hinweis": "zum Schmoren"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Speck",
+          "hinweis": "frischer"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Zwiebel",
+          "hinweis": "kleine Perlzwiebeln, nicht eingelegte!"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Champignons"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 20,
+          "einheit": "cl",
+          "zutat": "Gemüsebrühe",
+          "hinweis": "oder Kalbsfond"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "Flasche",
+          "zutat": "Wein",
+          "hinweis": "roten Burgunder (z. B. Passetoutgrain)"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 5,
+          "einheit": "cl",
+          "zutat": "Cognac",
+          "hinweis": "oder Marc de Bourgogne"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Schalotte"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zweig",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": 5,
+          "einheit": "Stiel",
+          "zutat": "Petersilie"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Lorbeerblätter"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 20,
+          "einheit": "Körner",
+          "zutat": "Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Am Vorabend Fleisch in 5 cm große Stücke schneiden und mit Zwiebel- und Schalottenscheiben, grob zerstoßenem Pfeffer, Wein, Öl und Cognac abgedeckt etwa zwölf Stunden marinieren, dabei mehrmals wenden.",
+    "Marinade abseihen und aufbewahren, Fleisch trocken tupfen.",
+    "Speck goldbraun auslassen, gehackte Zwiebeln darin leicht bräunen und herausnehmen. Öl in den Bräter geben und das Fleisch zehn Minuten anbraten.",
+    "Speck und Zwiebeln zurückgeben, mit Mehl bestäuben und gut mischen. Marinade, Thymian, Lorbeer und Petersilie zugeben, aufkochen und zugedeckt bei kleiner Hitze 2½ Stunden köcheln.",
+    "Perlzwiebeln in Butter langsam bräunen und gar werden lassen. Champignons in heißer Butter braten, bis ihre Flüssigkeit verdampft ist; salzen und pfeffern.",
+    "Die Soße entfetten und abschmecken, Zwiebeln und Pilze zugeben und alles noch 30 Minuten köcheln."
+  ],
+  "tipps": [
+    "Dazu Salzkartoffeln."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Rind – Boeuf Bourguignon): „Berezinas Boeuf Bourguignon“ von berezina, chefkoch.de/rezepte/180841078305485. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 82,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/180841078305485/Berezinas-Boeuf-Bourguignon.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/berezinas-boeuf-bourguignon.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

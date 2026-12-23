@@ -1,0 +1,109 @@
+{
+  "id": "alex-veganes-seitan-gemuesecurry",
+  "titel": "Alex' veganes Seitan-Gemüsecurry",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Currys",
+    "Vietnamesisches Curry"
+  ],
+  "gericht": "Vietnamesisches Curry",
+  "favorit": 2,
+  "beschreibung": "Veganes Kokoscurry mit Seitanstreifen, Frühlingszwiebeln, Zucchini, Karotten und Paprika.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "curry",
+    "vietnamesisch",
+    "vegan"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "Bund",
+          "zutat": "Frühlingszwiebel"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Seitan"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zucchini"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Karotte"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Dose Kokosmilch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Paprikaschote",
+          "hinweis": "grün"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Kartoffelstärke"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Currypulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Suppengewürz",
+          "hinweis": "vegan"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl zum Braten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gemüse klein schneiden.",
+    "Frühlingszwiebeln in Öl andünsten, Knoblauch zugeben. Seitan in Streifen schneiden und mit dem Gemüse in die Pfanne geben.",
+    "Kokosmilch angießen, die in wenig Wasser angerührte Stärke, Suppenwürze, Curry und etwas Wasser zugeben und leise köcheln, bis das Gemüse gar ist."
+  ],
+  "tipps": [
+    "Mit Reis servieren; schärfer mit Peperoni."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Currys – Vietnamesisches Curry): „Alex' veganes Seitan-Gemüsecurry“ von mainecoonkatze, chefkoch.de/rezepte/2858651437996557. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 3,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2858651437996557/Alex-veganes-Seitan-Gemuesecurry.html",
+    "direktlink": true
+  }
+}

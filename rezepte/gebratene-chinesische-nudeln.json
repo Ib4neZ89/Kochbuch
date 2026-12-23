@@ -1,0 +1,217 @@
+{
+  "id": "gebratene-chinesische-nudeln",
+  "titel": "Gebratene chinesische Nudeln",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Nudeln und Reis",
+    "Mie-Nudeln mit Gemüse"
+  ],
+  "gericht": "Mie-Nudeln mit Gemüse",
+  "favorit": 4,
+  "beschreibung": "Gebratene chinesische Nudeln mit mariniertem Huhn, Mu-Err-Pilzen, viel Gemüse, Bambus und Sprossen.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 40,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "mie-nudeln",
+    "chinesisch",
+    "hähnchen",
+    "wok"
+  ],
+  "allergene": [
+    "Gluten",
+    "Sulfite",
+    "Soja",
+    "Sesam"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Mie-Nudeln",
+          "hinweis": "oder Spaghetti"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Hühnerbrust"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Champignons"
+        },
+        {
+          "menge": 10,
+          "einheit": "",
+          "zutat": "Mu-Err-Pilze",
+          "hinweis": "Wolkenohrpilze"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote, rote",
+          "hinweis": "frische"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Stück Ingwerwurzel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Brokkoliröschen"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zucchini",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Möhre",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Paprikaschote, rote",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "Glas",
+          "zutat": "Bambussprosse",
+          "hinweis": "ca. 370 g"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Sojasprossen",
+          "hinweis": "frisch oder aus dem Glas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Korianderpulver",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kreuzkümmelpulver",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Öl zum Braten"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Koriandergrün",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sesamöl",
+          "hinweis": "etwas; geröstetes"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Sojasauce",
+          "hinweis": "hell"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Reiswein",
+          "hinweis": "oder Sherry"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Sesamöl",
+          "hinweis": "geröstetes"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote, rote",
+          "hinweis": "kleine; frische"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kreuzkümmelpulver",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Korianderpulver"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hühnerbrust in Streifen schneiden und 20 Minuten in der Marinade ziehen lassen.",
+    "Mu-Err-Pilze 20 Minuten in heißem Wasser einweichen, ausdrücken, Stiele abschneiden und große Pilze teilen. Nudeln garen oder einweichen.",
+    "Brokkoli in Röschen drei Minuten blanchieren und in Eiswasser abschrecken. Sprossen putzen, übriges Gemüse in Scheiben oder Streifen schneiden. Chili und Knoblauch hacken, Ingwer reiben.",
+    "Chili, Ingwer und Knoblauch im Wok in Öl anbraten, bis es duftet, und herausnehmen. Fleisch abtropfen lassen, portionsweise braten und warm stellen.",
+    "Gemüse nach und nach braten, das harte zuerst. Mit Sojasoße, Reiswein und etwas Brühe ablöschen und mit Koriander, Kreuzkümmel, Paprika und Pfeffer würzen.",
+    "Fleisch und Nudeln unterheben, zuletzt Bambus und Sprossen erwärmen. Mit Sesamöl beträufeln und mit Koriandergrün bestreuen."
+  ],
+  "varianten": [
+    "Nach chinesischer Art zum Schluss verquirlte Eier darüber stocken lassen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Nudeln und Reis – Mie-Nudeln mit Gemüse): „Gebratene chinesische Nudeln“ von feuervogel, chefkoch.de/rezepte/1495031254729012. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 30,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1495031254729012/Gebratene-chinesische-Nudeln.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "schwarzwaelder-kirschtorte",
+  "titel": "Schwarzwälder Kirschtorte",
+  "kapitel": "Kuchen und Teilchen",
+  "gericht": "Schwarzwälder Kirschtorte",
+  "favorit": 1,
+  "beschreibung": "Schwarzwälder Kirschtorte mit Schoko-Biskuit, Kirschwasser-Kirschen und viel Sahne.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 90,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "torte",
+    "kirschen",
+    "festtag",
+    "klassiker"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 175,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillezucker"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Backpulver",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Speisestärke"
+        },
+        {
+          "menge": 15,
+          "einheit": "g",
+          "zutat": "Kakaopulver",
+          "hinweis": "ungesüßt"
+        },
+        {
+          "menge": 350,
+          "einheit": "g",
+          "zutat": "Sauerkirschen",
+          "hinweis": "aus dem Glas"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Speisestärke"
+        },
+        {
+          "menge": 25,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Kirschwasser"
+        },
+        {
+          "menge": 800,
+          "einheit": "g",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillezucker"
+        },
+        {
+          "menge": 2,
+          "einheit": "Pck.",
+          "zutat": "Sahnesteif"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Schokoladenraspel"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Kirsche"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Für eine 26er-Springform: Eier trennen, Eiweiß mit der Hälfte des Zuckers steif schlagen, Eigelb mit dem übrigen Zucker cremig schlagen und unter den Eischnee rühren. Mehl, Backpulver, Stärke und Kakao darübersieben, Vanillezucker zugeben und vorsichtig unterheben.",
+    "In die mit Backpapier ausgelegte Form streichen und bei 180 °C Ober-/Unterhitze etwa 25 Minuten backen. Auf ein Gitter stürzen und auskühlen lassen.",
+    "Kirschen abtropfen lassen, 250 ml Saft abmessen. Stärke mit Zucker und 4 EL Saft anrühren, den übrigen Saft aufkochen, vom Herd nehmen, die Stärke einrühren, kurz aufkochen und die Kirschen unterheben. Abkühlen lassen und mit Kirschwasser abschmecken.",
+    "Sahne mit Zucker, Vanillezucker und Sahnesteif in zwei Portionen sehr steif schlagen.",
+    "Biskuit zweimal waagerecht durchschneiden. Den unteren Boden mit Springformring auf eine Platte setzen, Kirschen und ein Drittel der Sahne daraufstreichen, den zweiten Boden auflegen und mit der Hälfte der restlichen Sahne bestreichen, dann den Deckel auflegen. Etwas Sahne für Tupfen in einen Spritzbeutel füllen.",
+    "Torte rundum mit der übrigen Sahne einstreichen und mit Tupfen, Schokoraspeln und Kirschen verzieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Kuchen und Teilchen): „Schwarzwälder Kirschtorte“ von Chefkoch-Video, chefkoch.de/rezepte/2636371414130583. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 498,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2636371414130583/Schwarzwaelder-Kirschtorte.html",
+    "direktlink": true
+  }
+}

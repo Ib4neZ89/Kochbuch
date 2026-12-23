@@ -1,0 +1,105 @@
+{
+  "id": "zwiebelsauce",
+  "titel": "Zwiebelsauce",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Zwiebelsoße"
+  ],
+  "gericht": "Zwiebelsoße",
+  "favorit": 1,
+  "beschreibung": "Zwiebelsoße mit hellbrauner Mehlschwitze, Sojasoße und Koriander – zu Frikadellen und Kurzgebratenem.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "soße",
+    "zwiebel"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Sulfite",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.5,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "150 g"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Butterschmalz",
+          "hinweis": "20 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Mehl",
+          "hinweis": "10 g"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Rotwein",
+          "hinweis": "trocken"
+        },
+        {
+          "menge": 1,
+          "einheit": "Spritzer",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Korianderpulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "aus der Mühle"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebeln würfeln und in Butterschmalz unter Rühren sanft anbraten.",
+    "Topf beiseiteziehen, Mehl darüberstreuen und verrühren, dann unter Rühren hellbraun rösten.",
+    "Erneut beiseiteziehen, mit Brühe ablöschen und gründlich aufkochen. Sojasoße, Tomatenmark, Koriander und Rotwein zugeben.",
+    "Halb zugedeckt etwa zehn Minuten leise köcheln, mit Salz, Pfeffer und Zitronensaft abschmecken und bei Bedarf mit Wasser verdünnen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Zwiebelsoße): „Zwiebelsauce“ von trekneb, chefkoch.de/rezepte/2886041440851531. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 115,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2886041440851531/Zwiebelsauce.html",
+    "direktlink": true
+  }
+}

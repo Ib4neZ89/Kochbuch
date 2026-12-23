@@ -1,0 +1,91 @@
+{
+  "id": "koelkasts-spaghetti-carbonara",
+  "titel": "Koelkasts Spaghetti Carbonara",
+  "kapitel": "Pasta",
+  "gruppe": [
+    "Spaghetti Carbonara"
+  ],
+  "gericht": "Spaghetti Carbonara",
+  "favorit": 3,
+  "beschreibung": "Schnelle Carbonara mit Schinkenwürfeln, Eigelb, Sahne und Parmesan.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pasta",
+    "schnell"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Schinkenwürfel",
+          "hinweis": "oder auch Speckwürfel"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Spaghetti"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Eigelb"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "zutat": "Tasse Sahne",
+          "hinweis": "ca. 100 ml"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Parmesan, frisch geriebener"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Schinkenwürfel in Öl knusprig braten, gleichzeitig die Spaghetti kochen.",
+    "Eigelbe mit Sahne und Parmesan verquirlen, salzen und kräftig pfeffern.",
+    "Abgetropfte Spaghetti zurück in den heißen Topf auf die ausgeschaltete Platte geben und mit Ei-Masse und Schinken nur so lange mischen, bis das Eigelb bindet – sonst wird es Rührei. Abschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pasta – Spaghetti Carbonara): „Koelkasts Spaghetti Carbonara“ von Koelkast, chefkoch.de/rezepte/814121185712740. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 3364,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/814121185712740/Koelkasts-Spaghetti-Carbonara.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/koelkasts-spaghetti-carbonara.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "champignon-rahmsauce",
+  "titel": "Champignon-Rahmsauce",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Rahmsoße"
+  ],
+  "gericht": "Rahmsoße",
+  "favorit": 1,
+  "beschreibung": "Champignon-Rahmsoße mit Rosmarin, Paprika und zweierlei Sojasoße – vielseitig einsetzbar.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "soße",
+    "pilze",
+    "schnitzel"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Champignons"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Sonnenblumenöl",
+          "hinweis": "zum Anbraten"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "fein gewürfelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Rosmarin",
+          "hinweis": "fein gehackt"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Butter oder Margarine",
+          "hinweis": "zum Anbraten"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe",
+          "hinweis": "fein gewürfelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Paprikapulver"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Sojasauce",
+          "hinweis": "hell"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Sojasauce",
+          "hinweis": "dunkel"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Kochwein",
+          "hinweis": "chinesisch, oder Sherry Medium"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Petersilie, gehackte"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Speisestärke",
+          "hinweis": "in etwas kaltem Wasser angerührt; gehäuft"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Pilze in halbzentimeterdicke Scheiben teilen und in einer hohen Pfanne in Öl unter Rühren anbraten, bis sie Wasser ziehen. Samt Flüssigkeit in eine Schüssel geben.",
+    "Zwiebel mit Rosmarin in Butter andünsten, Tomatenmark, Zucker und Knoblauch etwa zwei Minuten anrösten, dann kurz das Paprikapulver.",
+    "Mit heller und dunkler Sojasoße und Wein ablöschen, Brühe angießen, Sahne einrühren und aufkochen. Pilze mit ihrem Saft und Petersilie zugeben und erhitzen, würzen.",
+    "Mit angerührter Stärke binden und kurz aufkochen."
+  ],
+  "tipps": [
+    "Passt zu Schnitzel, Schweinefilet, Knödeln, Spätzle oder Reis – oder über Pommes mit Käse."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Rahmsoße): „Champignon-Rahmsauce“ von zuiko, chefkoch.de/rezepte/3772071574607315. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 57,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3772071574607315/Champignon-Rahmsauce.html",
+    "direktlink": true
+  }
+}

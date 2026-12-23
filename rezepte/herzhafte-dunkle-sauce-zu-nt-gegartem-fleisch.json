@@ -1,0 +1,153 @@
+{
+  "id": "herzhafte-dunkle-sauce-zu-nt-gegartem-fleisch",
+  "titel": "Herzhafte dunkle Sauce zu NT gegartem Fleisch",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Bratensoße"
+  ],
+  "gericht": "Bratensoße",
+  "favorit": 3,
+  "beschreibung": "Fruchtig-kräftige Rotweinreduktion mit Portwein und Konfitüren, mit Butter gebunden – für Niedrigtemperatur-Fleisch.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "soße",
+    "rotwein",
+    "festtag"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Schalotte",
+          "hinweis": "mittlere"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Schnaps"
+        },
+        {
+          "menge": 50,
+          "einheit": "ml",
+          "zutat": "Portwein"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Konfitüre",
+          "hinweis": "Preiselbeer"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Konfitüre",
+          "hinweis": "Sauerkirsch"
+        },
+        {
+          "menge": 400,
+          "einheit": "ml",
+          "zutat": "Rotwein",
+          "hinweis": "trocken, z.B. Burgunder"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Bund Petersilie",
+          "hinweis": "klei"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zweig",
+          "zutat": "Rosmarin"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Pfeffer",
+          "hinweis": "grün, aus der Mühle"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Meersalz",
+          "hinweis": "etwas; Fleur de Sel"
+        },
+        {
+          "menge": 4,
+          "einheit": "Scheibe",
+          "zutat": "Chilischote",
+          "hinweis": "mittelscharf, ohne Kerne"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Gewürzmischung",
+          "hinweis": "Baharat"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Bratensaft",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "in kleinen Flocken"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Fein gehackte Schalotte in Butter farblos anschwitzen, Zucker und Schnaps zugeben, goldbraun karamellisieren und mit Portwein ablöschen.",
+    "Konfitüren einrühren, die Hälfte des Rotweins angießen, bei mittlerer Hitze um etwa die Hälfte einkochen und fein pürieren.",
+    "Restlichen Wein, Tomatenmark, Kräuter, Knoblauch, Chili und Pfeffer zugeben und bei schwacher Hitze erneut einkochen; löffelweise ausgetretenen Bratensaft dazugeben.",
+    "Durch ein feines Sieb gießen, abschmecken und kalte Butterstückchen nach und nach unterziehen. Nicht mehr kochen lassen."
+  ],
+  "tipps": [
+    "Schnaps passend zum Fleisch wählen: Orangenlikör zur Ente, Cognac zum Schwein, Rum zum Rind, Anislikör zum Lamm."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Bratensoße): „Herzhafte dunkle Sauce zu NT gegartem Fleisch“ von inwong, chefkoch.de/rezepte/1686301276885519. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 84,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1686301276885519/Herzhafte-dunkle-Sauce-zu-NT-gegartem-Fleisch.html",
+    "direktlink": true
+  }
+}

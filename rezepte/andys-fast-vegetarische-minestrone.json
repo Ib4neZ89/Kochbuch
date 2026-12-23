@@ -1,0 +1,146 @@
+{
+  "id": "andys-fast-vegetarische-minestrone",
+  "titel": "Andys fast vegetarische Minestrone",
+  "kapitel": "Suppen",
+  "gruppe": [
+    "Minestrone"
+  ],
+  "gericht": "Minestrone",
+  "favorit": 2,
+  "beschreibung": "Fast vegetarische Minestrone mit Fenchel, gebratener Zucchini, Pesto und einem Hauch Sardelle.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "gemüse",
+    "italienisch"
+  ],
+  "allergene": [
+    "Sellerie",
+    "Sulfite",
+    "Fisch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Gemüsezwiebel"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Möhre",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "kleiner Fenchel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zucchini",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stange",
+          "zutat": "Staudensellerie"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Tomate"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "Liter",
+          "zutat": "Gemüsebrühe",
+          "hinweis": "heiße"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Sardellenfilet",
+          "hinweis": "Vegetarier ersetzen es durch vegetarische Würze"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Pesto"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "zutat": "Basilikum",
+          "hinweis": "frisch"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "zutat": "Zitrone, Saft davon"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Weißwein, trockener"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl",
+          "hinweis": "gutes"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "aus der Mühle"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Knoblauch grob hacken; Zwiebeln und Fenchel teilen und in dicke Scheiben schneiden. Drei Möhren in Scheiben, die vierte in Stifte schneiden. Die Brühe heiß bereithalten.",
+    "In einem großen Topf in Öl nacheinander Zwiebeln, Knoblauch, Möhren, Fenchel und nach Wunsch Staudensellerie anschwitzen, bis sie etwas Farbe haben. Einige Streifen Tomatenmark mitrösten, mit Weißwein ablöschen, Brühe angießen und auf mittlere Hitze zurückschalten.",
+    "Zucchinischeiben in einer Pfanne in wenig Olivenöl kräftig anbraten und zur Suppe geben. Fein gehackte Sardellen, Pesto, Zitronensaft und grob geschnittene Tomaten zufügen und grob abschmecken.",
+    "Auf kleinster Stufe etwa 15 Minuten köcheln, nachwürzen, Basilikum und einen Schuss Olivenöl einrühren und fünf Minuten ziehen lassen."
+  ],
+  "varianten": [
+    "Ohne Sardellen ganz vegetarisch; nach Lust Kartoffeln oder andere Kräuter dazugeben."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen – Minestrone): „Andys fast vegetarische Minestrone“ von andy_esther, chefkoch.de/rezepte/798941183540655. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 86,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/798941183540655/Andys-fast-vegetarische-Minestrone.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/andys-fast-vegetarische-minestrone.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

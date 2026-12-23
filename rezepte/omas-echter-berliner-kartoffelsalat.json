@@ -1,0 +1,133 @@
+{
+  "id": "omas-echter-berliner-kartoffelsalat",
+  "titel": "Omas echter Berliner Kartoffelsalat",
+  "kapitel": "Salat",
+  "gruppe": [
+    "Kartoffelsalate"
+  ],
+  "gericht": "Kartoffelsalat",
+  "favorit": 1,
+  "beschreibung": "Berliner Kartoffelsalat mit Apfel, Gewürzgurke und Essig-Öl-Marinade – lange durchgezogen.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 40,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "salat",
+    "kartoffel",
+    "beilage",
+    "party"
+  ],
+  "allergene": [
+    "Senf",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Kartoffeln, vorwiegend festkochende"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Kümmel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Apfel",
+          "hinweis": "säuerlicher"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Gewürzgurke",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Senf, mittelscharfer"
+        },
+        {
+          "menge": 3,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Gurkenflüssigkeit"
+        },
+        {
+          "menge": 50,
+          "einheit": "ml",
+          "zutat": "Weißweinessig"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Distelöl",
+          "hinweis": "oder Sonnenblumenöl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große; fein gewürfelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe",
+          "hinweis": "fein gehackt, optional"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "zutat": "Frühlingszwiebel",
+          "hinweis": "oder Schnittlauch zum Bestreuen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kartoffeln ungeschält mit Salz und Kümmel kochen, abschrecken und lauwarm pellen.",
+    "Senf, Zucker, Gurkenwasser, Essig, Öl, Salz, reichlich Pfeffer und die sehr fein gehackte Zwiebel (nach Wunsch Knoblauch) in einem Glas kräftig zu einer Vinaigrette schütteln.",
+    "Apfel klein würfeln, Gurken und lauwarme Kartoffeln in Scheiben schneiden.",
+    "In einer großen Schüssel Kartoffeln, Gurke und Apfel schichten und jede Lage mit Vinaigrette, Salz und Pfeffer beträufeln. Es darf anfangs etwas zu viel Marinade sein.",
+    "Mindestens drei bis vier Stunden, besser über Nacht, ziehen lassen, vorsichtig mischen und kurz vor dem Servieren Schnittlauch oder Frühlingszwiebeln unterheben."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Salat – Kartoffelsalate): „Omas echter Berliner Kartoffelsalat“ von Petra Regina, chefkoch.de/rezepte/1231931228220006. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1789,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1231931228220006/Omas-echter-Berliner-Kartoffelsalat.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/omas-echter-berliner-kartoffelsalat.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

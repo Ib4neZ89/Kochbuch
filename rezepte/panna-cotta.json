@@ -1,0 +1,87 @@
+{
+  "id": "panna-cotta",
+  "titel": "Panna cotta",
+  "kapitel": "Desserts",
+  "gruppe": [
+    "Panna cotta"
+  ],
+  "gericht": "Panna cotta",
+  "favorit": 4,
+  "beschreibung": "Vanille-Panna-cotta zum Stürzen, mit warmem Beerenkompott.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "dessert",
+    "panna cotta",
+    "italienisch",
+    "beeren"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 600,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Vanilleschote"
+        },
+        {
+          "menge": 8,
+          "einheit": "Blatt",
+          "zutat": "Gelatine",
+          "hinweis": "weiße"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Johannisbeeren",
+          "hinweis": "Himbeeren und Brombeeren"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Sahne, Milch und Zucker mit Vanillemark und Schoten bei schwacher Hitze aufkochen und 15 Minuten köcheln – nicht zu schwach, sonst wird sie nicht fest.",
+    "Gelatine einweichen. Topf vom Herd nehmen, Schoten entfernen und die ausgedrückte Gelatine einrühren, bis sie gelöst ist.",
+    "In kalt ausgespülte Förmchen gießen und über Nacht fest werden lassen.",
+    "Beeren zerkleinern, mit etwas Zucker in einem Topf erhitzen und leicht zerfallen lassen.",
+    "Panna cotta stürzen (mit warmem Messer lösen oder kurz in heißes Wasser tauchen) und mit dem Kompott anrichten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Desserts – Panna cotta): „Panna cotta“ von NinaNachschlag, chefkoch.de/rezepte/589331158388576. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 114,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/589331158388576/Panna-cotta.html",
+    "direktlink": true
+  }
+}

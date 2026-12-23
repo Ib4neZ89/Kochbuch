@@ -1,0 +1,129 @@
+{
+  "id": "gulasch-nach-oma-magda",
+  "titel": "Gulasch nach Oma Magda",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Rind",
+    "Gulasch"
+  ],
+  "gericht": "Gulasch",
+  "favorit": 2,
+  "beschreibung": "Rindergulasch, bei dem das Gemüse und Tomatenmark zuerst kräftig angeröstet werden, mit reichlich Rotwein.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 130,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "gulasch",
+    "rind",
+    "schmoren"
+  ],
+  "allergene": [
+    "Milch",
+    "Sellerie",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große; gewürfelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Karotte",
+          "hinweis": "gewürfelt"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Knollensellerie",
+          "hinweis": "gewürfelt"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Butterschmalz"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Paprikapulver, edelsüßes",
+          "hinweis": "gehäuft"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Paprikapulver, rosenscharfes",
+          "hinweis": "gehäuft"
+        },
+        {
+          "menge": 0.7,
+          "einheit": "Liter",
+          "zutat": "Rotwein"
+        },
+        {
+          "menge": 300,
+          "einheit": "ml",
+          "zutat": "Rinderbrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Rindfleisch",
+          "hinweis": "gewürfelt, zum Beispiel Wade, Bug oder Schulter"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Lorbeerblätter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Saucenbinder",
+          "hinweis": "evtl."
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebeln in kleine Würfel schneiden, Karotte und Sellerie ebenfalls würfeln und im Bräter in Butterschmalz kräftig anbraten.",
+    "Tomatenmark einige Minuten mitrösten, bis eine gleichmäßige Masse entsteht und es am Boden leicht ansetzt. Beide Paprikasorten kurz unterrühren.",
+    "Mit Rotwein und Brühe ablöschen, aufkochen, das Fleisch und die Lorbeerblätter zugeben und zugedeckt bei kleiner Hitze rund zwei Stunden schmoren.",
+    "Ist die Soße zu dünn, mit etwas in kaltem Wasser angerührter Stärke binden. Salzen, pfeffern und den Lorbeer vor dem Servieren entfernen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Rind – Gulasch): „Gulasch nach Oma Magda“, chefkoch.de/rezepte/431091134310048. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 2440,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/431091134310048/Gulasch-nach-Oma-Magda.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gulasch-nach-oma-magda.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

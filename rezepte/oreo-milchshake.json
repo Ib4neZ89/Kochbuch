@@ -1,0 +1,66 @@
+{
+  "id": "oreo-milchshake",
+  "titel": "Oreo Milchshake",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Eisshakes"
+  ],
+  "gericht": "Eisshake",
+  "favorit": 3,
+  "beschreibung": "Keks-Milchshake mit zerkleinerten Schoko-Cremekeksen und Vanilleeis.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "shake",
+    "eis",
+    "kinder"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Schoko-Cremekekse"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Kugel Eis",
+          "hinweis": "Vanilleeis, evtl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kekse im Mixer zerkleinern.",
+    "Milch in ein Glas gießen, die Keksbrösel einrühren und nach Wunsch eine Kugel Vanilleeis dazugeben."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Eisshakes): „Oreo Milchshake“ von Becks007, chefkoch.de/rezepte/2170781348417536. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.3,
+    "stimmen": 41,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2170781348417536/Oreo-Milchshake.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "gruenkohl-wie-ihn-mutter-kochte",
+  "titel": "Grünkohl, wie ihn Mutter kochte",
+  "kapitel": "Eintöpfe",
+  "gericht": "Grünkohl",
+  "favorit": 1,
+  "beschreibung": "Norddeutscher Grünkohl mit Pinkel, Mettenden und Speck – über Nacht durchgezogen und mit Haferflocken gebunden.",
+  "portionen": 8,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 180,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "eintopf",
+    "grünkohl",
+    "wurst",
+    "norddeutsch",
+    "festtag"
+  ],
+  "allergene": [
+    "Gluten",
+    "Senf"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Gänseschmalz"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "fein gewürfelt"
+        },
+        {
+          "menge": 2.4,
+          "einheit": "kg",
+          "zutat": "Grünkohl",
+          "hinweis": "tiefgefroren"
+        },
+        {
+          "menge": 1,
+          "einheit": "Liter",
+          "zutat": "Fleischbrühe",
+          "hinweis": "doppelt konzenttrierte (Brühwürfel für 2,5 ltr. Wasser in 1 ltr. auflösen)"
+        },
+        {
+          "menge": 10,
+          "einheit": "",
+          "zutat": "Pinkelwürste",
+          "hinweis": "nach Belieben geräuchert"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Speck",
+          "hinweis": "geräucherter, gestreifter, in 2 Stücken"
+        },
+        {
+          "menge": 8,
+          "einheit": "",
+          "zutat": "Mettenden",
+          "hinweis": "geräucherte oder Kochwürste"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Senf, mittelscharfer"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Haferflocken",
+          "hinweis": "zart, evtl. auch mehr"
+        },
+        {
+          "menge": 8,
+          "einheit": "",
+          "zutat": "Kasseler Kotelett"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "aus der Mühle"
+        },
+        {
+          "menge": 3,
+          "einheit": "Liter",
+          "zutat": "Fleischbrühe",
+          "hinweis": "zum Erhitzen von Würsten und Fleisch"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gänseschmalz in einem großen Topf erhitzen, Zwiebeln anschwitzen. Den gefrorenen Kohl und 3/4 l heiße Brühe zugeben und zugedeckt bei kleiner Hitze etwa eine halbe Stunde auftauen lassen.",
+    "Zwei bis drei Pinkel häuten, klein schneiden und unterrühren. Speck und einige angestochene Mettenden zugeben und zugedeckt zwei Stunden nur leise köcheln, ab und zu rühren.",
+    "Speck und Mettenden herausnehmen. Mit Salz, Pfeffer, Senf und nach Wunsch Brühwürfel abschmecken, bei Bedarf Brühe ergänzen. Halb zugedeckt kühl über Nacht ziehen lassen.",
+    "Am nächsten Tag unter Rühren erhitzen und mit einigen Löffeln Haferflocken sämig binden.",
+    "Fleisch und Würste in einem Topf mit Brühe bedecken und nur ziehen lassen, nicht kochen, damit die Pinkel nicht platzen. Kasseler ebenso erwärmen."
+  ],
+  "tipps": [
+    "Je Person mindestens ein Pinkel, eine halbe Mettwurst und ein Stück Speck oder Kasseler.",
+    "Dazu Salz- oder Bratkartoffeln."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Eintöpfe): „Grünkohl, wie ihn Mutter kochte“, chefkoch.de/rezepte/237101096472618. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 574,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/237101096472618/Gruenkohl-wie-ihn-Mutter-kochte.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gruenkohl-wie-ihn-mutter-kochte.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

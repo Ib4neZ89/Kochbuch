@@ -1,0 +1,124 @@
+{
+  "id": "erbseneintopf-nach-bundeswehrrezept",
+  "titel": "Erbseneintopf nach Bundeswehrrezept",
+  "kapitel": "Eintöpfe",
+  "gericht": "Erbseneintopf",
+  "favorit": 1,
+  "beschreibung": "Deftiger Erbseneintopf aus Schälerbsen mit Bauchspeck, Gemüse, Kartoffeln und Majoran.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 70,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "eintopf",
+    "erbsen",
+    "speck"
+  ],
+  "allergene": [
+    "Gluten",
+    "Sellerie"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Schweineschmalz"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Bauchspeck",
+          "hinweis": "geräucherter"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Karotte"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Knollensellerie"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stange",
+          "zutat": "Porree"
+        },
+        {
+          "menge": 2,
+          "einheit": "Liter",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Schälerbsen"
+        },
+        {
+          "menge": 8,
+          "einheit": "TL",
+          "zutat": "Gemüsebrühepulver",
+          "hinweis": "leicht gehäufte TL; gehäuft"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Majoran",
+          "hinweis": "gehäuft"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Kartoffeln, mehligkochende"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer, weißer"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stängel",
+          "zutat": "Petersilie"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Schmalz bei niedriger Hitze schmelzen, den gewürfelten Bauchspeck leicht auslassen und die gehackten Zwiebeln glasig dünsten. Gewürfelten Sellerie, Karotten und Lauch zugeben und bei höherer Hitze kurz andünsten.",
+    "Einen Liter Wasser einrühren, die Erbsen zugeben, dann das restliche Wasser. Aufkochen, Brühpulver (1 TL je 1/4 l) und Majoran zugeben und leise köcheln.",
+    "Nach etwa 20 Minuten die gewürfelten Kartoffeln zugeben und weitere 40 Minuten köcheln; häufig umrühren, vor allem gegen Ende.",
+    "Mit weißem Pfeffer und wenig Salz abschmecken und Petersilie unterrühren."
+  ],
+  "varianten": [
+    "Mit ungeschälten Erbsen, die dann etwa zwölf Stunden eingeweicht werden müssen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Eintöpfe): „Erbseneintopf nach Bundeswehrrezept“ von jockhe, chefkoch.de/rezepte/1594161266675503. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 1867,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1594161266675503/Erbseneintopf-nach-Bundeswehrrezept.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/erbseneintopf-nach-bundeswehrrezept.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

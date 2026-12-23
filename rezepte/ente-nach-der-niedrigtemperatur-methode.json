@@ -1,0 +1,105 @@
+{
+  "id": "ente-nach-der-niedrigtemperatur-methode",
+  "titel": "Ente nach der Niedrigtemperatur-Methode",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Geflügel",
+    "Gans und Ente",
+    "Entenbraten"
+  ],
+  "gericht": "Entenbraten",
+  "favorit": 3,
+  "beschreibung": "Ente mit Brot- oder Leber-Apfel-Füllung, nach kurzem Anbraten sieben Stunden bei 80 °C gegart.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 480,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "ente",
+    "niedrigtemperatur",
+    "festtag"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ente",
+          "hinweis": "am besten Barbarie mit Hals und Innereien"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Äpfel"
+        },
+        {
+          "menge": 4,
+          "einheit": "Scheibe",
+          "zutat": "Weißbrot"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Petersilie"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Beifuß"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Innereien herausnehmen, die Ente ausspülen und innen wie außen mit Salz und Pfeffer würzen.",
+    "Füllung wählen: Äpfel, Weißbrot, Zwiebel, Petersilie und Knoblauch fein schneiden und mit dem Ei mischen – oder Apfel, Zwiebel und Entenleber würfeln. Jeweils mit Beifuß, Salz und Pfeffer würzen, einfüllen und die Öffnung schließen.",
+    "Hals und Flügelspitzen abschneiden und neben die auf der Brust liegende Ente in die Fettpfanne legen – wichtig für die Soße.",
+    "Bei 220 °C etwa 30 Minuten braten, die Keulen dann mit Alufolie umwickeln und mindestens sieben Stunden bei 80 °C weitergaren.",
+    "Zum Schluss die Ente auf den Rücken auf den Rost legen und bei 225 °C noch 30 Minuten knusprig braten.",
+    "Die Flüssigkeit aus der Fettpfanne entfetten und als Grundlage für die Soße nutzen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Geflügel – Gans und Ente – Entenbraten): „Ente nach der Niedrigtemperatur-Methode“ von Salomee, chefkoch.de/rezepte/634741164191915. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 309,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/634741164191915/Ente-nach-der-Niedrigtemperatur-Methode.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/ente-nach-der-niedrigtemperatur-methode.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "omas-kohlrouladen",
+  "titel": "Omas Kohlrouladen",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Hackfleisch",
+    "Kohlrouladen"
+  ],
+  "gericht": "Kohlrouladen",
+  "favorit": 1,
+  "beschreibung": "Omas Kohlrouladen mit würzigem Hackfleischteig, in Brühe geschmort und mit Sahnesoße.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 50,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hack",
+    "kohl",
+    "rouladen",
+    "schmoren"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch",
+    "Senf"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Wirsing",
+          "hinweis": "oder Weißkohl"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Brötchen",
+          "hinweis": "altbacken"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Hackfleisch, gemischtes"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei",
+          "hinweis": "Kl. M"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Senf",
+          "hinweis": "nach Belieben; ca. 1–2 EL"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver, rosenscharfes",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Majoran",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Speckwürfel"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Brühe"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Acht große Kohlblätter ablösen, kurz in sprudelndes Salzwasser tauchen, eiskalt abschrecken und trocken tupfen.",
+    "Brötchen einweichen und gut ausdrücken, Zwiebel fein würfeln. Mit Hack, Ei, Senf, Salz, Pfeffer, Paprika und Majoran gründlich vermengen.",
+    "Kleine Portionen Hackteig auf die Blätter setzen, einrollen und mit Küchengarn binden.",
+    "In einer hohen Pfanne rundum anbraten und dabei die Speckwürfel mit auslassen. Mit Brühe aufgießen und zugedeckt 30 Minuten schmoren.",
+    "Rouladen herausheben, die Soße mit Sahne verfeinern, leicht einkochen oder binden und nachwürzen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Hackfleisch – Kohlrouladen): „Omas Kohlrouladen“ von äüöp, chefkoch.de/rezepte/426431133556910. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 979,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/426431133556910/Omas-Kohlrouladen.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/omas-kohlrouladen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

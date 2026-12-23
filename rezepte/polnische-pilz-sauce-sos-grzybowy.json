@@ -1,0 +1,98 @@
+{
+  "id": "polnische-pilz-sauce-sos-grzybowy",
+  "titel": "Polnische Pilz-Sauce - Sos grzybowy",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Pilz- und Jägersoße"
+  ],
+  "gericht": "Pilz- und Jägersoße",
+  "favorit": 2,
+  "beschreibung": "Polnische Waldpilzsoße mit Zwiebel, Brühe und Sahne.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "soße",
+    "pilze",
+    "polnisch",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Waldpilze"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Mehl",
+          "hinweis": "gehäuft"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "Gemüsebrühe",
+          "hinweis": "aus einem Brühwürfel und 250 ml Wasser"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Sahne",
+          "hinweis": "30%, nach Belieben mehr"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Waldpilze trocken säubern (nicht waschen) und in Scheiben schneiden.",
+    "Öl erhitzen, Butter zugeben und die fein gewürfelte Zwiebel drei Minuten braten. Pilze zwei bis drei Minuten unter Wenden mitbraten, dann zugedeckt bei mittlerer Hitze sieben Minuten garen.",
+    "Mehl unterrühren, Brühe angießen, glatt rühren und leise köcheln. Würzen und zum Schluss Sahne nach Geschmack einrühren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Pilz- und Jägersoße): „Polnische Pilz-Sauce - Sos grzybowy“ von AprilCherZ, chefkoch.de/rezepte/3024321455213262. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 58,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3024321455213262/Polnische-Pilz-Sauce-Sos-grzybowy.html",
+    "direktlink": true
+  }
+}

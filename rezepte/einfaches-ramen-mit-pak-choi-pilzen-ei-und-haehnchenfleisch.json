@@ -1,0 +1,110 @@
+{
+  "id": "einfaches-ramen-mit-pak-choi-pilzen-ei-und-haehnchenfleisch",
+  "titel": "Einfaches Ramen mit Pak Choi, Pilzen, Ei und Hähnchenfleisch",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Suppen"
+  ],
+  "gericht": "Ramen",
+  "favorit": 1,
+  "beschreibung": "Schnelle Ramen-Schale mit Mie-Nudeln, Pak Choi, Pilzen, Ei und gebratenem Hähnchen.",
+  "portionen": 1,
+  "einheitPortion": "Portion",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "suppe",
+    "japanisch",
+    "hähnchen",
+    "schnell"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Hühnerbrühepulver",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Wasser, heißes"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Ingwer",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Mirin"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Mie-Nudeln",
+          "hinweis": "instant"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Pak Choi"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Champignons",
+          "hinweis": "oder andere Pilze"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Hähnchenbrustfilet"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hühnerbrühpulver in heißem Wasser auflösen. Ingwer und Knoblauch klein schneiden und in Sojasoße und Mirin erhitzen. Ei kochen und die Nudeln in der Brühe garen.",
+    "Brühe mit Nudeln durch ein Sieb über die Soja-Mirin-Mischung gießen, sodass sich beides verbindet.",
+    "Hähnchen in etwa 1 cm dicke Scheiben schneiden und in wenig Fett mit Sojasoße und Mirin braten. Pak Choi und Pilze klein schneiden und anschwitzen.",
+    "Nudeln in eine Schale geben, Gemüse, halbiertes Ei und Hähnchen daraufsetzen und mit der Brühe übergießen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Suppen): „Einfaches Ramen mit Pak Choi, Pilzen, Ei und Hähnchenfleisch“ von Essensgottheit2000, chefkoch.de/rezepte/3486681519558355. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 87,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3486681519558355/Einfaches-Ramen-mit-Pak-Choi-Pilzen-Ei-und-Haehnchenfleisch.html",
+    "direktlink": true
+  }
+}

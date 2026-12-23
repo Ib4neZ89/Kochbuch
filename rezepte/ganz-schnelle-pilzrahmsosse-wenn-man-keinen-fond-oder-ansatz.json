@@ -1,0 +1,146 @@
+{
+  "id": "ganz-schnelle-pilzrahmsosse-wenn-man-keinen-fond-oder-ansatz",
+  "titel": "Ganz schnelle Pilzrahmsoße, wenn man keinen Fond oder Ansatz hat",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Pilz- und Jägersoße"
+  ],
+  "gericht": "Pilz- und Jägersoße",
+  "favorit": 1,
+  "beschreibung": "Schnelle Pilzrahmsoße mit Speck, Senf und Sojasoße – ganz ohne Fond.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "soße",
+    "pilze"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Senf",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Champignons"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Speck"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Mehl",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Senf",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Brühe",
+          "hinweis": "gekörnte"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "nach Belieben; aus der Mühle"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Gewürzmischung",
+          "hinweis": "für Steak oder Gyros, Thymian und Mayoran und Paprika sollten drin sein"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Chilipulver",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Pfanne auf mittlerer Stufe mit 1 EL Olivenöl erhitzen, Speckstreifen, angedrückten Knoblauch und gewürfelte Zwiebeln zugeben und braten.",
+    "Pilze vierteln oder sechsteln, bei maximaler Hitze zugeben und braten, bis sie aromatisch duften; restliches Öl zugeben und gelegentlich rühren.",
+    "Nach etwa drei Minuten Hitze reduzieren, Mehl, Zucker, Tomatenmark, Senf, Brühpulver, Steakgewürz, Chili und Pfeffer zugeben und zwei Minuten rösten.",
+    "Mit Sojasoße und dann langsam mit Sahne ablöschen, mit Wasser auf die gewünschte Dicke bringen und abschmecken."
+  ],
+  "tipps": [
+    "Reicht als Hauptgericht mit Nudeln für zwei, als Soße zu Schnitzel für vier."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Pilz- und Jägersoße): „Ganz schnelle Pilzrahmsoße, wenn man keinen Fond oder Ansatz hat“ von Abacusteam, chefkoch.de/rezepte/2618041411134453. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 382,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2618041411134453/Ganz-schnelle-Pilzrahmsosse-wenn-man-keinen-Fond-oder-Ansatz-hat.html",
+    "direktlink": true
+  }
+}

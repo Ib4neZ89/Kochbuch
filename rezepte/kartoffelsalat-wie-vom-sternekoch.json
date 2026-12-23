@@ -1,0 +1,105 @@
+{
+  "id": "kartoffelsalat-wie-vom-sternekoch",
+  "titel": "Kartoffelsalat wie vom Sternekoch",
+  "kapitel": "Salat",
+  "gruppe": [
+    "Kartoffelsalate"
+  ],
+  "gericht": "Kartoffelsalat",
+  "favorit": 2,
+  "beschreibung": "Schwäbisch-saarländischer Kartoffelsalat mit heißer Brühe-Senf-Marinade, Speck und Schalotte.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "salat",
+    "kartoffel",
+    "beilage"
+  ],
+  "allergene": [
+    "Senf"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 800,
+          "einheit": "g",
+          "zutat": "Kartoffeln, festkochende"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Fleischbrühe"
+        },
+        {
+          "menge": 80,
+          "einheit": "g",
+          "zutat": "Speck, durchwachsener"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Senf, scharfer"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Schalotte",
+          "hinweis": "mittelgroße; klein gehackte"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz",
+          "hinweis": "etwas; grobes, aus der Mühle"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer, schwarzer",
+          "hinweis": "etwas; aus der Mühle"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Melforessig"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Rapsöl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kartoffeln in der Schale etwa 25 Minuten kochen, mehrmals kalt abschrecken und rund eine Stunde ruhen lassen. Lauwarm pellen, in dünne Scheiben schneiden und leicht würzen.",
+    "Brühe aufkochen, Senf, 1 EL Rapsöl und Essig einschlagen und heiß über die Kartoffeln gießen.",
+    "Speckwürfel in 1 EL Öl goldgelb auslassen, die Schalotte in den letzten zwei Minuten glasig mitdünsten – beides nicht dunkel werden lassen. Über die Kartoffeln geben, mischen und abschmecken.",
+    "Etwa zwei Stunden ziehen lassen und dabei ab und zu durchmischen."
+  ],
+  "tipps": [
+    "Bei eher mehligen Kartoffeln mehr Marinade ansetzen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Salat – Kartoffelsalate): „Kartoffelsalat wie vom Sternekoch“ von rudiflei, chefkoch.de/rezepte/2358901374765893. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 250,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2358901374765893/Kartoffelsalat-wie-vom-Sternekoch.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/kartoffelsalat-wie-vom-sternekoch.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "quiche-lorraine",
+  "titel": "Quiche Lorraine",
+  "kapitel": "Teig- und Backwaren",
+  "gruppe": [
+    "Quiche"
+  ],
+  "gericht": "Quiche",
+  "favorit": 5,
+  "beschreibung": "Quiche Lorraine mit blind vorgebackenem Mürbeteig, Speck, Zwiebeln und Käse-Eiersahne.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 35,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "quiche",
+    "speck",
+    "französisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch",
+    "Senf"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 80,
+          "einheit": "ml",
+          "zutat": "Wasser",
+          "hinweis": "eiskaltes oder 1 Eigelb + 2 EL eiskaltes Wasser"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Hülsenfrüchte",
+          "hinweis": "zum Blindbacken"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett für die Form"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Schinkenspeck"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Petersilie",
+          "hinweis": "glatte"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Gruyère",
+          "hinweis": "fein gerieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mehl sieben, salzen, Butterstücke darauf mit dem Messer zu Krümeln hacken und mit den Fingern zerreiben. Nur so viel eiskaltes Wasser (oder Eigelb mit 2 EL Wasser) einkneten, dass der Teig glatt ist und nicht klebt. Rasch zur Kugel formen und mindestens eine Stunde kühlen.",
+    "Speck fein würfeln, Zwiebeln hacken, Knoblauch pressen, Petersilie hacken und alles mischen. Eier, Sahne und Käse verquirlen, pfeffern und vorsichtig salzen.",
+    "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Teig kurz durchkneten und eine gefettete 28er-Springform mit etwa 3 cm Rand auslegen.",
+    "Boden einstechen, mit Backpapier und Hülsenfrüchten belegen und auf unterer Schiene etwa zwölf Minuten blind backen. Papier und Hülsenfrüchte entfernen und kurz weiterbacken, bis der Boden zu bräunen beginnt.",
+    "Speckmischung verteilen, die Eiersahne darübergießen und bei 250 °C auf mittlerer Schiene fertig backen; bräunt es zu schnell, mit Folie abdecken."
+  ],
+  "tipps": [
+    "Lauwarm mit gemischtem Salat am besten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Teig- und Backwaren – Quiche): „Quiche Lorraine“ von ronomu, chefkoch.de/rezepte/90981035458983. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 531,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/90981035458983/Quiche-Lorraine.html",
+    "direktlink": true
+  }
+}

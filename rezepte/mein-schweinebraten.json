@@ -1,0 +1,135 @@
+{
+  "id": "mein-schweinebraten",
+  "titel": "Mein Schweinebraten",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Schwein",
+    "Schweinebraten"
+  ],
+  "gericht": "Schweinebraten",
+  "favorit": 2,
+  "beschreibung": "Saftiger Schweinebraten aus durchwachsenem Hals, über Nacht in Senföl mariniert.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 120,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "braten",
+    "schwein",
+    "bayerisch"
+  ],
+  "allergene": [
+    "Sellerie",
+    "Senf",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Schweinebraten",
+          "hinweis": "Schweinehals, durchwachsen"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Pflanzenöl"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Senf",
+          "hinweis": "mittelscharf"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Bratenfond"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe",
+          "hinweis": "alternativ Weißwein"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Gemüsezwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Suppengemüse"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Lorbeerblätter"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Gewürznelke",
+          "hinweis": "ganz"
+        },
+        {
+          "menge": 4,
+          "einheit": "Körner",
+          "zutat": "Piment"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Saucenbinder",
+          "hinweis": "nach Belieben; für dunkle Sauce"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett",
+          "hinweis": "nach Belieben; für den Bräter"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Schweinehals trocken tupfen, kräftig salzen und pfeffern, mit Senf-Öl-Mischung einreiben, in Folie wickeln und einen Tag ziehen lassen.",
+    "Am nächsten Tag Suppengrün und Zwiebeln grob würfeln. Ofen auf 170 °C vorheizen.",
+    "Braten im Bräter rundum kräftig anbraten, Gemüse und Gewürze mitrösten und mit Bratenfond sowie Brühe oder Weißwein ablöschen.",
+    "Zugedeckt zwei Stunden im Ofen garen, dann kurz ruhen lassen.",
+    "Soße durchsieben, aufkochen und mit Soßenbinder andicken."
+  ],
+  "tipps": [
+    "Klassisch mit Kartoffelknödeln und Blaukraut.",
+    "Ein gut durchwachsener Hals wird besonders zart."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Schwein – Schweinebraten): „Mein Schweinebraten“ von selleriena, chefkoch.de/rezepte/2124671341990520. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 157,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2124671341990520/Mein-Schweinebraten.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/mein-schweinebraten.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

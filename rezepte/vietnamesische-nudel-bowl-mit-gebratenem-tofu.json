@@ -1,0 +1,150 @@
+{
+  "id": "vietnamesische-nudel-bowl-mit-gebratenem-tofu",
+  "titel": "Vietnamesische Nudel-Bowl mit gebratenem Tofu",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Salate"
+  ],
+  "gericht": "Vietnamesischer Salat",
+  "favorit": 3,
+  "beschreibung": "Vegane Nudel-Bowl mit mariniertem Räuchertofu, Reisnudeln, Gemüsestiften und Limetten-Soja-Dressing.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "vietnamesisch",
+    "salat",
+    "bowl",
+    "vegan"
+  ],
+  "allergene": [
+    "Gluten",
+    "Sulfite",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Agavendicksaft"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "EL",
+          "zutat": "Pflanzenöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe",
+          "hinweis": "gehackte"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Räuchertofu"
+        },
+        {
+          "menge": 25,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 25,
+          "einheit": "ml",
+          "zutat": "Reisweinessig"
+        },
+        {
+          "menge": 6,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Agavendicksaft"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Chilipaste"
+        },
+        {
+          "menge": 120,
+          "einheit": "g",
+          "zutat": "Reisnudeln"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Sojasprossen"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Karotte",
+          "hinweis": "gestiftelte"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "zutat": "Salatgurke",
+          "hinweis": "gestiftelte"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "in Scheiben geschnittene"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Korianderblätter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Marinadenzutaten verrühren. Tofu ausdrücken, in Scheiben schneiden und 20 Minuten darin ziehen lassen, dann mit der Marinade in einer beschichteten Pfanne braten, bis sie verkocht ist.",
+    "Dressing anrühren.",
+    "Reisnudeln etwa fünf Minuten kochen, die Sprossen kurz vor Schluss mitblanchieren, abgießen und warm abbrausen.",
+    "Nudeln und Sprossen mit dem Gemüse mischen, Dressing unterrühren und abschmecken. Tofu darauf anrichten und mit Chili und Koriander garnieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Salate): „Vietnamesische Nudel-Bowl mit gebratenem Tofu“ von energybird, chefkoch.de/rezepte/3008951453742414. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 36,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3008951453742414/Vietnamesische-Nudel-Bowl-mit-gebratenem-Tofu.html",
+    "direktlink": true
+  }
+}

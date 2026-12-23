@@ -1,0 +1,125 @@
+{
+  "id": "cannelloni-mit-spinat-und-frischkaese",
+  "titel": "Cannelloni mit Spinat und Frischkäse",
+  "kapitel": "Aufläufe",
+  "gruppe": [
+    "Cannelloni"
+  ],
+  "gericht": "Cannelloni",
+  "favorit": 1,
+  "beschreibung": "Cannelloni mit Spinat-Frischkäse-Füllung in Tomaten-Sahne-Soße, mit Käse überbacken.",
+  "portionen": 5,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 40,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "cannelloni",
+    "spinat",
+    "vegetarisch",
+    "auflauf"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 20,
+          "einheit": "",
+          "zutat": "Cannelloni"
+        },
+        {
+          "menge": 800,
+          "einheit": "g",
+          "zutat": "Spinat",
+          "hinweis": "TK"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Sahne",
+          "hinweis": "oder Kochsahne"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Tomaten, stückige",
+          "hinweis": "aus der Dose"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Frischkäse"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Käse, geriebener",
+          "hinweis": "z. B. Gouda"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl zum Braten"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zucker"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Spinat auftauen und aufkochen.",
+    "Zwiebel und Knoblauch würfeln und in Öl anbraten, mit Dosentomaten ablöschen, Sahne zugeben, einige Minuten köcheln und mit Salz, Pfeffer und Zucker abschmecken.",
+    "Frischkäse unter den Spinat rühren und mit Salz, Pfeffer und Muskat würzen. Mit einem Spritzbeutel (oder Gefrierbeutel mit abgeschnittener Ecke) in die Cannelloni füllen.",
+    "In eine große Form oder Portionsförmchen legen, mit der Soße übergießen und mit Käse bestreuen.",
+    "Bei 180 °C Umluft 15 Minuten backen, dann mit Folie abdecken und weitere 15 Minuten garen."
+  ],
+  "tipps": [
+    "Dazu ein grüner Salat."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe – Cannelloni): „Cannelloni mit Spinat und Frischkäse“ von ischilein, chefkoch.de/rezepte/1070391212579983. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 1647,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1070391212579983/Cannelloni-mit-Spinat-und-Frischkaese.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/cannelloni-mit-spinat-und-frischkaese.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "wuerziger-pak-choi-mit-paprika-und-mie-nudeln",
+  "titel": "Würziger Pak Choi mit Paprika und Mie-Nudeln",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Nudeln und Reis",
+    "Mie-Nudeln mit Gemüse"
+  ],
+  "gericht": "Mie-Nudeln mit Gemüse",
+  "favorit": 1,
+  "beschreibung": "Mie-Nudeln mit Pak Choi und Paprika in würziger Kokossoße mit Ingwer, Chili und Limette.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "mie-nudeln",
+    "pak choi",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Mie-Nudeln"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Pak Choi"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Paprikaschote, rote"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Lauchzwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl zum Braten"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Ingwer, frischer",
+          "hinweis": "etwas; geschält und gerieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "nach Belieben; ohne Kerne, je nach Schärfe und Geschmack"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Currypaste, gelbe",
+          "hinweis": "Menge nach Geschmack"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Kurkumapulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sojasauce",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zucker, brauner",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Kokosmilch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Limettensaft",
+          "hinweis": "etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Nudeln knapp garen und gut abtropfen lassen.",
+    "Pak Choi zerteilen: weiße Stiele in dünne, das Grün in breitere Streifen schneiden. Paprika würfeln, Lauchzwiebeln in Ringe, Knoblauch fein schneiden.",
+    "Stiele und Paprika in Kokosöl anbraten. Lauchzwiebeln, Knoblauch, Ingwer, Chili und Gewürze kurz mitdünsten, mit Kokosmilch ablöschen und drei bis fünf Minuten köcheln. Das Grün unterheben und kurz ziehen lassen.",
+    "Nudeln in einer zweiten Pfanne anbraten, zum Gemüse geben und mit Sojasoße und Limettensaft abschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Nudeln und Reis – Mie-Nudeln mit Gemüse): „Würziger Pak Choi mit Paprika und Mie-Nudeln“ von ars_vivendi, chefkoch.de/rezepte/3092471461947578. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 297,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3092471461947578/Wuerziger-Pak-Choi-mit-Paprika-und-Mie-Nudeln.html",
+    "direktlink": true
+  }
+}

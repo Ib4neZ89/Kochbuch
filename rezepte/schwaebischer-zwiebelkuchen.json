@@ -1,0 +1,130 @@
+{
+  "id": "schwaebischer-zwiebelkuchen",
+  "titel": "Schwäbischer Zwiebelkuchen",
+  "kapitel": "Teig- und Backwaren",
+  "gruppe": [
+    "Zwiebelkuchen"
+  ],
+  "gericht": "Zwiebelkuchen",
+  "favorit": 1,
+  "beschreibung": "Schwäbischer Zwiebelkuchen auf Hefeteig mit Zwiebel-Sahne-Guss, Schinkenspeck und Kümmel.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 55,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "zwiebelkuchen",
+    "schwäbisch",
+    "herbst"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Butter, weiche"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Würfel",
+          "zutat": "Hefe"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zucker",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Milch, lauwarme"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "süße Sahne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kümmel"
+        },
+        {
+          "menge": 75,
+          "einheit": "g",
+          "zutat": "Schinkenspeck",
+          "hinweis": "geräuchert, gewürfelt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butterflöckchen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hefe in etwas lauwarmer Milch auflösen, Zucker und etwas Mehl zu einem zähflüssigen Vorteig rühren, mit Mehl bestäuben und zugedeckt warm gehen lassen, bis er sich verdoppelt hat.",
+    "Vorteig mit dem übrigen Mehl, Salz und der restlichen Milch verkneten, dann die sehr weiche Butter einarbeiten und gehen lassen.",
+    "Eine 30–32 cm große Form mit dem Teig auslegen.",
+    "Zwiebeln fein würfeln und in Butter unter Rühren etwa zehn Minuten glasig, aber nicht braun dünsten. Mehl unterrühren und abkühlen lassen. Ist der Teig in der Form gegangen, Eier und Sahne einrühren und kräftig salzen.",
+    "Belag auf den Teig geben, mit Schinkenspeck und Kümmel bestreuen und Butterflöckchen daraufsetzen.",
+    "Bei 200 °C Ober-/Unterhitze auf mittlerer Schiene 35–45 Minuten backen und warm servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Teig- und Backwaren – Zwiebelkuchen): „Schwäbischer Zwiebelkuchen“ von Juulee, chefkoch.de/rezepte/1243811229272585. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 1447,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1243811229272585/Schwaebischer-Zwiebelkuchen.html",
+    "direktlink": true
+  }
+}

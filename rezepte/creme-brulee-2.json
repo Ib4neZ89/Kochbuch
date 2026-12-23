@@ -1,0 +1,83 @@
+{
+  "id": "creme-brulee-2",
+  "titel": "Crème brûlée",
+  "kapitel": "Desserts",
+  "gruppe": [
+    "Crème brûlée"
+  ],
+  "gericht": "Crème brûlée",
+  "favorit": 2,
+  "beschreibung": "Crème brûlée mit Vanillezucker aus dem Mörser, in flachen Förmchen gegart und mit Rohrzucker karamellisiert.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 45,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "dessert",
+    "creme",
+    "französisch"
+  ],
+  "allergene": [
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 400,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 90,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Eigelb"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Vanilleschote"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Rohrzucker",
+          "hinweis": "brauner, zum Bestreuen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Vanillemark mit etwas Zucker im Mörser verreiben. Sahne, Milch, Vanillezucker und übrigen Zucker verrühren, bis er gelöst ist, Eigelbe zugeben und kurz durchmixen. Einige Stunden oder über Nacht stehen lassen.",
+    "Noch einmal ohne Schaum durchrühren, in die Förmchen gießen und in die Saftpfanne setzen.",
+    "Im auf 150 °C Umluft vorgeheizten Ofen kochendes Wasser angießen, sodass die Förmchen halb im Wasser stehen. Wirft die Creme Blasen, etwas herunterschalten. Nach 40–45 Minuten ist sie in der Mitte gerade fest.",
+    "Erkalten lassen, kurz vor dem Servieren dünn mit Rohrzucker bestreuen und unter dem heißen Grill oder mit dem Brenner karamellisieren."
+  ],
+  "tipps": [
+    "Entscheidend sind flache Förmchen (höchstens 2,5–3 cm hoch, bis 12 cm Durchmesser), sonst stockt die Creme ungleichmäßig."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Desserts – Crème brûlée): „Crème brûlée“ von Nearlyheadlessnick, chefkoch.de/rezepte/113241047566039. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 333,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/113241047566039/Creme-brulee.html",
+    "direktlink": true
+  }
+}

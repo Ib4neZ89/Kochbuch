@@ -1,0 +1,144 @@
+{
+  "id": "zwiebelkuchen-aus-der-normandie",
+  "titel": "Zwiebelkuchen aus der Normandie",
+  "kapitel": "Teig- und Backwaren",
+  "gruppe": [
+    "Zwiebelkuchen"
+  ],
+  "gericht": "Zwiebelkuchen",
+  "favorit": 4,
+  "beschreibung": "Zwiebelkuchen nach Art der Normandie: erst mit Zwiebeln und Speck vorgebacken, dann mit Sauerrahm-Käse-Kruste.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 45,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "zwiebelkuchen",
+    "französisch",
+    "party",
+    "herbst"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Würfel",
+          "zutat": "Hefe"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "Liter",
+          "zutat": "Milch, lauwarme"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett für das Blech"
+        },
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 80,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Schinkenspeck",
+          "hinweis": "geräuchert, fein gewürfelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Mehl",
+          "hinweis": "optional"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Milch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kümmel",
+          "hinweis": "gemahlener"
+        },
+        {
+          "menge": 0.125,
+          "einheit": "Liter",
+          "zutat": "saure Sahne"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Eigelb"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Gouda",
+          "hinweis": "gerieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hefe mit Zucker in lauwarmer Milch auflösen. Butterflöckchen ins Mehl geben, die Hefemilch und zuletzt das Salz zugeben und zu einem geschmeidigen Teig kneten.",
+    "Auf einem gefetteten Blech ausrollen und etwa 30 Minuten im kalten Ofen gehen lassen.",
+    "Zwiebeln in feine Ringe schneiden und in Butter andünsten, ohne dass sie bräunen. Schinkenspeck kurz mitschwitzen und bei viel Flüssigkeit mit etwas Mehl binden. Eier mit Milch und gemahlenem Kümmel verrühren und unterheben. Auf dem Teig verteilen.",
+    "Bei 200–225 °C auf mittlerer Schiene 15 Minuten vorbacken.",
+    "Sauerrahm mit Eigelb und geriebenem Gouda mischen, auf dem Kuchen verteilen und bei 170 °C weitere 30 Minuten backen, bis die Kruste goldgelb ist."
+  ],
+  "tipps": [
+    "Lässt sich blechweise vorbereiten und nacheinander frisch backen; auch zum Einfrieren geeignet."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Teig- und Backwaren – Zwiebelkuchen): „Zwiebelkuchen aus der Normandie“ von FlowerBomb, chefkoch.de/rezepte/1626451269871917. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 185,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1626451269871917/Zwiebelkuchen-aus-der-Normandie.html",
+    "direktlink": true
+  }
+}

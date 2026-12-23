@@ -1,0 +1,102 @@
+{
+  "id": "coq-au-vin-3",
+  "titel": "Coq au vin",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Geflügel",
+    "Hähnchen",
+    "Coq au Vin"
+  ],
+  "gericht": "Coq au Vin",
+  "favorit": 4,
+  "beschreibung": "Schlichter Coq au vin mit Weißwein: Hähnchenteile mit Knoblauch, Zwiebeln und Kräutern im Ofen geschmort.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 75,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hähnchen",
+    "französisch",
+    "einfach"
+  ],
+  "allergene": [
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Hähnchen"
+        },
+        {
+          "menge": 4,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zweig",
+          "zutat": "Rosmarin"
+        },
+        {
+          "menge": 4,
+          "einheit": "Zweig",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "Liter",
+          "zutat": "Weißwein, trockener"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hähnchen in vier bis sechs Teile zerlegen und in eine flache Form legen. Rundum mit Olivenöl bepinseln, kräftig salzen und pfeffern.",
+    "Halbierte Knoblauchzehen, Zwiebelviertel und Kräuter um die Stücke legen und den Wein angießen.",
+    "Bei 200 °C Ober-/Unterhitze etwa 1¼ Stunden garen, ab und zu begießen und bei Bedarf Wein nachgießen."
+  ],
+  "tipps": [
+    "Getrocknete Kräuter der Provence gehen auch.",
+    "Dazu Knoblauchkartoffeln."
+  ],
+  "varianten": [
+    "Mit Rotwein oder zusätzlichem Gemüse."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Geflügel – Hähnchen – Coq au Vin): „Coq au vin“ von woltera, chefkoch.de/rezepte/196741083400214. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 129,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/196741083400214/Coq-au-vin.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/coq-au-vin-3.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

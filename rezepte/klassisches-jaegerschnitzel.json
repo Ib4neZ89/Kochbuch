@@ -146,6 +146,9 @@
     "urheber": "ChatGPT"
   },
   "gruppe": [
-    "Schwein"
-  ]
+    "Schwein",
+    "Schnitzel"
+  ],
+  "favorit": 3,
+  "gericht": "Schnitzel"
 }

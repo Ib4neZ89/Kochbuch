@@ -1,0 +1,116 @@
+{
+  "id": "zwiebelsuppe-nach-art-der-legendaeren-pariser-marktfrauen",
+  "titel": "Zwiebelsuppe nach Art der legendären Pariser Marktfrauen",
+  "kapitel": "Suppen",
+  "gruppe": [
+    "Zwiebelsuppe"
+  ],
+  "gericht": "Zwiebelsuppe",
+  "favorit": 1,
+  "beschreibung": "Französische Zwiebelsuppe mit Weißwein, überbacken mit Butter-Baguette und Käse.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "zwiebel",
+    "französisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Gemüsezwiebel"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Öl",
+          "hinweis": "neutrales"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer, schwarzer",
+          "hinweis": "frisch gemahlen"
+        },
+        {
+          "menge": 315,
+          "einheit": "ml",
+          "zutat": "Weißwein, trockener"
+        },
+        {
+          "menge": 1,
+          "einheit": "Liter",
+          "zutat": "Gemüsebrühe",
+          "hinweis": "kräftige"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 5,
+          "einheit": "Scheibe",
+          "zutat": "Baguette",
+          "hinweis": "oder Toastbrot"
+        },
+        {
+          "menge": 8,
+          "einheit": "EL",
+          "zutat": "Gruyère",
+          "hinweis": "geriebener"
+        },
+        {
+          "menge": 4,
+          "einheit": "Msp.",
+          "zutat": "Paprikapulver, edelsüßes"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebeln in feine Ringe schneiden; leichter zu löffeln ist die Suppe, wenn man sie vorher halbiert oder viertelt.",
+    "In einem großen Topf in Öl glasig braten, bis sie viel Saft abgegeben haben. Mehl darüberstäuben, Zucker, Salz und Pfeffer zugeben und alles gut durchrühren. Erst den Wein, dann nach und nach die Brühe angießen und 15 Minuten halb zugedeckt köcheln.",
+    "Baguettescheiben in Butter knusprig braten.",
+    "Suppe in ofenfeste Schälchen füllen, Brot darauflegen, mit Käse und Paprika bestreuen und unter dem Grill oder oben im Ofen goldbraun überbacken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen – Zwiebelsuppe): „Zwiebelsuppe nach Art der legendären Pariser Marktfrauen“ von Tickerix, chefkoch.de/rezepte/1807401292413281. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 418,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1807401292413281/Zwiebelsuppe-nach-Art-der-legendaeren-Pariser-Marktfrauen.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/zwiebelsuppe-nach-art-der-legendaeren-pariser-marktfrauen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

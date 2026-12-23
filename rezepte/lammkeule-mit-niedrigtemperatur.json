@@ -1,0 +1,135 @@
+{
+  "id": "lammkeule-mit-niedrigtemperatur",
+  "titel": "Lammkeule mit Niedrigtemperatur",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Lamm",
+    "Lammkeule"
+  ],
+  "gericht": "Lammkeule",
+  "favorit": 1,
+  "beschreibung": "Lammkeule, fünf bis sieben Stunden bei 80 °C auf Gemüse und Kräutern gegart, mit Rotweinsoße.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 420,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "lamm",
+    "niedrigtemperatur",
+    "festtag",
+    "braten"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Lammkeule",
+          "hinweis": "mit oder ohne Knochen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Tomate"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Schalotte"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Karotte"
+        },
+        {
+          "menge": 8,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zweig",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zweig",
+          "zutat": "Rosmarin"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Rotwein"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Tomatenmark",
+          "hinweis": "evtl. auch 2 TL"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Tasse",
+          "zutat": "Weißwein"
+        },
+        {
+          "menge": 1,
+          "einheit": "Tasse",
+          "zutat": "Lammfond",
+          "hinweis": "aus dem Glas"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Glas Noilly Prat",
+          "hinweis": "klei"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Karotten in dünne Scheiben, Tomaten in Spalten schneiden, Schalotten hacken, Knoblauch ungeschält andrücken. Die Keule von Fett und Häuten befreien.",
+    "In einem schweren Bräter in Olivenöl geduldig rundum hellbraun anbraten (15–20 Minuten), dabei kräftig salzen und grob pfeffern.",
+    "Keule herausnehmen, Öl abgießen, Gemüse in frischer Butter andünsten und kräftig würzen. Thymian und Rosmarin darauflegen, die Keule daraufsetzen, einen Schluck heißen Wein angießen.",
+    "Offen im auf 80 °C vorgeheizten Ofen fünf bis sieben Stunden garen; die Temperatur möglichst genau halten.",
+    "Keule warm stellen. Gemüse auf dem Herd erhitzen, mit Rotwein ablöschen, Lammfond zugeben, zehn Minuten köcheln und durch ein Sieb drücken. Einkochen und mit Thymian, Tomatenmark und einem Schuss Wermut oder Madeira abschmecken."
+  ],
+  "tipps": [
+    "Dazu glasierte Karotten: in Brühe weich kochen, mit Butter und Zucker glänzend einkochen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Lamm – Lammkeule): „Lammkeule mit Niedrigtemperatur“ von aktschenfuim, chefkoch.de/rezepte/158101069336516. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 315,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/158101069336516/Lammkeule-mit-Niedrigtemperatur.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/lammkeule-mit-niedrigtemperatur.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

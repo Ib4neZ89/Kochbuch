@@ -1,0 +1,149 @@
+{
+  "id": "pho-ga",
+  "titel": "Pho Ga",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Suppen",
+    "Pho"
+  ],
+  "gericht": "Pho",
+  "favorit": 2,
+  "beschreibung": "Pho Ga: vietnamesische Hühnersuppe mit gerösteter Zwiebel, Ingwer, Sternanis, Reisnudeln und Kräutern.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 135,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "suppe",
+    "vietnamesisch",
+    "hähnchen"
+  ],
+  "allergene": [
+    "Gluten",
+    "Soja",
+    "Fisch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Huhn"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Wasser",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Ingwer",
+          "hinweis": "am Stück"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Reisnudeln",
+          "hinweis": "Bhan Pho Kho"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Shiitake-Pilz",
+          "hinweis": "oder Champignons"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Sojasprossen"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "zutat": "Koriander"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "zutat": "Koriander",
+          "hinweis": "vietnamesischer oder thailändischer"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "zutat": "Koriander",
+          "hinweis": "langer, kann weggelassen werden"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Frühlingszwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Limette"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "Vogelaugenchili"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Fischsauce"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zimtstange"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Sternanis"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Huhn mit etwa 3 l Wasser bedecken und zugedeckt rund 45 Minuten köcheln. Fleisch auslösen, die Brust in Streifen schneiden (den Rest anders verwenden) und die Knochen zurück in den Topf geben.",
+    "Zwiebelhälften und Ingwerstreifen ohne Öl in einer Pfanne anrösten und mit Sternanis und Zimt in die Suppe geben. Zugedeckt 1½ Stunden köcheln.",
+    "Koriander zupfen, Limette achteln, Chili schneiden und mit den Sprossen und dem Brustfleisch in große Schalen verteilen.",
+    "Pilze in etwas Öl kurz braten, salzen und dazugeben. Reisnudeln nach Packung garen und ebenfalls verteilen.",
+    "Brühe abseihen, Frühlingszwiebeln zugeben, mit Fischsoße, Salz, Pfeffer und etwas Sojasoße würzen und über die Zutaten gießen. Etwa fünf Minuten ziehen lassen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Suppen – Pho): „Pho Ga“ von Sharinaa, chefkoch.de/rezepte/3228981480357511. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 34,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3228981480357511/Pho-Ga.html",
+    "direktlink": true
+  }
+}

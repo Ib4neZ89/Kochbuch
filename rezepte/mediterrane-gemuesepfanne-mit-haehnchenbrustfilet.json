@@ -1,0 +1,164 @@
+{
+  "id": "mediterrane-gemuesepfanne-mit-haehnchenbrustfilet",
+  "titel": "Mediterrane Gemüsepfanne mit Hähnchenbrustfilet",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Gemüsepfannen mit Fleisch"
+  ],
+  "gericht": "Gemüsepfanne mit Fleisch",
+  "favorit": 2,
+  "beschreibung": "Mediterrane Gemüsepfanne mit gebratenen Hähnchenwürfeln, Rotwein, Kräutern und cremiger Soße.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pfanne",
+    "hähnchen",
+    "mediterran"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 600,
+          "einheit": "g",
+          "zutat": "Hähnchenbrustfilet"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Paprikaschote, rote",
+          "hinweis": "oder 1 rote und 1 gelbe"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Karotte"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Zucchini"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Champignons",
+          "hinweis": "frische"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Rosmarin",
+          "hinweis": "nach Belieben; frisch oder getrocknet"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "saure Sahne"
+        },
+        {
+          "menge": 75,
+          "einheit": "g",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": 1,
+          "einheit": "Schuss",
+          "zutat": "Rotwein, trockener",
+          "hinweis": "bei Kindern am Tisch weglassen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kräuter, italienische",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Chilischote, getrocknete",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Basilikum",
+          "hinweis": "TK oder frisch"
+        },
+        {
+          "menge": 6,
+          "einheit": "Zweig",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Saucenbinder",
+          "hinweis": "evtl.; bei Bedarf"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hähnchen würfeln, Paprika und Karotten in Stücke schneiden, Knoblauch und Zwiebel fein hacken, Zucchini und Pilze in Scheiben schneiden.",
+    "Hähnchen in nicht zu heißem Olivenöl mit Rosmarin und Paprika braun braten und herausnehmen.",
+    "In frischem Öl nacheinander Zwiebeln, kurz Knoblauch, Karotten, Pilze, Paprika und Zucchini zugeben und insgesamt etwa zehn Minuten braten.",
+    "Brühe angießen, dann saure Sahne, Crème fraîche und etwas Rotwein unterrühren und mit Kräutern, Paprika, Chili, Salz und Pfeffer würzen. Fleisch, Basilikum und Thymianzweige zugeben und zugedeckt etwa 20 Minuten ziehen lassen.",
+    "Thymian entfernen, abschmecken und bei Bedarf binden."
+  ],
+  "tipps": [
+    "Dazu Reis oder Pasta."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Gemüsepfannen mit Fleisch): „Mediterrane Gemüsepfanne mit Hähnchenbrustfilet“ von PicassosWelt, chefkoch.de/rezepte/1048081209713619. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 290,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1048081209713619/Mediterrane-Gemuesepfanne-mit-Haehnchenbrustfilet.html",
+    "direktlink": true
+  }
+}

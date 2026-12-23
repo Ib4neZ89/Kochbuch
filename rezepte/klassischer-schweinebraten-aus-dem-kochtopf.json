@@ -1,0 +1,127 @@
+{
+  "id": "klassischer-schweinebraten-aus-dem-kochtopf",
+  "titel": "Klassischer Schweinebraten aus dem Kochtopf",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Schwein",
+    "Schweinebraten"
+  ],
+  "gericht": "Schweinebraten",
+  "favorit": 4,
+  "beschreibung": "Kleiner Schweinebraten für zwei, ganz im Kochtopf auf dem Herd geschmort.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "braten",
+    "schwein"
+  ],
+  "allergene": [
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Schweinebraten",
+          "hinweis": "mager (z. B. aus der Hüfte)"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "etwas; schwarzer, gemahlen"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Karotte"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Fleischbrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Majoran",
+          "hinweis": "etwas; getrockneter"
+        },
+        {
+          "menge": 0.125,
+          "einheit": "Liter",
+          "zutat": "Rotwein"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Speisestärke"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Öl",
+          "hinweis": "z.B. Sonnenblumenöl oder Rapsöl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Wasser",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Fleisch einige Stunden vorher mit zerdrücktem Knoblauch einreiben, salzen, pfeffern und eingewickelt ziehen lassen.",
+    "Zwiebel und Karotte klein schneiden. Öl in einem Topf mit Deckel erhitzen, Fleisch rundum scharf anbraten und das Gemüse kurz mitbraten.",
+    "Brühe mit Tomatenmark, Majoran und Rotwein verrühren, angießen und zugedeckt bei mittlerer Hitze etwa 1½ Stunden schmoren; nach der Hälfte wenden und bei Bedarf Wasser zugeben.",
+    "Fleisch herausnehmen, Soße pürieren oder durchstreichen und mit Wasser auf die gewünschte Menge bringen. Mit angerührter Stärke binden und abschmecken."
+  ],
+  "tipps": [
+    "Dazu Blaukraut und Semmelknödel."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Schwein – Schweinebraten): „Klassischer Schweinebraten aus dem Kochtopf“ von mariahilf, chefkoch.de/rezepte/1815961294310877. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 94,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1815961294310877/Klassischer-Schweinebraten-aus-dem-Kochtopf.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/klassischer-schweinebraten-aus-dem-kochtopf.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

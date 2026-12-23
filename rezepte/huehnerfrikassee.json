@@ -1,0 +1,134 @@
+{
+  "id": "huehnerfrikassee",
+  "titel": "Hühnerfrikassee",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Geflügel",
+    "Hähnchen"
+  ],
+  "gericht": "Hühnerfrikassee",
+  "favorit": 1,
+  "beschreibung": "Klassisches Hühnerfrikassee aus selbst gekochtem Huhn mit Champignons, Erbsen, Möhren und Spargel.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 60,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hähnchen",
+    "klassiker"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.2,
+          "einheit": "kg",
+          "zutat": "Hähnchen",
+          "hinweis": "ganzes Hähnchen oder Suppenhuhn, 1,2–1,5 kg"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "ca. 100 g"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Tomate",
+          "hinweis": "ca. 200 g"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Margarine",
+          "hinweis": "oder Butter"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 1,
+          "einheit": "Spritzer",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Eigelb",
+          "hinweis": "Kl. M"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 280,
+          "einheit": "g",
+          "zutat": "Champignons",
+          "hinweis": "aus dem Glas, abgetropft"
+        },
+        {
+          "menge": 420,
+          "einheit": "g",
+          "zutat": "Spargelstücke",
+          "hinweis": "aus dem Glas, abgetropft"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Erbsen und Möhren",
+          "hinweis": "aus der Dose, abgetropft"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Huhn salzen, in einen großen Topf geben und mit Wasser bedecken. Zwiebelviertel, gewürfelte Tomaten, Salz und Pfeffer zugeben und köcheln, bis das Fleisch gar ist – beim Brathähnchen 40–60 Minuten, beim Suppenhuhn mindestens zwei Stunden. Der Schenkel lässt sich dann leicht lösen.",
+    "Huhn herausnehmen und abkühlen lassen, die Brühe durchsieben, das Fleisch von den Knochen lösen.",
+    "Fett im Topf erhitzen, Mehl schnell einrühren und zuerst wenig, dann die übrige Brühe nach und nach zugießen, damit keine Klümpchen entstehen.",
+    "Etwa zehn Minuten unter Rühren köcheln und mit Salz, Zitronensaft und Pfeffer abschmecken.",
+    "Eigelb mit Sahne und etwas heißer Brühe verrühren und einrühren. Fleisch, Pilze, Erbsen, Möhren und Spargel zugeben und nur noch heiß werden lassen."
+  ],
+  "tipps": [
+    "Mit Hähnchenschenkeln statt ganzem Huhn verkürzt sich die Kochzeit auf 25–30 Minuten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Geflügel – Hähnchen): „Hühnerfrikassee“, chefkoch.de/rezepte/689991171467187. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 768,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/689991171467187/Huehnerfrikassee.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/huehnerfrikassee.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

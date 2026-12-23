@@ -1,0 +1,93 @@
+{
+  "id": "kartoffelgratin-dauphinois",
+  "titel": "Kartoffelgratin Dauphinois",
+  "kapitel": "Aufläufe",
+  "gruppe": [
+    "Kartoffelgratin"
+  ],
+  "gericht": "Kartoffelgratin",
+  "favorit": 3,
+  "beschreibung": "Gratin dauphinois: hauchdünne Kartoffelscheiben lagenweise in Sahne gedrückt und langsam bei 150 °C gebacken.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 60,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "gratin",
+    "kartoffel",
+    "beilage",
+    "französisch",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Kartoffel",
+          "hinweis": "überwiegend festkochend"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe",
+          "hinweis": "in hauchdünnen Scheibchen"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer, weißer",
+          "hinweis": "ich nehme schwarzen, mich stören die Punkte nicht"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskatnuss, frisch geriebene"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kartoffeln nur ungeschält waschen; geschält bleiben sie trocken, denn ihre Stärke bindet später die Sahne. Fast durchscheinend dünn hobeln.",
+    "Eine große Form (oder zwei kleine) buttern, einige Knoblauchscheibchen hineinlegen und so viel Sahne angießen, dass der Boden bedeckt ist; mit Salz, Pfeffer und Muskat würzen. Ofen auf 150 °C vorheizen.",
+    "Kartoffelscheiben locker, nicht verklebt, in zwei bis drei Lagen einlegen, würzen, etwas Knoblauch und Sahne darübergeben und alles in die Sahne drücken. So weiter schichten; zum Schluss soll die Sahne knapp über den Kartoffeln stehen (fehlt etwas, mit Milch ergänzen).",
+    "Butterflöckchen verteilen und noch einmal leicht salzen.",
+    "Auf unterer Schiene bei 150 °C Umluft etwa eine Stunde backen, bis ein Messer fast widerstandslos hineingleitet."
+  ],
+  "tipps": [
+    "Klassische Beilage zu Steak, Kalbsbraten oder Lamm."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe – Kartoffelgratin): „Kartoffelgratin Dauphinois“ von Abacusteam, chefkoch.de/rezepte/3429091510837305. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 104,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3429091510837305/Kartoffelgratin-Dauphinois.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/kartoffelgratin-dauphinois.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "spaetzle",
+  "titel": "Spätzle",
+  "kapitel": "Pasta",
+  "gericht": "Spätzle",
+  "favorit": 1,
+  "beschreibung": "Hausgemachte Spätzle aus Mehl, Eiern und Milch – vom Brett, aus der Presse oder dem Hobel.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "spätzle",
+    "beilage",
+    "schwäbisch",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Ei",
+          "hinweis": "Kl. M"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "geschmolzene"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mehl in eine Schüssel geben, eine Mulde drücken und Eier, Milch, Salz und abgekühlte geschmolzene Butter hineingeben. Zu einem zähen, klebrigen Teig schlagen und fünf bis zehn Minuten ruhen lassen.",
+    "Reichlich Salzwasser aufkochen und den Teig vom Brett schaben oder durch Spätzlehobel bzw. -presse ins Wasser drücken.",
+    "Steigen die Spätzle nach oben, sind sie gar – laufend abschöpfen, damit neuer Teig nicht auf fertigen Spätzle verklebt."
+  ],
+  "tipps": [
+    "Geräte sofort mit kaltem Wasser abspülen – heißes Wasser verklebt den Teig.",
+    "Reicht als Beilage für sechs, als Hauptgericht für vier."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pasta): „Spätzle“, chefkoch.de/rezepte/1111591217169060. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 859,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1111591217169060/Spaetzle.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/spaetzle.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

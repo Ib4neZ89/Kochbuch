@@ -1,0 +1,119 @@
+{
+  "id": "schupfnudel-haehnchen-gemuesepfanne",
+  "titel": "Schupfnudel-Hähnchen-Gemüsepfanne",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Gemüsepfannen mit Fleisch"
+  ],
+  "gericht": "Gemüsepfanne mit Fleisch",
+  "favorit": 1,
+  "beschreibung": "Schupfnudeln aus dem Kühlregal mit Hähnchen, Champignons, Karotten und Zucchini in cremiger Soße.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pfanne",
+    "hähnchen",
+    "schupfnudeln"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Schupfnudeln",
+          "hinweis": "aus dem Kühlregal"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Hähnchenbrustfilet"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Knoblauch",
+          "hinweis": "gehackt"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Karotte",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Champignons"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zucchini",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Crème fraîche mit Kräutern"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "süße Sahne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver, rosenscharfes"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl zum Braten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hähnchen in mundgerechte Stücke schneiden und in heißem Öl anbraten. Zwiebelwürfel und Knoblauch zugeben.",
+    "Karotten- und Pilzscheiben sowie Zucchinistücke mitbraten.",
+    "Schupfnudeln zugeben und unter Wenden anbraten, mit Salz, Pfeffer und Paprika würzen.",
+    "Sahne, Crème fraîche und Tomatenmark einrühren und etwa fünf Minuten bei kleiner Hitze ziehen lassen, abschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Gemüsepfannen mit Fleisch): „Schupfnudel-Hähnchen-Gemüsepfanne“ von angimaus, chefkoch.de/rezepte/2749581427031437. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 293,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2749581427031437/Schupfnudel-Haehnchen-Gemuesepfanne.html",
+    "direktlink": true
+  }
+}

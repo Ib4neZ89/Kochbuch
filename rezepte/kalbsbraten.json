@@ -1,0 +1,118 @@
+{
+  "id": "kalbsbraten",
+  "titel": "Kalbsbraten",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Kalb",
+    "Kalbsbraten"
+  ],
+  "gericht": "Kalbsbraten",
+  "favorit": 1,
+  "beschreibung": "Kalbsbraten aus Nuss oder Bug mit Wurzelgemüse, Weißwein und Brühe, im Ofen geschmort.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "kalb",
+    "braten",
+    "schmoren"
+  ],
+  "allergene": [
+    "Milch",
+    "Sellerie",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Kalbsbraten",
+          "hinweis": "Nuss, Bug"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Tomate"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Knollensellerie"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "Liter",
+          "zutat": "Weißwein"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Brühe",
+          "hinweis": "kräftige, evtl. mehr"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett",
+          "hinweis": "zum Braten"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sahne",
+          "hinweis": "etwas; oder Schmand, evtl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Fleisch rundum salzen und pfeffern und in heißem Fett kräftig braun anbraten. Zwiebel, Knoblauch, Möhre und Sellerie würfeln und mitbraten, bis die Zwiebel leicht Farbe hat.",
+    "Gewürfelte Tomate kurz mitdünsten, Wein und Brühe angießen und zugedeckt bei etwa 180 °C 1½ bis 2 Stunden im Ofen garen. Bei Bedarf nachgießen und nachwürzen.",
+    "Fleisch warm stellen. Soße pürieren, durch ein Sieb streichen und nach Wunsch mit Sahne oder Schmand verfeinern."
+  ],
+  "tipps": [
+    "Dazu breite Bandnudeln und Gemüse der Saison."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Kalb – Kalbsbraten): „Kalbsbraten“ von piccolomaxi, chefkoch.de/rezepte/1386681243760969. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 113,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1386681243760969/Kalbsbraten.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/kalbsbraten.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "sahnesauce",
+  "titel": "Sahnesauce",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Rahmsoße"
+  ],
+  "gericht": "Rahmsoße",
+  "favorit": 2,
+  "beschreibung": "Einfache Sahnesoße mit Mehlschwitze, Gemüsebrühe und Kräutern.",
+  "portionen": 1,
+  "einheitPortion": "Portion",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "soße",
+    "sahne",
+    "schnell"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 10,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 10,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Sahne",
+          "hinweis": "optional etwas mehr"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Gemüsebrühepulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Petersilie",
+          "hinweis": "gerebelt oder frisch gehackt"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Thymian",
+          "hinweis": "gerebelt oder frisch gehackt"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Butter in einem kleinen Topf schmelzen, mit Mehl bestäuben und unter Rühren anschwitzen.",
+    "Mit Sahne ablöschen und glatt rühren; je nach gewünschter Dicke mehr Sahne nehmen.",
+    "Brühpulver einrühren, aufkochen und mit Salz, Pfeffer, Petersilie und Thymian abschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Rahmsoße): „Sahnesauce“ von jackybb, chefkoch.de/rezepte/1293441234568980. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 75,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1293441234568980/Sahnesauce.html",
+    "direktlink": true
+  }
+}

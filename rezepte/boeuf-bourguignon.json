@@ -1,0 +1,124 @@
+{
+  "id": "boeuf-bourguignon",
+  "titel": "Boeuf Bourguignon",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Rind",
+    "Boeuf Bourguignon"
+  ],
+  "gericht": "Boeuf Bourguignon",
+  "favorit": 2,
+  "beschreibung": "Boeuf Bourguignon mit zwei Flaschen kräftigem Rotwein, Speck, Schalotten, Möhren und Champignons.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 150,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "rind",
+    "schmoren",
+    "französisch",
+    "festtag"
+  ],
+  "allergene": [
+    "Gluten",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.5,
+          "einheit": "kg",
+          "zutat": "Rindfleisch",
+          "hinweis": "nicht zu mageres, z.B. aus der Schulter"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 2,
+          "einheit": "Flasche",
+          "zutat": "Rotwein",
+          "hinweis": "kräftiger Burgunder"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Bouquet garni",
+          "hinweis": "oder Mullsäckchen mit Kräutern der Provence"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Schalotte",
+          "hinweis": "oder kleine Zwiebelchen"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Räucherspeck",
+          "hinweis": "durchwachsener"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe",
+          "hinweis": "in Scheiben"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Champignons",
+          "hinweis": "kleine"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Fleisch in große Würfel schneiden und in einem schweren Bräter portionsweise in heißem Öl kräftig rundum anbraten – das braucht Zeit.",
+    "Mit Mehl bestäuben, kurz anschwitzen und den Wein nach und nach angießen, jeweils etwas einkochen lassen. Salzen, pfeffern, Kräuter zugeben und zugedeckt 1½ bis 2 Stunden leise köcheln.",
+    "Schalotten schälen und ganz lassen, mit dem in Stücke geschnittenen Speck separat anbraten, Knoblauchscheiben kurz mitgaren.",
+    "Möhren in Stücken und die Champignons dazugeben und etwa 20 Minuten dünsten.",
+    "Alles zum Fleisch geben, zehn Minuten mitköcheln, Kräuter herausnehmen und die Soße bei Bedarf mit Mehlbutter binden."
+  ],
+  "tipps": [
+    "Ein kräftiger südfranzösischer Landwein funktioniert ebenso gut wie Burgunder.",
+    "Am nächsten Tag schmeckt es noch besser."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Rind – Boeuf Bourguignon): „Boeuf Bourguignon“ von Gerdandula, chefkoch.de/rezepte/208741087287821. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 223,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/208741087287821/Boeuf-Bourguignon.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/boeuf-bourguignon.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

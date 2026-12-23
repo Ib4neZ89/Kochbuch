@@ -1,0 +1,105 @@
+{
+  "id": "risotto-alla-milanese",
+  "titel": "Risotto alla milanese",
+  "kapitel": "Vegetarisch",
+  "gruppe": [
+    "Risotto"
+  ],
+  "gericht": "Risotto",
+  "favorit": 1,
+  "beschreibung": "Risotto alla milanese mit Carnaroli-Reis, Safran und Grana Padano – in vier Schritten cremig gerührt.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "risotto",
+    "italienisch",
+    "safran"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Carnaroli-Reis",
+          "hinweis": "superfino"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Schalotte",
+          "hinweis": "klein geschnitten"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "Liter",
+          "zutat": "Hühnerbrühe",
+          "hinweis": "kein Instantpulver"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Weißwein"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Safranfäden",
+          "hinweis": "bzw. mindestens 30 Fäden"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Butter, kalte"
+        },
+        {
+          "menge": 75,
+          "einheit": "g",
+          "zutat": "Italienischer Hartkäse (wie z.B. Parmesan oder Grana Padano)",
+          "hinweis": "frisch geriebener"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Brühe in einem Topf heiß halten, ohne dass sie kocht.",
+    "Schalotte in Butter etwa fünf Minuten sanft und ohne Farbe anschwitzen.",
+    "Reis zugeben und wenden, bis jedes Korn mit Butter überzogen ist. Hitze leicht erhöhen, Wein angießen und vollständig verdampfen lassen. Gemörserten Safran in 1 EL lauwarmem Wasser ziehen lassen und zugeben.",
+    "Kellenweise heiße Brühe angießen, ständig rühren und die Körner von Rand und Boden schaben; erst nachgießen, wenn die Brühe fast aufgenommen ist. Nach 17–18 Minuten ist der Reis bissfest – ab etwa Minute 14 sparsam angießen.",
+    "Hitze stark reduzieren, eine Minute ruhen lassen, dann kalte Butterwürfel und geriebenen Käse kräftig einrühren und abschmecken. Das Risotto soll beim Kippen des Topfs Wellen schlagen.",
+    "Sofort in tiefen Tellern servieren."
+  ],
+  "tipps": [
+    "Mit Hühnerbrühe nicht vegetarisch – für eine vegetarische Fassung eine kräftige Gemüsebrühe nehmen.",
+    "Traditionell ohne Beilagen; einzig Ossobuco darf dazu."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Vegetarisch – Risotto): „Risotto alla milanese“ von Mathias56, chefkoch.de/rezepte/1687631277047830. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 821,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1687631277047830/Risotto-alla-milanese.html",
+    "direktlink": true
+  }
+}

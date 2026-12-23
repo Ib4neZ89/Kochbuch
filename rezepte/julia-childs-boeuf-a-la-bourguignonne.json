@@ -1,0 +1,176 @@
+{
+  "id": "julia-childs-boeuf-a-la-bourguignonne",
+  "titel": "Julia Childs Boeuf à la Bourguignonne",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Rind",
+    "Boeuf Bourguignon"
+  ],
+  "gericht": "Boeuf Bourguignon",
+  "favorit": 1,
+  "beschreibung": "Der französische Klassiker nach Julia Child: Rindfleisch in Burgunder geschmort, mit Speck, Perlzwiebeln und Champignons.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 180,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "rind",
+    "schmoren",
+    "französisch",
+    "festtag"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 170,
+          "einheit": "g",
+          "zutat": "Speck"
+        },
+        {
+          "menge": 1,
+          "einheit": "Liter",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Öl",
+          "hinweis": "neutrales (z B. Sonnenblumenöl)"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 1.2,
+          "einheit": "kg",
+          "zutat": "Rindfleisch",
+          "hinweis": "z. B. Hochrippe, Schulter, ..."
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Karotte",
+          "hinweis": "große; geschnitten"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große; geschnitten"
+        },
+        {
+          "menge": 18,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "kleine; evtl mehr (ca. 24)"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "TL",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 0.75,
+          "einheit": "TL",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Lorbeerblätter"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 720,
+          "einheit": "ml",
+          "zutat": "Rotwein",
+          "hinweis": "z. B. Chianti, Burgunder"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 450,
+          "einheit": "g",
+          "zutat": "Champignons",
+          "hinweis": "braune"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 5,
+          "einheit": "Zweig",
+          "zutat": "Petersilie"
+        },
+        {
+          "menge": 450,
+          "einheit": "ml",
+          "zutat": "Rinderbrühe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mehlbutter",
+          "hinweis": "evtl."
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Speck in Streifen schneiden und mit der Schwarte zehn Minuten in Wasser köcheln, abgießen und trocknen. In einem Schmortopf in etwas Olivenöl leicht bräunen und herausnehmen.",
+    "Fleisch in etwa 5 cm große Würfel schneiden, gut trocknen und im Speckfett mit Öl portionsweise rundum braun braten; zum Speck legen. Karotte und Zwiebel im selben Fett anbraten, überschüssiges Fett abgießen.",
+    "Fleisch und Speck zurückgeben, salzen, pfeffern und mit dem Mehl bestäuben. Offen vier Minuten in den 230 °C heißen Ofen stellen, damit das Mehl bräunt; danach den Ofen auf 160 °C herunterschalten.",
+    "Rotwein und so viel Brühe angießen, dass das Fleisch fast bedeckt ist. Tomatenmark, zerdrückten Knoblauch, Thymian und Lorbeer zugeben, aufkochen und zugedeckt im Ofen drei bis vier Stunden ganz leise schmoren, bis eine Gabel leicht hineingleitet.",
+    "Inzwischen die Pilze in sehr heißer Butter mit Öl vier bis fünf Minuten braten. Die kleinen Zwiebeln in Butter rundum bräunen, mit einem Schluck Wein und Kräutern zugedeckt 40–50 Minuten weich dünsten.",
+    "Den Schmortopfinhalt abseihen, Fleisch mit Zwiebeln und Pilzen zurück in den Topf geben. Soße entfetten, kurz köcheln und bei Bedarf mit Mehlbutter binden, abschmecken und über das Fleisch gießen."
+  ],
+  "tipps": [
+    "Dazu Baguette, Nudeln, Reis oder Kartoffeln."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Rind – Boeuf Bourguignon): „Julia Childs Boeuf à la Bourguignonne“ von Mister_Granny, chefkoch.de/rezepte/2496291392235193. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 57,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2496291392235193/Julia-Childs-Boeuf-a-la-Bourguignonne.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/julia-childs-boeuf-a-la-bourguignonne.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

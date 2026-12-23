@@ -1,0 +1,81 @@
+{
+  "id": "kartoffel-brokkoli-pilzpfanne",
+  "titel": "Kartoffel-Brokkoli-Pilzpfanne",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Pilzpfannen"
+  ],
+  "gericht": "Pilzpfanne",
+  "favorit": 3,
+  "beschreibung": "Kartoffel-Brokkoli-Pfanne mit Champignons, unter dem Deckel fertig gedünstet.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pfanne",
+    "kartoffel",
+    "vegetarisch",
+    "vegan"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Schuss",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Kartoffel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "Kopf",
+          "zutat": "Brokkoli"
+        },
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Champignons",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Gemüsebrühepulver",
+          "hinweis": "hefefrei, oder Salz und Pfeffer; gehäuft"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebel und Kartoffel klein würfeln, Brokkoli in Röschen teilen, Pilze in Scheiben schneiden.",
+    "Zwiebeln in einer großen Pfanne mit Deckel in Öl anschwitzen, die Kartoffeln zugeben und kräftig Farbe nehmen lassen.",
+    "Sind sie fast gar, Brokkoli und Pilze darauflegen, mit Brühpulver bestreuen und zugedeckt etwa fünf Minuten dünsten.",
+    "Hitze reduzieren, umrühren und zugedeckt weitergaren, bis der Brokkoli den gewünschten Biss hat."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Pilzpfannen): „Kartoffel-Brokkoli-Pilzpfanne“ von opmutti, chefkoch.de/rezepte/2782391430408170. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 173,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2782391430408170/Kartoffel-Brokkoli-Pilzpfanne.html",
+    "direktlink": true
+  }
+}

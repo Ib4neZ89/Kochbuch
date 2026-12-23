@@ -1,0 +1,95 @@
+{
+  "id": "schweinefilet-im-blaetterteig-2",
+  "titel": "Schweinefilet im Blätterteig",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Schwein",
+    "Filet",
+    "Filet im Blätterteig"
+  ],
+  "gericht": "Schweinefilet im Blätterteig",
+  "favorit": 2,
+  "beschreibung": "Schweinefilet auf Spinat-Gorgonzola-Füllung im Blätterteig gebacken.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "schwein",
+    "blätterteig"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 600,
+          "einheit": "g",
+          "zutat": "Schweinefilet"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Blätterteig"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Blattspinat",
+          "hinweis": "TK"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Gorgonzola"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Filet häuten, würzen und in Butter rundum goldbraun anbraten.",
+    "Zwiebeln in Butter glasig dünsten, Spinat mit etwas Brühe zugeben und erhitzen. Gorgonzola darin schmelzen und mit Salz, Pfeffer und etwas Brühpulver würzen.",
+    "Teig auftauen und ausrollen, die Füllung ohne Flüssigkeit daraufgeben und das Filet darauflegen. Enden übereinanderschlagen und nach Wunsch mit Eigelb bestreichen.",
+    "Bei 180–200 °C etwa 30 Minuten goldbraun backen."
+  ],
+  "tipps": [
+    "Dazu Möhren oder grüne Bohnen und Kroketten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Schwein – Filet – Filet im Blätterteig): „Schweinefilet im Blätterteig“ von tinchen74, chefkoch.de/rezepte/125231053695527. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 79,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/125231053695527/Schweinefilet-im-Blaetterteig.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/schweinefilet-im-blaetterteig-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

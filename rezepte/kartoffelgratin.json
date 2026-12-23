@@ -1,0 +1,100 @@
+{
+  "id": "kartoffelgratin",
+  "titel": "Kartoffelgratin",
+  "kapitel": "Aufläufe",
+  "gruppe": [
+    "Kartoffelgratin"
+  ],
+  "gericht": "Kartoffelgratin",
+  "favorit": 1,
+  "beschreibung": "Kartoffelgratin für zwei: Scheiben in Milch und Sahne vorgekocht, kurz überbacken.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "gratin",
+    "kartoffel",
+    "beilage",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Kartoffeln, vorwiegend festkochende"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "süße Sahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 2,
+          "einheit": "Msp.",
+          "zutat": "Rosmarin",
+          "hinweis": "gemahlen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butter für die Form"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Käse",
+          "hinweis": "frisch geriebener (z. B. Parmesan oder Pecorino)"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kartoffeln schälen und sehr dünn (rund 2 mm) aufschneiden.",
+    "Milch und Sahne mit Knoblauch, Salz, Pfeffer und Rosmarin mischen, die Kartoffeln darin sanft aufkochen und unter vorsichtigem Rühren etwa zehn Minuten köcheln.",
+    "In eine gebutterte, nicht zu große Form füllen und mit Käse bestreuen.",
+    "Bei 220 °C Ober-/Unterhitze auf mittlerer Schiene 15–20 Minuten überbacken."
+  ],
+  "tipps": [
+    "Eine Form von etwa 20 × 15 cm passt für zwei Portionen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe – Kartoffelgratin): „Kartoffelgratin“ von eorann, chefkoch.de/rezepte/837601188560864. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 4153,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/837601188560864/Kartoffelgratin.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/kartoffelgratin.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

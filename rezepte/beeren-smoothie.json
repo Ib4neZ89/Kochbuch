@@ -1,0 +1,73 @@
+{
+  "id": "beeren-smoothie",
+  "titel": "Beeren-Smoothie",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Obst-Smoothies"
+  ],
+  "gericht": "Obst-Smoothie",
+  "favorit": 4,
+  "beschreibung": "Beeren-Smoothie aus Heidelbeeren, Himbeeren, Honig und Joghurt – ein großes Glas.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "smoothie",
+    "beeren",
+    "frühstück"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Heidelbeeren",
+          "hinweis": "Blueberries"
+        },
+        {
+          "menge": 85,
+          "einheit": "g",
+          "zutat": "Himbeeren"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Honig"
+        },
+        {
+          "menge": 230,
+          "einheit": "g",
+          "zutat": "Naturjoghurt"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Heidelbeeren im Mixer kurz pürieren.",
+    "Himbeeren, Honig und Joghurt zugeben und fein pürieren."
+  ],
+  "tipps": [
+    "Süßer mit etwas mehr Honig oder Zucker."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Obst-Smoothies): „Beeren-Smoothie“, chefkoch.de/rezepte/1354151240135121. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 114,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1354151240135121/Beeren-Smoothie.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "ratatouille",
+  "titel": "Ratatouille",
+  "kapitel": "Vegetarisch",
+  "gruppe": [
+    "Ratatouille"
+  ],
+  "gericht": "Ratatouille",
+  "favorit": 1,
+  "beschreibung": "Ratatouille mit Aubergine, Zucchini, bunten Paprika, Tomaten und Provence-Kräutern, noch mit Biss.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 35,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "gemüse",
+    "französisch",
+    "vegetarisch",
+    "beilage"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Aubergine",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zucchini",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Paprikaschote, rote",
+          "hinweis": "große"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Paprikaschote, gelbe",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Gemüsezwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Rosmarin",
+          "hinweis": "frischer, gehackt"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Thymian",
+          "hinweis": "frischer, gehackt"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Salbei",
+          "hinweis": "frischer, gehackt"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Lavendelblüten",
+          "hinweis": "getrocknete, zerrieben, nach Belieben"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "zutat": "Tube/n Tomatenmark"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Meersalz",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer, schwarzer",
+          "hinweis": "aus der Mühle"
+        },
+        {
+          "menge": 1,
+          "einheit": "Dose",
+          "zutat": "Tomaten, geschälte",
+          "hinweis": "groß, 800 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zucker",
+          "hinweis": "gehäuft"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gemüse in mundgerechte Stücke schneiden. Auberginen salzen, mindestens zehn Minuten ziehen lassen und gut abtupfen. Zwiebel grob würfeln, Knoblauch und Kräuter hacken.",
+    "Olivenöl in einer großen, hohen Pfanne erhitzen. Zwiebeln und Zucchini anbraten, Paprika und zuletzt Aubergine zugeben und alles etwa fünf Minuten kräftig braten.",
+    "Tomatenmark unterrühren, salzen und pfeffern. Knoblauch, Kräuter, geschälte Tomaten und Zucker zugeben.",
+    "Bei mittlerer Hitze etwa 20 Minuten köcheln, bei Bedarf etwas Wasser zugeben; das Gemüse soll noch Biss haben."
+  ],
+  "tipps": [
+    "Mit Baguette oder Reis, oder als Beilage zu Lamm und Rind.",
+    "Lavendelblüten können weggelassen werden; frische Kräuter sind am besten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Vegetarisch – Ratatouille): „Ratatouille“, chefkoch.de/rezepte/1639971271583788. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 854,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1639971271583788/Ratatouille.html",
+    "direktlink": true
+  }
+}

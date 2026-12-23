@@ -1,0 +1,153 @@
+{
+  "id": "rinderrouladen-klassisch-2",
+  "titel": "Rinderrouladen klassisch",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Rind",
+    "Rouladen"
+  ],
+  "gericht": "Rinderrouladen",
+  "favorit": 3,
+  "beschreibung": "Rinderrouladen mit Hackfleischfüllung, Speck, Gurke und Zwiebel in kräftiger Rotweinsoße.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 150,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "rouladen",
+    "rind",
+    "hack",
+    "schmoren"
+  ],
+  "allergene": [
+    "Sellerie",
+    "Senf",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Rinderroulade",
+          "hinweis": "große"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Hackfleisch, gemischtes"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Gewürzgurke"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Bacon",
+          "hinweis": "oder Schinkenspeck, dünn geschnittener"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Senf"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße bis große"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Sellerie"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Pfefferkörner"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Lorbeerblatt"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Nelke"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Pimentkörner"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Brühe"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Rotwein"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl zum Braten"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Saucenbinder"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gewürzgurken klein würfeln, eine Zwiebel in feine Ringe schneiden. Rouladen beidseitig salzen und pfeffern und je mit 1 EL Senf bestreichen.",
+    "Speck, Gurke und Zwiebelringe darauf verteilen, je 100 g Hack daraufgeben, aufrollen und feststecken.",
+    "Im Bräter in Öl rundum scharf anbraten und herausnehmen. Übrige Zwiebel, Möhre und Sellerie würfeln und im Bräter rösten, Tomatenmark und Gewürze mitrösten, bis der Boden dunkel wird.",
+    "Mit Wein ablöschen, den Bratsatz lösen und einkochen lassen. Etwas Brühe angießen und erneut einkochen, dann die restliche Brühe zugeben und die Rouladen hineinlegen – sie sollen fast bedeckt sein.",
+    "Aufkochen und eine Stunde zugedeckt, eine weitere Stunde mit leicht geöffnetem Deckel schmoren; zweimal wenden.",
+    "Rouladen herausnehmen, die Soße durchsieben, abschmecken und nach Wunsch binden."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Rind – Rouladen): „Rinderrouladen klassisch“ von woodlousy, chefkoch.de/rezepte/482751142346669. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 795,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/482751142346669/Rinderrouladen-klassisch.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/rinderrouladen-klassisch-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

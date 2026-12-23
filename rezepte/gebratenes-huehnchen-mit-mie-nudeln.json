@@ -1,0 +1,125 @@
+{
+  "id": "gebratenes-huehnchen-mit-mie-nudeln",
+  "titel": "Gebratenes Hühnchen mit Mie-Nudeln",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Nudeln und Reis",
+    "Mie-Nudeln mit Fleisch"
+  ],
+  "gericht": "Mie-Nudeln mit Fleisch",
+  "favorit": 2,
+  "beschreibung": "Lange mariniertes Hähnchen mit Mie-Nudeln, Karotten, Frühlingszwiebeln und Sprossen aus dem Wok.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "mie-nudeln",
+    "hähnchen",
+    "wok"
+  ],
+  "allergene": [
+    "Gluten",
+    "Soja",
+    "Sesam"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Hähnchenbrustfilet",
+          "hinweis": "in Streifen geschnitten"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "nicht pressen!!!, in feine Würfelchen schneiden"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Sambal Oelek"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Öl",
+          "hinweis": "Sonnenblumenöl oder Sesamöl"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stange",
+          "zutat": "Frühlingszwiebel",
+          "hinweis": "Menge je nach Qualität, in Rauten geschnitten"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Karotte",
+          "hinweis": "in dünne Streifen geschnitten"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Mie-Nudeln"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Sojasprossen"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Chilisauce",
+          "hinweis": "Sweet Chili-Garlic-Sauce"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Cayennepfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Paprikapulver"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Curry"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hähnchenstreifen etwa sechs Stunden vorher in Öl, Sojasoße, Sambal Oelek und fein gewürfeltem Knoblauch marinieren; mit Sambal vorsichtig sein.",
+    "Nudeln in leicht gesalzenem Wasser garen, abtropfen lassen, im Wok mit etwas Öl anbraten und herausnehmen.",
+    "Hähnchen ohne weiteres Öl kurz scharf anbraten, die Nudeln zurückgeben und die Karottenstreifen bissfest mitgaren. Zum Schluss die Frühlingszwiebeln unterheben.",
+    "Vom Herd nehmen, die mit warmem Wasser übergossenen Sprossen unterheben und mit Cayenne, Curry, Paprika, Sojasoße und Chili-Knoblauch-Soße abschmecken."
+  ],
+  "tipps": [
+    "Frühlingszwiebeln und Sprossen nur ganz kurz garen; Cayenne sparsam dosieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Nudeln und Reis – Mie-Nudeln mit Fleisch): „Gebratenes Hühnchen mit Mie-Nudeln“ von Rantanplan, chefkoch.de/rezepte/142961061488437. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 352,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/142961061488437/Gebratenes-Huehnchen-mit-Mie-Nudeln.html",
+    "direktlink": true
+  }
+}

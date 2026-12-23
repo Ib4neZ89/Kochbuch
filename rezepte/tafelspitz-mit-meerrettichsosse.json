@@ -1,0 +1,147 @@
+{
+  "id": "tafelspitz-mit-meerrettichsosse",
+  "titel": "Tafelspitz mit Meerrettichsoße",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Rind"
+  ],
+  "gericht": "Tafelspitz",
+  "favorit": 1,
+  "beschreibung": "Gekochter Tafelspitz mit Wurzelgemüse und einer Meerrettichsoße aus der eigenen Brühe.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 140,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "rind",
+    "kochen",
+    "österreichisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Sellerie"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "Liter",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Tafelspitz",
+          "hinweis": "oder Rindfleisch aus der Hüfte"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Lorbeerblatt"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Pfefferkörner"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Staudensellerie"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Porree",
+          "hinweis": "oder Lauch"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "ersatzweise Margarine"
+        },
+        {
+          "menge": 25,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 375,
+          "einheit": "ml",
+          "zutat": "Brühe",
+          "hinweis": "vom Tafelspitz"
+        },
+        {
+          "menge": 120,
+          "einheit": "g",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Meerrettich",
+          "hinweis": "frisch geriebener"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Petersilie, gehackte"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Wasser aufkochen. Fleisch trocken tupfen und mit Salz, Lorbeer und Pfefferkörnern hineingeben, aufkochen und zugedeckt etwa zwei Stunden nur sanft ziehen lassen.",
+    "Zwiebeln würfeln, Möhren und Staudensellerie in Scheiben, Porree in 2 cm lange Stücke schneiden. Nach der Garzeit zum Fleisch geben und zugedeckt etwa 20 Minuten mitgaren.",
+    "Brühe durch ein Sieb abgießen, 375 ml für die Soße abmessen und das Gemüse warm halten.",
+    "Butter schmelzen, Mehl darin hellgelb anschwitzen, Brühe und Sahne mit dem Schneebesen glatt einrühren. Aufkochen und fünf Minuten offen köcheln, Meerrettich unterrühren und mit Salz, Zucker und Zitronensaft abschmecken.",
+    "Fleisch in Scheiben schneiden, mit heißer Brühe begießen und mit Gemüse und Petersilie anrichten; Soße dazu reichen."
+  ],
+  "tipps": [
+    "Meerrettich aus dem Glas geht auch.",
+    "Dazu Petersilienkartoffeln und grüner Salat."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Rind): „Tafelspitz mit Meerrettichsoße“ von Klarlack07, chefkoch.de/rezepte/1948521317045172. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 258,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1948521317045172/Tafelspitz-mit-Meerrettichsosse.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/tafelspitz-mit-meerrettichsosse.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

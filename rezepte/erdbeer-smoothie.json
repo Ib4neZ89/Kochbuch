@@ -1,0 +1,75 @@
+{
+  "id": "erdbeer-smoothie",
+  "titel": "Erdbeer - Smoothie",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Obst-Smoothies"
+  ],
+  "gericht": "Obst-Smoothie",
+  "favorit": 1,
+  "beschreibung": "Erdbeer-Smoothie mit gefrorenen Erdbeeren, Banane, Orangensaft und Waldhonig.",
+  "portionen": 4,
+  "einheitPortion": "Gläser",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "smoothie",
+    "erdbeeren"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 350,
+          "einheit": "g",
+          "zutat": "Erdbeeren",
+          "hinweis": "es gehen auch gefrorene"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Banane"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Honig",
+          "hinweis": "Waldhonig"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Erdbeeren",
+          "hinweis": "für die Garnitur"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Erdbeeren putzen, vierteln und flach ausgebreitet einfrieren (gekaufte TK-Beeren gehen auch).",
+    "Banane schälen und mit Orangensaft, Honig und den gefrorenen Erdbeeren glatt pürieren.",
+    "Gleich in Gläser gießen und jeweils mit einer Beere am Rand servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Obst-Smoothies): „Erdbeer - Smoothie“ von mamatuktuk, chefkoch.de/rezepte/784291181660152. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 173,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/784291181660152/Erdbeer-Smoothie.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "der-perfekte-pfannkuchen-gelingt-einfach-immer",
+  "titel": "Der perfekte Pfannkuchen - gelingt einfach immer",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Pfannkuchen und Crêpes"
+  ],
+  "gericht": "Pfannkuchen",
+  "favorit": 1,
+  "beschreibung": "Grundrezept Pfannkuchen: glatter Teig mit einem Schuss Sprudel, in Butter dünn ausgebacken.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pfannkuchen",
+    "vegetarisch",
+    "kinder"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Mehl",
+          "hinweis": "wer mag, kann Vollkornmehl verwenden"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Ei, Größe L",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz"
+        },
+        {
+          "menge": 750,
+          "einheit": "ml",
+          "zutat": "Milch",
+          "hinweis": "fettarme"
+        },
+        {
+          "menge": 30,
+          "einheit": "ml",
+          "zutat": "Mineralwasser mit Kohlensäure"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "zum Backen, nach Bedarf etwas mehr"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mehl, Eier, Salz und Milch zügig glatt rühren, bis der Teig Blasen wirft, und etwa 30 Minuten kühl ruhen lassen.",
+    "Einen Schuss Mineralwasser vorsichtig unterrühren.",
+    "Pfanne bei mittlerer Hitze gut vorheizen, etwas Butter darin schmelzen und verteilen (für den ersten Pfannkuchen etwas mehr).",
+    "Eine Kelle Teig hineingeben und durch Schwenken bis zum Rand verteilen. Wenden, wenn die Oberseite in der Mitte nicht mehr flüssig ist; die zweite Seite deutlich kürzer goldbraun backen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Pfannkuchen und Crêpes): „Der perfekte Pfannkuchen - gelingt einfach immer“, chefkoch.de/rezepte/1208161226570428. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 2873,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1208161226570428/Der-perfekte-Pfannkuchen-gelingt-einfach-immer.html",
+    "direktlink": true
+  }
+}

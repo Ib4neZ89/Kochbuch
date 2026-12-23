@@ -1,0 +1,88 @@
+{
+  "id": "reibekuchen-kartoffelpuffer",
+  "titel": "Reibekuchen - Kartoffelpuffer",
+  "kapitel": "Vegetarisch",
+  "gruppe": [
+    "Reibekuchen"
+  ],
+  "gericht": "Reibekuchen",
+  "favorit": 2,
+  "beschreibung": "Feine Kartoffelpuffer aus der Küchenmaschine, goldbraun in der Pfanne gebraten.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "kartoffel",
+    "reibekuchen",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Kartoffel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Ei",
+          "hinweis": "nach Belieben; entweder 1 oder 2"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kartoffeln und Zwiebel schälen und fein reiben.",
+    "Ein bis zwei Eier, Salz und Mehl unterrühren.",
+    "In einer geölten Pfanne etwa 10 cm große Puffer portionsweise beidseitig goldbraun braten."
+  ],
+  "tipps": [
+    "Am besten mit Apfelmus."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Vegetarisch – Reibekuchen): „Reibekuchen - Kartoffelpuffer“ von iris75, chefkoch.de/rezepte/755091178282333. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 505,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/755091178282333/Reibekuchen-Kartoffelpuffer.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/reibekuchen-kartoffelpuffer.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

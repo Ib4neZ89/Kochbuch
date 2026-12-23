@@ -1,0 +1,74 @@
+{
+  "id": "panna-cotta-light",
+  "titel": "Panna cotta light",
+  "kapitel": "Desserts",
+  "gruppe": [
+    "Panna cotta"
+  ],
+  "gericht": "Panna cotta",
+  "favorit": 1,
+  "beschreibung": "Leichtere Panna cotta mit Joghurt und Vanille.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "dessert",
+    "panna cotta",
+    "italienisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Joghurt"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Vanilleschote"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Zucker",
+          "hinweis": "oder entsprechend Süßstoff"
+        },
+        {
+          "menge": 3,
+          "einheit": "Blatt",
+          "zutat": "Gelatine"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gelatine in kaltem Wasser einweichen.",
+    "Vanillemark und Schote in die Sahne geben, erhitzen und bei ausgeschalteter Platte etwa 15 Minuten ziehen lassen; die Schote entfernen.",
+    "Zucker und Joghurt einrühren, die ausgedrückte Gelatine in der warmen Masse auflösen.",
+    "In kalt ausgespülte Schälchen füllen und etwa fünf Stunden kühlen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Desserts – Panna cotta): „Panna cotta light“ von schaech001, chefkoch.de/rezepte/2223161355761456. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 123,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2223161355761456/Panna-cotta-light.html",
+    "direktlink": true
+  }
+}

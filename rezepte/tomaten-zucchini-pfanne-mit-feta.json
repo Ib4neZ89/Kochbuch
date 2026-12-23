@@ -1,0 +1,83 @@
+{
+  "id": "tomaten-zucchini-pfanne-mit-feta",
+  "titel": "Tomaten-Zucchini-Pfanne mit Feta",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Gemüsepfannen"
+  ],
+  "gericht": "Gemüsepfanne",
+  "favorit": 2,
+  "beschreibung": "Schnelle Zucchini-Tomaten-Pfanne, in der der Feta zu einer cremigen Soße schmilzt.",
+  "portionen": 1,
+  "einheitPortion": "Portion",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pfanne",
+    "gemüse",
+    "vegetarisch",
+    "schnell"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zucchini",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Tomate"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Feta-Käse"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Basilikumstiele",
+          "hinweis": "kleinblättriges, gewaschen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zucchini längs halbieren und in 3–5 mm dicke Scheiben schneiden, Tomaten in grobe Stücke, Feta in Brocken.",
+    "Zucchini in Olivenöl etwa fünf Minuten braten, Tomaten zugeben und zwei bis drei Minuten mitgaren.",
+    "Basilikum zupfen und zugeben, würzen, Feta darauflegen und den Herd ausschalten – die Resthitze lässt ihn schmelzen."
+  ],
+  "tipps": [
+    "Schmeckt auch kalt am nächsten Tag."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Gemüsepfannen): „Tomaten-Zucchini-Pfanne mit Feta“ von machal, chefkoch.de/rezepte/2448471385667120. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 421,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2448471385667120/Tomaten-Zucchini-Pfanne-mit-Feta.html",
+    "direktlink": true
+  }
+}

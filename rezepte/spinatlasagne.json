@@ -1,0 +1,131 @@
+{
+  "id": "spinatlasagne",
+  "titel": "Spinatlasagne",
+  "kapitel": "Aufläufe",
+  "gruppe": [
+    "Lasagne"
+  ],
+  "gericht": "Lasagne",
+  "favorit": 4,
+  "beschreibung": "Leichte Spinatlasagne mit Frischkäse, Kräuter-Tomatensoße und Parmesan.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 50,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "lasagne",
+    "spinat",
+    "vegetarisch",
+    "auflauf"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 800,
+          "einheit": "g",
+          "zutat": "Blattspinat, TK",
+          "hinweis": "oder frisch, dann blanchiert"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Tomaten, passierte"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Kräuter, gemischte",
+          "hinweis": "TK"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 350,
+          "einheit": "g",
+          "zutat": "Frischkäse",
+          "hinweis": "light"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Parmesan"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Lasagneplatte",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett für die Form"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebeln und Knoblauch fein würfeln. Die Hälfte davon in 2 EL Öl anbraten, Spinat unterrühren und erhitzen, Frischkäse einrühren und mit Muskat, Salz und Pfeffer abschmecken.",
+    "Übrige Zwiebeln und Knoblauch in 2 EL Öl anbraten, Tomatenmark und Kräuter kurz anrösten, mit passierten Tomaten aufgießen, etwa fünf Minuten köcheln und mit Salz, Pfeffer und Paprika würzen.",
+    "Form fetten, etwas Tomatensoße verteilen und dann Platten, Spinat und Soße schichten; mit Soße abschließen.",
+    "Parmesan daraufstreuen und die Lasagne rund 40 Minuten bei 175 °C Umluft backen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe – Lasagne): „Spinatlasagne“ von dani1808, chefkoch.de/rezepte/1231981228220302. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 1445,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1231981228220302/Spinatlasagne.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/spinatlasagne.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

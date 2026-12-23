@@ -1,0 +1,106 @@
+{
+  "id": "gnocchi-mit-gruenem-spargel",
+  "titel": "Gnocchi mit grünem Spargel",
+  "kapitel": "Pasta",
+  "gruppe": [
+    "Gnocchi"
+  ],
+  "gericht": "Gnocchi",
+  "favorit": 1,
+  "beschreibung": "Gebratene Gnocchi mit grünem Spargel, Kirschtomaten und cremiger Käsesoße.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "gnocchi",
+    "spargel",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Gnocchi"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Spargel, grüner"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salzwasser"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Cherrytomate"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Becher",
+          "zutat": "Schmelzkäse",
+          "hinweis": "mit Gouda"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Becher",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Petersilie"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Spargel waschen, Enden abschneiden und in 2–3 cm lange Stücke teilen. In Salzwasser mit etwas Zucker zwei bis drei Minuten bissfest kochen, abschrecken und abtropfen lassen.",
+    "Tomaten halbieren, Petersilie hacken.",
+    "Gnocchi in Butter in einer hohen Pfanne etwa fünf Minuten braten und mehrmals wenden.",
+    "Spargel, Tomaten und Petersilie zugeben. Löffelweise Schmelzkäse unterrühren, mit Sahne aufgießen und abschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pasta – Gnocchi): „Gnocchi mit grünem Spargel“ von ChocolateButterfly, chefkoch.de/rezepte/2376081376821355. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 395,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2376081376821355/Gnocchi-mit-gruenem-Spargel.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gnocchi-mit-gruenem-spargel.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

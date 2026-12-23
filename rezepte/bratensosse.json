@@ -1,0 +1,110 @@
+{
+  "id": "bratensosse",
+  "titel": "Bratensoße",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Bratensoße"
+  ],
+  "gericht": "Bratensoße",
+  "favorit": 1,
+  "beschreibung": "Vegane dunkle Bratensoße aus geröstetem Wurzelgemüse, Rotwein und Gemüsebrühe.",
+  "portionen": 1,
+  "einheitPortion": "Portion",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "soße",
+    "vegan"
+  ],
+  "allergene": [
+    "Gluten",
+    "Sellerie",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "",
+          "zutat": "Karotte"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "Stange",
+          "zutat": "Lauch"
+        },
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Sellerie"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 50,
+          "einheit": "ml",
+          "zutat": "Rotwein",
+          "hinweis": "vegan"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Lorbeerblatt"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Pimentkörner"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebelhälfte vierteln und mit den Schnittflächen ohne Öl im heißen Topf dunkel rösten. Übriges Gemüse grob schneiden und mit 2 EL Öl dazugeben, bis es Farbe nimmt.",
+    "Tomatenmark und Mehl etwa drei Minuten mitrösten, mit Rotwein ablöschen und einkochen lassen.",
+    "Brühe, Lorbeer und Piment (am besten im Teesieb) zugeben und 15 Minuten köcheln.",
+    "Würzen, fein pürieren und durch ein Sieb streichen. Mit Brühe verdünnen oder einkochen, bis die Konsistenz passt."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Bratensoße): „Bratensoße“ von Rebella007, chefkoch.de/rezepte/2984591451239846. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 87,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2984591451239846/Bratensosse.html",
+    "direktlink": true
+  }
+}

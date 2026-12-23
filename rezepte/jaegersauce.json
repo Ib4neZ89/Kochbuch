@@ -1,0 +1,109 @@
+{
+  "id": "jaegersauce",
+  "titel": "Jägersauce",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Pilz- und Jägersoße"
+  ],
+  "gericht": "Pilz- und Jägersoße",
+  "favorit": 3,
+  "beschreibung": "Jägersoße mit Champignons, Schalotten, Weißwein und Sahne, lange eingekocht.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "soße",
+    "pilze",
+    "schnitzel"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Sulfite",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 80,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Schalotte"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Champignons"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark",
+          "hinweis": "oder Ketchup"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Instantmehl"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Weißwein, trockener"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Petersilie"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Rinderbrühepulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Schalotten fein hacken und in Butter auslassen. Champignonscheiben und Tomatenmark zugeben und etwa zehn Minuten braten, mit Mehl bestäuben und bräunen.",
+    "Mit Wein ablöschen, Sahne und Brühpulver zugeben und halb zugedeckt etwa 30 Minuten einkochen.",
+    "Mit Salz, Pfeffer und Sojasoße abschmecken und Petersilie einrühren; etwas Bratfond vom Schnitzel verfeinert sie."
+  ],
+  "tipps": [
+    "Dazu passen Kroketten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Pilz- und Jägersoße): „Jägersauce“ von Tickerix, chefkoch.de/rezepte/979871203509191. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 516,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/979871203509191/Jaegersauce.html",
+    "direktlink": true
+  }
+}

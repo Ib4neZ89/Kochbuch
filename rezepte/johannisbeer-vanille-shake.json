@@ -1,0 +1,81 @@
+{
+  "id": "johannisbeer-vanille-shake",
+  "titel": "Johannisbeer - Vanille - Shake",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Milchshakes"
+  ],
+  "gericht": "Milchshake",
+  "favorit": 2,
+  "beschreibung": "Zweifarbiger Shake: unten Johannisbeer-Joghurt, oben schaumige Vanillemilch.",
+  "portionen": 2,
+  "einheitPortion": "Gläser",
+  "zeiten": {
+    "vorbereitung": 7,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "shake",
+    "beeren"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Beeren",
+          "hinweis": "Johannisbeeren und Himbeeren"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Joghurt"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 4,
+          "einheit": "Kugel",
+          "zutat": "Eis",
+          "hinweis": "Vanillegeschmack"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stiel",
+          "zutat": "Johannisbeeren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Beeren mit Joghurt und Zucker im Mixer verquirlen und zwei Gläser halb damit füllen.",
+    "Vanilleeis mit der Milch schaumig mixen und vorsichtig daraufgießen, sodass zwei Schichten entstehen.",
+    "Mit Johannisbeerrispen garnieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Milchshakes): „Johannisbeer - Vanille - Shake“ von Tim536, chefkoch.de/rezepte/660071167826455. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 46,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/660071167826455/Johannisbeer-Vanille-Shake.html",
+    "direktlink": true
+  }
+}

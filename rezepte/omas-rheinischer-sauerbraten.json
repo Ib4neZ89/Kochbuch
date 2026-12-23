@@ -1,0 +1,149 @@
+{
+  "id": "omas-rheinischer-sauerbraten",
+  "titel": "Omas rheinischer Sauerbraten",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Rind",
+    "Sauerbraten"
+  ],
+  "gericht": "Sauerbraten vom Rind",
+  "favorit": 5,
+  "beschreibung": "Omas rheinischer Sauerbraten mit Essigbeize, Apfelkraut, Johannisbeergelee, Rosinen und Printen.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 120,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "braten",
+    "rind",
+    "schmoren",
+    "festtag",
+    "rheinisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Sellerie",
+    "Senf",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Rinderbraten",
+          "hinweis": "aus der Hüfte"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Pfefferkörner, schwarze"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Senfkörner"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Lorbeerblätter"
+        },
+        {
+          "menge": 7,
+          "einheit": "",
+          "zutat": "Nelke"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Suppengemüse"
+        },
+        {
+          "menge": 700,
+          "einheit": "ml",
+          "zutat": "Rotweinessig"
+        },
+        {
+          "menge": 700,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 1,
+          "einheit": "Tasse",
+          "zutat": "Rosinen"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Apfelkraut"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Johannisbeergelee"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Lebkuchen",
+          "hinweis": "Aachener Kräuterprinten"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett",
+          "hinweis": "zum Braten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Essig, Wasser, Nelken, Senf- und Pfefferkörner, Lorbeer, Zwiebelringe und klein geschnittenes Suppengemüse fünf Minuten kochen und abkühlen lassen.",
+    "Fleisch kurz abspülen, trocken tupfen und in einem nicht metallischen Gefäß mit dem Sud bedecken. Abgedeckt drei Tage kühl ziehen lassen, nach etwa anderthalb Tagen wenden.",
+    "Fleisch herausnehmen, die Beize abseihen und auffangen, Gemüse wegwerfen. In einem großen Topf Fett stark erhitzen und den Braten scharf anbraten.",
+    "Ist er rundum braun, immer wieder mit Beize übergießen und bei kleiner Hitze insgesamt etwa zwei Stunden schmoren. Nach und nach Johannisbeergelee, Apfelkraut, Rosinen und zum Schluss die Printen einrühren.",
+    "Wird die Soße nicht sämig genug, mit etwas Sahne und Mehl binden. Den sehr zarten Braten in Scheiben schneiden."
+  ],
+  "tipps": [
+    "Ohne Aachener Printen gehen auch Lebkuchen, der Geschmack ist aber weniger typisch.",
+    "Klassisch mit Rotkraut und Klößen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Rind – Sauerbraten): „Omas rheinischer Sauerbraten“ von Kaffeebohne, chefkoch.de/rezepte/161111070353453. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 136,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/161111070353453/Omas-rheinischer-Sauerbraten.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/omas-rheinischer-sauerbraten.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

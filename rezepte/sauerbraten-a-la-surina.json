@@ -1,0 +1,171 @@
+{
+  "id": "sauerbraten-a-la-surina",
+  "titel": "Sauerbraten à la Surina",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Rind",
+    "Sauerbraten"
+  ],
+  "gericht": "Sauerbraten vom Rind",
+  "favorit": 3,
+  "beschreibung": "Acht Tage gebeizter Sauerbraten, im Ofen geschmort; die Soße bekommt ihre Farbe durch mehrfaches Ablöschen.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "braten",
+    "rind",
+    "schmoren",
+    "festtag"
+  ],
+  "allergene": [
+    "Milch",
+    "Sellerie",
+    "Senf",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.2,
+          "einheit": "kg",
+          "zutat": "Rinderbraten",
+          "hinweis": "Schmorbraten aus der Keule"
+        },
+        {
+          "menge": 380,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "Liter",
+          "zutat": "Essig",
+          "hinweis": "Rotweinessig"
+        },
+        {
+          "menge": 0.125,
+          "einheit": "Liter",
+          "zutat": "Wein",
+          "hinweis": "rot, trocken"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Möhre",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Stück Knollensellerie",
+          "hinweis": "ca, 1/8"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Lorbeerblätter"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Nelke"
+        },
+        {
+          "menge": 3,
+          "einheit": "Körner",
+          "zutat": "Piment"
+        },
+        {
+          "menge": 6,
+          "einheit": "Körner",
+          "zutat": "Pfeffer",
+          "hinweis": "schwarze"
+        },
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Wacholderbeere"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Senfkörner",
+          "hinweis": "gelbe"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "Liter",
+          "zutat": "Fleischbrühe",
+          "hinweis": "heiße (beim Schmoren ggf. mehr)"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Butterschmalz"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark",
+          "hinweis": "nicht zuviel davon"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "gemahlener schwarzer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Speisestärke",
+          "hinweis": "evtl."
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Möhre und Sellerie klein würfeln, Zwiebeln in Scheiben schneiden. Essig, Rotwein, Wasser, Gemüse und Gewürze aufkochen und abkühlen lassen.",
+    "Das Fleisch in einer Keramikschüssel oder einem großen Beutel mit der kalten Beize bedecken und abgedeckt etwa acht Tage im Kühlschrank lassen, täglich ein- bis zweimal wenden. Dicke Braten dürfen auch länger liegen.",
+    "Zwei Stunden vor dem Braten herausnehmen, gründlich trocken tupfen und mit Pfeffer einreiben. Beize abtropfen lassen; 1/8 l davon mit 1/4 l heißer Brühe mischen.",
+    "Fleisch in heißem Butterschmalz von allen Seiten kräftig anbraten und erst dann salzen. Etwas Brühe-Beize angießen, verkochen lassen, Bratensatz lösen – das fünf- bis sechsmal wiederholen und den Braten dabei wenden.",
+    "Abgetropftes Gemüse und Gewürze mitrösten, einen knappen EL Tomatenmark und erneut Flüssigkeit zugeben. Zugedeckt bei 175 °C im Ofen (zweite Schiene von unten) etwa drei Stunden schmoren, zwischendurch angießen, wenden und die Soße abschmecken, damit sie nicht zu sauer wird.",
+    "Den Braten in Folie gewickelt im abgeschalteten Ofen zehn Minuten ruhen lassen. Die Soße durch ein Sieb streichen, mit Beize oder Essig, Salz, Pfeffer und Zucker süßsauer abschmecken und bei Bedarf mit Stärke binden."
+  ],
+  "tipps": [
+    "Passt zu Klößen und Rotkraut oder Salzkartoffeln; ein Klecks Preiselbeeren rundet ab."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Rind – Sauerbraten): „Sauerbraten à la Surina“ von Surina, chefkoch.de/rezepte/508021146066510. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 123,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/508021146066510/Sauerbraten-a-la-Surina.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/sauerbraten-a-la-surina.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

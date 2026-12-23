@@ -1,0 +1,141 @@
+{
+  "id": "vegetarisch-gefuellte-cannelloni",
+  "titel": "Vegetarisch gefüllte Cannelloni",
+  "kapitel": "Aufläufe",
+  "gruppe": [
+    "Cannelloni"
+  ],
+  "gericht": "Cannelloni",
+  "favorit": 2,
+  "beschreibung": "Vegetarische Cannelloni mit Mozzarella-Spinat-Füllung und würziger Tomaten-Sahne-Soße.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 35,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "cannelloni",
+    "spinat",
+    "vegetarisch",
+    "auflauf"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 20,
+          "einheit": "",
+          "zutat": "Cannelloni"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Mozzarella",
+          "hinweis": "gut abgetropft, gewürfelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße; fein gewürfelt"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "fein gewürfelt"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Tomate",
+          "hinweis": "püriert"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "geraspelt oder Cayenne-Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "frisch gemahlen"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Mozzarella",
+          "hinweis": "gerieben"
+        },
+        {
+          "menge": 600,
+          "einheit": "g",
+          "zutat": "Blattspinat",
+          "hinweis": "TK, angetaut"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat",
+          "hinweis": "gerieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "frisch gemahlen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Für die Soße Zwiebeln und Knoblauch fein würfeln, in Olivenöl anschwitzen, mit pürierten Tomaten ablöschen, Sahne zugeben und etwa zehn Minuten sanft köcheln. Mit Salz, Pfeffer und Chili abschmecken.",
+    "Spinat mit wenig Wasser aufkochen, abgießen, geriebenen Mozzarella darin schmelzen und mit Salz, Pfeffer und Muskat würzen.",
+    "Cannelloni mit einem Teelöffel füllen und nebeneinander in eine große Form legen. Soße darübergeben und mit Mozzarellawürfeln bestreuen.",
+    "Bei 200 °C Ober-/Unterhitze etwa 30 Minuten backen und nach Wunsch kurz unter dem Grill bräunen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe – Cannelloni): „Vegetarisch gefüllte Cannelloni“ von Tzwiggl, chefkoch.de/rezepte/2318261369582873. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 185,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2318261369582873/Vegetarisch-gefuellte-Cannelloni.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/vegetarisch-gefuellte-cannelloni.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

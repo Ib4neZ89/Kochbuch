@@ -1,0 +1,71 @@
+{
+  "id": "bananen-vanilleeis-shake",
+  "titel": "Bananen-Vanilleeis-Shake",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Eisshakes"
+  ],
+  "gericht": "Eisshake",
+  "favorit": 1,
+  "beschreibung": "Bananen-Shake mit Vanilleeis und Schokostreuseln.",
+  "portionen": 2,
+  "einheitPortion": "Gläser",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "shake",
+    "eis",
+    "banane"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Banane",
+          "hinweis": "sehr reif"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Vanilleeis"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Schokostreusel",
+          "hinweis": "nach Bedarf"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Sehr reife Bananen in große Stücke schneiden und mit Milch und Vanilleeis im Mixer gut pürieren.",
+    "In zwei hohe Gläser füllen und mit Schokostreuseln bestreuen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Eisshakes): „Bananen-Vanilleeis-Shake“ von bluma, chefkoch.de/rezepte/514971147440025. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 77,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/514971147440025/Bananen-Vanilleeis-Shake.html",
+    "direktlink": true
+  }
+}

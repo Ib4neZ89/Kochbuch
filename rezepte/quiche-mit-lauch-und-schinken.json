@@ -1,0 +1,103 @@
+{
+  "id": "quiche-mit-lauch-und-schinken",
+  "titel": "Quiche mit Lauch und Schinken",
+  "kapitel": "Teig- und Backwaren",
+  "gruppe": [
+    "Quiche"
+  ],
+  "gericht": "Quiche",
+  "favorit": 3,
+  "beschreibung": "Quiche mit Lauch, Zwiebeln und Schinkenwürfeln in Käse-Sahne-Guss auf Blätterteig.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "quiche",
+    "lauch",
+    "schinken"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Blätterteig",
+          "hinweis": "aus dem Kühlregal"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stange",
+          "zutat": "Lauch"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Schinken",
+          "hinweis": "am Stück"
+        },
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Käse, geriebener"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver",
+          "hinweis": "evtl."
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Blätterteig etwa 3 mm dick ausrollen und eine Quicheform samt Rand damit auslegen.",
+    "Zwiebeln fein hacken, Lauch in dünne Scheiben schneiden, Schinken würfeln. In Butter hellgelb anrösten und auskühlen lassen.",
+    "Käse, Eier und Sahne verrühren, die Lauchmischung unterheben, würzen und auf dem Teig verteilen.",
+    "Bei rund 200 °C etwa eine halbe bis Dreiviertelstunde backen, bis die Eiermasse fest und hellbraun ist."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Teig- und Backwaren – Quiche): „Quiche mit Lauch und Schinken“ von elfensporn, chefkoch.de/rezepte/599651159698445. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 487,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/599651159698445/Quiche-mit-Lauch-und-Schinken.html",
+    "direktlink": true
+  }
+}

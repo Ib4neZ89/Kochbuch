@@ -1,0 +1,96 @@
+{
+  "id": "ente-a-la-fraeulein-jensen",
+  "titel": "Ente à la Fräulein Jensen",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Geflügel",
+    "Gans und Ente",
+    "Entenbraten"
+  ],
+  "gericht": "Entenbraten",
+  "favorit": 2,
+  "beschreibung": "Ente nach der „kalten“ Methode, gefüllt mit Äpfeln und Cognac-Pflaumen; die Soße mit Rotwein und Cognac abgeschmeckt.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 165,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "ente",
+    "braten",
+    "festtag"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ente",
+          "hinweis": "bratfertig, ca. 2 - 2.5 kilo"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Äpfel"
+        },
+        {
+          "menge": 10,
+          "einheit": "",
+          "zutat": "Backpflaume",
+          "hinweis": "Dörrpflaumen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Cognac"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Rotwein"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Speisestärke",
+          "hinweis": "evtl.; Speisestärke oder eiskalte Butterflöckchen zum Binden"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Backpflaumen in Cognac einlegen und mehrere Stunden durchziehen lassen.",
+    "Die Ente rundum und im Bauch würzen, mit Apfelvierteln und Pflaumen füllen und verschließen.",
+    "Brust nach unten auf den Rost in den noch kalten Ofen setzen und diesen auf 160 °C einschalten. Nach einer Dreiviertelstunde das ausgetretene Fett aus der untergeschobenen Pfanne gießen, eine Tasse Wasser hineingeben, die Ente wenden und zwei weitere Stunden braten.",
+    "Wer mag, schaltet in den letzten zehn Minuten auf 250 °C und lässt die Tür einen Spalt offen.",
+    "Fett vom Bratensaft abschöpfen, einen Schuss Rotwein und Cognac zugeben, würzen und mit Stärke oder kalten Butterflöckchen binden."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Geflügel – Gans und Ente – Entenbraten): „Ente à la Fräulein Jensen“ von Ingrid_R, chefkoch.de/rezepte/20721005228874. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 953,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/20721005228874/Ente-a-la-Fraeulein-Jensen.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/ente-a-la-fraeulein-jensen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

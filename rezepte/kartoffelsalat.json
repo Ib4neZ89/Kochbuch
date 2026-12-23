@@ -1,0 +1,111 @@
+{
+  "id": "kartoffelsalat",
+  "titel": "Kartoffelsalat",
+  "kapitel": "Salat",
+  "gruppe": [
+    "Kartoffelsalate"
+  ],
+  "gericht": "Kartoffelsalat",
+  "favorit": 5,
+  "beschreibung": "Grundrezept Kartoffelsalat mit Zwiebel-Brühe, Dijonsenf, Gewürzgurken und Mayonnaise.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "salat",
+    "kartoffel",
+    "beilage"
+  ],
+  "allergene": [
+    "Ei",
+    "Senf",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "kg",
+          "zutat": "Kartoffeln, festkochende"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe",
+          "hinweis": "oder Geflügelbrühe"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Weißweinessig",
+          "hinweis": "milder, z. B. Marc de Champagne"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Dijonsenf",
+          "hinweis": "mit grünem Pfeffer"
+        },
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Gewürzgurke",
+          "hinweis": "kleine; fein geschnittene"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Mayonnaise",
+          "hinweis": "selbstgemachte oder wirklich gutes Fertigprodukt"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Gurkenflüssigkeit",
+          "hinweis": "mehr nach Bedarf"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kartoffeln mit Salz kochen, pellen, auskühlen lassen und mit dem Messer in dünne Scheiben schneiden (nicht hobeln).",
+    "Zwiebel fein würfeln und zwei bis drei Minuten in der aufgekochten Brühe garen, Essig zugeben, etwas abkühlen lassen und den Senf einschlagen. Über die Kartoffeln geben, unterheben und ziehen lassen.",
+    "Gewürzgurken fein würfeln und daraufgeben.",
+    "Mayonnaise mit Gurkenwasser glatt rühren, vorsichtig unterheben und durchziehen lassen."
+  ],
+  "varianten": [
+    "Im Sommer mit eingelegten Tomaten, Frühlingszwiebeln, Radieschen oder Oliven; auch Braten- oder Steakreste passen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Salat – Kartoffelsalate): „Kartoffelsalat“, chefkoch.de/rezepte/1811651293462070. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 570,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1811651293462070/Kartoffelsalat.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/kartoffelsalat.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

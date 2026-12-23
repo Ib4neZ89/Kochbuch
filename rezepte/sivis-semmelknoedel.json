@@ -1,0 +1,100 @@
+{
+  "id": "sivis-semmelknoedel",
+  "titel": "Sivis Semmelknödel",
+  "kapitel": "Teig- und Backwaren",
+  "gericht": "Semmelknödel",
+  "favorit": 1,
+  "beschreibung": "Semmelknödel aus altbackenen Brötchen, Milch, Eiern, Zwiebel und Petersilie.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "knödel",
+    "beilage",
+    "bayerisch",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Semmel",
+          "hinweis": "Brötchen, altbackene"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Petersilie"
+        },
+        {
+          "menge": 10,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Ei, Größe M"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "aus der Mühle"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Semmelbrösel",
+          "hinweis": "evtl.; zum Binden"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Brötchen in kleine Würfel, Zwiebel fein würfeln.",
+    "Zwiebel und Petersilie in Butter kurz und ohne Farbe anschwitzen und mit den Brotwürfeln mischen.",
+    "Milch fast zum Kochen bringen, über das Brot gießen und zehn Minuten ziehen lassen.",
+    "Eier mit Salz und Pfeffer verquirlen, zugeben und mit den Händen locker vermengen; ist der Teig zu weich, Semmelbrösel (kein Mehl) zugeben.",
+    "Mit nassen Händen acht tennisballgroße Knödel formen und in siedendem Salzwasser oder Brühe etwa 20 Minuten gar ziehen lassen."
+  ],
+  "tipps": [
+    "Zu Gulasch, Schweinebraten oder Rahmpilzen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Teig- und Backwaren): „Sivis Semmelknödel“, chefkoch.de/rezepte/197551083658477. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 1336,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/197551083658477/Sivis-Semmelknoedel.html",
+    "direktlink": true
+  }
+}

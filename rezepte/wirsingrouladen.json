@@ -1,0 +1,130 @@
+{
+  "id": "wirsingrouladen",
+  "titel": "Wirsingrouladen",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Hackfleisch",
+    "Kohlrouladen"
+  ],
+  "gericht": "Kohlrouladen",
+  "favorit": 3,
+  "beschreibung": "Wirsingrouladen mit Hack-Wirsing-Füllung, im Ofen erst angebräunt und dann in Brühe geschmort.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 40,
+    "garen": 50,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hack",
+    "kohl",
+    "rouladen",
+    "ofen"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Kopf",
+          "zutat": "Wirsing"
+        },
+        {
+          "menge": 2,
+          "einheit": "Scheibe",
+          "zutat": "Brot",
+          "hinweis": "vom Vortag"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 6,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Petersilie"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Schweinehackfleisch",
+          "hinweis": "oder gemischt"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Gemüsebrühe",
+          "hinweis": "oder Fleischbrühe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett für die Form"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwölf große Wirsingblätter ablösen, den Strunk etwas flacher schneiden und zwei Minuten in Salzwasser blanchieren.",
+    "Brot würfeln und mit heißer Milch übergießen. Den restlichen Wirsing ohne Strunk in Streifen schneiden. Ofen auf 225 °C Ober-/Unterhitze vorheizen.",
+    "Zwiebeln und Wirsingstreifen in 2 EL Butter andünsten, mit Salz, Pfeffer und Muskat würzen und etwas abkühlen lassen. Mit Petersilie, eingeweichtem Brot, Ei und Hack mischen und kräftig abschmecken.",
+    "Je ein bis zwei Löffel Füllung in ein Blatt wickeln und mit der Naht nach unten in eine gefettete Form setzen. Restliche Butter in Flöckchen darauf verteilen.",
+    "Ohne Flüssigkeit etwa 15 Minuten braten, bis sie bräunen, dann die Brühe angießen und weitere 45 Minuten garen."
+  ],
+  "tipps": [
+    "Mit Kartoffelbrei reicht die Menge für sechs."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Hackfleisch – Kohlrouladen): „Wirsingrouladen“ von fitzelchen, chefkoch.de/rezepte/680421170503575. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 357,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/680421170503575/Wirsingrouladen.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/wirsingrouladen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

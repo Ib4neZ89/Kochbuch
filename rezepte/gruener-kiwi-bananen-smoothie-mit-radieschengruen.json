@@ -1,0 +1,93 @@
+{
+  "id": "gruener-kiwi-bananen-smoothie-mit-radieschengruen",
+  "titel": "Grüner Kiwi-Bananen Smoothie mit Radieschengrün",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Grüne Smoothies"
+  ],
+  "gericht": "Grüner Smoothie",
+  "favorit": 5,
+  "beschreibung": "Kiwi-Bananen-Smoothie mit Radieschengrün, Orangensaft und Leinöl.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "smoothie",
+    "grün",
+    "vegan"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 60,
+          "einheit": "g",
+          "zutat": "Radieschen",
+          "hinweis": "Grün (Menge von 1 Bund)"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Banane",
+          "hinweis": "mittelgroße; reif"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Kiwi",
+          "hinweis": "mittelgroße; reif"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Orangensaft",
+          "hinweis": "frisch gepresst oder Bio"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Zitronensaft",
+          "hinweis": "frisch gepresst"
+        },
+        {
+          "menge": 50,
+          "einheit": "ml",
+          "zutat": "Mineralwasser",
+          "hinweis": "stilles oder Leitungswasser"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Öl",
+          "hinweis": "Leinöl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Radieschengrün verlesen, waschen und trocken schütteln. Banane und Kiwi schälen und grob schneiden.",
+    "Obst mit Zitronensaft pürieren, das gehackte Grün zugeben und noch einmal pürieren.",
+    "Wasser, Orangensaft und Leinöl zugeben und cremig mixen."
+  ],
+  "tipps": [
+    "Nur pralles Grün von unbehandelten Radieschen nehmen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Grüne Smoothies): „Grüner Kiwi-Bananen Smoothie mit Radieschengrün“, chefkoch.de/rezepte/2301871367135390. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 57,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2301871367135390/Gruener-Kiwi-Bananen-Smoothie-mit-Radieschengruen.html",
+    "direktlink": true
+  }
+}

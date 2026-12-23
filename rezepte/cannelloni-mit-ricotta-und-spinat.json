@@ -1,0 +1,141 @@
+{
+  "id": "cannelloni-mit-ricotta-und-spinat",
+  "titel": "Cannelloni mit Ricotta und Spinat",
+  "kapitel": "Aufläufe",
+  "gruppe": [
+    "Cannelloni"
+  ],
+  "gericht": "Cannelloni",
+  "favorit": 3,
+  "beschreibung": "Cannelloni mit Ricotta, Spinat und Pinienkernen, geschichtet mit Tomatensoße und Béchamel.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 50,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "cannelloni",
+    "spinat",
+    "vegetarisch",
+    "auflauf"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Paket",
+          "zutat": "Cannelloni",
+          "hinweis": "ohne Vorkochen"
+        },
+        {
+          "menge": 600,
+          "einheit": "g",
+          "zutat": "Tomaten, stückige"
+        },
+        {
+          "menge": 450,
+          "einheit": "g",
+          "zutat": "Blattspinat, TK"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Ricotta"
+        },
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Pinienkerne"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Schalotte"
+        },
+        {
+          "menge": 10,
+          "einheit": "EL",
+          "zutat": "Parmesan, frisch geriebener"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "gepresster"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Oregano"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett für die Form"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Pinienkerne ohne Fett rösten. Ricotta mit Ei und 3 EL Parmesan mischen, würzen und die Kerne zugeben.",
+    "Schalotten klein schneiden und je zur Hälfte in zwei Töpfen in Öl glasig dünsten, jeweils eine gepresste Knoblauchzehe kurz mitbraten. In den einen Topf den Spinat, in den anderen die Tomaten geben.",
+    "Spinat kochen, bis die Flüssigkeit fast verdampft ist, mit Salz, Pfeffer und Muskat würzen und abkühlen lassen. Tomaten etwas einkochen und mit Salz, Pfeffer und Oregano abschmecken.",
+    "Butter schmelzen, Mehl zwei Minuten anschwitzen, mit Milch glatt rühren und zwei Minuten köcheln. 2 EL Parmesan unterheben und würzen.",
+    "Form fetten, die Hälfte der Tomatensoße einfüllen. Spinat mit der Ricottamasse mischen, in die Cannelloni spritzen und einsetzen. Restliche Tomatensoße, dann die Béchamel darauf verteilen und mit 4 EL Parmesan bestreuen.",
+    "Abgedeckt bei 225 °C 15 Minuten backen, dann offen weitere zehn Minuten bräunen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe – Cannelloni): „Cannelloni mit Ricotta und Spinat“ von Bourbie, chefkoch.de/rezepte/1279371233303477. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 656,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1279371233303477/Cannelloni-mit-Ricotta-und-Spinat.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/cannelloni-mit-ricotta-und-spinat.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

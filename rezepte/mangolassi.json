@@ -1,0 +1,85 @@
+{
+  "id": "mangolassi",
+  "titel": "Mangolassi",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Obst-Smoothies"
+  ],
+  "gericht": "Obst-Smoothie",
+  "favorit": 5,
+  "beschreibung": "Indischer Mango-Lassi mit Joghurt, braunem Zucker und einer Prise Zimt.",
+  "portionen": 2,
+  "einheitPortion": "Gläser",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "smoothie",
+    "mango",
+    "indisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Mango",
+          "hinweis": "Fruchtfleisch, zerkleinert"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Joghurt",
+          "hinweis": "oder Kefir"
+        },
+        {
+          "menge": 5,
+          "einheit": "TL",
+          "zutat": "Zucker",
+          "hinweis": "brauner"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Vanillezucker",
+          "hinweis": "optional"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Wasser",
+          "hinweis": "oder Milch, bei Bedarf auch mehr"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Zimtpulver"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mangofruchtfleisch kräftig pürieren, bis es fast flüssig ist.",
+    "Joghurt (oder Kefir) langsam einrühren, Zucker, Zimt und nach Wunsch Vanillezucker zugeben.",
+    "Ist der Lassi zu dick, mit Wasser oder Milch verdünnen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Obst-Smoothies): „Mangolassi“ von vi-mi, chefkoch.de/rezepte/2287281364763361. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 42,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2287281364763361/Mangolassi.html",
+    "direktlink": true
+  }
+}

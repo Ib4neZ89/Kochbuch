@@ -1,0 +1,85 @@
+{
+  "id": "helle-sauce",
+  "titel": "Helle Sauce",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Béchamel und helle Soße"
+  ],
+  "gericht": "Béchamel und helle Soße",
+  "favorit": 1,
+  "beschreibung": "Leichte helle Soße mit Milch, Gemüsebrühe und Petersilie.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "soße",
+    "spargel",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 6,
+          "einheit": "TL",
+          "zutat": "Margarine",
+          "hinweis": "Halbfettmargarine"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Milch",
+          "hinweis": "fettarme"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe",
+          "hinweis": "Instant 1 TL"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Petersilie",
+          "hinweis": "gehackte"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Margarine zerlassen, mit Mehl bestäuben und unter Rühren mit Milch und Brühe ablöschen.",
+    "Etwa zehn Minuten bei kleinster Hitze köcheln, damit der Mehlgeschmack verschwindet, dabei gelegentlich rühren.",
+    "Petersilie zugeben und abschmecken."
+  ],
+  "varianten": [
+    "Mit Thymian, Basilikum oder Schnittlauch."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Béchamel und helle Soße): „Helle Sauce“ von mamatuktuk, chefkoch.de/rezepte/880171193391231. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 85,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/880171193391231/Helle-Sauce.html",
+    "direktlink": true
+  }
+}

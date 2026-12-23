@@ -1,0 +1,113 @@
+{
+  "id": "kalbsrahmbraten",
+  "titel": "Kalbsrahmbraten",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Kalb",
+    "Kalbsbraten"
+  ],
+  "gericht": "Kalbsbraten",
+  "favorit": 2,
+  "beschreibung": "Kalbsbraten in Weißwein geschmort, die Soße mit Crème fraîche gebunden.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "kalb",
+    "braten",
+    "schmoren"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Kalbsbraten"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Karotte"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Tomate"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "weißer"
+        },
+        {
+          "menge": 0.125,
+          "einheit": "Liter",
+          "zutat": "Wein",
+          "hinweis": "weiß, trocken"
+        },
+        {
+          "menge": 0.125,
+          "einheit": "Liter",
+          "zutat": "Brühe"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Fleisch trocken tupfen, mit Salz und weißem Pfeffer einreiben und ein bis zwei Stunden ruhen lassen.",
+    "Zwiebel in Ringe, Karotten in Stücke, Tomaten in Viertel schneiden.",
+    "Braten in einem Topf in etwas Öl beidseitig anbraten, Gemüse seitlich dazugeben und kurz mitbraten. Leicht salzen, mit Wein und Brühe ablöschen und zugedeckt 1½ Stunden schmoren.",
+    "Fleisch warm halten. Soße samt Karotten durch ein Sieb drücken, bei Bedarf Brühe oder Wasser ergänzen.",
+    "Crème fraîche mit dem Mehl verrühren, die Soße damit binden und mit Salz, Pfeffer und einem Schuss Wein abschmecken."
+  ],
+  "tipps": [
+    "Dazu Spätzle und grüner Salat."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Kalb – Kalbsbraten): „Kalbsrahmbraten“ von aktschenfuim, chefkoch.de/rezepte/162561070981842. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 85,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/162561070981842/Kalbsrahmbraten.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/kalbsrahmbraten.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

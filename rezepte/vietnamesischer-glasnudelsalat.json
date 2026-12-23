@@ -1,0 +1,141 @@
+{
+  "id": "vietnamesischer-glasnudelsalat",
+  "titel": "Vietnamesischer Glasnudelsalat",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Salate"
+  ],
+  "gericht": "Vietnamesischer Salat",
+  "favorit": 2,
+  "beschreibung": "Vietnamesischer Glasnudelsalat mit Garnelen, Zuckerschoten, Sprossen und scharfem Limetten-Fischsoßen-Dressing.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "vietnamesisch",
+    "salat",
+    "garnelen"
+  ],
+  "allergene": [
+    "Gluten",
+    "Erdnüsse",
+    "Fisch",
+    "Krebstiere",
+    "Sesam"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Limette",
+          "hinweis": "Saft davon"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Stück Ingwerwurzel",
+          "hinweis": "daumengroß, geschält und fein geraspelt"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "geschält und sehr fein geschnitten"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "rot, entkernt und sehr fein geschnitten"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Fischsauce",
+          "hinweis": "Nam Pla"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Zucker",
+          "hinweis": "braun"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Sesamöl",
+          "hinweis": "dunkles"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Erdnussöl"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Sprossen"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Zuckerschote"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Glasnudeln"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Garnele",
+          "hinweis": "ohne Darm und Schale"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Frühlingszwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Koriandergrün"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "zum Braten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Dressingzutaten verrühren.",
+    "Frühlingszwiebeln in feine Ringe schneiden. Zuckerschoten in Stücke schneiden und mit den Sprossen in einem Sieb mit kochendem Wasser überbrühen, kurz in Eiswasser tauchen und abtropfen lassen.",
+    "Garnelen in etwas Öl etwa drei Minuten braten. Glasnudeln mit kochendem Wasser übergießen, etwa eine Minute ziehen lassen und abgießen. Koriander hacken.",
+    "Alles mischen, Dressing unterrühren und etwa fünf Minuten ziehen lassen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Salate): „Vietnamesischer Glasnudelsalat“ von Rogue81, chefkoch.de/rezepte/2158371346329944. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 43,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2158371346329944/Vietnamesischer-Glasnudelsalat.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "id": "vietnamesische-sommerrollen-im-thai-style-gluecksrollen",
+  "titel": "Vietnamesische Sommerrollen im Thai Style - Glücksrollen",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Teigtaschen und Snacks",
+    "Sommerrollen"
+  ],
+  "gericht": "Sommerrollen",
+  "favorit": 1,
+  "beschreibung": "Glücksrollen: Reispapierrollen mit würzigem Hähnchen-Glasnudel-Salat, Kräutern und Erdnüssen.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 40,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "vietnamesisch",
+    "thai",
+    "fingerfood",
+    "vorspeise"
+  ],
+  "allergene": [
+    "Gluten",
+    "Erdnüsse",
+    "Soja",
+    "Fisch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 10,
+          "einheit": "Blatt",
+          "zutat": "Reispapier",
+          "hinweis": "vietnamesisches, rund, 22 cm Durchmesser"
+        },
+        {
+          "menge": 35,
+          "einheit": "g",
+          "zutat": "Glasnudeln",
+          "hinweis": "roh"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Hähnchenbrust",
+          "hinweis": "gehackt oder durch den Wolf gedreht"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Erdnussöl",
+          "hinweis": "evtl. anderes geschmacksneutrales Öl"
+        },
+        {
+          "menge": 15,
+          "einheit": "g",
+          "zutat": "Schalotte",
+          "hinweis": "oder Zwiebeln, fein gehackt"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Currypulver",
+          "hinweis": "oder Currypaste 'hot' oder 'sweet' nach Geschmack"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch",
+          "hinweis": "fein gehackt"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Palmzucker",
+          "hinweis": "oder Rohrzucker, 'normaler' Zucker oder Honig"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Sojasauce",
+          "hinweis": "hell"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Fischsauce"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Reisessig",
+          "hinweis": "oder Zitronensaft"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Limette",
+          "hinweis": "den Saft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "schwarzer, frisch gemahlen, nach Wunsch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zweig",
+          "zutat": "Koriandergrün",
+          "hinweis": "nur Blätter"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zweig",
+          "zutat": "Thai-Basilikum",
+          "hinweis": "frisch, nur Blätter"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Möhre",
+          "hinweis": "grob geraspelt"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Eisbergsalat",
+          "hinweis": "in ca. 3 - 4 mm breite und 4 cm lange Streifen geschnitten"
+        },
+        {
+          "menge": 70,
+          "einheit": "g",
+          "zutat": "Sojasprossen",
+          "hinweis": "oder Mungbohnensprosse"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Erdnüsse",
+          "hinweis": "geschält, gehackt, geröstet"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Chilisauce",
+          "hinweis": "Thai Sweet & Sour Chilisauce (Naam Jim Priau Wan), zum Dippen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Glasnudeln ohne Salz garen, kalt abbrausen und in etwa 4 cm lange Stücke schneiden.",
+    "Hähnchenhack mit Schalotten hell anschwitzen (nicht salzen), Curry, Knoblauch und Zucker kurz mitbraten. Soja- und Fischsoße und Essig zugeben und braten, bis die Flüssigkeit fast verdampft ist.",
+    "Mit den kalten Glasnudeln mischen und mit Limettensaft und Pfeffer abschmecken – die Füllung darf kräftig schmecken.",
+    "Gemüse und Kräuter vorbereiten. Ein feuchtes Tuch auslegen und einen Teller mit Wasser bereitstellen.",
+    "Je ein Reispapier eintauchen, auflegen und in der Mitte einen Streifen mit Koriander, Basilikum und Möhrenraspeln belegen (oben 2 cm, unten 5 cm Rand frei). Unten Salat, längs gelegte Sprossen, etwa 1 EL Füllung und gehackte Erdnüsse daraufgeben.",
+    "Seiten einschlagen, den unteren Rand hochklappen und straff aufrollen."
+  ],
+  "tipps": [
+    "Ergibt etwa acht Rollen; gut verschlossen ein bis zwei Tage im Kühlschrank haltbar."
+  ],
+  "varianten": [
+    "Vegetarisch mit Ei oder Tofu, Sojasoße statt Fischsoße und etwas Sesamöl."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Teigtaschen und Snacks – Sommerrollen): „Vietnamesische Sommerrollen im Thai Style - Glücksrollen“ von andrea260770, chefkoch.de/rezepte/1163241222432812. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 151,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1163241222432812/Vietnamesische-Sommerrollen-im-Thai-Style-Gluecksrollen.html",
+    "direktlink": true
+  }
+}

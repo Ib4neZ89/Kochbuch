@@ -1,0 +1,126 @@
+{
+  "id": "gaensekeulen-aus-dem-bratschlauch",
+  "titel": "Gänsekeulen aus dem Bratschlauch",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Geflügel",
+    "Gans und Ente",
+    "Gänsebraten"
+  ],
+  "gericht": "Gänsebraten",
+  "favorit": 1,
+  "beschreibung": "Acht Gänsekeulen im Bratschlauch auf Äpfeln, Birne, Zwiebeln und Backpflaumen – die Soße wird einfach püriert.",
+  "portionen": 8,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 180,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "gans",
+    "braten",
+    "festtag"
+  ],
+  "allergene": [
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 8,
+          "einheit": "",
+          "zutat": "Gänsekeule"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Äpfel"
+        },
+        {
+          "menge": 6,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Backpflaume"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Birne",
+          "hinweis": "große; oder 2 kleinere, reif"
+        },
+        {
+          "menge": 3,
+          "einheit": "TL",
+          "zutat": "Majoran",
+          "hinweis": "getrocknet oder frisch"
+        },
+        {
+          "menge": 3,
+          "einheit": "TL",
+          "zutat": "Thymian",
+          "hinweis": "getrocknet oder frisch"
+        },
+        {
+          "menge": 3,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Pfeffer",
+          "hinweis": "schwarz"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Weißwein"
+        },
+        {
+          "menge": 300,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Rotwein",
+          "hinweis": "für die Soße"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ofen auf 180 °C vorheizen. Ein Stück Bratschlauch abschneiden, das an beiden Enden mindestens 10 cm über das Blech ragt, und ein Ende zubinden.",
+    "Zwiebeln, Äpfel und Birne vierteln und mit den Backpflaumen im Schlauch verteilen. Kräuter, Salz und Pfeffer mischen und die trocken getupften Keulen großzügig damit einreiben; lose Haut straff ziehen.",
+    "Keulen auf das Obst legen, den Schlauch verschließen, oben etwa 4 cm aufschneiden und Weißwein mit 200 ml Wasser hineingießen.",
+    "Auf mittlerer Schiene etwa drei Stunden garen und zwischendurch prüfen, ob genug Flüssigkeit da ist; notfalls Wasser nachfüllen.",
+    "Schlauch öffnen, Keulen auf eine Platte legen und bei 50 °C etwa 15 Minuten im Ofen knusprig werden lassen.",
+    "Obst und Zwiebeln mit einem Glas Rotwein und etwas Wasser fein pürieren, aufkochen und mit Wasser cremig einstellen."
+  ],
+  "tipps": [
+    "Dazu Spätzle mit Rosenkohl oder Apfelrotkohl."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Geflügel – Gans und Ente – Gänsebraten): „Gänsekeulen aus dem Bratschlauch“ von Arsenase1, chefkoch.de/rezepte/2272051362682812. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 356,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2272051362682812/Gaensekeulen-aus-dem-Bratschlauch.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gaensekeulen-aus-dem-bratschlauch.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

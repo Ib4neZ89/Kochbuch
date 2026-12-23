@@ -1,0 +1,111 @@
+{
+  "id": "risotto-mit-gruenem-spargel-und-parmesan",
+  "titel": "Risotto mit grünem Spargel und Parmesan",
+  "kapitel": "Vegetarisch",
+  "gruppe": [
+    "Risotto"
+  ],
+  "gericht": "Risotto",
+  "favorit": 3,
+  "beschreibung": "Spargelrisotto mit grünem Spargel, Kalbsfond, Parmesan und Petersilie.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 35,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "risotto",
+    "spargel",
+    "italienisch"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Spargel, grüner"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Schalotte"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Risottoreis"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Weißwein, trockener",
+          "hinweis": "oder Wasser"
+        },
+        {
+          "menge": 800,
+          "einheit": "ml",
+          "zutat": "Kalbsfond",
+          "hinweis": "heißer"
+        },
+        {
+          "menge": 75,
+          "einheit": "g",
+          "zutat": "Parmesan"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stiel",
+          "zutat": "Petersilie, glatte"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "frisch gemahlen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Spargel waschen, holzige Enden abbrechen, unten schälen und in etwa 3 cm große Abschnitte teilen. In etwa 1/2 l Salzwasser mit Zucker 8–10 Minuten bei kleiner Hitze garen und abtropfen lassen.",
+    "Schalotten würfeln und in der Hälfte der Butter glasig dünsten. Reis zugeben und ebenfalls glasig dünsten, ohne dass er bräunt.",
+    "Wein angießen und rühren, bis er verdampft ist.",
+    "Heißen Fond angießen und etwa 20 Minuten offen bei kleiner Hitze garen; immer wieder nachgießen, sodass der Reis knapp bedeckt bleibt.",
+    "Spargel, restliche Butter, 40 g Parmesan und Petersilie unterziehen, würzen, mit dem übrigen Käse bestreuen und sofort servieren."
+  ],
+  "tipps": [
+    "Mit Gemüsefond statt Kalbsfond wird es vegetarisch."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Vegetarisch – Risotto): „Risotto mit grünem Spargel und Parmesan“ von Käthe, chefkoch.de/rezepte/18711004787789. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 441,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/18711004787789/Risotto-mit-gruenem-Spargel-und-Parmesan.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "fraenkischer-landfrauen-sauerbraten",
+  "titel": "Fränkischer Landfrauen Sauerbraten",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Rind",
+    "Sauerbraten"
+  ],
+  "gericht": "Sauerbraten vom Rind",
+  "favorit": 4,
+  "beschreibung": "Fränkischer Sauerbraten aus Bug oder Nuss, drei bis vier Tage gebeizt, Soße mit Soßenlebkuchen.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 40,
+    "garen": 150,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "braten",
+    "rind",
+    "schmoren",
+    "festtag",
+    "fränkisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Rotweinessig",
+          "hinweis": "oder Rotwein"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Petersilienwurzel"
+        },
+        {
+          "menge": 8,
+          "einheit": "",
+          "zutat": "Wacholderbeere"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Pimentkörner"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Lorbeerblätter"
+        },
+        {
+          "menge": 10,
+          "einheit": "",
+          "zutat": "Pfefferkörner, weiße"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Gewürznelke"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zucker",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "kg",
+          "zutat": "Rinderbraten",
+          "hinweis": "Bug oder Nuss"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "aus der Mühle"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Butterschmalz"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Soßenlebkuchen",
+          "hinweis": "Nürnberger"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "saure Sahne",
+          "hinweis": "evtl.; oder Schmand"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Essig (oder Rotwein) mit gut 3/4 l Wasser, grob geschnittenem Gemüse, Gewürzen, Salz und Zucker fünf Minuten sprudelnd kochen und abkühlen lassen.",
+    "Das Fleisch in einer Porzellanschüssel mit dem Sud bedecken, zugedeckt drei bis vier Tage kalt stellen und täglich wenden.",
+    "Mindestens 30 Minuten vor dem Garen herausnehmen. Ofen auf 200 °C Ober-/Unterhitze (Umluft 180 °C) vorheizen.",
+    "Fleisch trocken tupfen, pfeffern und im Bräter in Butterschmalz kräftig bräunen. Die Beize abseihen, Lorbeer entfernen, Gemüse und Gewürze im Bräter mitrösten, Tomatenmark zugeben und mit der halben Beize ablöschen.",
+    "Zugedeckt im Ofen zwei Stunden schmoren, wenden und bei Bedarf Beize nachgießen. Nach einer Stunde den aufgelösten Soßenlebkuchen einrühren.",
+    "Braten in dünne Scheiben schneiden. Soße durch ein Sieb geben, aufkochen, nach Belieben mit saurer Sahne oder Schmand binden und die Scheiben darin erwärmen."
+  ],
+  "tipps": [
+    "Dazu Kartoffelklöße oder Bandnudeln und grüner Salat."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Rind – Sauerbraten): „Fränkischer Landfrauen Sauerbraten“ von Maokochtgern, chefkoch.de/rezepte/1673781275393729. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 113,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1673781275393729/Fraenkischer-Landfrauen-Sauerbraten.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/fraenkischer-landfrauen-sauerbraten.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

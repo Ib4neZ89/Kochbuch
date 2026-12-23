@@ -1,0 +1,126 @@
+{
+  "id": "wokpfanne-mit-pak-choi-moehren-und-mie-nudeln",
+  "titel": "Wokpfanne mit Pak Choi, Möhren und Mie-Nudeln",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Nudeln und Reis",
+    "Mie-Nudeln mit Gemüse"
+  ],
+  "gericht": "Mie-Nudeln mit Gemüse",
+  "favorit": 3,
+  "beschreibung": "Wok-Mie-Nudeln mit Möhren, Pak Choi, Sesamöl und einer würzigen Soja-Honig-Note.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "mie-nudeln",
+    "wok",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Erdnüsse",
+    "Soja",
+    "Sesam"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Mie-Nudeln"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Pak Choi"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 8,
+          "einheit": "EL",
+          "zutat": "Sesamöl"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Honig"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Erdnussmus",
+          "hinweis": "optional"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sambal Oelek"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Koriander"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kreuzkümmel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zimtpulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mie-Nudeln mit kochendem Wasser übergießen und sieben bis acht Minuten quellen lassen.",
+    "Möhren längs halbieren und fein schneiden, Pak-Choi-Stiele in dünne Stifte, die Blätter in Stücke schneiden, Knoblauch würfeln.",
+    "Die Hälfte des Öls im Wok erhitzen und Möhren und Stiele mit dem Tomatenmark drei bis vier Minuten braten.",
+    "Abgetropfte Nudeln mit den Blättern, Knoblauch, Sojasoße, nach Wunsch Erdnussmus, Honig und Gewürzen zugeben und zwei Minuten pfannenrühren. Salzen, mit dem übrigen Öl durchschwenken und heiß servieren."
+  ],
+  "tipps": [
+    "Mit Cashews, Frühlingszwiebeln oder Pilzen ergänzen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Nudeln und Reis – Mie-Nudeln mit Gemüse): „Wokpfanne mit Pak Choi, Möhren und Mie-Nudeln“ von Akli1303, chefkoch.de/rezepte/4240311689261294. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 43,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/4240311689261294/Wokpfanne-mit-Pak-Choi-Moehren-und-Mie-Nudeln.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "baerlauchpesto-mit-geroesteten-walnuessen",
+  "titel": "Bärlauchpesto mit gerösteten Walnüssen",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Pesto"
+  ],
+  "gericht": "Pesto",
+  "favorit": 3,
+  "beschreibung": "Bärlauchpesto mit gerösteten Walnüssen, Parmesan und Rapsöl.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pesto",
+    "bärlauch",
+    "vorrat",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 60,
+          "einheit": "g",
+          "zutat": "Bärlauch"
+        },
+        {
+          "menge": 70,
+          "einheit": "g",
+          "zutat": "Walnüsse, gehackte"
+        },
+        {
+          "menge": 70,
+          "einheit": "g",
+          "zutat": "Parmesan, frisch geriebener"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Rapskernöl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Bärlauch waschen und trocken schleudern, die Stiele entfernen und die Blätter klein schneiden.",
+    "Walnüsse ohne Fett leicht anrösten.",
+    "Alles in einem hohen Becher fein pürieren und abschmecken.",
+    "In kleine Gläser füllen, mit etwas Öl bedecken und verschließen."
+  ],
+  "tipps": [
+    "Im Kühlschrank mehrere Monate haltbar."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Pesto): „Bärlauchpesto mit gerösteten Walnüssen“ von sweet-maja, chefkoch.de/rezepte/2321351370004756. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 168,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2321351370004756/Baerlauchpesto-mit-geroesteten-Walnuessen.html",
+    "direktlink": true
+  }
+}

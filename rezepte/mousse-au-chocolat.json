@@ -1,0 +1,82 @@
+{
+  "id": "mousse-au-chocolat",
+  "titel": "Mousse au chocolat",
+  "kapitel": "Desserts",
+  "gruppe": [
+    "Mousse au Chocolat"
+  ],
+  "gericht": "Mousse au Chocolat",
+  "favorit": 1,
+  "beschreibung": "Mousse au chocolat mit dunkler Schokolade, Butter, Eischnee und Sahne.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "dessert",
+    "schokolade",
+    "französisch"
+  ],
+  "allergene": [
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Ei",
+          "hinweis": "Gr. M"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Schokolade",
+          "hinweis": "dunkle, (über 70% Kakaoanteil)"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Schokostreusel",
+          "hinweis": "optional zum Garnieren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Eier trennen; Eiweiß und Sahne getrennt steif schlagen.",
+    "Schokolade mit der Butter über dem warmen Wasserbad langsam zerlaufen lassen. Eigelb mit 2 EL heißem Wasser cremig schlagen und den Zucker einrühren, bis die Masse hell ist.",
+    "Schokolade unterheben, dann sofort Eischnee und Sahne von Hand unterziehen.",
+    "Mindestens zwei Stunden kühlen, aber nicht eiskalt servieren; nach Wunsch mit Schokostreuseln."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Desserts – Mousse au Chocolat): „Mousse au chocolat“, chefkoch.de/rezepte/90891035388170. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1283,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/90891035388170/Mousse-au-chocolat.html",
+    "direktlink": true
+  }
+}

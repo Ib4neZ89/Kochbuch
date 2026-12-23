@@ -1,0 +1,123 @@
+{
+  "id": "parmigiana-di-melanzane",
+  "titel": "Parmigiana di Melanzane",
+  "kapitel": "Aufläufe",
+  "gruppe": [
+    "Gemüse"
+  ],
+  "gericht": "Parmigiana di Melanzane",
+  "favorit": 1,
+  "beschreibung": "Parmigiana di melanzane: frittierte Auberginen, Tomatensalsa, Mozzarella und reichlich Parmesan geschichtet.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 35,
+    "garen": 50,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "aubergine",
+    "italienisch",
+    "vegetarisch",
+    "auflauf"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Aubergine",
+          "hinweis": "große"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Tomate",
+          "hinweis": "passierte"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Basilikum",
+          "hinweis": "frisches"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Parmesan, frisch geriebener"
+        },
+        {
+          "menge": 350,
+          "einheit": "g",
+          "zutat": "Mozzarella",
+          "hinweis": "in Scheiben geschnitten"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "zum Frittieren"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mehl",
+          "hinweis": "zum Frittieren"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Auberginen in fingerdicke Scheiben schneiden, salzen und etwa eine Stunde Wasser ziehen lassen.",
+    "Gut abtupfen, in Mehl wenden, in heißem Öl ausbacken und auf Küchenpapier abtropfen lassen (leichter: in der Grillpfanne braten).",
+    "Zwiebel klein schneiden und mit Knoblauch in Olivenöl goldbraun braten, passierte Tomaten zugeben und mit gehacktem Basilikum abschmecken.",
+    "Eine Form mit Olivenöl ausstreichen, etwas Knoblauch auf den Boden geben und lagenweise Auberginen, Salsa, Mozzarella und Parmesan schichten; mit Parmesan abschließen.",
+    "Bei 200 °C 35–40 Minuten goldbraun überbacken."
+  ],
+  "tipps": [
+    "Etwas Pecorino in der obersten Schicht macht den Geschmack kräftiger.",
+    "Ein paar Pinienkerne in der Salsa geben ein besonderes Aroma."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe – Gemüse): „Parmigiana di Melanzane“ von Honigkleinkind, chefkoch.de/rezepte/545381152023279. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 639,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/545381152023279/Parmigiana-di-Melanzane.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/parmigiana-di-melanzane.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

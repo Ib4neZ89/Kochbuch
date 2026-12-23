@@ -1,0 +1,167 @@
+{
+  "id": "cannelloni-mit-cremiger-gemuese-kaese-fuellung",
+  "titel": "Cannelloni mit cremiger Gemüse-Käse-Füllung",
+  "kapitel": "Aufläufe",
+  "gruppe": [
+    "Cannelloni"
+  ],
+  "gericht": "Cannelloni",
+  "favorit": 4,
+  "beschreibung": "Cannelloni mit Füllung aus fein gewürfeltem Gemüse, Schmand und Käse in Kräuter-Tomatensoße.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "cannelloni",
+    "gemüse",
+    "vegetarisch",
+    "auflauf"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Sellerie"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Cannelloni",
+          "hinweis": "20 Stück"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zucchini"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Paprikaschote",
+          "hinweis": "gelb oder rot"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 2,
+          "einheit": "Becher",
+          "zutat": "Schmand",
+          "hinweis": "ersatzweise Sauerrahm oder Crème fraîche"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Käse",
+          "hinweis": "gerieben (Gouda oder Emmentaler)"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 400,
+          "einheit": "ml",
+          "zutat": "Tomate",
+          "hinweis": "passierte"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Salz",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Oregano",
+          "hinweis": "getrocknet"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Kräuter",
+          "hinweis": "frisch, gehackt (Basilikum, Petersilie, Sellerieblätter)"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "Msp.",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Parmesan",
+          "hinweis": "gerieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebel, Zucchini, Möhren und Paprika sehr fein würfeln, in heißem Olivenöl etwa fünf Minuten dünsten, kräftig würzen und abkühlen lassen. Mit Schmand und Käse mischen.",
+    "Die Masse in einen Beutel füllen, eine Ecke abschneiden, die Cannelloni füllen und in eine Form legen.",
+    "Gehackten Knoblauch im restlichen Olivenöl kurz dünsten, mit passierten Tomaten ablöschen und fünf Minuten leise köcheln. Tomatenmark, Kräuter und Gewürze einrühren und abschmecken.",
+    "Cannelloni mit der Soße bedecken, Parmesan darüberstreuen und rund eine halbe Stunde bei 160 °C Umluft gratinieren."
+  ],
+  "varianten": [
+    "Auch mit Champignons, Staudensellerie oder Aubergine."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe – Cannelloni): „Cannelloni mit cremiger Gemüse-Käse-Füllung“ von CookingJulie, chefkoch.de/rezepte/1111631217171340. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 995,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1111631217171340/Cannelloni-mit-cremiger-Gemuese-Kaese-Fuellung.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/cannelloni-mit-cremiger-gemuese-kaese-fuellung.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

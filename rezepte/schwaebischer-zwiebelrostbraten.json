@@ -1,0 +1,100 @@
+{
+  "id": "schwaebischer-zwiebelrostbraten",
+  "titel": "Schwäbischer Zwiebelrostbraten",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Rind",
+    "Roastbeef"
+  ],
+  "gericht": "Roastbeef",
+  "favorit": 3,
+  "beschreibung": "Schwäbischer Zwiebelrostbraten: dicke Roastbeefscheiben kurz gebraten, im Ofen nachgegart, mit Röstzwiebeln und Trollingersoße.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 45,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "rind",
+    "schwäbisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "Scheibe",
+          "zutat": "Roastbeef",
+          "hinweis": "mit Fettrand, 3 bis 3,5 cm dick"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Rotwein",
+          "hinweis": "vorzugsweise Trollinger"
+        },
+        {
+          "menge": 300,
+          "einheit": "ml",
+          "zutat": "Rinderfond"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butterschmalz",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer, schwarzer",
+          "hinweis": "aus der Mühle"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Fleisch Zimmertemperatur annehmen lassen. Ofen auf 80 °C Ober-/Unterhitze heizen, einen Teller auf den Boden und den Rost in die Mitte stellen.",
+    "Zwiebelringe in nicht zu heißem Butterschmalz etwa 15 Minuten unter Rühren weich und braun rösten, abtropfen lassen, in Alufolie wickeln und im Ofen warm halten.",
+    "Pfanne stark erhitzen, Fleisch salzen und je Seite etwa 1½ Minuten braten. Pfeffern und auf dem Rost 30 Minuten nachgaren lassen.",
+    "Hitze reduzieren, Mehl ins Bratfett rühren und unter Schlagen mit dem Rotwein ablöschen, dabei den Bratsatz lösen. Kurz aufkochen, Fond zugeben, sämig einkochen und abschmecken.",
+    "Fleisch auf Tellern mit den Zwiebeln belegen und mit Beilage und Soße servieren."
+  ],
+  "tipps": [
+    "Klassisch mit Spätzle oder Bratkartoffeln.",
+    "Den Fettrand mitgaren; entfernen kann man ihn auf dem Teller."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Rind – Roastbeef): „Schwäbischer Zwiebelrostbraten“ von DirtyDios, chefkoch.de/rezepte/2365841375709627. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 144,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2365841375709627/Schwaebischer-Zwiebelrostbraten.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/schwaebischer-zwiebelrostbraten.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

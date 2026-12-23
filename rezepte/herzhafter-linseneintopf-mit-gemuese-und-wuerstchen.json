@@ -1,0 +1,141 @@
+{
+  "id": "herzhafter-linseneintopf-mit-gemuese-und-wuerstchen",
+  "titel": "Herzhafter Linseneintopf mit Gemüse und Würstchen",
+  "kapitel": "Eintöpfe",
+  "gruppe": [
+    "Linseneintopf"
+  ],
+  "gericht": "Linseneintopf",
+  "favorit": 2,
+  "beschreibung": "Linseneintopf mit Wurzelgemüse, Kartoffeln, einem Schuss Essig und Würstchen oder Kasseler.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "eintopf",
+    "linsen",
+    "wurst"
+  ],
+  "allergene": [
+    "Sellerie",
+    "Senf"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Linsen",
+          "hinweis": "getrocknete, z.B. Tellerlinsen, Berglinsen oder Alblinsen"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Möhre",
+          "hinweis": "große; ca. 250 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Stück Knollensellerie",
+          "hinweis": "ca. 600 g"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Kartoffel",
+          "hinweis": "große; ca. 400 g"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Rapsöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Stück Speckschwarte",
+          "hinweis": "150–200 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "Schuss",
+          "zutat": "Essig"
+        },
+        {
+          "menge": 1,
+          "einheit": "Liter",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Senf"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Würstchen",
+          "hinweis": "z. B. Wiener Würstchen und/oder Kasselerscheiben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Muskat"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "zutat": "Petersilie",
+          "hinweis": "fein geschnitten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Linsen nach Wunsch einweichen – nötig ist es nicht, verkürzt aber die Garzeit. Rote und gelbe Linsen nie einweichen.",
+    "Zwiebel fein würfeln, das übrige Gemüse würfeln, Kartoffeln beiseitestellen. Zwiebeln, Möhren und Sellerie mit der Speckschwarte in Öl anbraten.",
+    "Linsen samt Einweichwasser zugeben und das Wasser verkochen lassen. Mit Essig ablöschen und auch diesen einkochen.",
+    "Brühe, Kartoffelstücke und Senf zugeben und 20–30 Minuten köcheln.",
+    "Würstchen oder Kasseler in Stücken darin ziehen lassen, würzen (Salz, Pfeffer, Muskat, eine Prise Zucker) und mit Petersilie vollenden."
+  ],
+  "tipps": [
+    "Am nächsten Tag schmeckt er noch besser."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Eintöpfe – Linseneintopf): „Herzhafter Linseneintopf mit Gemüse und Würstchen“ von chefkoch, chefkoch.de/rezepte/1417881246630611. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 521,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1417881246630611/Herzhafter-Linseneintopf-mit-Gemuese-und-Wuerstchen.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/herzhafter-linseneintopf-mit-gemuese-und-wuerstchen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

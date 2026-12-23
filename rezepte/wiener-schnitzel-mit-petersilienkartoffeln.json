@@ -1,0 +1,122 @@
+{
+  "id": "wiener-schnitzel-mit-petersilienkartoffeln",
+  "titel": "Wiener Schnitzel mit Petersilienkartoffeln",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Kalb"
+  ],
+  "gericht": "Schnitzel",
+  "favorit": 1,
+  "beschreibung": "Original Wiener Schnitzel vom Kalb, schwimmend ausgebacken, mit Petersilienkartoffeln.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "kalb",
+    "schnitzel",
+    "österreichisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 12,
+          "einheit": "",
+          "zutat": "Kartoffeln, festkochende",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Kalbsschnitzel"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Sahne",
+          "hinweis": "geschlagen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mehl",
+          "hinweis": "glattes"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Semmelbrösel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Maiskeimöl",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Schweineschmalz"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Petersilie",
+          "hinweis": "grob gehackt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butter"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kartoffeln kochen, pellen und beiseitestellen.",
+    "Schnitzel unter Folie vorsichtig auf 3–5 mm klopfen, ohne dass die Fasern reißen; Ränder einschneiden. Beidseitig leicht salzen und pfeffern.",
+    "Eier kräftig salzen und mit einem Löffel geschlagener Sahne nur locker verschlagen. Schnitzel in Mehl wenden, durch das Ei ziehen und in den Bröseln wälzen, die Brösel nur leicht andrücken.",
+    "In einer schweren Pfanne 2–3 cm hoch Öl mit etwas Schweineschmalz erhitzen. Schnitzel sofort nach dem Panieren schwimmend goldgelb ausbacken und die Pfanne dabei schwenken, damit die Panade Wellen schlägt.",
+    "Kartoffeln halbieren, in aufgeschäumter Butter nur kurz schwenken, salzen und mit Petersilie bestreuen.",
+    "Mit Zitronenspalte anrichten."
+  ],
+  "tipps": [
+    "Nicht zu stark klopfen, nach dem Panieren nicht liegen lassen, nicht mit Fett sparen.",
+    "In Wien gibt es oft Preiselbeeren dazu."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Schwein – Schnitzel): „Wiener Schnitzel mit Petersilienkartoffeln“ von Pfaffi, chefkoch.de/rezepte/932451198676837. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 430,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/932451198676837/Wiener-Schnitzel-mit-Petersilienkartoffeln.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/wiener-schnitzel-mit-petersilienkartoffeln.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

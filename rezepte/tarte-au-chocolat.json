@@ -1,0 +1,113 @@
+{
+  "id": "tarte-au-chocolat",
+  "titel": "Tarte au Chocolat",
+  "kapitel": "Kuchen und Teilchen",
+  "gruppe": [
+    "Tarte au Chocolat"
+  ],
+  "gericht": "Tarte au Chocolat",
+  "favorit": 1,
+  "beschreibung": "Saftige Schokoladentarte mit geschmolzener Schokolade, Butter und Schokostückchen.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "kuchen",
+    "schokolade",
+    "französisch"
+  ],
+  "allergene": [
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Vollmilchschokolade",
+          "hinweis": "oder zartbitter, egal, wie viel %"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Schokolade",
+          "hinweis": "gehackt"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Puderzucker"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Schokoladenpuddingpulver",
+          "hinweis": "oder 2 EL Speisestärke und 2 EL Kakaopulver"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Backpulver"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillezucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kuchenglasur",
+          "hinweis": "evtl."
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett",
+          "hinweis": "für die Form"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Butter und Schokolade unter Rühren schmelzen und abkühlen lassen.",
+    "Kakao, Speisestärke und Backpulver mischen (oder stattdessen Schokopuddingpulver verwenden).",
+    "Eier mit Vanillezucker, Salz und Puderzucker hell-cremig schlagen. Die Schokobutter langsam einarbeiten, gehackte Schokolade einrühren und zuletzt die Stärkemischung unterheben.",
+    "Den Teig in die gut gebutterte Form geben und bei 175 °C Ober-/Unterhitze 20–25 Minuten backen.",
+    "In der Form auskühlen lassen – frisch aus dem Ofen ist sie noch sehr weich."
+  ],
+  "tipps": [
+    "Je bitterer die Schokolade, desto mehr Zucker; statt gehackter Schokolade gehen auch Nüsse oder Schoko-Kaffeebohnen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Kuchen und Teilchen – Tarte au Chocolat): „Tarte au Chocolat“ von Seelenschein, chefkoch.de/rezepte/820931186577689. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 1718,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/820931186577689/Tarte-au-Chocolat.html",
+    "direktlink": true
+  }
+}

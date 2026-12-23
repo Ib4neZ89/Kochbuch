@@ -1,0 +1,83 @@
+{
+  "id": "tarte-au-chocolat-2",
+  "titel": "Tarte au chocolat",
+  "kapitel": "Kuchen und Teilchen",
+  "gruppe": [
+    "Tarte au Chocolat"
+  ],
+  "gericht": "Tarte au Chocolat",
+  "favorit": 2,
+  "beschreibung": "Flache Tarte au chocolat mit Zartbitterschokolade, gemahlenen Mandeln und Eischnee – innen noch leicht weich.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "kuchen",
+    "schokolade",
+    "französisch"
+  ],
+  "allergene": [
+    "Ei",
+    "Milch",
+    "Schalenfrüchte"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 120,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Zartbitterschokolade",
+          "hinweis": "zartbitter"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Ei",
+          "hinweis": "getrennt"
+        },
+        {
+          "menge": 120,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Mandel",
+          "hinweis": "gemahlen"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Speisestärke"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ofen auf 200 °C vorheizen. Eine 26er-Springform buttern und kühl stellen.",
+    "Eier trennen, das Eiweiß sehr steif schlagen und kalt stellen. Butter und Schokolade getrennt im Wasserbad schmelzen.",
+    "Eigelb mit Zucker schaumig rühren, Mandeln, weiche Butter und abgekühlte Schokolade unterrühren. Eischnee vorsichtig unterheben und die Stärke darübersieben und ebenfalls unterziehen.",
+    "In die Form füllen und bei 200 °C 20–30 Minuten backen; nach 15 Minuten mit dem Stäbchen prüfen. Innen soll sie weich bleiben, ohne dass Teig am Stäbchen klebt."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Kuchen und Teilchen – Tarte au Chocolat): „Tarte au chocolat“ von beast354, chefkoch.de/rezepte/729531175678377. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 507,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/729531175678377/Tarte-au-chocolat.html",
+    "direktlink": true
+  }
+}

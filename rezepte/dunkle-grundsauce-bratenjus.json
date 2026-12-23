@@ -1,0 +1,115 @@
+{
+  "id": "dunkle-grundsauce-bratenjus",
+  "titel": "Dunkle Grundsauce / Bratenjus",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Bratensoße"
+  ],
+  "gericht": "Bratensoße",
+  "favorit": 2,
+  "beschreibung": "Dunkler Bratenjus auf Vorrat: geröstete Knochen, Gemüse und Rotwein, stundenlang ausgekocht und eingekocht.",
+  "portionen": 1,
+  "einheitPortion": "Portion",
+  "zeiten": {
+    "vorbereitung": 180,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "soße",
+    "fond",
+    "vorrat"
+  ],
+  "allergene": [
+    "Sellerie",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "kg",
+          "zutat": "Knochen",
+          "hinweis": "oder Fleisch von Rind, Wild oder Geflügel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "zum Braten"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Möhre",
+          "hinweis": "große"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Sellerie"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "Liter",
+          "zutat": "Rotwein"
+        },
+        {
+          "menge": 3,
+          "einheit": "Liter",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfefferkörner"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Lorbeerblätter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Knochen oder Fleisch in walnussgroße Stücke hacken und im Bräter mit Öl im Ofen etwa zwei Stunden kräftig rösten (große Knochen am Stück bei 160 °C Umluft).",
+    "Gemüse in walnussgroßen Stücken zugeben und gut 30 Minuten mitrösten. Tomatenmark anrösten und mehrmals mit Rotwein ablöschen und einkochen.",
+    "Wasser angießen, aufkochen und den Schaum abschöpfen. Hitze reduzieren, erst jetzt die Gewürze zugeben und zugedeckt einige Stunden leise köcheln (bei Bedarf über Nacht kalt stellen und am nächsten Tag weiterkochen). Zum Schluss offen weiterköcheln.",
+    "Grob abseihen, um die Hälfte reduzieren, dann fein passieren und kochend heiß in Gläser abfüllen."
+  ],
+  "tipps": [
+    "Ergibt 1 bis 1½ Liter; verschlossen im Kühlschrank etwa drei Monate, tiefgekühlt mindestens sechs Monate haltbar. Im Kalten geliert er, beim Erwärmen wird er wieder flüssig."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Bratensoße): „Dunkle Grundsauce / Bratenjus“ von chefkoch, chefkoch.de/rezepte/1417891246630766. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 103,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1417891246630766/Dunkle-Grundsauce-Bratenjus.html",
+    "direktlink": true
+  }
+}

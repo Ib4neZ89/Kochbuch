@@ -1,0 +1,95 @@
+{
+  "id": "einfache-kartoffelsuppe",
+  "titel": "Einfache Kartoffelsuppe",
+  "kapitel": "Suppen",
+  "gruppe": [
+    "Kartoffelsuppe"
+  ],
+  "gericht": "Kartoffelsuppe",
+  "favorit": 3,
+  "beschreibung": "Schnelle Kartoffelsuppe mit Suppengemüse, Kochwurst, Würstchen und einem Schuss Sahne.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "kartoffel",
+    "wurst",
+    "schnell"
+  ],
+  "allergene": [
+    "Milch",
+    "Sellerie"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Kartoffel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Suppengemüse"
+        },
+        {
+          "menge": 2,
+          "einheit": "Liter",
+          "zutat": "Brühe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Kochwürste"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Würstchen"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "süße Sahne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kartoffeln und Suppengemüse klein schneiden.",
+    "Mit der Brühe etwa 30 Minuten kochen.",
+    "Fünf Minuten vor Schluss die Würste in Stücken und die Sahne zugeben und mit Salz, Pfeffer und Muskat abschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen – Kartoffelsuppe): „Einfache Kartoffelsuppe“ von motte1168, chefkoch.de/rezepte/305391110829449. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 667,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/305391110829449/Einfache-Kartoffelsuppe.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/einfache-kartoffelsuppe.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

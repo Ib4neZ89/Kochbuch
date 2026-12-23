@@ -1,0 +1,91 @@
+{
+  "id": "creme-brulee",
+  "titel": "Crème brûlée",
+  "kapitel": "Desserts",
+  "gruppe": [
+    "Crème brûlée"
+  ],
+  "gericht": "Crème brûlée",
+  "favorit": 1,
+  "beschreibung": "Crème brûlée mit Vanille, im Wasserbad gestockt und mit dem Brenner karamellisiert.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 55,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "dessert",
+    "creme",
+    "französisch"
+  ],
+  "allergene": [
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 400,
+          "einheit": "ml",
+          "zutat": "Sahne",
+          "hinweis": "mit hohem Fettgehalt, z. B. Konditorsahne mit 35 % Fett"
+        },
+        {
+          "menge": 140,
+          "einheit": "ml",
+          "zutat": "Vollmilch"
+        },
+        {
+          "menge": 85,
+          "einheit": "g",
+          "zutat": "Zucker, brauner",
+          "hinweis": "oder weißer"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Eigelb",
+          "hinweis": "Kl. M"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Vanilleschote, davon das Mark",
+          "hinweis": "evtl. auch etwas flüssige Vanilleessenz"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zitronenabrieb",
+          "hinweis": "fein, von einer Bio-Zitrone"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Zucker, weißer",
+          "hinweis": "feiner, zum Karamellisieren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Benötigt werden vier bis sechs ofenfeste Förmchen, eine tiefe Fettpfanne und ein Küchenbrenner.",
+    "Sahne, Milch und Eigelb verquirlen, dann Zucker und Vanille unterrühren (Zucker nie direkt auf das unverquirlte Eigelb geben). Mindestens 30 Minuten, gern über Nacht, ziehen lassen.",
+    "In die Förmchen füllen, in die Fettpfanne des auf 150 °C vorgeheizten Ofens stellen, die Pfanne mit kochendem Wasser füllen und etwa 55 Minuten stocken lassen.",
+    "Auskühlen lassen und mindestens zwei Stunden kalt stellen, vor dem Karamellisieren kurz ins Gefrierfach.",
+    "Je etwa 1 EL feinen Zucker aufstreuen und mit dem Brenner gleichmäßig zu einer glatten Kruste schmelzen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Desserts – Crème brûlée): „Crème brûlée“, chefkoch.de/rezepte/279041105901002. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 1149,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/279041105901002/Creme-brulee.html",
+    "direktlink": true
+  }
+}

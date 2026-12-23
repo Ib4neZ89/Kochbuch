@@ -1,0 +1,113 @@
+{
+  "id": "kaesekuchen-aus-bayern",
+  "titel": "Käsekuchen aus Bayern",
+  "kapitel": "Kuchen und Teilchen",
+  "gericht": "Käsekuchen",
+  "favorit": 1,
+  "beschreibung": "Bayerischer Käsekuchen mit sehr flüssiger Quark-Pudding-Füllung, über Nacht im Ofen ausgekühlt.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 75,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "kuchen",
+    "käsekuchen",
+    "bayerisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Pck.",
+          "zutat": "Backpulver"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 75,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 65,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett für die Form"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Tasse Öl",
+          "hinweis": "kleine Tasse à 100 ml"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillinzucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillepuddingpulver"
+        },
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Quark"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mehl, Backpulver, Ei, Zucker und Butter zu Mürbeteig verkneten und halbieren. Eine gefettete 28er-Springform mit der einen Hälfte am Rand und der anderen am Boden auslegen.",
+    "Alle Zutaten der Füllung in einer großen Schüssel verrühren und in die Form gießen; sie ist dünnflüssig und läuft von allein glatt.",
+    "Bei 175 °C Ober-/Unterhitze etwa 1¼ Stunden backen; bräunt die Oberfläche zu stark, mit Backpapier abdecken.",
+    "Ofen ausschalten und den Kuchen darin über Nacht auskühlen lassen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Kuchen und Teilchen): „Käsekuchen aus Bayern“ von Tequila25, chefkoch.de/rezepte/539641151173978. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 842,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/539641151173978/Kaesekuchen-aus-Bayern.html",
+    "direktlink": true
+  }
+}

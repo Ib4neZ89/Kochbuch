@@ -1,0 +1,125 @@
+{
+  "id": "kartoffelsuppe-2",
+  "titel": "Kartoffelsuppe",
+  "kapitel": "Suppen",
+  "gruppe": [
+    "Kartoffelsuppe"
+  ],
+  "gericht": "Kartoffelsuppe",
+  "favorit": 5,
+  "beschreibung": "Kartoffelsuppe aus dem Schnellkochtopf mit viel Majoran, Würstchen und Croûtons.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "kartoffel",
+    "wurst"
+  ],
+  "allergene": [
+    "Gluten"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Kartoffel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Gelbrübe",
+          "hinweis": "Möhre bzw. Karotte"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stange",
+          "zutat": "Lauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Liter",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Petersilie"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Wiener Würstchen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Weißbrot",
+          "hinweis": "gewürfelt, geröstet"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Schnittlauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Majoran"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Lorbeerblätter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskat"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kartoffeln und Möhre grob würfeln, Zwiebel würfeln, Lauch in Ringe schneiden.",
+    "Zwiebel in Olivenöl glasig dünsten, Lauch zugeben, mit Brühe ablöschen. Kartoffeln, Möhre und Lorbeer zugeben.",
+    "Im Schnellkochtopf unter Druck etwa 15 Minuten garen. Lorbeer entfernen, Kräuter zugeben, pürieren und mit Pfeffer und Muskat abschmecken.",
+    "Würstchenscheiben in die Teller legen, die heiße Suppe darübergießen und mit gerösteten Brotwürfeln anrichten."
+  ],
+  "tipps": [
+    "Großzügig Majoran verwenden – er macht den Geschmack."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen – Kartoffelsuppe): „Kartoffelsuppe“ von fesl, chefkoch.de/rezepte/18351004366867. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 550,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/18351004366867/Kartoffelsuppe.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/kartoffelsuppe-2.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

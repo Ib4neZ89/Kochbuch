@@ -1,0 +1,86 @@
+{
+  "id": "gruener-fruehstuecks-smoothie",
+  "titel": "Grüner Frühstücks-Smoothie",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Grüne Smoothies"
+  ],
+  "gericht": "Grüner Smoothie",
+  "favorit": 3,
+  "beschreibung": "Frühstücks-Smoothie mit Radieschengrün, Banane, Apfelsaft und Leinöl.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "smoothie",
+    "grün",
+    "vegan"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Radieschenblätter",
+          "hinweis": "ca. 15 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Banane",
+          "hinweis": "mittelgroße; reif, ca. 100 g netto"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zitronensaft",
+          "hinweis": "frisch gepresst"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Leinöl"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Mineralwasser, stilles",
+          "hinweis": "alternativ Leitungswasser"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Apfelsaft",
+          "hinweis": "naturtrüb"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Radieschengrün waschen und gut trocknen.",
+    "Wasser, Apfelsaft, Leinöl und Zitronensaft in den Mixer geben, Bananenstücke und zuletzt das grob geschnittene Grün dazu.",
+    "Cremig pürieren."
+  ],
+  "tipps": [
+    "Nur frisches, nicht welkes Grün verwenden – am besten von Bio-Radieschen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Grüne Smoothies): „Grüner Frühstücks-Smoothie“, chefkoch.de/rezepte/2149091345203735. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 92,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2149091345203735/Gruener-Fruehstuecks-Smoothie.html",
+    "direktlink": true
+  }
+}

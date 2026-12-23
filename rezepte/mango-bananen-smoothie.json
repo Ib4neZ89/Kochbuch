@@ -1,0 +1,83 @@
+{
+  "id": "mango-bananen-smoothie",
+  "titel": "Mango - Bananen - Smoothie",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Obst-Smoothies"
+  ],
+  "gericht": "Obst-Smoothie",
+  "favorit": 3,
+  "beschreibung": "Mango-Bananen-Smoothie mit Joghurt, Orangensaft und Honig.",
+  "portionen": 4,
+  "einheitPortion": "Gläser",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "smoothie",
+    "mango"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Mango",
+          "hinweis": "reif"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Banane"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Orangensaft"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Naturjoghurt"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Honig"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eis",
+          "hinweis": "evtl.; Eiswürfel"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mango und Banane klein schneiden.",
+    "Mit den übrigen Zutaten im Mixer fein pürieren; nach Wunsch einige Eiswürfel mitmixen."
+  ],
+  "tipps": [
+    "Eiswürfel aus Orangensaft machen ihn kalt, ohne zu verwässern."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Obst-Smoothies): „Mango - Bananen - Smoothie“ von w-w-wanda, chefkoch.de/rezepte/951521200670250. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 138,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/951521200670250/Mango-Bananen-Smoothie.html",
+    "direktlink": true
+  }
+}

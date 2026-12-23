@@ -1,0 +1,123 @@
+{
+  "id": "vegetarische-paprika-zwiebel-quiche",
+  "titel": "Vegetarische Paprika-Zwiebel-Quiche",
+  "kapitel": "Teig- und Backwaren",
+  "gruppe": [
+    "Quiche"
+  ],
+  "gericht": "Quiche",
+  "favorit": 1,
+  "beschreibung": "Vegetarische Quiche mit Paprika, Zwiebeln, Ajvar und Käse auf Mürbeteig.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 60,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "quiche",
+    "paprika",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 1,
+          "einheit": "Schuss",
+          "zutat": "Mineralwasser"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett für die Form"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Paprikaschote, rote"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Käse, geriebener"
+        },
+        {
+          "menge": 120,
+          "einheit": "g",
+          "zutat": "Ajvar",
+          "hinweis": "scharf oder mild"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mehl, Butter, Ei, einen Schuss Mineralwasser und Salz zu Mürbeteig verkneten, in Folie wickeln und etwa eine Stunde kühlen.",
+    "Paprika und Zwiebeln fein würfeln und zugedeckt in einer Pfanne etwa 20 Minuten glasig dünsten; etwas abkühlen lassen.",
+    "Teig ausrollen, eine gefettete 26er-Springform damit auslegen und den Boden mehrmals einstechen.",
+    "Gemüse mit Eiern, Käse, Ajvar, Tomatenmark und Crème fraîche mischen, würzen und einfüllen.",
+    "Bei 190 °C Ober-/Unterhitze etwa 40 Minuten backen und vor dem Anschneiden etwas abkühlen lassen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Teig- und Backwaren – Quiche): „Vegetarische Paprika-Zwiebel-Quiche“ von MultikochDE, chefkoch.de/rezepte/2842021436260818. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 456,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2842021436260818/Vegetarische-Paprika-Zwiebel-Quiche.html",
+    "direktlink": true
+  }
+}

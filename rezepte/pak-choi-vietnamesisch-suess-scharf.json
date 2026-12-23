@@ -1,0 +1,158 @@
+{
+  "id": "pak-choi-vietnamesisch-suess-scharf",
+  "titel": "Pak Choi vietnamesisch süß-scharf",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Wok und Pfanne",
+    "Vietnamesisches Gemüse"
+  ],
+  "gericht": "Vietnamesisches Gemüse",
+  "favorit": 1,
+  "beschreibung": "Süß-scharfer Pak Choi mit Möhren, mariniertem Sojahack und Mie-Nudeln.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "vietnamesisch",
+    "gemüse",
+    "pak choi",
+    "vegan"
+  ],
+  "allergene": [
+    "Gluten",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Mie-Nudeln"
+        },
+        {
+          "menge": 2,
+          "einheit": "cm",
+          "zutat": "Ingwer"
+        },
+        {
+          "menge": 75,
+          "einheit": "g",
+          "zutat": "Sojahack",
+          "hinweis": "trocken"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Pak Choi"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Lauchzwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "rot"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zitrone"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Lavendelhonig"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Öl zum Braten"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Thai-Basilikum"
+        },
+        {
+          "menge": 5,
+          "einheit": "Stiel",
+          "zutat": "Koriandergrün",
+          "hinweis": "frisch"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Ketjap Manis"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Gewürz",
+          "hinweis": "Pilzgewürz"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Flüssigrauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Ingwerpulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Meersalz",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Sojahack am Vortag in einer Marinade mit heißem Wasser einweichen, am Kochtag abspülen und gut ausdrücken.",
+    "Ingwer fein hacken, Zitrone auspressen. Pak Choi in Streifen, Zwiebel und Knoblauch in Streifen, Möhren in dünne Scheiben, Frühlingszwiebeln in Ringe schneiden.",
+    "Mie-Nudeln garen, kalt abschrecken. Für die Soße Chiliringe mit der Hälfte des Zitronensafts, Sojasoße, Honig und 3 EL Wasser verrühren.",
+    "Sojahack mit dem übrigen Zitronensaft und Ingwer in Öl braun braten, gehackten Knoblauch und Thai-Basilikum zugeben und beiseitestellen.",
+    "Zwiebeln, Knoblauch, Möhren und Pak Choi in frischem Öl scharf anbraten, 2 EL Wasser zugeben und etwa zehn Minuten garen. Frühlingszwiebeln und Sojahack fünf Minuten mitbraten, dann Nudeln und Soße untermischen und drei Minuten weiterbraten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Wok und Pfanne – Vietnamesisches Gemüse): „Pak Choi vietnamesisch süß-scharf“ von veganmitnilla, chefkoch.de/rezepte/3953891605983969. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 7,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3953891605983969/Pak-Choi-vietnamesisch-suess-scharf.html",
+    "direktlink": true
+  }
+}

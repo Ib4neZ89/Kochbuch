@@ -1,0 +1,94 @@
+{
+  "id": "bechamelsosse-nach-uromas-art",
+  "titel": "Bechamelsoße nach Uromas Art",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Béchamel und helle Soße"
+  ],
+  "gericht": "Béchamel und helle Soße",
+  "favorit": 2,
+  "beschreibung": "Béchamel nach alter Art mit Schinkenwürfeln und Zwiebel.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "soße",
+    "béchamel"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "oder Margarine"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Schinken",
+          "hinweis": "fein gewürfelt"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Weizenmehl"
+        },
+        {
+          "menge": 60,
+          "einheit": "g",
+          "zutat": "Zwiebel",
+          "hinweis": "fein geschnitten"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Brühe",
+          "hinweis": "oder Wasser"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Milch",
+          "hinweis": "oder Sahne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "etwas; weiß, frisch gemahlen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Fett zerlassen, Schinkenwürfel zugeben, Zwiebeln und Mehl darin hellgelb anschwitzen.",
+    "Brühe und Milch nach und nach unter kräftigem Schlagen zugießen, aufkochen und etwa zehn Minuten bei schwacher Hitze ziehen lassen.",
+    "Nach Wunsch durch ein Sieb streichen und mit Salz und Pfeffer abschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Béchamel und helle Soße): „Bechamelsoße nach Uromas Art“ von gabriele9272, chefkoch.de/rezepte/2101321339096280. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 12,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2101321339096280/Bechamelsosse-nach-Uromas-Art.html",
+    "direktlink": true
+  }
+}

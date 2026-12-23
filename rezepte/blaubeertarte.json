@@ -1,0 +1,114 @@
+{
+  "id": "blaubeertarte",
+  "titel": "Blaubeertarte",
+  "kapitel": "Kuchen und Teilchen",
+  "gericht": "Blaubeertarte",
+  "favorit": 1,
+  "beschreibung": "Dünne Blaubeertarte mit Quark-Vanille-Creme und Schokotröpfchen auf Mürbeteig.",
+  "portionen": 1,
+  "einheitPortion": "Stück",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "kuchen",
+    "tarte",
+    "blaubeeren"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 60,
+          "einheit": "g",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 120,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 180,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fett für die Form",
+          "hinweis": "oder Backpapier"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Quark"
+        },
+        {
+          "menge": 50,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Pck.",
+          "zutat": "Vanillepuddingpulver"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Schokotröpfchen"
+        },
+        {
+          "menge": 2,
+          "einheit": "Handvoll",
+          "zutat": "Blaubeeren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Teigzutaten verkneten und mindestens 30 Minuten kühlen. Ofen auf 180 °C Ober-/Unterhitze vorheizen.",
+    "Teig gleichmäßig in eine gefettete Tarteform drücken, mehrmals einstechen und zehn Minuten vorbacken.",
+    "Alle Zutaten für den Belag mit dem Schneebesen verrühren und die Beeren vorsichtig unterziehen.",
+    "Auf den vorgebackenen Boden gießen und etwa 25 Minuten backen, bis die Creme bis in die Mitte gestockt ist."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Kuchen und Teilchen): „Blaubeertarte“ von Katrinchen83, chefkoch.de/rezepte/924291197795660. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 322,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/924291197795660/Blaubeertarte.html",
+    "direktlink": true
+  }
+}

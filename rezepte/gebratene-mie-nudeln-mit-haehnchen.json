@@ -1,0 +1,116 @@
+{
+  "id": "gebratene-mie-nudeln-mit-haehnchen",
+  "titel": "Gebratene Mie-Nudeln mit Hähnchen",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Nudeln und Reis",
+    "Mie-Nudeln mit Fleisch"
+  ],
+  "gericht": "Mie-Nudeln mit Fleisch",
+  "favorit": 1,
+  "beschreibung": "Mie-Nudeln mit scharf mariniertem Hähnchen, Karotten, Frühlingszwiebeln und Bambus.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "mie-nudeln",
+    "hähnchen",
+    "wok",
+    "scharf"
+  ],
+  "allergene": [
+    "Gluten",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Hähnchenbrustfilet"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Frühlingszwiebel"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Karotte"
+        },
+        {
+          "menge": 1,
+          "einheit": "Glas",
+          "zutat": "Bambussprosse",
+          "hinweis": "400 g"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Sambal Oelek"
+        },
+        {
+          "menge": 8,
+          "einheit": "EL",
+          "zutat": "Sonnenblumenöl",
+          "hinweis": "oder anderes neutrales Öl"
+        },
+        {
+          "menge": 8,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 8,
+          "einheit": "EL",
+          "zutat": "Chilisauce"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Currypulver"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Mie-Nudeln"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hähnchen in Streifen, Karotten in feine Stifte, Frühlingszwiebeln in Ringe schneiden, Knoblauch pressen.",
+    "Hähnchen in Öl, Sojasoße, Sambal Oelek und Knoblauch marinieren. Nudeln kochen.",
+    "Fleisch samt Marinade anbraten, Möhren, Frühlingszwiebeln und Bambus mitbraten und mit Gewürzen und Chilisoße abschmecken.",
+    "Nudeln zugeben und mitbraten."
+  ],
+  "tipps": [
+    "Wer es milder mag, halbiert Sambal Oelek und Chilisoße."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Nudeln und Reis – Mie-Nudeln mit Fleisch): „Gebratene Mie-Nudeln mit Hähnchen“ von Patmar, chefkoch.de/rezepte/2668971418975818. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 316,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2668971418975818/Gebratene-Mie-Nudeln-mit-Haehnchen.html",
+    "direktlink": true
+  }
+}

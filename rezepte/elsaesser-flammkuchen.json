@@ -1,0 +1,104 @@
+{
+  "id": "elsaesser-flammkuchen",
+  "titel": "Elsässer Flammkuchen",
+  "kapitel": "Pizza",
+  "gruppe": [
+    "Flammkuchen"
+  ],
+  "gericht": "Flammkuchen",
+  "favorit": 3,
+  "beschreibung": "Elsässer Flammkuchen mit Hefeteig, Sahnecreme, Zwiebeln und Speck – vier hauchdünne Fladen.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 60,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "flammkuchen",
+    "elsässisch",
+    "party"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Weizenmehl Type 550"
+        },
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Hefe"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "Liter",
+          "zutat": "Wasser, lauwarmes"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Räucherspeck"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "saure Sahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "Becher",
+          "zutat": "süße Sahne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hefe mit etwas Wasser verrühren und zehn Minuten stehen lassen.",
+    "Mehl sieben, mit Hefe, restlichem Wasser, Öl und Salz glatt kneten und zugedeckt 30 Minuten warm gehen lassen.",
+    "Speck in feine Streifen schneiden, Zwiebeln halbieren und fein hobeln. Beide Sahnesorten würzen und glatt rühren.",
+    "Teig vierteln, jedes Stück auf Backpapier hauchdünn rechteckig ausrollen, je ein Viertel der Creme aufstreichen und mit Zwiebeln und Speck belegen.",
+    "Nacheinander bei 220 °C Umluft 10–15 Minuten goldbraun backen."
+  ],
+  "varianten": [
+    "Mit Münsterkäse, Roquefort, Pilzen oder Knoblauch."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pizza – Flammkuchen): „Elsässer Flammkuchen“ von matze36, chefkoch.de/rezepte/212111088844697. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 861,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/212111088844697/Elsaesser-Flammkuchen.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/elsaesser-flammkuchen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

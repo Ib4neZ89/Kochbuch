@@ -1,0 +1,115 @@
+{
+  "id": "kichererbsen-auberginen-pfanne",
+  "titel": "Kichererbsen-Auberginen-Pfanne",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Gemüsepfannen"
+  ],
+  "gericht": "Gemüsepfanne",
+  "favorit": 1,
+  "beschreibung": "Orientalische Pfanne mit Aubergine, Paprika, Kichererbsen, Ajvar und Kreuzkümmel.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pfanne",
+    "gemüse",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Aubergine"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Paprikaschote, rote",
+          "hinweis": "oder gelbe"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Tomaten, stückige",
+          "hinweis": "Dose"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Kichererbsen",
+          "hinweis": "Dose, abgetropft"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 8,
+          "einheit": "EL",
+          "zutat": "Ajvar",
+          "hinweis": "mild"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Petersilie"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Kreuzkümmelpulver"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Ziegenfrischkäse"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebeln fein würfeln, Paprika und Auberginen ebenfalls würfeln.",
+    "In einer großen Pfanne in Olivenöl scharf anbraten. Ajvar, Tomaten und Brühe zugeben, aufkochen und mit Kreuzkümmel, Salz und Pfeffer würzen. Zehn Minuten köcheln.",
+    "Kichererbsen und die Hälfte der Petersilie zugeben, kurz mitschmoren und abschmecken.",
+    "Mit Ziegenfrischkäse-Flöckchen und restlicher Petersilie anrichten."
+  ],
+  "tipps": [
+    "Dazu Couscous."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Gemüsepfannen): „Kichererbsen-Auberginen-Pfanne“ von cschoenbrodt, chefkoch.de/rezepte/2582381405159703. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 573,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2582381405159703/Kichererbsen-Auberginen-Pfanne.html",
+    "direktlink": true
+  }
+}

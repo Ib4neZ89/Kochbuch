@@ -1,0 +1,96 @@
+{
+  "id": "ratatouille-2",
+  "titel": "Ratatouille",
+  "kapitel": "Vegetarisch",
+  "gruppe": [
+    "Ratatouille"
+  ],
+  "gericht": "Ratatouille",
+  "favorit": 2,
+  "beschreibung": "Ratatouille aus fein gewürfeltem Gemüse, jede Sorte einzeln gebraten und erst zum Schluss gemischt.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "gemüse",
+    "französisch",
+    "vegetarisch",
+    "beilage"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Paprikaschote, rote",
+          "hinweis": "grüne, gelbe"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zucchini"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Aubergine"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Tomate"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butterschmalz",
+          "hinweis": "oder Olivenöl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Paprika, Zucchini, Zwiebel und Aubergine etwa erbsengroß würfeln.",
+    "Jede Gemüsesorte getrennt in Butterschmalz oder Olivenöl braten – so bleiben alle Bestandteile sichtbar.",
+    "Tomaten überbrühen, häuten, entkernen und klein schneiden.",
+    "Alles mischen, mit Salz, Pfeffer, Knoblauch und Thymian würzen und noch einmal erwärmen; das Gemüse behält Biss."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Vegetarisch – Ratatouille): „Ratatouille“ von Daniel, chefkoch.de/rezepte/63031022928945. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 463,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/63031022928945/Ratatouille.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "gaensebraten-a-la-frl-jensen",
+  "titel": "Gänsebraten à la Frl. Jensen",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Geflügel",
+    "Gans und Ente",
+    "Gänsebraten"
+  ],
+  "gericht": "Gänsebraten",
+  "favorit": 2,
+  "beschreibung": "Gänsebraten nach der „kalten“ Methode: im kalten Ofen gestartet, langsam gebraten, mit Calvados-Obst gefüllt.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 120,
+    "garen": 300,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "gans",
+    "braten",
+    "festtag",
+    "weihnachten"
+  ],
+  "allergene": [],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Gans"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Äpfel"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Birne"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Backpflaume"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Trockenfrüchte",
+          "hinweis": "gemischt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Calvados"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Apfelsaft"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Backpflaumen und Trockenobst ein bis zwei Stunden in Calvados mit Apfelsaft einweichen; übrige Flüssigkeit aufheben. Äpfel und Birnen schälen, vierteln und entkernen.",
+    "Gans innen salzen und pfeffern, mit dem Obst und den Innereien füllen und zunähen.",
+    "Die Gans brustseitig nach unten unten im Ofen auf den Rost legen, eine tiefe Fettpfanne darunterschieben, und erst dann den Ofen einschalten: 160 °C Ober-/Unterhitze.",
+    "Nach 45 Minuten das Fett aus der Pfanne abgießen und eine Tasse heißes Wasser hineingeben; das nach jeweils einer weiteren Stunde wiederholen (insgesamt dreimal). Den Saft jeweils sofort möglichst kalt stellen.",
+    "Nach drei Stunden die Gans umdrehen und weitere 1½ Stunden braten. Kurz vor Schluss nach Wunsch mit eiskaltem Wasser bepinseln; ist sie nicht braun genug, bei 250 °C mit leicht geöffneter Tür nachbräunen.",
+    "Vom gekühlten Saft das Fett abheben, den Saft mit dem Rest aus der Pfanne und der abgetropften Füllungsflüssigkeit in einen Topf geben. Leicht mit Mehlbutter oder Stärke binden – die Soße soll dünn bleiben."
+  ],
+  "tipps": [
+    "Die Angaben beziehen sich auf eine Gans von etwa 5 kg."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Geflügel – Gans und Ente – Gänsebraten): „Gänsebraten à la Frl. Jensen“ von Ingrid_R, chefkoch.de/rezepte/147111063531726. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 485,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/147111063531726/Gaensebraten-a-la-Frl-Jensen.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gaensebraten-a-la-frl-jensen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

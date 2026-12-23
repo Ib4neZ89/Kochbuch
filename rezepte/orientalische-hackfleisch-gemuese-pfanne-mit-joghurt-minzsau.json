@@ -1,0 +1,154 @@
+{
+  "id": "orientalische-hackfleisch-gemuese-pfanne-mit-joghurt-minzsau",
+  "titel": "Orientalische Hackfleisch-Gemüse-Pfanne mit Joghurt-Minzsauce",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Gemüsepfannen mit Fleisch"
+  ],
+  "gericht": "Gemüsepfanne mit Fleisch",
+  "favorit": 4,
+  "beschreibung": "Orientalische Lammhack-Gemüse-Pfanne mit Kreuzkümmel, Zimt und Joghurt-Minz-Soße.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pfanne",
+    "hack",
+    "lamm",
+    "orientalisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Lauchstange"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Paprikaschote, rote"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zucchini",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Lammhackfleisch",
+          "hinweis": "alternativ Hackfleisch nach Bedarf"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe",
+          "hinweis": "oder Fleischbrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Kreuzkümmelpulver"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Pimentpulver"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Zimtpulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Paprikapulver"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Petersilie",
+          "hinweis": "gehackte"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Joghurt, griechischer"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe",
+          "hinweis": "gepresste"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "zutat": "Minze",
+          "hinweis": "gehackte"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Kreuzkümmelpulver"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Zitronensaft"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Lauch in Ringe, Paprika in kleine Stücke, Zucchini in dünne Scheiben schneiden.",
+    "Hack in einer großen Pfanne anbraten, Paprika, dann Lauch und Zucchini mitbraten und Knoblauch dazupressen.",
+    "Tomatenmark mit Brühe, Kreuzkümmel, Piment und Zimt verrühren, zugeben und zugedeckt fünf bis zehn Minuten leise köcheln.",
+    "Joghurt mit Knoblauch, Minze, Zucker und Kreuzkümmel verrühren, kurz aufkochen, vom Herd nehmen und mit Zitronensaft abschmecken.",
+    "Petersilie unter das Hack rühren, mit Salz, Pfeffer und Paprika abschmecken und mit der Soße servieren."
+  ],
+  "tipps": [
+    "Dazu Reis."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Gemüsepfannen mit Fleisch): „Orientalische Hackfleisch-Gemüse-Pfanne mit Joghurt-Minzsauce“ von Feldmann1, chefkoch.de/rezepte/672651169533875. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 114,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/672651169533875/Orientalische-Hackfleisch-Gemuese-Pfanne-mit-Joghurt-Minzsauce.html",
+    "direktlink": true
+  }
+}

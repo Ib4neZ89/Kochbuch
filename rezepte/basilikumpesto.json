@@ -1,0 +1,101 @@
+{
+  "id": "basilikumpesto",
+  "titel": "Basilikumpesto",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Pesto"
+  ],
+  "gericht": "Pesto",
+  "favorit": 4,
+  "beschreibung": "Basilikumpesto mit gerösteten Pinienkernen, einem Hauch Minze und Zitronenschale.",
+  "portionen": 1,
+  "einheitPortion": "Portion",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pesto",
+    "basilikum",
+    "italienisch",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Basilikum",
+          "hinweis": "mit Stiel"
+        },
+        {
+          "menge": 60,
+          "einheit": "g",
+          "zutat": "Pinienkerne"
+        },
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Parmesan, geriebener"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Minzeblätter",
+          "hinweis": "frische"
+        },
+        {
+          "menge": 50,
+          "einheit": "ml",
+          "zutat": "Rapsöl"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Olivenöl",
+          "hinweis": "kaltgepresst"
+        },
+        {
+          "menge": 4,
+          "einheit": "g",
+          "zutat": "Salz",
+          "hinweis": "oder Meersalz bzw. Fleur de Sel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Msp.",
+          "zutat": "Zitronenabrieb"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Pinienkerne in einer trockenen Pfanne sanft goldbraun rösten. Käse reiben, Knoblauch hacken, Basilikumblätter abzupfen und die Stiele fein hacken.",
+    "Zuerst die Stiele ohne Öl zu Brei pürieren, dann nach und nach Blätter, Pinienkerne, Knoblauch, Minze und Rapsöl zugeben und fein pürieren.",
+    "Olivenöl, Parmesan und Salz von Hand unterrühren – Olivenöl wird bitter, wenn man es zu lange mixt. Mit Zitronenabrieb abschmecken.",
+    "In ein Glas füllen; alles sollte mit Olivenöl bedeckt sein."
+  ],
+  "tipps": [
+    "Gekühlt viele Wochen haltbar."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Pesto): „Basilikumpesto“ von inwong, chefkoch.de/rezepte/2072361335015176. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 201,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2072361335015176/Basilikumpesto.html",
+    "direktlink": true
+  }
+}

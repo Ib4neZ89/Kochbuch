@@ -1,0 +1,116 @@
+{
+  "id": "rosenkohl-gnocchi-pfanne",
+  "titel": "Rosenkohl-Gnocchi-Pfanne",
+  "kapitel": "Pasta",
+  "gruppe": [
+    "Gnocchi"
+  ],
+  "gericht": "Gnocchi",
+  "favorit": 2,
+  "beschreibung": "Gnocchi-Pfanne mit Rosenkohl, Kochschinken, Rosmarin, Walnüssen und Parmesan.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "gnocchi",
+    "rosenkohl",
+    "pfanne"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Schalenfrüchte"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Rosenkohl",
+          "hinweis": "TK"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Gnocchi",
+          "hinweis": "frisch"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Kochschinken"
+        },
+        {
+          "menge": 75,
+          "einheit": "g",
+          "zutat": "Parmesan",
+          "hinweis": "am Stück"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Rosmarinzweig"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Petersilienstängel"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Walnusskerne"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Meersalz und Pfeffer",
+          "hinweis": "etwas; grüner, aus der Mühle"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Muskatnuss",
+          "hinweis": "etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Parmesan grob raspeln, Rosmarin fein hacken, Schinken in Streifen und Petersilie grob schneiden. Walnüsse hacken und ohne Fett rösten. Rosenkohl leicht antauen lassen und etwa fünf Minuten in Salzwasser garen.",
+    "Gnocchi mit Rosmarin in Butter bei mittlerer Hitze unter häufigem Wenden etwa zehn Minuten braten.",
+    "Abgetropften Rosenkohl und Schinken zugeben, noch fünf Minuten weiterbraten und würzen. Zum Schluss Crème fraîche, Walnüsse und den halben Parmesan untermischen.",
+    "Mit restlichem Parmesan und Petersilie bestreut servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pasta – Gnocchi): „Rosenkohl-Gnocchi-Pfanne“ von SessM, chefkoch.de/rezepte/3430151511017037. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 178,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3430151511017037/Rosenkohl-Gnocchi-Pfanne.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/rosenkohl-gnocchi-pfanne.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

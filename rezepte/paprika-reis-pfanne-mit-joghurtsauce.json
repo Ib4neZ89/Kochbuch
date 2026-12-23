@@ -1,0 +1,123 @@
+{
+  "id": "paprika-reis-pfanne-mit-joghurtsauce",
+  "titel": "Paprika-Reis-Pfanne mit Joghurtsauce",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Gemüsepfannen"
+  ],
+  "gericht": "Gemüsepfanne",
+  "favorit": 3,
+  "beschreibung": "Paprika-Reis-Pfanne mit Chili und Kräutern, dazu Knoblauch-Joghurt.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pfanne",
+    "reis",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "Tasse",
+          "zutat": "Reis"
+        },
+        {
+          "menge": 4,
+          "einheit": "Tasse",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Paprikaschote",
+          "hinweis": "nach Belieben bunt gemischt"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Paprikapulver, edelsüßes"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Paprikapulver, rosenscharfes"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Kräuter, gemischte",
+          "hinweis": "Basilikum und Petersilie, frisch"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Joghurt"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Reis in der doppelten Menge Gemüsebrühe garen.",
+    "Chili entkernen und hacken, Paprika würfeln. Zwiebeln fein würfeln und in Öl glasig dünsten, Knoblauch, Chili und Tomatenmark kurz anschwitzen.",
+    "Paprika einige Minuten mitbraten und mit beiden Paprikapulvern, Salz und Pfeffer würzen. Reis untermischen und erhitzen, zum Schluss die gehackten Kräuter zugeben.",
+    "Joghurt mit gepresstem Knoblauch, Salz und Pfeffer verrühren und dazu reichen."
+  ],
+  "tipps": [
+    "Reicht für drei bis vier; auch als Beilage geeignet."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Gemüsepfannen): „Paprika-Reis-Pfanne mit Joghurtsauce“, chefkoch.de/rezepte/1810471293281955. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 1381,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1810471293281955/Paprika-Reis-Pfanne-mit-Joghurtsauce.html",
+    "direktlink": true
+  }
+}

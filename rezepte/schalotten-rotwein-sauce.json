@@ -1,0 +1,90 @@
+{
+  "id": "schalotten-rotwein-sauce",
+  "titel": "Schalotten-Rotwein-Sauce",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Rotweinsoße"
+  ],
+  "gericht": "Rotweinsoße",
+  "favorit": 2,
+  "beschreibung": "Rotweinsoße mit großen Schalottenstücken, Honig und Balsamico.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "soße",
+    "rotwein",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Schalotte"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Rotwein"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Honig"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Balsamico"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Schalotten vierteln und in Olivenöl anbraten.",
+    "Rotwein angießen und um die Hälfte einkochen, dann Brühe zugeben und weitere zehn Minuten reduzieren.",
+    "Honig und Balsamico einrühren, würzen und kurz ziehen lassen."
+  ],
+  "tipps": [
+    "Passt zu Knödeln, Spätzle oder Fleisch."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Rotweinsoße): „Schalotten-Rotwein-Sauce“ von rioreiser, chefkoch.de/rezepte/2249881360229130. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 45,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2249881360229130/Schalotten-Rotwein-Sauce.html",
+    "direktlink": true
+  }
+}

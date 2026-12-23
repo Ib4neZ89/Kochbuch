@@ -1,0 +1,87 @@
+{
+  "id": "crepes",
+  "titel": "Crêpes",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Pfannkuchen und Crêpes"
+  ],
+  "gericht": "Crêpes",
+  "favorit": 2,
+  "beschreibung": "Französische Crêpes mit Vanille, Cognac und Butter im Teig – hauchdünn.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "crêpes",
+    "französisch",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Vanillezucker"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Cognac"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Butter"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Aus Mehl, Milch, Eiern, Salz und Vanillezucker einen glatten Teig rühren. Butter zerlassen und mit dem Cognac unter den Teig rühren.",
+    "Pfanne auf mittlerer Stufe erhitzen, etwa eine halbe Kelle Teig hineingeben und durch Schwenken dünn verteilen.",
+    "Löst sich der Rand, wenden; je Seite zwei bis drei Minuten backen."
+  ],
+  "tipps": [
+    "Süß mit Marmelade oder Zimtzucker, herzhaft mit Käse und Schinken; dann rollen oder falten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Pfannkuchen und Crêpes): „Crêpes“, chefkoch.de/rezepte/51361018096290. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 860,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/51361018096290/Crepes.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "id": "vegetarische-spinat-gemuese-lasagne-mit-tomatensosse",
+  "titel": "Vegetarische Spinat-Gemüse-Lasagne mit Tomatensoße",
+  "kapitel": "Aufläufe",
+  "gruppe": [
+    "Lasagne"
+  ],
+  "gericht": "Lasagne",
+  "favorit": 1,
+  "beschreibung": "Vegetarische Lasagne mit Rahmspinat, Karotten, Champignons und einer Tomaten-Sahne-Soße.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 25,
+    "garen": 55,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "lasagne",
+    "spinat",
+    "vegetarisch",
+    "auflauf"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Karotte",
+          "hinweis": "große"
+        },
+        {
+          "menge": 7,
+          "einheit": "",
+          "zutat": "Champignons",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 600,
+          "einheit": "g",
+          "zutat": "Blattspinat, TK",
+          "hinweis": "mit Rahm"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Pck.",
+          "zutat": "Kräuterfrischkäse",
+          "hinweis": "ca. 100 g"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Gemüsebrühepulver",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Prisen Chilipulver"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Tomaten, passierte"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "süße Sahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "Paket",
+          "zutat": "Lasagneplatte",
+          "hinweis": "250 g"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Käse, geriebener"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Karotten, Champignons und Zwiebel klein schneiden. Zwiebeln in Öl glasig braten, übriges Gemüse kurz mitbraten. Milch und Rahmspinat zugeben und erhitzen, bis er aufgetaut und leicht eingedickt ist.",
+    "Frischkäse und Brühpulver einrühren und fünf Minuten köcheln. Eine Knoblauchzehe hineinpressen und mit Salz, Pfeffer und Chili kräftig abschmecken – der Spinat zieht beim Backen viel Salz.",
+    "Butter schmelzen, Mehl glatt einrühren, passierte Tomaten und gleich danach die Sahne zugießen und aufkochen. Mit Knoblauch, Salz und Pfeffer würzen.",
+    "Boden einer Form dünn mit Soße und Spinat bedecken und dann Platten, Spinat und Tomatensoße abwechselnd schichten. Mit Soße abschließen und vollständig mit Käse bestreuen.",
+    "Bei 180 °C Umluft etwa 30 Minuten backen und fünf bis zehn Minuten im ausgeschalteten Ofen ruhen lassen."
+  ],
+  "varianten": [
+    "Zwischen die Schichten zusätzlich feine Fetascheiben legen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe – Lasagne): „Vegetarische Spinat-Gemüse-Lasagne mit Tomatensoße“ von Caro_Dame, chefkoch.de/rezepte/2114131340630587. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 2166,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2114131340630587/Vegetarische-Spinat-Gemuese-Lasagne-mit-Tomatensosse.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/vegetarische-spinat-gemuese-lasagne-mit-tomatensosse.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

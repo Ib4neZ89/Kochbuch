@@ -1,0 +1,147 @@
+{
+  "id": "gebratenes-gemuese-auf-vietnamesische-art",
+  "titel": "Gebratenes Gemüse auf vietnamesische Art",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Wok und Pfanne",
+    "Vietnamesisches Gemüse"
+  ],
+  "gericht": "Vietnamesisches Gemüse",
+  "favorit": 2,
+  "beschreibung": "Vietnamesisch gebratenes Gemüse mit Pak Choi, Brokkoli und Sprossen in Austern-Fisch-Soße, nach Wunsch mit Huhn oder Tofu.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "vietnamesisch",
+    "gemüse",
+    "wok"
+  ],
+  "allergene": [
+    "Soja",
+    "Fisch",
+    "Weichtiere",
+    "Sesam"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Pak Choi"
+        },
+        {
+          "menge": 2,
+          "einheit": "Handvoll",
+          "zutat": "Sojasprossen"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Brokkoli"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Frühlingszwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Stück Ingwerwurzel"
+        },
+        {
+          "menge": 6,
+          "einheit": "EL",
+          "zutat": "Austernsauce"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Fischsauce"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sojasauce",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Tofu",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Hühnerbrust",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Chili",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Koriandergrün",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Minze",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Sesamöl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Hähnchen und/oder Tofu in Stücke schneiden, mit Sojasoße beträufeln und kurz ziehen lassen.",
+    "Knoblauch grob hacken, Pak Choi in Streifen, Brokkoli in kleine Röschen, Frühlingszwiebel klein schneiden, Ingwer fein schneiden.",
+    "Austern- und Fischsoße mit Ingwer (und nach Wunsch Chili) glatt rühren.",
+    "Hähnchen im Wok scharf anbraten und herausnehmen.",
+    "Knoblauch in Öl leicht bräunen, Brokkoli mit einem Schluck Wasser zwei bis drei Minuten braten. Zucker, Pak Choi, Sprossen, Frühlingszwiebel und Tofu zugeben, mehrmals wenden, die Soße angießen und zwei bis drei Minuten bissfest braten. Fleisch wieder erwärmen."
+  ],
+  "tipps": [
+    "Mit Koriander, Minze, Nüssen, Sesam oder Limette verfeinern; dazu Reis."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Wok und Pfanne – Vietnamesisches Gemüse): „Gebratenes Gemüse auf vietnamesische Art“ von jimbou, chefkoch.de/rezepte/4014671616880995. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 5.0,
+    "stimmen": 2,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/4014671616880995/Gebratenes-Gemuese-auf-vietnamesische-Art.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "gnocchi-mit-kaese-knoblauch-schinkensauce",
+  "titel": "Gnocchi mit Käse-Knoblauch-Schinkensauce",
+  "kapitel": "Pasta",
+  "gruppe": [
+    "Gnocchi"
+  ],
+  "gericht": "Gnocchi",
+  "favorit": 3,
+  "beschreibung": "Gnocchi in schneller Soße aus Sahne, Schmelzkäse, Parmesan, Knoblauch und Schinken.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "gnocchi",
+    "schnell"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Gnocchi"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 4,
+          "einheit": "Scheibe",
+          "zutat": "Kochschinken"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Schmelzkäse"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Parmesan"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gnocchi nach Packungsangabe garen.",
+    "Knoblauch fein hacken und in Olivenöl kurz andünsten, Schinkenwürfel mitbraten. Mit Sahne ablöschen, aufkochen, den Käse darin schmelzen und würzen.",
+    "Gnocchi in der Soße schwenken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pasta – Gnocchi): „Gnocchi mit Käse-Knoblauch-Schinkensauce“ von -Prinzessin17-, chefkoch.de/rezepte/2061391333435342. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 679,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2061391333435342/Gnocchi-mit-Kaese-Knoblauch-Schinkensauce.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/gnocchi-mit-kaese-knoblauch-schinkensauce.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

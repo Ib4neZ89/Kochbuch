@@ -1,0 +1,95 @@
+{
+  "id": "schnelle-pilzsauce",
+  "titel": "Schnelle Pilzsauce",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Pilz- und Jägersoße"
+  ],
+  "gericht": "Pilz- und Jägersoße",
+  "favorit": 4,
+  "beschreibung": "Schnelle helle Pilzsoße mit Milch – fertig, während die Spätzle kochen.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "soße",
+    "pilze",
+    "schnell",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Champignons",
+          "hinweis": "frische, dunkle"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Mehl",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": 300,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Petersilie",
+          "hinweis": "gehackte"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butterschmalz",
+          "hinweis": "etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebel klein würfeln, Pilze vierteln.",
+    "Zwiebeln in Butterschmalz glasig anschwitzen, Pilze anbraten, mit Mehl bestäuben und mit Milch ablöschen.",
+    "Mit Brühe und Paprika würzen, auf die gewünschte Dicke einkochen und mit Salz, Pfeffer, Paprika und Petersilie abschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Pilz- und Jägersoße): „Schnelle Pilzsauce“ von rudiminator, chefkoch.de/rezepte/1084201214225760. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 171,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1084201214225760/Schnelle-Pilzsauce.html",
+    "direktlink": true
+  }
+}

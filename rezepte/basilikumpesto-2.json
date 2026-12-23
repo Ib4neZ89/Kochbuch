@@ -1,0 +1,82 @@
+{
+  "id": "basilikumpesto-2",
+  "titel": "Basilikumpesto",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Pesto"
+  ],
+  "gericht": "Pesto",
+  "favorit": 5,
+  "beschreibung": "Schnelles Basilikumpesto aus dem Mörser oder Mixer – reicht für 500 g Nudeln.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pesto",
+    "basilikum",
+    "italienisch",
+    "schnell",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Basilikum"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Pinienkerne",
+          "hinweis": "geröstet"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Parmesan"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Basilikum, geröstete Pinienkerne, Parmesan, Knoblauch, Salz und Pfeffer fein pürieren oder im Mörser zerreiben.",
+    "Olivenöl unterrühren, bis die gewünschte Konsistenz erreicht ist."
+  ],
+  "tipps": [
+    "Ergibt etwa 120 g – genug für rund 20 Crostini oder 500 g Nudeln."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Pesto): „Basilikumpesto“, chefkoch.de/rezepte/394791128251551. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 225,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/394791128251551/Basilikumpesto.html",
+    "direktlink": true
+  }
+}

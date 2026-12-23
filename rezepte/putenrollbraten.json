@@ -1,0 +1,107 @@
+{
+  "id": "putenrollbraten",
+  "titel": "Putenrollbraten",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Geflügel",
+    "Pute"
+  ],
+  "gericht": "Putenrollbraten",
+  "favorit": 1,
+  "beschreibung": "Putenrollbraten mit Wurzelgemüse im Bräter geschmort – die Soße wird mit dem passierten Gemüse sämig.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 120,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "pute",
+    "braten"
+  ],
+  "allergene": [
+    "Sellerie"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Rollbraten",
+          "hinweis": "von der Pute"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Wurzelwerk"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Pfeffer",
+          "hinweis": "gemahlen"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Paprikapulver",
+          "hinweis": "rosenscharf"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Tomatenmark",
+          "hinweis": "gestrichen"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "Liter",
+          "zutat": "Brühe"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Ofen auf 220 °C vorheizen. Zwiebeln und Wurzelwerk in Stücke schneiden. Salz, Pfeffer und Paprika mischen und das Fleisch damit einreiben.",
+    "Rollbraten im Bräter in Öl rundum kräftig anbraten und herausnehmen. Gemüse und Tomatenmark im Bratsatz anrösten, bis es Farbe hat. Fleisch zurückgeben und mit heißer Brühe aufgießen.",
+    "Zugedeckt auf der untersten Schiene etwa 60 Minuten mit Umluft schmoren. Dann auf 200 °C Ober-/Unterhitze umstellen, wenden, bei Bedarf Brühe angießen und weitere 60 Minuten garen.",
+    "Das Gemüse durch ein Sieb in die Soße streichen, abschmecken und das aufgeschnittene Fleisch darin erwärmen."
+  ],
+  "tipps": [
+    "Am Vortag gegart und ausgekühlt lässt sich der Braten besonders sauber in Scheiben schneiden."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Geflügel – Pute): „Putenrollbraten“ von sascha63, chefkoch.de/rezepte/1300271235127737. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 181,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1300271235127737/Putenrollbraten.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/putenrollbraten.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

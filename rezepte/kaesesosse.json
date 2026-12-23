@@ -1,0 +1,82 @@
+{
+  "id": "kaesesosse",
+  "titel": "Käsesoße",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Käsesoße"
+  ],
+  "gericht": "Käsesoße",
+  "favorit": 2,
+  "beschreibung": "Einfache Käsesoße aus Mehlschwitze, Milch und geriebenem Käse.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "soße",
+    "käse",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver",
+          "hinweis": "edelsüß"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Käse",
+          "hinweis": "gerieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Butter erhitzen, Mehl anschwitzen, Milch vorsichtig einrühren und unter Rühren etwa fünf Minuten kochen.",
+    "Mit Salz, Pfeffer und Paprika abschmecken und den Käse einrühren."
+  ],
+  "tipps": [
+    "Passt zu gekochtem Gemüse."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Käsesoße): „Käsesoße“ von enibas47, chefkoch.de/rezepte/976161203240176. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.4,
+    "stimmen": 166,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/976161203240176/Kaesesosse.html",
+    "direktlink": true
+  }
+}

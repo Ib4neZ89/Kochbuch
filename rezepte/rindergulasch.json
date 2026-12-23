@@ -1,0 +1,124 @@
+{
+  "id": "rindergulasch",
+  "titel": "Rindergulasch",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Rind",
+    "Gulasch"
+  ],
+  "gericht": "Rindergulasch",
+  "favorit": 1,
+  "beschreibung": "Einfaches Rindergulasch mit Karotten, Rotwein und Brühe, gut eine Stunde geschmort.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 120,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "gulasch",
+    "rind",
+    "schmoren"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 15,
+          "einheit": "g",
+          "zutat": "Butterschmalz"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Rindergulasch"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große; gewürfelte"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe",
+          "hinweis": "gehackte"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Karotte",
+          "hinweis": "in Scheiben geschnitten"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Rotwein"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Rinderbrühe"
+        },
+        {
+          "menge": 300,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Saucenbinder",
+          "hinweis": "etwas; oder kalte Butter"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Das Fleisch in Butterschmalz scharf rundum anbraten.",
+    "Zwiebeln, Knoblauch und Karottenscheiben zugeben, dann das Tomatenmark und bei etwas kleinerer Hitze etwa drei Minuten mitrösten.",
+    "Mit Rotwein ablöschen, Rinder- und Gemüsebrühe angießen und mit Salz, Pfeffer und Paprika würzen.",
+    "Zugedeckt bei schwacher Hitze 1 bis 1½ Stunden schmoren. Zum Schluss mit kalter Butter oder Soßenbinder sämig machen."
+  ],
+  "tipps": [
+    "Am Vortag gekocht und wieder aufgewärmt schmeckt es noch intensiver.",
+    "Dazu Klöße, Knödel oder Spätzle mit Rotkraut."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Rind – Gulasch): „Rindergulasch“, chefkoch.de/rezepte/2275401363075693. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 332,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2275401363075693/Rindergulasch.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/rindergulasch.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

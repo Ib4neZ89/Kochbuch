@@ -1,0 +1,109 @@
+{
+  "id": "kartoffelgratin-mit-kaese",
+  "titel": "Kartoffelgratin mit Käse",
+  "kapitel": "Aufläufe",
+  "gruppe": [
+    "Kartoffelgratin"
+  ],
+  "gericht": "Kartoffelgratin",
+  "favorit": 4,
+  "beschreibung": "Kartoffelgratin mit Schmelzkäse-Sahne-Guss und Käsekruste, unter Folie gegart.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 60,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "gratin",
+    "kartoffel",
+    "beilage",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Kartoffel"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Pfeffer"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Schmelzkäse"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "Liter",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 0.125,
+          "einheit": "Liter",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Muskat"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Käse, geriebener",
+          "hinweis": "Gouda oder Emmentaler"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Petersilie, gehackte"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kartoffeln in dünne Scheiben schneiden und schuppenartig in eine gefettete Form legen, salzen und pfeffern.",
+    "Schmelzkäse mit Sahne und Milch glatt rühren, mit Salz und Muskat würzen und darübergießen. Butterflöckchen und geriebenen Käse daraufgeben.",
+    "Mit Folie bedeckt bei 220 °C Ober-/Unterhitze etwa 60 Minuten garen, kurz vor Schluss aufdecken und bräunen lassen.",
+    "Mit Petersilie bestreuen."
+  ],
+  "varianten": [
+    "Mit gehacktem Knoblauch."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Aufläufe – Kartoffelgratin): „Kartoffelgratin mit Käse“ von lette, chefkoch.de/rezepte/149381065791540. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 427,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/149381065791540/Kartoffelgratin-mit-Kaese.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/kartoffelgratin-mit-kaese.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

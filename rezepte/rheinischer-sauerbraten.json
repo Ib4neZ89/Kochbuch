@@ -1,0 +1,135 @@
+{
+  "id": "rheinischer-sauerbraten",
+  "titel": "Rheinischer Sauerbraten",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Pferd",
+    "Sauerbraten"
+  ],
+  "gericht": "Sauerbraten vom Pferd",
+  "favorit": 1,
+  "beschreibung": "Rheinischer Sauerbraten nach alter Art – ursprünglich vom Pferd, hier mit magerem Rinderschmorbraten; Soße mit Pumpernickel und Rosinen.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 90,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "braten",
+    "pferd",
+    "rind",
+    "schmoren",
+    "rheinisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Sellerie",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Rotwein, trockener"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Rotweinessig"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Suppengrün"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfefferkörner",
+          "hinweis": "einige"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Lorbeerblätter"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Wacholderbeere"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Pimentkörner"
+        },
+        {
+          "menge": 2,
+          "einheit": "kg",
+          "zutat": "Rindfleisch",
+          "hinweis": "mager (Rinderschmorbraten - ursprünglich mit Pferdeschmorbraten)"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Schweineschmalz"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Pumpernickel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Rosinen"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Rotwein und Essig mischen. Suppengrün klein schneiden, Zwiebeln halbieren und mit Pfeffer, Lorbeer, Wacholder und Piment in die Beize geben. Den Braten darin vollständig bedeckt mindestens zwei Tage kühl ziehen lassen (gut geht das in einem verschlossenen Beutel).",
+    "Fleisch herausnehmen, trocken tupfen, rundum salzen und in Schmalz kräftig anbraten. Mit etwas Beize ablöschen.",
+    "Die übrige Beize zur Hälfte mit Gemüsebrühe mischen – so wird die Soße milder – und nach und nach angießen. Zugedeckt 45 Minuten schmoren.",
+    "Braten wenden, zerbröselten Pumpernickel zugeben und weitere 30 Minuten bei milder Hitze schmoren, dabei immer wieder begießen.",
+    "Fleisch warm stellen, die Soße durch ein Sieb streichen, Rosinen darin aufkochen. Braten aufschneiden und die Soße extra reichen."
+  ],
+  "tipps": [
+    "Dazu Knödel und Apfelkompott."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Pferd – Sauerbraten): „Rheinischer Sauerbraten“ von Der Bauer, chefkoch.de/rezepte/18801004800862. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.3,
+    "stimmen": 75,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/18801004800862/Rheinischer-Sauerbraten.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/rheinischer-sauerbraten.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

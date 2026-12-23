@@ -1,0 +1,119 @@
+{
+  "id": "schafskaese-zucchini-quiche",
+  "titel": "Schafskäse-Zucchini-Quiche",
+  "kapitel": "Teig- und Backwaren",
+  "gruppe": [
+    "Quiche"
+  ],
+  "gericht": "Quiche",
+  "favorit": 4,
+  "beschreibung": "Zucchini-Quiche mit Schafskäse, Sonnenblumenkernen und lockerem Eischnee auf Parmesan-Mürbeteig.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 40,
+    "garen": 50,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "quiche",
+    "zucchini",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 130,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Parmesan, geriebener"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 65,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kräuter der Provence",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zucchini",
+          "hinweis": "ca. 280 g"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Schafskäse"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Sonnenblumenkerne"
+        },
+        {
+          "menge": 15,
+          "einheit": "g",
+          "zutat": "Parmesan, geriebener"
+        },
+        {
+          "menge": 75,
+          "einheit": "g",
+          "zutat": "saure Sahne"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Alle Teigzutaten verkneten, zur Kugel formen und etwa 30 Minuten kühlen. Zucchini längs vierteln, in Scheiben schneiden, in etwas Öl anbraten und abkühlen lassen.",
+    "Teig rund ausrollen, etwas größer als die 26er-Springform, einlegen und einen Rand andrücken (Fetten nicht nötig).",
+    "Bei 170 °C Umluft etwa 20 Minuten vorbacken, bis der Boden gebräunt ist.",
+    "Eier trennen und das Eiweiß steif schlagen. Schafskäsewürfel mit Eigelb, saurer Sahne, Parmesan und Kernen verrühren und mit Salz, Pfeffer und Kräutern würzen. Zucchini und Eischnee unterheben.",
+    "Auf dem Boden verteilen und weitere 20 Minuten backen, bis das Ei gestockt und die Oberfläche braun ist."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Teig- und Backwaren – Quiche): „Schafskäse-Zucchini-Quiche“ von Araya, chefkoch.de/rezepte/1589581266332508. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 933,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1589581266332508/Schafskaese-Zucchini-Quiche.html",
+    "direktlink": true
+  }
+}

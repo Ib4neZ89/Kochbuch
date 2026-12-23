@@ -7,26 +7,35 @@ import json, glob, os, sys, html, subprocess, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KAPITEL = ["Grundlagen", "Salat", "Suppen", "Eintöpfe", "Fleisch", "Asiatisch", "Pasta", "Pizza", "Aufläufe",
-           "Vegetarisch", "Dips, Dressings und Soßen", "Teig- und Backwaren", "Kuchen und Teilchen", "Desserts", "Drinks", "Gewürze", "Anhang"]
+           "Vegetarisch", "Pfannengerichte", "Dips, Dressings und Soßen", "Teig- und Backwaren", "Kuchen und Teilchen", "Desserts", "Drinks", "Gewürze", "Anhang"]
 # Kapitel = Sammlungen des Chefkoch-Kochbuchs des Benutzers (bestand/chefkoch.md) plus Grundlagen, Gewürze, Anhang;
 # die Sammlungen Braten und Fleischgerichte sind im Kapitel Fleisch zusammengefasst (Entscheidung Benutzer, 20.12.2026)
-CHEFKOCH_ANZAHL = {"Asiatisch": 16, "Aufläufe": 12, "Desserts": 5, "Dips, Dressings und Soßen": 8, "Drinks": 63,
-    "Eintöpfe": 4, "Fleisch": 46, "Kuchen und Teilchen": 4, "Pasta": 5, "Pizza": 8, "Salat": 4, "Suppen": 10,
-    "Teig- und Backwaren": 1, "Vegetarisch": 1}
+CHEFKOCH_ANZAHL = {"Asiatisch": 37, "Aufläufe": 24, "Desserts": 15, "Dips, Dressings und Soßen": 39, "Drinks": 82, "Eintöpfe": 11, "Fleisch": 111, "Kuchen und Teilchen": 10, "Pasta": 16, "Pfannengerichte": 16, "Pizza": 13, "Salat": 9, "Suppen": 22, "Teig- und Backwaren": 15, "Vegetarisch": 11}
 # Untergruppen (Feld "gruppe" im Rezept, Pfad als Liste). Reihenfolge hier = Reihenfolge in App und PDF;
 # nicht aufgeführte Gruppen folgen alphabetisch, Rezepte ohne Gruppe stehen unter "Weitere". Leere Gruppen erscheinen nicht.
 # Fleisch: Tier > (Stück, nur ab etwa 3 Rezepten). Gerichtsart (Braten, Gulasch, Rouladen, Hack …) als Schnellfilter über tags.
 GRUPPEN = {
-    "Fleisch": ["Rind", "Rind/Braten", "Rind/Rouladen", "Schwein", "Schwein/Filet", "Schwein/Gyros",
-                "Geflügel", "Geflügel/Hähnchen", "Geflügel/Hähnchen/Keulen und Schenkel", "Geflügel/Pute", "Geflügel/Gans und Ente",
-                "Hackfleisch", "Hackfleisch/Hackbraten", "Wild", "Wild/Reh", "Wild/Reh/Rehkeule", "Wild/Reh/Rehrücken", "Wild/Hirsch", "Wild/Wildschwein"],
+    "Fleisch": ["Rind", "Rind/Braten", "Rind/Sauerbraten", "Rind/Gulasch", "Rind/Rouladen", "Rind/Roastbeef", "Rind/Boeuf Bourguignon",
+                "Kalb", "Kalb/Kalbsbraten", "Kalb/Ossobuco", "Kalb/Saltimbocca",
+                "Schwein", "Schwein/Schweinebraten", "Schwein/Rollbraten", "Schwein/Filet", "Schwein/Filet/Filet im Blätterteig", "Schwein/Schnitzel", "Schwein/Gyros",
+                "Lamm", "Lamm/Lammkeule", "Pferd", "Pferd/Sauerbraten",
+                "Geflügel", "Geflügel/Hähnchen", "Geflügel/Hähnchen/Keulen und Schenkel", "Geflügel/Hähnchen/Coq au Vin", "Geflügel/Pute",
+                "Geflügel/Gans und Ente", "Geflügel/Gans und Ente/Gänsebraten", "Geflügel/Gans und Ente/Entenbraten",
+                "Hackfleisch", "Hackfleisch/Hackbraten", "Hackfleisch/Kohlrouladen", "Wild", "Wild/Reh", "Wild/Reh/Rehkeule", "Wild/Reh/Rehrücken", "Wild/Hirsch", "Wild/Wildschwein"],
     "Asiatisch": ["Currys", "Wok und Pfanne", "Nudeln und Reis", "Suppen", "Teigtaschen und Snacks"],
-    "Salat": ["Nudelsalate", "Blattsalate"],
-    "Suppen": ["Gulaschsuppen", "Partysuppen"],
-    "Aufläufe": ["Nudelaufläufe", "Lasagne", "Gemüse"],
+    "Salat": ["Kartoffelsalate", "Nudelsalate", "Blattsalate"],
+    "Suppen": ["Kartoffelsuppe", "Zwiebelsuppe", "Minestrone", "Gulaschsuppen", "Partysuppen"],
+    "Eintöpfe": ["Linseneintopf"],
+    "Pasta": ["Spaghetti Carbonara", "Käsespätzle", "Gnocchi"],
+    "Aufläufe": ["Nudelaufläufe", "Lasagne", "Cannelloni", "Kartoffelgratin", "Gemüse"],
+    "Vegetarisch": ["Reibekuchen", "Ratatouille", "Risotto"],
+    "Pfannengerichte": ["Gemüsepfannen", "Gemüsepfannen mit Fleisch", "Pilzpfannen", "Pfannkuchen und Crêpes"],
+    "Dips, Dressings und Soßen": ["Bratensoße", "Rotweinsoße", "Pfeffersoße", "Pilz- und Jägersoße", "Rahmsoße", "Zwiebelsoße", "Béchamel und helle Soße", "Käsesoße", "Sauce Hollandaise", "Pesto"],
+    "Teig- und Backwaren": ["Quiche", "Zwiebelkuchen"],
+    "Kuchen und Teilchen": ["Tarte au Chocolat"],
     "Pizza": ["Teige", "Pizza und Calzone", "Pizzabrötchen", "Flammkuchen"],
-    "Desserts": ["Tiramisu"],
-    "Drinks": ["Alkoholfrei", "Alkoholfrei/Bowlen", "Alkoholfrei/Limonaden", "Alkoholfrei/Eistee", "Alkoholfrei/Smoothies und Shakes",
+    "Desserts": ["Tiramisu", "Crème brûlée", "Mousse au Chocolat", "Panna cotta"],
+    "Drinks": ["Alkoholfrei", "Alkoholfrei/Bowlen", "Alkoholfrei/Limonaden", "Alkoholfrei/Eistee", "Alkoholfrei/Smoothies und Shakes", "Alkoholfrei/Smoothies und Shakes/Milchshakes", "Alkoholfrei/Smoothies und Shakes/Eisshakes", "Alkoholfrei/Smoothies und Shakes/Grüne Smoothies", "Alkoholfrei/Smoothies und Shakes/Obst-Smoothies",
                "Alkoholhaltig", "Alkoholhaltig/Cocktails und Longdrinks", "Alkoholhaltig/Bowlen", "Alkoholhaltig/Liköre", "Alkoholhaltig/Punsch und Glühwein"],
     # Drinks nach den Getränke-Kategorien von Chefkoch (Entscheidung Benutzer, 22.12.2026); leere Gruppen erscheinen nicht
     "Gewürze": ["Gewürzmischungen"],
@@ -38,7 +47,16 @@ GRUPPEN = {
 GERICHT_GRUPPEN = {
     "Desserts/Tiramisu": "Tiramisu", "Fleisch/Rind/Braten": "Rinderbraten", "Fleisch/Rind/Rouladen": "Rinderrouladen",
     "Fleisch/Schwein/Gyros": "Gyros", "Fleisch/Hackfleisch/Hackbraten": "Hackbraten", "Fleisch/Wild/Reh/Rehkeule": "Rehkeule",
-    "Fleisch/Geflügel/Pute": "Putenbraten", "Fleisch/Geflügel/Gans und Ente": "Gänsebraten",
+    "Fleisch/Geflügel/Pute": "Putenbraten", "Fleisch/Geflügel/Gans und Ente/Gänsebraten": "Gänsebraten",
+    "Fleisch/Geflügel/Gans und Ente/Entenbraten": "Entenbraten",
+    # Chefkoch-Abruf 23.12.2026: Gruppen, die genau ein Gericht sind
+    "Fleisch/Rind/Sauerbraten": "Sauerbraten vom Rind", "Fleisch/Pferd/Sauerbraten": "Sauerbraten vom Pferd",
+    "Fleisch/Rind/Gulasch": "Rindergulasch", "Fleisch/Schwein/Filet/Filet im Blätterteig": "Schweinefilet im Blätterteig",
+    "Salat/Kartoffelsalate": "Kartoffelsalat", "Dips, Dressings und Soßen/Sauce Hollandaise": "Sauce Hollandaise und Béarnaise",
+    "Pfannengerichte/Gemüsepfannen": "Gemüsepfanne", "Pfannengerichte/Gemüsepfannen mit Fleisch": "Gemüsepfanne mit Fleisch",
+    "Pfannengerichte/Pilzpfannen": "Pilzpfanne",
+    "Drinks/Alkoholfrei/Smoothies und Shakes/Milchshakes": "Milchshake", "Drinks/Alkoholfrei/Smoothies und Shakes/Eisshakes": "Eisshake",
+    "Drinks/Alkoholfrei/Smoothies und Shakes/Grüne Smoothies": "Grüner Smoothie", "Drinks/Alkoholfrei/Smoothies und Shakes/Obst-Smoothies": "Obst-Smoothie",
     "Fleisch/Geflügel/Hähnchen/Keulen und Schenkel": "Hähnchenkeulen", "Aufläufe/Lasagne": "Lasagne",
     "Aufläufe/Nudelaufläufe": "Nudelauflauf", "Pizza/Teige": "Pizzateig", "Pizza/Flammkuchen": "Flammkuchen",
     "Pizza/Pizzabrötchen": "Pizzabrötchen", "Salat/Nudelsalate": "Nudelsalat", "Suppen/Gulaschsuppen": "Gulaschsuppe",

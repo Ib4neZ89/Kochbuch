@@ -1,0 +1,101 @@
+{
+  "id": "schrats-baerlauchpesto",
+  "titel": "Schrats Bärlauchpesto",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Pesto"
+  ],
+  "gericht": "Pesto",
+  "favorit": 1,
+  "beschreibung": "Bärlauchpesto auf Vorrat mit Pinien-, Sonnenblumen- und Kürbiskernen und Rapsöl.",
+  "portionen": 1,
+  "einheitPortion": "Portion",
+  "zeiten": {
+    "vorbereitung": 75,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pesto",
+    "bärlauch",
+    "vorrat",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Bärlauch",
+          "hinweis": "ca. 300 - 350 Blätter, je nach Größe"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Pinienkerne"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Sonnenblumenkerne"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Kürbiskerne"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Rapskernöl",
+          "hinweis": "bio"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Hartkäse",
+          "hinweis": "z. B. Parmesan, Pecorino oder eine labfreie Version"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer, schwarzer",
+          "hinweis": "aus der Mühle"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Meersalz, grobes"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Bärlauch waschen und in der Salatschleuder mehrmals sehr gründlich trocken schleudern, dann grob hacken.",
+    "Mit gehacktem Knoblauch und den Kernen in eine Schüssel geben, Öl angießen und fein pürieren.",
+    "Geriebenen Käse untermischen und mit Salz und Pfeffer abschmecken.",
+    "In dunkle Gläser füllen und lichtgeschützt kühl lagern."
+  ],
+  "tipps": [
+    "Im Kühlschrank lange haltbar, laut Rezept bis zu einem Jahr."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Pesto): „Schrats Bärlauchpesto“ von schrat, chefkoch.de/rezepte/569881155648994. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 525,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/569881155648994/Schrats-Baerlauchpesto.html",
+    "direktlink": true
+  }
+}

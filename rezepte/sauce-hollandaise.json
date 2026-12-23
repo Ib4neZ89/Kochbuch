@@ -1,0 +1,91 @@
+{
+  "id": "sauce-hollandaise",
+  "titel": "Sauce Hollandaise",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Sauce Hollandaise"
+  ],
+  "gericht": "Sauce Hollandaise und Béarnaise",
+  "favorit": 2,
+  "beschreibung": "Klassische Hollandaise direkt auf der Platte aufgeschlagen, mit weicher Butter montiert.",
+  "portionen": 1,
+  "einheitPortion": "Portion",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "soße",
+    "spargel"
+  ],
+  "allergene": [
+    "Ei",
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Eigelb"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Butter",
+          "hinweis": "weiche"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Wein",
+          "hinweis": "weiß"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Pfeffer",
+          "hinweis": "weißer"
+        },
+        {
+          "menge": 1,
+          "einheit": "Spritzer",
+          "zutat": "Zitronensaft"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Eigelb, Wasser und Weißwein mit Zucker, Pfeffer und Salz kalt in einem Topf verrühren.",
+    "Unter ständigem Schlagen erhitzen, bis die Soße dicklich wird, dann sofort von der Hitze nehmen.",
+    "Weiche Butterflöckchen nach und nach einschlagen, bis sie sich aufgelöst haben. Mit Zitronensaft, Salz und Pfeffer abschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Sauce Hollandaise): „Sauce Hollandaise“ von trompingen, chefkoch.de/rezepte/684931171006483. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 201,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/684931171006483/Sauce-Hollandaise.html",
+    "direktlink": true
+  }
+}

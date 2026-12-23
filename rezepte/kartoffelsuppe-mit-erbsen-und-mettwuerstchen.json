@@ -1,0 +1,120 @@
+{
+  "id": "kartoffelsuppe-mit-erbsen-und-mettwuerstchen",
+  "titel": "Kartoffelsuppe mit Erbsen und Mettwürstchen",
+  "kapitel": "Suppen",
+  "gruppe": [
+    "Kartoffelsuppe"
+  ],
+  "gericht": "Kartoffelsuppe",
+  "favorit": 1,
+  "beschreibung": "Teilweise pürierte Kartoffelsuppe mit Gemüsestücken, Erbsen und gebratenen Mettwürstchen.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "kartoffel",
+    "wurst"
+  ],
+  "allergene": [
+    "Milch",
+    "Sellerie"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 800,
+          "einheit": "g",
+          "zutat": "Kartoffel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stange",
+          "zutat": "Porree"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Sellerie"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Paprikawurst",
+          "hinweis": "oder Mettwürstchen"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 1,
+          "einheit": "Liter",
+          "zutat": "Fleischbrühe"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Erbsen, TK",
+          "hinweis": "feine"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Chiliflocken",
+          "hinweis": "evtl."
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Petersilie, gehackte",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Schnittlauchröllchen",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Kartoffeln würfeln, Lauch, Sellerie und Möhren klein schneiden, Würstchen in Scheiben. Gut ein Viertel der Kartoffeln und Möhren beiseitelegen.",
+    "Übriges Gemüse in 2 EL Öl anschwitzen, mit Brühe ablöschen und 15 Minuten leise köcheln.",
+    "Pürieren, die beiseitegelegten Würfel zugeben und weitere 10–15 Minuten kochen; in den letzten fünf Minuten die Erbsen zufügen.",
+    "Die Wurstscheiben im übrigen Öl braten und in die Suppe geben, dann die Crème fraîche unterrühren mit Salz, Pfeffer und nach Wunsch Chili abschmecken und mit Kräutern bestreuen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen – Kartoffelsuppe): „Kartoffelsuppe mit Erbsen und Mettwürstchen“ von kwr57, chefkoch.de/rezepte/2558081400347453. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 713,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2558081400347453/Kartoffelsuppe-mit-Erbsen-und-Mettwuerstchen.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/kartoffelsuppe-mit-erbsen-und-mettwuerstchen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

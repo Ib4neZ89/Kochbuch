@@ -1,0 +1,86 @@
+{
+  "id": "champignon-pfeffersauce",
+  "titel": "Champignon - Pfeffersauce",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Pfeffersoße"
+  ],
+  "gericht": "Pfeffersoße",
+  "favorit": 1,
+  "beschreibung": "Champignon-Rahmsoße mit eingelegtem grünem Pfeffer – zu Kurzgebratenem.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "soße",
+    "pfeffer",
+    "pilze"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Öl"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Champignons"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Mehl",
+          "hinweis": "glatt"
+        },
+        {
+          "menge": 250,
+          "einheit": "ml",
+          "zutat": "Schlagsahne"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Brühe",
+          "hinweis": "Instant"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Pfeffer",
+          "hinweis": "Körner, grün, eingelegt"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gehackte Zwiebel in heißem Öl goldig anbraten. Pilze in feine Streifen teilen, dazugeben und mitschwitzen.",
+    "Mit Mehl bestäuben, kurz rösten, mit Brühe und Sahne ablöschen und köcheln, bis die Soße passt.",
+    "Grüne Pfefferkörner zugeben und mit Salz und gemahlenem Pfeffer abschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Pfeffersoße): „Champignon - Pfeffersauce“ von krasu, chefkoch.de/rezepte/449001137121976. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 19,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/449001137121976/Champignon-Pfeffersauce.html",
+    "direktlink": true
+  }
+}

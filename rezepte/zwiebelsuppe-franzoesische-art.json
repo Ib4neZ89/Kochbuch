@@ -1,0 +1,104 @@
+{
+  "id": "zwiebelsuppe-franzoesische-art",
+  "titel": "Zwiebelsuppe, französische Art",
+  "kapitel": "Suppen",
+  "gruppe": [
+    "Zwiebelsuppe"
+  ],
+  "gericht": "Zwiebelsuppe",
+  "favorit": 2,
+  "beschreibung": "Zwiebelsuppe mit Knoblauch, Fleischbrühe und Weißwein, über getoastetem Brot mit Käse gratiniert.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 35,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "zwiebel",
+    "französisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "schwarzer"
+        },
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 1,
+          "einheit": "Liter",
+          "zutat": "Fleischbrühe"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "Liter",
+          "zutat": "Weißwein"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Hartkäse",
+          "hinweis": "geriebener"
+        },
+        {
+          "menge": 4,
+          "einheit": "Scheibe",
+          "zutat": "Weißbrot",
+          "hinweis": "oder Toastbrot"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebeln in Ringe schneiden, Knoblauch fein würfeln und in Butter goldgelb werden lassen. Das Mehl darüberstreuen und fünf Minuten rührend mitschwitzen.",
+    "Mit Brühe und Wein auffüllen und 20 Minuten bei kleiner Hitze kochen, abschmecken.",
+    "Entrindetes Weißbrot kräftig toasten und in eine feuerfeste Form legen, die Suppe daraufgießen und mit Käse bestreuen.",
+    "Oben im auf 230 °C vorgeheizten Ofen überbacken, bis der Käse goldbraun ist."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen – Zwiebelsuppe): „Zwiebelsuppe, französische Art“ von copo, chefkoch.de/rezepte/148291065256295. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 345,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/148291065256295/Zwiebelsuppe-franzoesische-Art.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/zwiebelsuppe-franzoesische-art.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

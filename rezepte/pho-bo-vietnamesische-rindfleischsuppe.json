@@ -1,0 +1,183 @@
+{
+  "id": "pho-bo-vietnamesische-rindfleischsuppe",
+  "titel": "Pho Bo - Vietnamesische Rindfleischsuppe",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Suppen",
+    "Pho"
+  ],
+  "gericht": "Pho",
+  "favorit": 1,
+  "beschreibung": "Pho Bo: klare, stundenlang gezogene Rinderknochenbrühe mit gerösteten Gewürzen, Reisnudeln und rohem Filet.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 90,
+    "garen": 480,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "suppe",
+    "vietnamesisch",
+    "rind"
+  ],
+  "allergene": [
+    "Gluten",
+    "Soja",
+    "Fisch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 3,
+          "einheit": "Liter",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Markknochen",
+          "hinweis": "hochwertige vom Rind, ideal bio"
+        },
+        {
+          "menge": 1,
+          "einheit": "kg",
+          "zutat": "Fleischknochen",
+          "hinweis": "hochwertige vom Rind, ideal bio"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große; süß, nicht rot"
+        },
+        {
+          "menge": 15,
+          "einheit": "",
+          "zutat": "Nelke"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Kardamomsamen"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zimtstange"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Sternanis"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "zutat": "Koriandersamen"
+        },
+        {
+          "menge": 3,
+          "einheit": "Scheibe",
+          "zutat": "Ingwer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Fischsauce",
+          "hinweis": "ca. 5 - 8 EL"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Pfeffer"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Koriandergrün",
+          "hinweis": "frisch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Thai-Basilikum",
+          "hinweis": "frisch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Sojasprossen",
+          "hinweis": "frische"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Frühlingszwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Nudeln",
+          "hinweis": "Pho-Nudeln, Reisbandnudeln, ca. 500 g"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Rinderfilet",
+          "hinweis": "aus Freilandhaltung, ideal bio"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große; süß, nicht rot"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zitrone"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote"
+        },
+        {
+          "menge": 1,
+          "einheit": "Flasche",
+          "zutat": "Chilisauce",
+          "hinweis": "Siracha Chili Soße, ca. 500 ml"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Mark- und Fleischknochen mit kaltem Wasser bedecken und fünf bis sieben Minuten köcheln, Wasser weggießen und die Knochen abspülen – so bleibt die Brühe klar.",
+    "Zwiebeln halbieren, die äußeren Schalen bis auf die letzte entfernen und in einer Pfanne bei starker Hitze braun rösten. Nelken, Kardamom, Zimt, Sternanis, Koriandersaat und Ingwer vorsichtig mitrösten (sie verbrennen schnell), ebenso zwei Markknochen.",
+    "Geröstetes und Knochen in einen großen Topf geben, mit kaltem Wasser auffüllen und langsam warm werden lassen. Sobald es simmert, etwas Salz zugeben und auf kleinster Stufe vier bis acht Stunden ziehen lassen; die Gewürze am besten in ein Teesieb geben.",
+    "Brühe abseihen, mit Pfeffer und Fischsoße abschmecken – eher zurückhaltend salzen.",
+    "Pho-Nudeln fünf bis acht Minuten kochen und kalt abspülen. Filet sehr dünn schneiden, Zwiebeln in Scheiben, Frühlingszwiebeln in Ringe, Chili klein schneiden.",
+    "Nudeln in Schalen verteilen, Zwiebeln, Frühlingszwiebeln, Koriander, Thai-Basilikum, Chili, Zitronensaft und Sprossen dazugeben, das rohe Filet darauflegen und mit kochend heißer Brühe übergießen."
+  ],
+  "tipps": [
+    "Gute Knochen und Filet machen den Geschmack.",
+    "Am Tisch mit Fischsoße nachwürzen; Sriracha als Dip zum Fleisch."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Suppen – Pho): „Pho Bo - Vietnamesische Rindfleischsuppe“, chefkoch.de/rezepte/3595991540759513. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 64,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3595991540759513/Pho-Bo-Vietnamesische-Rindfleischsuppe.html",
+    "direktlink": true
+  }
+}

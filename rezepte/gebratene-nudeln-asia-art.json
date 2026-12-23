@@ -1,0 +1,97 @@
+{
+  "id": "gebratene-nudeln-asia-art",
+  "titel": "Gebratene Nudeln Asia Art",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Nudeln und Reis",
+    "Mie-Nudeln mit Gemüse"
+  ],
+  "gericht": "Mie-Nudeln mit Gemüse",
+  "favorit": 2,
+  "beschreibung": "Gebratene Mie-Nudeln mit Putenstreifen, Karotten, Weißkohl und Sprossen, süß-salzig mit Sojasoße.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 35,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "mie-nudeln",
+    "chinesisch",
+    "pute",
+    "wok"
+  ],
+  "allergene": [
+    "Gluten",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "chinesische Eiernudeln",
+          "hinweis": "Mie-Nudeln, etwa 250 g"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Sojasauce"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Putenbrust"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Sojasprossen"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Karotte"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Weißkohl"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Salz"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Putenbrust und Kohl in feine Streifen, Karotten in 2–3 cm lange Stifte, Zwiebel in Viertelringe schneiden. Sprossen abtropfen lassen.",
+    "Fleisch scharf anbraten und herausnehmen. Nacheinander Karotten, Zwiebeln, Kohl und – nur kurz – die Sprossen braten und jeweils dazulegen.",
+    "Mie-Nudeln etwa drei Minuten kochen, abtropfen lassen und kurz anbraten. Zucker und Sojasoße zugeben und etwas ziehen lassen.",
+    "Gemüse und Fleisch zugeben, noch einmal kurz durchbraten und mit einer Prise Salz abschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Nudeln und Reis – Mie-Nudeln mit Gemüse): „Gebratene Nudeln Asia Art“ von Surrealix, chefkoch.de/rezepte/1882601306242244. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 160,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1882601306242244/Gebratene-Nudeln-Asia-Art.html",
+    "direktlink": true
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "id": "vietnamesischer-mangosalat",
+  "titel": "Vietnamesischer Mangosalat",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Salate"
+  ],
+  "gericht": "Vietnamesischer Salat",
+  "favorit": 4,
+  "beschreibung": "Knackiger Salat aus grüner Mango, Möhre, Sprossen und Kräutern mit Zitronengras-Limetten-Vinaigrette.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "vietnamesisch",
+    "salat",
+    "mango"
+  ],
+  "allergene": [
+    "Soja",
+    "Fisch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "Stängel",
+          "zutat": "Zitronengras"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "rot, mittelscharf"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Limette",
+          "hinweis": "unbehandelt"
+        },
+        {
+          "menge": 25,
+          "einheit": "ml",
+          "zutat": "Reisessig",
+          "hinweis": "hell"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Zucker",
+          "hinweis": "braun"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Fischsauce"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Mango",
+          "hinweis": "hart"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Möhre",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 1,
+          "einheit": "Handvoll",
+          "zutat": "Sojasprossen",
+          "hinweis": "geputzt, ersatzweise aus dem Glas"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße; rot"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Minze",
+          "hinweis": "in feine Streifen geschnitten"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Koriandergrün",
+          "hinweis": "in feine Streifen geschnitten"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Basilikum",
+          "hinweis": "asiatisches, ersatzweise normales"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zitronengras putzen und in Ringe schneiden, Chili entkernen und fein würfeln, Knoblauch fein würfeln, Limettenschale abreiben und den Saft auspressen.",
+    "Reisessig mit Zucker, Fischsoße und Zitronengras aufkochen, auf die Hälfte einkochen und abseihen. Chili, Knoblauch, Limettenschale und -saft einrühren und kalt stellen.",
+    "Mango und Möhre in Stifte schneiden oder hobeln. Sprossen putzen und mit heißem Wasser überbrühen. Zwiebel in feine Streifen schneiden.",
+    "Alles mit den Kräutern mischen, 30 Minuten kühl ziehen lassen und vor dem Servieren mit der Vinaigrette mischen."
+  ],
+  "tipps": [
+    "Passt zu gegrillten Rindfleischspießen, die man mit einem Drittel der Vinaigrette beträufelt."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Salate): „Vietnamesischer Mangosalat“ von feuervogel, chefkoch.de/rezepte/1935681315135186. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 17,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1935681315135186/Vietnamesischer-Mangosalat.html",
+    "direktlink": true
+  }
+}

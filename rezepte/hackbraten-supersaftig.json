@@ -151,5 +151,7 @@
   "gruppe": [
     "Hackfleisch",
     "Hackbraten"
-  ]
+  ],
+  "favorit": 1,
+  "gericht": "Hackbraten"
 }

@@ -1,0 +1,154 @@
+{
+  "id": "italienische-minestrone",
+  "titel": "Italienische Minestrone",
+  "kapitel": "Suppen",
+  "gruppe": [
+    "Minestrone"
+  ],
+  "gericht": "Minestrone",
+  "favorit": 1,
+  "beschreibung": "Italienische Minestrone mit viel Gemüse, Speck, Käserinde und Spaghetti, eine Stunde geköchelt.",
+  "portionen": 8,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 95,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "suppe",
+    "gemüse",
+    "italienisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Sellerie"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 2,
+          "einheit": "Stange",
+          "zutat": "Staudensellerie"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Karotte",
+          "hinweis": "große"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Kartoffel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Bohnen, grüne"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Zucchini"
+        },
+        {
+          "menge": 60,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 50,
+          "einheit": "ml",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 60,
+          "einheit": "g",
+          "zutat": "Speck, durchwachsener",
+          "hinweis": "klein gewürfelt"
+        },
+        {
+          "menge": 1.5,
+          "einheit": "Liter",
+          "zutat": "Gemüsebrühe",
+          "hinweis": "oder Hühnerbrühe"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Tomaten, stückige"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Basilikum",
+          "hinweis": "frisches, fein gehackt"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Parmesanrinde"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 85,
+          "einheit": "g",
+          "zutat": "Spaghetti",
+          "hinweis": "in kleine Stücke gebrochen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Parmesan, frisch geriebener",
+          "hinweis": "nach Belieben; zum Servieren"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Das gesamte Gemüse putzen bzw. schälen und klein schneiden.",
+    "Butter und Öl erhitzen, Speck zwei Minuten anbraten. Dann nacheinander Knoblauch und Zwiebeln, Sellerie, Karotten und Kartoffeln, die Bohnen und zuletzt die Zucchini jeweils etwa zwei Minuten mitbraten. Zugedeckt 15 Minuten dünsten.",
+    "Brühe, Tomaten, Tomatenmark, Basilikum und Käserinde zugeben, aufkochen und eine Stunde leise köcheln. Käserinde entfernen.",
+    "Spaghettistücke darin etwa zehn Minuten garen und mit frisch geriebenem Parmesan servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen – Minestrone): „Italienische Minestrone“, chefkoch.de/rezepte/982331203688547. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 1036,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/982331203688547/Italienische-Minestrone.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/italienische-minestrone.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "soljanka-nach-mama-art",
+  "titel": "Soljanka nach Mama Art",
+  "kapitel": "Suppen",
+  "gericht": "Soljanka",
+  "favorit": 1,
+  "beschreibung": "Soljanka mit dreierlei Wurst, Speck, Paprika und Gewürzgurken – am besten am Vortag gekocht.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 35,
+    "garen": 40,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "wurst",
+    "party",
+    "ostdeutsch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch",
+    "Senf"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Jagdwurst",
+          "hinweis": "am Stück"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Geflügelwurst",
+          "hinweis": "am Stück"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Salami",
+          "hinweis": "am Stück"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "mittelgroße; insgesamt ca. 450 g"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Paprikaschote",
+          "hinweis": "insgesamt ca. 680 g"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Gewürzgurke"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Schinkenspeck",
+          "hinweis": "gewürfelt"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Tomatenmark",
+          "hinweis": "je nach Geschmack auch mehr"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Gurkensud",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Sambal Oelek",
+          "hinweis": "oder 1 getrocknete Chilischote"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Lorbeerblatt"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Senf"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Brühwürfel",
+          "hinweis": "z. B. fette Brühe"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "saure Sahne",
+          "hinweis": "nach Belieben; zum Einrühren"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Ciabatta",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Alle Wurstsorten in etwa 1 cm große Würfel schneiden. Zwiebeln klein schneiden, Paprika in 1 cm breite Streifen, Gurken in Scheiben.",
+    "Speck bei mittlerer Hitze anbraten, die Wurstwürfel ohne Salami zugeben und braun braten, dann die Salami kurz mitbraten.",
+    "Zwiebeln zugeben und glasig werden lassen; setzt es an, einen Schluck Wasser zugeben. Paprika, Tomatenmark und gepressten Knoblauch kurz mitbraten.",
+    "Gurken, etwas Gurkenwasser und die Gewürze zugeben, mit 1 bis 1½ l Wasser aufgießen, Brühwürfel einrühren und 20 Minuten leise köcheln.",
+    "Einige Stunden durchziehen lassen, am besten über Nacht, und wieder aufwärmen."
+  ],
+  "tipps": [
+    "Mit saurer Sahne zum Einrühren und geröstetem Ciabatta servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Suppen): „Soljanka nach Mama Art“ von isis2179, chefkoch.de/rezepte/210591088150766. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1012,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/210591088150766/Soljanka-nach-Mama-Art.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/soljanka-nach-mama-art.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

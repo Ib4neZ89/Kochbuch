@@ -1,0 +1,109 @@
+{
+  "id": "haehnchen-gemuese-pfanne",
+  "titel": "Hähnchen-Gemüse-Pfanne",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Gemüsepfannen mit Fleisch"
+  ],
+  "gericht": "Gemüsepfanne mit Fleisch",
+  "favorit": 3,
+  "beschreibung": "Schnelle Hähnchen-Gemüse-Pfanne mit Paprika, Zucchini, Champignons und Crème fraîche.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pfanne",
+    "hähnchen",
+    "schnell"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 400,
+          "einheit": "g",
+          "zutat": "Hähnchenbrustfilet"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zucchini"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Paprikaschote, rote"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Champignons",
+          "hinweis": "frische"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Basilikum",
+          "hinweis": "TK"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Hühnerbouillon",
+          "hinweis": "gekörnte; gehäuft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Paprikapulver, edelsüßes"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Gemüse, Pilze und Hähnchen mundgerecht schneiden.",
+    "Zwiebel und Knoblauch in Öl glasig anschwitzen, Hähnchen rundum anbraten und mit Paprika bestäuben.",
+    "Gemüse und Pilze zugeben und offen bissfest dünsten.",
+    "Crème fraîche einrühren, mit Brühe, Salz und Pfeffer abschmecken, Basilikum zugeben und kurz einköcheln."
+  ],
+  "tipps": [
+    "Dazu Nudeln oder Reis."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Gemüsepfannen mit Fleisch): „Hähnchen-Gemüse-Pfanne“ von CraZy86, chefkoch.de/rezepte/1737351282746668. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 337,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1737351282746668/Haehnchen-Gemuese-Pfanne.html",
+    "direktlink": true
+  }
+}

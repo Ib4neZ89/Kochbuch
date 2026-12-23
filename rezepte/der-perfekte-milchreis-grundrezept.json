@@ -1,0 +1,82 @@
+{
+  "id": "der-perfekte-milchreis-grundrezept",
+  "titel": "Der perfekte Milchreis – Grundrezept",
+  "kapitel": "Desserts",
+  "gericht": "Milchreis",
+  "favorit": 1,
+  "beschreibung": "Grundrezept Milchreis: in Butter angeschwitzt, in Vanillemilch gegart und zugedeckt gezogen.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 35,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "dessert",
+    "milchreis",
+    "kinder",
+    "klassiker"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Milchreis"
+        },
+        {
+          "menge": 1,
+          "einheit": "Liter",
+          "zutat": "Vollmilch",
+          "hinweis": "zimmerwarm"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Vanilleschote",
+          "hinweis": "oder 1 Pck. Vanillezucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zimtzucker",
+          "hinweis": "nach Belieben; oder Apfelmus, Rote Grütze bzw. frische Früchte"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "In einem großen Topf Butter schmelzen und den Reis kurz darin anschwitzen.",
+    "Zimmerwarme Milch, Zucker sowie Vanillemark und Schote (oder Vanillezucker) zugeben und unter vorsichtigem Rühren einmal aufkochen, ohne dass etwas ansetzt.",
+    "Hitze reduzieren, sodass es nur leicht köchelt, und zugedeckt etwa 30 Minuten ziehen lassen; nach etwa 15 Minuten umrühren.",
+    "Warm oder kalt servieren."
+  ],
+  "tipps": [
+    "Mit Zimtzucker, Apfelmus, roter Grütze oder frischem Obst."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Desserts): „Der perfekte Milchreis – Grundrezept“, chefkoch.de/rezepte/1153081221555008. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 1772,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1153081221555008/Der-perfekte-Milchreis-Grundrezept.html",
+    "direktlink": true
+  }
+}

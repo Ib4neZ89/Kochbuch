@@ -1,0 +1,92 @@
+{
+  "id": "panierte-schnitzel-aus-dem-backofen",
+  "titel": "Panierte Schnitzel aus dem Backofen",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Schwein",
+    "Schnitzel"
+  ],
+  "gericht": "Schnitzel",
+  "favorit": 2,
+  "beschreibung": "Panierte Schnitzel mit Paprikaöl im Ofen gebacken – praktisch für viele Gäste.",
+  "portionen": 12,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "schwein",
+    "schnitzel",
+    "party"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 12,
+          "einheit": "",
+          "zutat": "Schweineschnitzel",
+          "hinweis": "oder Kalbschnitzel"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Semmelbrösel"
+        },
+        {
+          "menge": 125,
+          "einheit": "ml",
+          "zutat": "Öl, neutrales"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Paprikapulver, edelsüßes"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Chiliflocken",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Schnitzel trocken tupfen, salzen und pfeffern, durch verquirltes Ei ziehen und in Semmelbröseln wenden, die Panade gut andrücken.",
+    "Öl mit Paprika und nach Wunsch Chiliflocken verrühren. Blech mit Backpapier auslegen und mit etwas Paprikaöl bestreichen, Schnitzel darauflegen und beidseitig damit einpinseln.",
+    "Bei 220 °C Ober-/Unterhitze (200 °C Umluft) etwa 25 Minuten backen, nach der Hälfte wenden. Kalbsschnitzel brauchen nur rund 18 Minuten."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Schwein – Schnitzel): „Panierte Schnitzel aus dem Backofen“ von MJ52, chefkoch.de/rezepte/1890191307643487. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 611,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1890191307643487/Panierte-Schnitzel-aus-dem-Backofen.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/panierte-schnitzel-aus-dem-backofen.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

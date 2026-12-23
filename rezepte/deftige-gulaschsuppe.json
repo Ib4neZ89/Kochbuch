@@ -157,5 +157,7 @@
   },
   "gruppe": [
     "Gulaschsuppen"
-  ]
+  ],
+  "favorit": 1,
+  "gericht": "Gulaschsuppe"
 }

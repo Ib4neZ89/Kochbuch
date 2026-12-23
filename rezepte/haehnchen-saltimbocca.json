@@ -1,0 +1,116 @@
+{
+  "id": "haehnchen-saltimbocca",
+  "titel": "Hähnchen Saltimbocca",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Kalb",
+    "Saltimbocca"
+  ],
+  "gericht": "Saltimbocca",
+  "favorit": 3,
+  "beschreibung": "Saltimbocca aus Hähnchenbrust mit Parmaschinken, Salbei und Marsala, dazu Reis und Zucchini.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 30,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "hähnchen",
+    "italienisch"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "halbe Hühnerbrüste",
+          "hinweis": "entbeint und ohne Haut"
+        },
+        {
+          "menge": 4,
+          "einheit": "Scheibe",
+          "zutat": "Parmaschinken"
+        },
+        {
+          "menge": 12,
+          "einheit": "Blatt",
+          "zutat": "Salbei"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "zutat": "Marsala"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "schwarz und frisch gemahlen"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Tasse Reis"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zucchini",
+          "hinweis": "große"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Brühe",
+          "hinweis": "instant"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Ahornsirup"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "etwas; neutral"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Reis nach Packungsangabe garen.",
+    "Brusthälften längs halbieren, zwischen Folie leicht klopfen und beidseitig würzen. Je drei Salbeiblätter auflegen, mit Schinken umwickeln und feststecken.",
+    "In Butter in einer beschichteten Pfanne beidseitig goldbraun braten, Marsala angießen und bei sehr kleiner Hitze 15–20 Minuten ziehen lassen.",
+    "Zucchini fein hobeln, in Öl kurz anbraten, etwas Brühe angießen, würzen, mit Ahornsirup abrunden und zugedeckt etwa zehn Minuten garen.",
+    "Drei bis vier Löffel Zucchinisud in die Marsalasoße rühren, nach Wunsch leicht binden und alles zusammen servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Kalb – Saltimbocca): „Hähnchen Saltimbocca“ von plumbum, chefkoch.de/rezepte/1115831217668181. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 158,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1115831217668181/Haehnchen-Saltimbocca.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/haehnchen-saltimbocca.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

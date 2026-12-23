@@ -1,0 +1,142 @@
+{
+  "id": "ossobuco-tessiner-art",
+  "titel": "Ossobuco Tessiner Art",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Kalb",
+    "Ossobuco"
+  ],
+  "gericht": "Ossobuco",
+  "favorit": 2,
+  "beschreibung": "Ossobuco nach Tessiner Art: Kalbsbeinscheiben mit Wurzelgemüse und Kräutern, gut eine Stunde im Ofen.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "kalb",
+    "schmoren",
+    "italienisch"
+  ],
+  "allergene": [
+    "Gluten",
+    "Sellerie",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "Scheibe",
+          "zutat": "Kalbsbeinscheibe",
+          "hinweis": "ca.3 cm dick"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "weißer"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Möhre",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 0.25,
+          "einheit": "",
+          "zutat": "Knollensellerie",
+          "hinweis": "mit etwas Grün"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Porreestange",
+          "hinweis": "große"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Thymian",
+          "hinweis": "Rosmarin & Majoran, je 1 Zweig"
+        },
+        {
+          "menge": 20,
+          "einheit": "g",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Fleischbrühe"
+        },
+        {
+          "menge": 0.125,
+          "einheit": "Liter",
+          "zutat": "Rotwein, trockener"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Petersilie"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Zitronenabrieb"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Mehl",
+          "hinweis": "zum Wenden"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Beinscheiben würzen, in Mehl wenden und in heißem Öl rundum kräftig anbraten; in eine Schmorform legen. Ofen auf 200 °C vorheizen.",
+    "Zwiebeln und Knoblauch fein hacken, das Gemüse würfeln, im Bratfett kurz andünsten und samt Fond zum Fleisch geben. Majoran, Thymian und Rosmarin dazulegen.",
+    "Tomatenmark mit Brühe und Rotwein verrühren und darübergießen. Auf mittlerer Schiene etwa 75 Minuten schmoren.",
+    "Abschmecken, Kräuterzweige entfernen und mit gehackter Petersilie und Zitronenschale bestreuen."
+  ],
+  "tipps": [
+    "Lässt sich gut in größerer Menge kochen und einfrieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Kalb – Ossobuco): „Ossobuco Tessiner Art“ von doro2, chefkoch.de/rezepte/474051141137288. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 102,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/474051141137288/Ossobuco-Tessiner-Art.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/ossobuco-tessiner-art.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "carbonara-wie-bei-der-mamma-in-rom",
+  "titel": "Carbonara wie bei der Mamma in Rom",
+  "kapitel": "Pasta",
+  "gruppe": [
+    "Spaghetti Carbonara"
+  ],
+  "gericht": "Spaghetti Carbonara",
+  "favorit": 2,
+  "beschreibung": "Carbonara wie in Rom: Pancetta, ganze Eier, Parmesan und Pecorino, cremig gerührt mit Nudelwasser.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 10,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pasta",
+    "italienisch",
+    "schnell"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Pancetta",
+          "hinweis": "oder Guanciale am Stück, , alternativ Bauchspeck, Bacon oder Räucherspeck"
+        },
+        {
+          "menge": 240,
+          "einheit": "g",
+          "zutat": "Spaghetti",
+          "hinweis": "oder dünne lange Pasta"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Ei",
+          "hinweis": "Größe M"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Parmesan",
+          "hinweis": "oder Grana Padano, frisch gerieben"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "zutat": "Pecorino",
+          "hinweis": "Romano, frisch gerieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Pfeffer",
+          "hinweis": "schwarzer, aus der Mühle"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Speck in 0,5–1 cm große Würfel schneiden, ohne Fett sanft auslassen und beiseitestellen.",
+    "Pasta in reichlich Salzwasser kochen. Eier mit beiden Käsesorten verquirlen und mit Pfeffer und wenig Salz würzen.",
+    "Speck wieder erhitzen, einen Teil von etwa 60 ml Nudelwasser zugeben.",
+    "Nudeln kurz vor Ende der Kochzeit abgießen und zum Speck geben. Herd ausschalten und auf der Restwärme Ei-Käse-Mischung und etwas Kochwasser unter ständigem Schwenken unterrühren, bis die Soße die Pasta cremig überzieht."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pasta – Spaghetti Carbonara): „Carbonara wie bei der Mamma in Rom“, chefkoch.de/rezepte/1298241234947062. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 674,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1298241234947062/Carbonara-wie-bei-der-Mamma-in-Rom.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/carbonara-wie-bei-der-mamma-in-rom.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

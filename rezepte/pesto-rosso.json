@@ -1,0 +1,112 @@
+{
+  "id": "pesto-rosso",
+  "titel": "Pesto Rosso",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Pesto"
+  ],
+  "gericht": "Pesto",
+  "favorit": 2,
+  "beschreibung": "Pesto rosso aus getrockneten Tomaten, Basilikum, Pinienkernen und Parmesan.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "pesto",
+    "tomate",
+    "italienisch",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite",
+    "Schalenfrüchte"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Tomate",
+          "hinweis": "sonnengereifte getrocknete"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Olivenöl",
+          "hinweis": "fruchtiges mildes"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 20,
+          "einheit": "Blatt",
+          "zutat": "Basilikum",
+          "hinweis": "große frische"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Parmesan",
+          "hinweis": "Grana Padano oder alter Pecorino"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Pinienkerne",
+          "hinweis": "oder Mandelstifte"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "kleine; milde rote"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Rotwein, trockener",
+          "hinweis": "alternativ Rote Bete-Saft"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark",
+          "hinweis": "gehäuft"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer, schwarzer",
+          "hinweis": "frisch gemahlen"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Knoblauch, Basilikum, entkernte Chili, getrocknete Tomaten und Käse grob zerkleinern.",
+    "Mit den Pinienkernen und dem Öl in einem hohen Becher fein mixen.",
+    "Mit Salz und Pfeffer abschmecken."
+  ],
+  "tipps": [
+    "Frisch zu Nudeln, auf Crostini oder als Dip zu Weißbrot."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Pesto): „Pesto Rosso“, chefkoch.de/rezepte/1924751313845153. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 296,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1924751313845153/Pesto-Rosso.html",
+    "direktlink": true
+  }
+}

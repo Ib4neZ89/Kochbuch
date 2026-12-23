@@ -1,0 +1,133 @@
+{
+  "id": "mamas-vegane-linsensuppe",
+  "titel": "Mamas vegane Linsensuppe",
+  "kapitel": "Eintöpfe",
+  "gruppe": [
+    "Linseneintopf"
+  ],
+  "gericht": "Linseneintopf",
+  "favorit": 1,
+  "beschreibung": "Vegane Linsensuppe mit Räuchertofu, Kartoffeln, Möhren und kräftig Tomatenmark.",
+  "portionen": 3,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 75,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "suppe",
+    "linsen",
+    "vegan"
+  ],
+  "allergene": [
+    "Sulfite",
+    "Soja"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Räuchertofu"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Kartoffel"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Tellerlinsen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Olivenöl",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Tomatenmark",
+          "hinweis": "viel; ca. 1/2 Tube, bei Bedarf mehr oder weniger"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Gemüsebrühe",
+          "hinweis": "ca. 1 Liter, bei Bedarf mehr oder weniger"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Wasser",
+          "hinweis": "ca. 1 Liter, bei Bedarf mehr oder weniger"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Gemüsebrühepulver",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Balsamico",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Petersilie, gehackte",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "nach Belieben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Zucker",
+          "hinweis": "nach Belieben"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebeln, Kartoffeln, Möhren und Räuchertofu würfeln.",
+    "Zwiebeln und Tofu in Olivenöl anbraten, Kartoffeln und Möhren zugeben und etwas Farbe nehmen lassen. Reichlich Tomatenmark mitrösten, Brühe und Wasser angießen und die Linsen zugeben.",
+    "Etwa eine Stunde köcheln und mit Brühpulver, Balsamico, Salz, Pfeffer, Zucker und Petersilie abschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Eintöpfe – Linseneintopf): „Mamas vegane Linsensuppe“ von DoctorSong, chefkoch.de/rezepte/2751661427199893. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 391,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2751661427199893/Mamas-vegane-Linsensuppe.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/mamas-vegane-linsensuppe.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

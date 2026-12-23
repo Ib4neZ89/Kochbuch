@@ -1,0 +1,102 @@
+{
+  "id": "zwiebelsauce-2",
+  "titel": "Zwiebelsauce",
+  "kapitel": "Dips, Dressings und Soßen",
+  "gruppe": [
+    "Zwiebelsoße"
+  ],
+  "gericht": "Zwiebelsoße",
+  "favorit": 2,
+  "beschreibung": "Schnelle Zwiebelsoße mit Balsamico und einem Schuss Sahne, die Zwiebeln vorgegart.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 15,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "soße",
+    "zwiebel",
+    "schnell"
+  ],
+  "allergene": [
+    "Milch",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 10,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Worcestersauce"
+        },
+        {
+          "menge": 1,
+          "einheit": "Tasse",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Aceto Balsamico"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Sahne"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Prise Zucker"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Cayennepfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebeln in Würfel oder Streifen schneiden und mit gehacktem Knoblauch und Butter drei Minuten bei 650 Watt in der Mikrowelle dünsten.",
+    "In einer beschichteten Pfanne ohne weiteres Fett hellbraun braten, mit Brühe ablöschen, Balsamico und Zucker zugeben und mindestens fünf Minuten kochen, bis die Zwiebeln weich sind.",
+    "Sahne einrühren und mit Worcestersoße, Cayenne und Salz abschmecken."
+  ],
+  "varianten": [
+    "Mit Rosmarinzweigen mitkochen.",
+    "Ohne Sahne die Zwiebeln etwas länger garen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Dips, Dressings und Soßen – Zwiebelsoße): „Zwiebelsauce“ von Turandot, chefkoch.de/rezepte/45131015253145. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 126,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/45131015253145/Zwiebelsauce.html",
+    "direktlink": true
+  }
+}

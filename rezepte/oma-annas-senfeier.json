@@ -1,0 +1,82 @@
+{
+  "id": "oma-annas-senfeier",
+  "titel": "Oma Annas Senfeier",
+  "kapitel": "Vegetarisch",
+  "gericht": "Senfeier",
+  "favorit": 1,
+  "beschreibung": "Oma Annas Senfeier in heller Senfsoße – schnelles Alltagsgericht.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 15,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "eier",
+    "vegetarisch",
+    "schnell",
+    "klassiker"
+  ],
+  "allergene": [
+    "Gluten",
+    "Ei",
+    "Milch",
+    "Senf"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Ei"
+        },
+        {
+          "menge": 30,
+          "einheit": "g",
+          "zutat": "Butter"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Mehl"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "zutat": "Senf, mittelscharfer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Eier hart kochen.",
+    "Butter und Mehl zu einer Schwitze rühren, die Milch nach und nach unter kräftigem Rühren zugießen und kurz köcheln.",
+    "Topf vom Herd ziehen, Senf einrühren und mit Salz und Pfeffer abschmecken.",
+    "Eier pellen, halbieren und in der Soße servieren."
+  ],
+  "tipps": [
+    "Dazu Kartoffeln oder Reis und Gemüse; mit scharfem Senf oder Röstzwiebeln variieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Vegetarisch): „Oma Annas Senfeier“, chefkoch.de/rezepte/740541176724747. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 562,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/740541176724747/Oma-Annas-Senfeier.html",
+    "direktlink": true
+  }
+}

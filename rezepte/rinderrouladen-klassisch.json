@@ -1,0 +1,133 @@
+{
+  "id": "rinderrouladen-klassisch",
+  "titel": "Rinderrouladen klassisch",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Rind",
+    "Rouladen"
+  ],
+  "gericht": "Rinderrouladen",
+  "favorit": 1,
+  "beschreibung": "Klassische Rinderrouladen mit Senf, Speck, Zwiebel und Gurke; das Röstgemüse wird mehrmals mit Rotwein abgelöscht.",
+  "portionen": 8,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 60,
+    "garen": 120,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "rouladen",
+    "rind",
+    "schmoren",
+    "festtag"
+  ],
+  "allergene": [
+    "Milch",
+    "Sellerie",
+    "Senf",
+    "Sulfite"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 8,
+          "einheit": "",
+          "zutat": "Rinderroulade"
+        },
+        {
+          "menge": 5,
+          "einheit": "",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Gewürzgurke"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Senf, mittelscharfer"
+        },
+        {
+          "menge": 12,
+          "einheit": "Scheibe",
+          "zutat": "Frühstücksspeck"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Butterschmalz"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Stück Knollensellerie"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Stange",
+          "zutat": "Lauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Flasche",
+          "zutat": "Rotwein",
+          "hinweis": "guter, ca. 375 ml"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Liter",
+          "zutat": "Rinderfond",
+          "hinweis": "kräftiger"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Speisestärke"
+        },
+        {
+          "menge": 1,
+          "einheit": "Schuss",
+          "zutat": "Gurkenflüssigkeit"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Küchengarn, Rouladennadeln oder Zahnstocher bereitlegen. Rouladen trocken tupfen, Zwiebeln in Halbmonde und Gurken längs in Streifen schneiden.",
+    "Rouladen würzen und eine dünne Schicht Senf aufstreichen. Mittig der Länge nach Zwiebel, Speck und Gurke verteilen, die Längsseiten etwas einschlagen, aufrollen und verschnüren oder feststecken.",
+    "In heißem Butterschmalz rundum anbraten und in einen Schmortopf legen.",
+    "Sellerie, übrige Zwiebel, Lauch und Möhre klein schneiden und in der Pfanne anrösten. Immer wieder etwas Rotwein angießen und ganz verkochen lassen, bis der Wein aufgebraucht ist – so wird das Gemüse dunkel. Mit Fond, Salz, Pfeffer und einem Schuss Gurkenwasser auffüllen und zu den Rouladen geben.",
+    "Zugedeckt auf kleiner Flamme oder bei 160 °C im Ofen etwa 1½ Stunden schmoren, bei Bedarf Flüssigkeit nachgießen. Sind sie noch nicht weich, eine halbe Stunde zugeben.",
+    "Rouladen warm stellen, die Soße durchsieben und aufkochen. Mit Senf, Wasser und Stärke angerührt binden und mit Salz, Pfeffer, Wein und Gurkenwasser abschmecken."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Rind – Rouladen): „Rinderrouladen klassisch“, chefkoch.de/rezepte/2133281343053838. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.9,
+    "stimmen": 1957,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2133281343053838/Rinderrouladen-klassisch.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/rinderrouladen-klassisch.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

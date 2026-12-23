@@ -1,0 +1,116 @@
+{
+  "id": "vietnamesische-sommerrollen",
+  "titel": "Vietnamesische Sommerrollen",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Teigtaschen und Snacks",
+    "Sommerrollen"
+  ],
+  "gericht": "Sommerrollen",
+  "favorit": 2,
+  "beschreibung": "Vietnamesische Sommerrollen mit Garnelen, Glasnudeln, Salat, Möhre und Kräutern.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 5,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "vietnamesisch",
+    "garnelen",
+    "fingerfood",
+    "vorspeise"
+  ],
+  "allergene": [
+    "Gluten",
+    "Soja",
+    "Krebstiere"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 12,
+          "einheit": "Blatt",
+          "zutat": "Reispapier",
+          "hinweis": "rundes, ca. 20 - 22 cm Durchmesser"
+        },
+        {
+          "menge": 1,
+          "einheit": "Kopf",
+          "zutat": "Eisbergsalat",
+          "hinweis": "ca. 2 - 3 Blätter in 12 kleinere Stücke gerissen"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Glasnudeln"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Karotte",
+          "hinweis": "und/oder frische Gurke, in kleine Streifen geschnitten"
+        },
+        {
+          "menge": 50,
+          "einheit": "g",
+          "zutat": "Sojasprossen"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Minzeblätter",
+          "hinweis": "einige"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Koriandergrün",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Thai-Basilikum",
+          "hinweis": "etwas; oder normales Basilikum"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Knoblauchschnittlauch",
+          "hinweis": "nach Belieben; oder normaler Schnittlauch"
+        },
+        {
+          "menge": 12,
+          "einheit": "",
+          "zutat": "Garnele",
+          "hinweis": "gekocht oder gebraten und gewürzt"
+        },
+        {
+          "menge": 180,
+          "einheit": "g",
+          "zutat": "Fleisch",
+          "hinweis": "nach Wahl, z.B. kurz gebratenes Rinderfilet"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Garnelen längs halbieren.",
+    "Glasnudeln mit heißem Wasser übergießen und zwei bis fünf Minuten weich werden lassen.",
+    "Jedes Reispapier nur so lange in warmes Wasser tauchen, bis es biegsam wird, und gleich belegen: die Garnelen mit der Schnittfläche nach unten zuerst, sodass sie später durchscheinen, darauf Salat, Glasnudeln, Möhre und Kräuter.",
+    "Straff aufrollen und den Schnittlauch oben herausschauen lassen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Teigtaschen und Snacks – Sommerrollen): „Vietnamesische Sommerrollen“, chefkoch.de/rezepte/2817731433772466. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 127,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2817731433772466/Vietnamesische-Sommerrollen.html",
+    "direktlink": true
+  }
+}

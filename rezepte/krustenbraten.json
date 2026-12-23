@@ -1,0 +1,130 @@
+{
+  "id": "krustenbraten",
+  "titel": "Krustenbraten",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Schwein",
+    "Schweinebraten"
+  ],
+  "gericht": "Schweinebraten",
+  "favorit": 1,
+  "beschreibung": "Krustenbraten aus Schulter oder Bauch mit Weizenbier-Soße und knusprig aufgepoppter Schwarte.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 120,
+    "ruhen": 0
+  },
+  "schwierigkeit": "pfiffig",
+  "tags": [
+    "braten",
+    "schwein",
+    "bayerisch",
+    "bier"
+  ],
+  "allergene": [
+    "Gluten",
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1.5,
+          "einheit": "kg",
+          "zutat": "Schweineschulter",
+          "hinweis": "oder Schweinebauch, mit Schwarte"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Karotte",
+          "hinweis": "mittelgroße"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stange",
+          "zutat": "Lauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "kleine"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Flasche",
+          "zutat": "Weizenbier"
+        },
+        {
+          "menge": 1,
+          "einheit": "Würfel",
+          "zutat": "Bratensaft"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Sauerrahm"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Kümmel"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Hähnchengewürz",
+          "hinweis": "evtl."
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Butterschmalz",
+          "hinweis": "etwas"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Speisestärke",
+          "hinweis": "evtl.; zum Binden"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Schwarte rautenförmig einschneiden (vom Metzger oder mit einer Geflügelschere) und kräftig salzen. Die übrigen Seiten mit Kümmel, Salz und Pfeffer würzen.",
+    "Ofen auf 180 °C Umluft vorheizen. Gemüse in etwa 2 cm lange Stücke schneiden.",
+    "Braten in etwas Butterschmalz auf allen Seiten außer der Schwarte scharf anbraten. Mit der Kruste nach oben in den Bräter setzen, Gemüse rundherum verteilen, mit einem Drittel des Biers ablöschen und aufkochen.",
+    "Bratensaftwürfel einbröseln und Wasser angießen, bis der Braten halb in Flüssigkeit steht. Etwa zwei Stunden in den Ofen geben, Wasser oder Bier nachgießen und die Kruste im Auge behalten.",
+    "Fleisch herausheben und den Sud durchsieben und in einem Topf auffangen; Gemüse zurück in den Bräter, Fleisch darauf und wieder in den Ofen. Restliches Bier zur Soße geben, aufkochen, abschmecken, Sauerrahm einrühren (nicht mehr kochen) und bei Bedarf binden.",
+    "Zum Schluss den Grill einschalten und die Kruste unter Aufsicht höchstens zwei Minuten aufpoppen lassen. In etwa 1 cm dicke Scheiben schneiden."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Schwein – Schweinebraten): „Krustenbraten“ von Drea179, chefkoch.de/rezepte/1583701265817692. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 398,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1583701265817692/Krustenbraten.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/krustenbraten.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

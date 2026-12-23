@@ -1,0 +1,156 @@
+{
+  "id": "rindfleisch-nuoc-mam",
+  "titel": "Rindfleisch Nuoc Mam",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Wok und Pfanne"
+  ],
+  "gericht": "Rindfleisch Nuoc Mam",
+  "favorit": 1,
+  "beschreibung": "Hauchdünnes Rindfleisch aus dem Wok mit Gemüse in Nuoc-Mam-Soße mit Zitronengras und Minze.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 20,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "vietnamesisch",
+    "rind",
+    "wok"
+  ],
+  "allergene": [
+    "Gluten",
+    "Soja",
+    "Fisch",
+    "Weichtiere"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 900,
+          "einheit": "g",
+          "zutat": "Rindfleisch",
+          "hinweis": "Rinderlende in hauchdünnen Scheiben"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Frühlingszwiebel",
+          "hinweis": "in Ringen"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Paprikaschote",
+          "hinweis": "rote, in Stücken à 1x2cm"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Zuckerschote",
+          "hinweis": "diagonal halbiert"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Karotte",
+          "hinweis": "gestiftelt"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Peperoni",
+          "hinweis": "grüne, in 0,5cm-Stücken"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Ingwer",
+          "hinweis": "4cm, gehackt"
+        },
+        {
+          "menge": 3,
+          "einheit": "Stange",
+          "zutat": "Zitronengras",
+          "hinweis": "nur das innere Weiße"
+        },
+        {
+          "menge": 4,
+          "einheit": "",
+          "zutat": "Knoblauchzehe"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "rote"
+        },
+        {
+          "menge": 3,
+          "einheit": "Zweig",
+          "zutat": "Minze",
+          "hinweis": "nur die Blätter"
+        },
+        {
+          "menge": 6,
+          "einheit": "EL",
+          "zutat": "Austernsauce"
+        },
+        {
+          "menge": 6,
+          "einheit": "EL",
+          "zutat": "Fischsauce",
+          "hinweis": "nuoc nam"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Sojasauce",
+          "hinweis": "süße"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Limettensaft"
+        },
+        {
+          "menge": 300,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Nudeln",
+          "hinweis": "Reisnudeln"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Öl",
+          "hinweis": "zum Anbraten"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Reisnudeln kochen.",
+    "Ingwer, Zitronengras, Knoblauch und Chilis fein hacken und im Mörser zu einer Paste zerreiben.",
+    "Fleisch portionsweise im Wok in heißem Öl scharf anbraten und herausnehmen. Frühlingszwiebeln, Paprika, Zuckerschoten, Karotte und Peperoni ebenso scharf anbraten und beiseitestellen.",
+    "Würzpaste, Austern-, Fisch- und süße Sojasoße in den Wok geben, 300 ml Wasser angießen und fünf bis sechs Minuten köcheln.",
+    "Fleisch, Gemüse und Minze kurz darin erhitzen und mit Limettensaft abschmecken. Mit warmen Reisnudeln servieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Wok und Pfanne): „Rindfleisch Nuoc Mam“ von BBQ-Queen, chefkoch.de/rezepte/2090241337612707. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.5,
+    "stimmen": 14,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2090241337612707/Rindfleisch-Nuoc-Mam.html",
+    "direktlink": true
+  }
+}

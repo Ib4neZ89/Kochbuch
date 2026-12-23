@@ -1,0 +1,75 @@
+{
+  "id": "roastbeef",
+  "titel": "Roastbeef",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Rind",
+    "Roastbeef"
+  ],
+  "gericht": "Roastbeef",
+  "favorit": 2,
+  "beschreibung": "Großes Roastbeef für zehn Personen, nach Kerntemperatur im Ofen gegart.",
+  "portionen": 10,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 35,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "rind",
+    "festtag",
+    "party"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 3,
+          "einheit": "kg",
+          "zutat": "Roastbeef"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Ghee",
+          "hinweis": "oder Butterschmalz oder Öl"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer",
+          "hinweis": "schwarzer und grüner aus der Mühle"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Fleisch parieren und die Fettschicht rautenförmig einschneiden, ohne das Fleisch zu verletzen.",
+    "In einer großen Pfanne in reichlich Fett rundum anbraten, dann salzen und pfeffern.",
+    "In den auf 200 °C vorgeheizten Ofen schieben und auf 160 °C herunterschalten. Mit einem Thermometer messen: bei 50 °C Kerntemperatur den Ofen ausschalten und das Fleisch darin lassen, bis es 57 °C erreicht.",
+    "Da es im Ofen schon geruht hat, kann es sofort aufgeschnitten werden."
+  ],
+  "tipps": [
+    "Dünn aufgeschnitten schmeckt es auch kalt."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Rind – Roastbeef): „Roastbeef“ von Utee, chefkoch.de/rezepte/1436941248531445. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.8,
+    "stimmen": 195,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1436941248531445/Roastbeef.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/roastbeef.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

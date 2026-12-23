@@ -1,0 +1,124 @@
+{
+  "id": "szegediner-gulasch",
+  "titel": "Szegediner Gulasch",
+  "kapitel": "Fleisch",
+  "gruppe": [
+    "Schwein"
+  ],
+  "gericht": "Szegediner Gulasch",
+  "favorit": 1,
+  "beschreibung": "Szegediner Gulasch aus Schwein und Rind mit Sauerkraut, Speck, Paprika und Crème fraîche.",
+  "portionen": 6,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 30,
+    "garen": 90,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "gulasch",
+    "schwein",
+    "rind",
+    "sauerkraut",
+    "ungarisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Zwiebel"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Speck",
+          "hinweis": "durchwachsener"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "zutat": "Paprikapulver",
+          "hinweis": "rosenscharf"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Schweinefleisch",
+          "hinweis": "z. B. aus der Oberschale oder Kamm"
+        },
+        {
+          "menge": 300,
+          "einheit": "g",
+          "zutat": "Rindfleisch",
+          "hinweis": "z. B. aus der Wade, Schulter oder Hüfte"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Sauerkraut",
+          "hinweis": "frisch oder aus Glas oder Dose"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "zutat": "Fleischbrühe"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Crème fraîche"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "zutat": "Speisestärke"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "zutat": "Wasser"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebeln in Scheiben schneiden, Fleisch in etwa 2 cm große Würfel.",
+    "Speckwürfel in einem großen Topf auslassen, Zwiebeln etwa fünf Minuten darin dünsten. Paprika und Tomatenmark unterrühren.",
+    "Fleisch zugeben, salzen und pfeffern, das Sauerkraut darauf verteilen und mit Brühe übergießen. Zugedeckt bei mittlerer Hitze etwa 1½ Stunden schmoren.",
+    "Crème fraîche unterrühren, mit angerührter Stärke binden und abschmecken."
+  ],
+  "tipps": [
+    "Dazu Kartoffeln, Baguette oder Klöße."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Fleisch – Schwein): „Szegediner Gulasch“ von Falbala65, chefkoch.de/rezepte/605171160293201. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 396,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/605171160293201/Szegediner-Gulasch.html",
+    "direktlink": true
+  },
+  "bild": {
+    "datei": "bilder/szegediner-gulasch.jpg",
+    "ki": true,
+    "hinweis": "KI-generiertes Symbolbild",
+    "urheber": "ChatGPT"
+  }
+}

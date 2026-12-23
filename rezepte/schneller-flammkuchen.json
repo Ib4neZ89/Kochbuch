@@ -119,5 +119,7 @@
   },
   "gruppe": [
     "Flammkuchen"
-  ]
+  ],
+  "favorit": 2,
+  "gericht": "Flammkuchen"
 }

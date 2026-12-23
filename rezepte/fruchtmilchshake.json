@@ -1,0 +1,72 @@
+{
+  "id": "fruchtmilchshake",
+  "titel": "Fruchtmilchshake",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Milchshakes"
+  ],
+  "gericht": "Milchshake",
+  "favorit": 4,
+  "beschreibung": "Dickflüssiger Fruchtmilchshake mit TK-Obst nach Wahl.",
+  "portionen": 1,
+  "einheitPortion": "Glas",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "shake",
+    "kinder"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 80,
+          "einheit": "g",
+          "zutat": "Obst",
+          "hinweis": "TK, nach Wahl (z. B. Erdbeeren)"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Zucker"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillezucker"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Milch, gefrorenes Obst, Zucker und Vanillezucker in ein hohes Gefäß geben.",
+    "Mit dem Stabmixer pürieren, bis der Shake dickflüssig ist."
+  ],
+  "varianten": [
+    "Zusätzlich frisches Obst oder Eis mitmixen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Milchshakes): „Fruchtmilchshake“ von Küchenjunge123, chefkoch.de/rezepte/2352661374049355. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 19,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/2352661374049355/Fruchtmilchshake.html",
+    "direktlink": true
+  }
+}

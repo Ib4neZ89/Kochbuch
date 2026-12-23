@@ -93,5 +93,9 @@
     "ki": true,
     "hinweis": "KI-generiertes Symbolbild",
     "urheber": "ChatGPT"
-  }
+  },
+  "gruppe": [
+    "Spaghetti Carbonara"
+  ],
+  "gericht": "Spaghetti Carbonara"
 }

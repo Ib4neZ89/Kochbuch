@@ -1,0 +1,136 @@
+{
+  "id": "bun-bo-nam-bo",
+  "titel": "Bun Bo Nam Bo",
+  "kapitel": "Asiatisch",
+  "gruppe": [
+    "Salate"
+  ],
+  "gericht": "Vietnamesischer Salat",
+  "favorit": 1,
+  "beschreibung": "Bun Bo Nam Bo: Reisnudeln mit scharf gebratenem Rind, Zwiebeln, Salat, Kräutern, Erdnüssen und Fischsoßen-Dressing.",
+  "portionen": 4,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 45,
+    "garen": 6,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "vietnamesisch",
+    "salat",
+    "rind"
+  ],
+  "allergene": [
+    "Gluten",
+    "Soja",
+    "Fisch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Reisnudeln"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "zutat": "Rindfleisch",
+          "hinweis": "Hüftsteak oder ähnliches"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "große"
+        },
+        {
+          "menge": 10,
+          "einheit": "EL",
+          "zutat": "Fischsauce"
+        },
+        {
+          "menge": 3,
+          "einheit": "EL",
+          "zutat": "Zucker, brauner"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Limette"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "zutat": "Wasser"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Eisbergsalat",
+          "hinweis": "ca. 1/3 Kopf"
+        },
+        {
+          "menge": 2,
+          "einheit": "Handvoll",
+          "zutat": "Sojasprossen"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Chilischote",
+          "hinweis": "große; mild"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "zutat": "Möhre"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Frühlingszwiebel"
+        },
+        {
+          "menge": 1,
+          "einheit": "Bund",
+          "zutat": "Koriander"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "zutat": "Knoblauch"
+        },
+        {
+          "menge": 150,
+          "einheit": "g",
+          "zutat": "Erdnüsse"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "zutat": "Öl"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Rindfleisch, am besten am Vortag, in sehr dünne kleine Scheiben schneiden und mit 2 EL Fischsoße und 1 EL braunem Zucker marinieren.",
+    "Reisnudeln kochen und gründlich kalt abspülen. Erdnüsse ohne Fett rösten.",
+    "Für die Soße Wasser (150 ml), die restliche Fischsoße, den übrigen braunen Zucker, Limettensaft, gepresstem Knoblauch und einer halben, sehr dünn geschnittenen Möhre zur Soße verrühren.",
+    "Eisbergsalat, Frühlingszwiebeln, Koriander, Chili und die übrigen Möhren klein schneiden und mischen. Zwiebeln in Spalten schneiden.",
+    "Fleisch im Wok in heißem Öl sehr scharf und kurz braten und herausnehmen, dann die Zwiebeln ebenso kurz braten. Vom Herd nehmen und Fleisch und Sprossen untermischen.",
+    "Nudeln anrichten und Salat, Fleisch, Erdnüsse und Soße darauf verteilen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Salate): „Bun Bo Nam Bo“ von tapentenfalte, chefkoch.de/rezepte/3114031464350157. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.7,
+    "stimmen": 65,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/3114031464350157/Bun-Bo-Nam-Bo.html",
+    "direktlink": true
+  }
+}

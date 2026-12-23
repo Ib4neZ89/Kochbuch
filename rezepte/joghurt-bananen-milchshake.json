@@ -1,0 +1,73 @@
+{
+  "id": "joghurt-bananen-milchshake",
+  "titel": "Joghurt - Bananen - Milchshake",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Milchshakes"
+  ],
+  "gericht": "Milchshake",
+  "favorit": 1,
+  "beschreibung": "Schneller Milchshake aus Vanillejoghurt, Banane und Milch.",
+  "portionen": 2,
+  "einheitPortion": "Gläser",
+  "zeiten": {
+    "vorbereitung": 5,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "shake",
+    "banane",
+    "kinder"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Joghurt",
+          "hinweis": "Vanille"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Banane"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillezucker"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Banane in Stücke brechen.",
+    "Mit den übrigen Zutaten im Mixer oder mit dem Stabmixer fein pürieren und in Gläser füllen."
+  ],
+  "tipps": [
+    "Ein Spritzer Zitronensaft macht ihn frischer."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Milchshakes): „Joghurt - Bananen - Milchshake“ von Kedda, chefkoch.de/rezepte/527101149168187. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 66,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/527101149168187/Joghurt-Bananen-Milchshake.html",
+    "direktlink": true
+  }
+}

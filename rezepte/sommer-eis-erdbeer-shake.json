@@ -1,0 +1,77 @@
+{
+  "id": "sommer-eis-erdbeer-shake",
+  "titel": "Sommer - Eis - Erdbeer - Shake",
+  "kapitel": "Drinks",
+  "gruppe": [
+    "Alkoholfrei",
+    "Smoothies und Shakes",
+    "Eisshakes"
+  ],
+  "gericht": "Eisshake",
+  "favorit": 4,
+  "beschreibung": "Sommerlicher Erdbeershake mit Vanilleeis und Sahnehaube.",
+  "portionen": 2,
+  "einheitPortion": "Gläser",
+  "zeiten": {
+    "vorbereitung": 10,
+    "garen": 0,
+    "ruhen": 0
+  },
+  "schwierigkeit": "simpel",
+  "tags": [
+    "alkoholfrei",
+    "shake",
+    "eis",
+    "erdbeeren"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "Schälchen",
+          "zutat": "Erdbeeren"
+        },
+        {
+          "menge": 1,
+          "einheit": "Pck.",
+          "zutat": "Vanillezucker"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "zutat": "Eis",
+          "hinweis": "Vanilleeis"
+        },
+        {
+          "menge": 200,
+          "einheit": "ml",
+          "zutat": "Milch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Schlagsahne",
+          "hinweis": "etwas"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Erdbeeren putzen, zerschneiden und mit der Milch im Mixer gut mixen.",
+    "Vanilleeis und Vanillezucker zugeben und noch einmal kräftig durchmixen.",
+    "Mit Schlagsahne garnieren."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Drinks – Alkoholfrei – Eisshakes): „Sommer - Eis - Erdbeer - Shake“ von Paulus2, chefkoch.de/rezepte/691621171704552. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 5,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/691621171704552/Sommer-Eis-Erdbeer-Shake.html",
+    "direktlink": true
+  }
+}

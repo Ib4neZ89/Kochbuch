@@ -1,0 +1,102 @@
+{
+  "id": "mediterrane-zucchini-pfanne",
+  "titel": "Mediterrane Zucchini-Pfanne",
+  "kapitel": "Pfannengerichte",
+  "gruppe": [
+    "Gemüsepfannen"
+  ],
+  "gericht": "Gemüsepfanne",
+  "favorit": 4,
+  "beschreibung": "Zucchini-Reis-Pfanne mit Tomatenbrühe, Thymian und geschmolzenem Feta – alles in einer Pfanne gegart.",
+  "portionen": 2,
+  "einheitPortion": "Portionen",
+  "zeiten": {
+    "vorbereitung": 20,
+    "garen": 25,
+    "ruhen": 0
+  },
+  "schwierigkeit": "normal",
+  "tags": [
+    "pfanne",
+    "reis",
+    "vegetarisch"
+  ],
+  "allergene": [
+    "Milch"
+  ],
+  "zutaten": [
+    {
+      "gruppe": "",
+      "items": [
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Zwiebel",
+          "hinweis": "gewürfelte"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "zutat": "Knoblauchzehe",
+          "hinweis": "gepresste"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "zutat": "Olivenöl"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "zutat": "Zucchini",
+          "hinweis": "ca. 350 g"
+        },
+        {
+          "menge": 125,
+          "einheit": "g",
+          "zutat": "Reis"
+        },
+        {
+          "menge": 600,
+          "einheit": "ml",
+          "zutat": "Gemüsebrühe"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "zutat": "Tomatenmark"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Salz und Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "zutat": "Thymian"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "zutat": "Feta-Käse",
+          "hinweis": "gewürfelter"
+        }
+      ]
+    }
+  ],
+  "schritte": [
+    "Zwiebel würfeln, Knoblauch pressen, Zucchini vierteln und in Scheiben schneiden.",
+    "Zwiebel in Olivenöl anschwitzen, Zucchini und Knoblauch eine Weile mitbraten, dann den rohen Reis kurz mitrösten.",
+    "Tomatenmark in die Brühe rühren, damit ablöschen, aufkochen und mit Salz, Pfeffer und Thymian würzen. Etwa 20 Minuten bei kleiner Hitze garen, bis der Reis die Flüssigkeit aufgenommen hat; bei Bedarf Brühe nachgießen.",
+    "Kurz vor dem Servieren den Feta unterheben und leicht schmelzen lassen."
+  ],
+  "quelle": "Chefkoch-Sammlung des Benutzers (Pfannengerichte – Gemüsepfannen): „Mediterrane Zucchini-Pfanne“, chefkoch.de/rezepte/1131861219575913. Schritte in eigenen Worten.",
+  "chefkoch": {
+    "bewertung": 4.6,
+    "stimmen": 712,
+    "stand": "23.12.2026",
+    "url": "https://www.chefkoch.de/rezepte/1131861219575913/Mediterrane-Zucchini-Pfanne.html",
+    "direktlink": true
+  }
+}
