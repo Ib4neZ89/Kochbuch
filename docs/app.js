@@ -364,7 +364,7 @@ function rezept(r) {
       <button class="btn haupt" id="kochen">Kochmodus</button><button class="btn" id="liste">Auf die Einkaufsliste</button><a class="btn" id="todo" href="#" target="_blank" rel="noopener">An To-Do-Einkaufsliste</a>
       <button class="btn" id="merken" aria-pressed="${gemerkt(r.id)}">${gemerkt(r.id) ? '★ Gemerkt' : '☆ Merken'}</button><button class="btn" id="teilen">Teilen</button>
     </div>
-    <div class="spalten"><aside class="zutaten"><h3>Zutaten</h3><div class="portionen"><span>Für <b>${portText(port)}</b> ${esc(r.einheitPortion || 'Portionen')}</span><button class="btn" id="minus" aria-label="weniger Portionen">−</button><button class="btn" id="plus" aria-label="mehr Portionen">+</button></div>${r.zutaten.map((g, gi) => (g.gruppe ? `<h4>${esc(g.gruppe)}</h4>` : '') + `<ul>${g.items.map((i, ii) => `<li><span class="m">${esc(menge(i.menge == null ? null : i.menge * f, i.einheit))} ${esc(i.einheit)}</span><span class="zt">${esc(i.zutat)}${i.hinweis ? `<i>${esc(i.hinweis)}</i>` : ''}</span>${i.menge > 0 ? `<span class="zk"><button class="zkb" data-z="${gi}-${ii}" data-d="-1" aria-label="weniger ${esc(i.zutat)}">−</button><button class="zkb" data-z="${gi}-${ii}" data-d="1" aria-label="mehr ${esc(i.zutat)}">+</button></span>` : ''}</li>`).join('')}</ul>`).join('')}${r.allergene?.length ? `<p class="allergene"><b>Allergene</b> ${r.allergene.map(esc).join(' · ')}</p>` : ''}</aside>
+    <div class="spalten"><aside class="zutaten"><h3>Zutaten</h3><div class="portionen"><span>Für <b>${portText(port)}</b> ${esc(r.einheitPortion || 'Portionen')}</span><button class="btn" id="minus" aria-label="weniger Portionen"${Math.ceil(port - 1e-3) - 1 < 1 ? ' disabled' : ''}>−</button><button class="btn" id="plus" aria-label="mehr Portionen">+</button></div>${Math.abs(port - r.portionen) > 1e-6 ? `<p class="zurueckzeile"><button class="linkbtn" id="mengeZurueck">↺ Zurücksetzen auf ${esc(portText(r.portionen))} ${esc(r.einheitPortion || 'Portionen')} (Mengen laut Rezept)</button></p>` : ''}${r.zutaten.map((g, gi) => (g.gruppe ? `<h4>${esc(g.gruppe)}</h4>` : '') + `<ul>${g.items.map((i, ii) => `<li><span class="m">${esc(menge(i.menge == null ? null : i.menge * f, i.einheit))} ${esc(i.einheit)}</span><span class="zt">${esc(i.zutat)}${i.hinweis ? `<i>${esc(i.hinweis)}</i>` : ''}</span>${i.menge > 0 ? `<span class="zk"><button class="zkb" data-z="${gi}-${ii}" data-d="-1" aria-label="weniger ${esc(i.zutat)}"${Math.ceil(i.menge * f / schritt(i) - 1e-3) - 1 < 1 ? ' disabled title="kleinste Menge erreicht"' : ''}>−</button><button class="zkb" data-z="${gi}-${ii}" data-d="1" aria-label="mehr ${esc(i.zutat)}">+</button></span>` : ''}</li>`).join('')}</ul>`).join('')}${r.allergene?.length ? `<p class="allergene"><b>Allergene</b> ${r.allergene.map(esc).join(' · ')}</p>` : ''}</aside>
     <div class="zub"><h3>Zubereitung</h3><ol>${r.schritte.map((s, n) => `<li>${mitTimern(s, r.titel + ' · Schritt ' + (n + 1))}</li>`).join('')}</ol>
     <p class="hinweis">⏱ neben einer Zeitangabe startet einen Timer.</p>
     ${r.warum ? `<div class="box"><h4>Warum es funktioniert</h4><p>${esc(r.warum)}</p></div>` : ''}
@@ -376,15 +376,17 @@ function rezept(r) {
     <p class="gekocht">${(() => { const g = nimm('gekocht-' + r.id); return g.length ? `Gekocht: ${g.length}×, zuletzt am ${esc(g[g.length - 1])}` : 'Noch nicht gekocht.'; })()} <button class="btn klein" id="gekocht">Heute gekocht</button></p></div>
     ${r.quelle ? `<p class="quelle">Quelle: ${esc(r.quelle)}</p>` : ''}
     ${r.chefkoch?.url ? `<p class="cklink"><a class="btn" href="${esc(r.chefkoch.url)}" target="_blank" rel="noopener">${r.chefkoch.direktlink ? 'Rezept auf Chefkoch öffnen ↗' : 'Auf Chefkoch suchen ↗'}</a>${r.chefkoch.direktlink ? '' : '<small>Direktlink noch nicht hinterlegt</small>'}</p>` : ''}</div></div>`;
+    const zk = document.getElementById('mengeZurueck'); if (zk) zk.onclick = () => { port = r.portionen; lsSet('port-' + r.id, port); zeichne(); };
     // Portionsknöpfe springen auf die nächste ganze Portion
-    document.getElementById('minus').onclick = () => { const n = Math.ceil(port - 1e-6) - 1; if (n >= 1) { port = n; lsSet('port-' + r.id, port); zeichne(); } };
-    document.getElementById('plus').onclick = () => { port = Math.floor(port + 1e-6) + 1; lsSet('port-' + r.id, port); zeichne(); };
+    document.getElementById('minus').onclick = () => { const n = Math.ceil(port - 1e-3) - 1; if (n >= 1) { port = n; lsSet('port-' + r.id, port); zeichne(); } };
+    document.getElementById('plus').onclick = () => { port = Math.floor(port + 1e-3) + 1; lsSet('port-' + r.id, port); zeichne(); };
     // Mengenknöpfe je Zutat: neue Menge auf das Raster der Schrittweite, alle anderen Zutaten und die Portionen ziehen mit
     app.querySelectorAll('.zkb').forEach(k => k.onclick = () => {
       const [gi, ii] = k.dataset.z.split('-').map(Number), i = r.zutaten[gi].items[ii], s = schritt(i), jetzt = i.menge * f;
-      const neu = Math.round((+k.dataset.d > 0 ? Math.floor(jetzt / s + 1e-6) + 1 : Math.ceil(jetzt / s - 1e-6) - 1) * s * 1000) / 1000;
+      // Toleranz von 1/1000 Schritt gegen Rechenungenauigkeit (sonst bleibt z. B. 0,500006 l bei − auf 0,5 l stehen)
+      const q = jetzt / s, neu = Math.round((+k.dataset.d > 0 ? Math.floor(q + 1e-3) + 1 : Math.ceil(q - 1e-3) - 1) * s * 1e6) / 1e6;
       if (neu < s - 1e-9) return;
-      port = Math.round(r.portionen * neu / i.menge * 10000) / 10000; lsSet('port-' + r.id, port); zeichne();
+      port = r.portionen * neu / i.menge; lsSet('port-' + r.id, port); zeichne();
     });
     document.getElementById('kochen').onclick = () => kochmodus(r, f);
     favEditorBinden(r, zeichne);
