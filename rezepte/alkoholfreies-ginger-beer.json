@@ -27,19 +27,19 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "EL",
           "zutat": "Ingwer",
           "hinweis": "frischer, ca. 3-4 cm großes Stück"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Zitrone",
           "hinweis": "oder Limette oder eine halbe Orange"
         },
         {
-          "menge": 220.0,
+          "menge": 220,
           "einheit": "g",
           "zutat": "Rohrzucker",
           "hinweis": "oder Zucker"

@@ -28,19 +28,19 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "cl",
           "zutat": "Gin",
           "hinweis": "oder ein Dry Gin"
         },
         {
-          "menge": 12.0,
+          "menge": 12,
           "einheit": "cl",
           "zutat": "Tonic Water",
           "hinweis": "zum Aufgießen"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Zitronenscheibe",
           "hinweis": "als Garnitur"

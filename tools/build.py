@@ -239,6 +239,13 @@ def main():
                          else "Herstellerangaben" if "Etikett" in q or "Produktseite" in q else "Eigenes Rezept" if "Claude" in q or not q else "Sonstige")
     stand = datetime.date.today().strftime("%d.%m.%Y")
     os.makedirs(os.path.join(ROOT, "docs"), exist_ok=True)
+    # Ganzzahlige Kommazahlen (4.0) als 4 schreiben – so schreibt auch die App beim Speichern von Favoriten (JSON.stringify)
+    def ganz(o):
+        if isinstance(o, float) and o.is_integer(): return int(o)
+        if isinstance(o, list): return [ganz(x) for x in o]
+        if isinstance(o, dict): return {k: ganz(v) for k, v in o.items()}
+        return o
+    eintraege = ganz(eintraege)
     json.dump({"stand": stand, "kapitel": KAPITEL, "chefkochAnzahl": CHEFKOCH_ANZAHL, "eintraege": eintraege},
               open(os.path.join(ROOT, "docs", "kochbuch.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(os.path.join(ROOT, "docs", "druck.html"), "w", encoding="utf-8").write(druck(eintraege, stand))

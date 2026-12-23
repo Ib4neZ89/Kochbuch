@@ -28,18 +28,18 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 5.0,
+          "menge": 5,
           "einheit": "cl",
           "zutat": "Gin"
         },
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "cl",
           "zutat": "Zitronensaft",
           "hinweis": "frisch gepresst"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Zucker",
           "hinweis": "Sirup"

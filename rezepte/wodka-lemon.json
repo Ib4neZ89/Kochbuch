@@ -28,7 +28,7 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 5.0,
+          "menge": 5,
           "einheit": "cl",
           "zutat": "Wodka"
         },
@@ -39,7 +39,7 @@
           "hinweis": "zum Aufgießen"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Zitronenscheibe",
           "hinweis": "als Garnitur"

@@ -29,12 +29,12 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Wodka"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Tomatensaft"
         },
@@ -45,32 +45,32 @@
           "hinweis": "durchgeseiht"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Scheibe",
           "zutat": "Zitrone"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Prise",
           "zutat": "Salz"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Prise",
           "zutat": "Pfeffer"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Spritzer",
           "zutat": "Tabasco"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Spritzer",
           "zutat": "Worcestersauce"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Würfel",
           "zutat": "Eis"
         }

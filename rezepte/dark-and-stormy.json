@@ -28,19 +28,19 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 10.0,
+          "menge": 10,
           "einheit": "cl",
           "zutat": "Ginger Beer",
           "hinweis": "z. B. Spicy Ginger von T. Henry"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Rum",
           "hinweis": "dunkler"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "cl",
           "zutat": "Limettensaft"
         },

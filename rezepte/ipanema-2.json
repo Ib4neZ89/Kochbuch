@@ -33,13 +33,13 @@
           "zutat": "Limette"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "Spritzer",
           "zutat": "Limettensaft",
           "hinweis": "oder Limettensirup"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Maracujasaft"
         },
@@ -55,7 +55,7 @@
           "zutat": "Ginger Ale"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "TL",
           "zutat": "Rohrzucker"
         }

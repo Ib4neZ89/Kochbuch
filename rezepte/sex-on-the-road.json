@@ -27,27 +27,27 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 5.0,
+          "menge": 5,
           "einheit": "",
           "zutat": "Eiswürfel"
         },
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "cl",
           "zutat": "Limettensaft"
         },
         {
-          "menge": 8.0,
+          "menge": 8,
           "einheit": "cl",
           "zutat": "Orangensaft"
         },
         {
-          "menge": 10.0,
+          "menge": 10,
           "einheit": "cl",
           "zutat": "Pfirsichsaft"
         },
         {
-          "menge": 8.0,
+          "menge": 8,
           "einheit": "cl",
           "zutat": "Ananassaft"
         },
@@ -75,7 +75,7 @@
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Sex On The Road“ von Hobbykoch_Lena, chefkoch.de/rezepte/2466331388526193. Schritte in eigenen Worten.",
   "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 2,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2466331388526193/Sex-On-The-Road.html",

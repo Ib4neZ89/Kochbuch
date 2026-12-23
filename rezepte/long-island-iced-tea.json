@@ -30,40 +30,40 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Limette"
         },
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "TL",
           "zutat": "Rohrzucker"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Wodka",
           "hinweis": "z. B Absolut"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Rum",
           "hinweis": "weißer (z. B Havana Club)"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Tequila",
           "hinweis": "z. B Sierra Tequila"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Cointreau"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Orangensaft"
         },
@@ -89,7 +89,7 @@
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Long Island Iced Tea“ von BobderBär, chefkoch.de/rezepte/2559691400623771. Schritte in eigenen Worten.",
   "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 2,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2559691400623771/Long-Island-Iced-Tea.html",

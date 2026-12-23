@@ -33,7 +33,7 @@
           "zutat": "Orangensaft"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "EL",
           "zutat": "Sirup",
           "hinweis": "Himbeersirup"

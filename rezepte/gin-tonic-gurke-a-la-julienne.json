@@ -29,22 +29,22 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Gin"
         },
         {
-          "menge": 8.0,
+          "menge": 8,
           "einheit": "cl",
           "zutat": "Tonic Water"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "Scheibe",
           "zutat": "Gurke"
         },
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "",
           "zutat": "Eiswürfel"
         }
@@ -58,7 +58,7 @@
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Gin Tonic Gurke à la Julienne“ von philoup, chefkoch.de/rezepte/2685441421178423. Schritte in eigenen Worten.",
   "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 4,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2685441421178423/Gin-Tonic-Gurke-a-la-Julienne.html",

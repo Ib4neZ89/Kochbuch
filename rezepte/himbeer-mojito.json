@@ -28,17 +28,17 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Limette"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "TL",
           "zutat": "Zucker"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Handvoll",
           "zutat": "Himbeeren",
           "hinweis": "TK"
@@ -50,7 +50,7 @@
           "hinweis": "nach Belieben; weißer"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "Zweig",
           "zutat": "Minze"
         },
@@ -73,7 +73,7 @@
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Himbeer-Mojito“ von Caröchen, chefkoch.de/rezepte/2588431406280788. Schritte in eigenen Worten.",
   "chefkoch": {
-    "bewertung": 4.0,
+    "bewertung": 4,
     "stimmen": 20,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2588431406280788/Himbeer-Mojito.html",

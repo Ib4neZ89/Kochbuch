@@ -34,22 +34,22 @@
           "hinweis": "einige"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "cl",
           "zutat": "Zitronensaft"
         },
         {
-          "menge": 7.0,
+          "menge": 7,
           "einheit": "cl",
           "zutat": "Orangensaft"
         },
         {
-          "menge": 7.0,
+          "menge": 7,
           "einheit": "cl",
           "zutat": "Mangosaft"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Blutorangensirup"
         }
@@ -63,7 +63,7 @@
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Driver Sunrise“ von NatuerlichLecker, chefkoch.de/rezepte/3162401470724215. Schritte in eigenen Worten.",
   "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 3,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3162401470724215/Driver-Sunrise.html",

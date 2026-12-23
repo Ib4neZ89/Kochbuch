@@ -28,7 +28,7 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 5.0,
+          "menge": 5,
           "einheit": "cl",
           "zutat": "Scotch Whisky"
         },
@@ -39,7 +39,7 @@
           "hinweis": "zum Aufgießen"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Schnitz",
           "zutat": "Zitrone",
           "hinweis": "als Garnitur"

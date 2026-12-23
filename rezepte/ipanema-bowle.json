@@ -29,18 +29,18 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 500.0,
+          "menge": 500,
           "einheit": "ml",
           "zutat": "Maracujasaft",
           "hinweis": "oder ähnliche Säfte"
         },
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "",
           "zutat": "Limette"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "Liter",
           "zutat": "Ginger Ale"
         },

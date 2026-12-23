@@ -69,6 +69,6 @@ Suche über Titel und Zutaten, Filter nach Kapitel, Portionsrechner, Kochmodus (
 ## Favoriten je Gericht
 
 - `gericht` (optional): Name des Gerichts, wenn mehrere Rezepte dasselbe Gericht sind und nicht in einer Gericht-Gruppe stehen (z. B. „Aioli“, „Nussecken“). Ohne Angabe gilt die unterste Gruppe, wenn sie in `GERICHT_GRUPPEN` (`tools/build.py`) steht, sonst der Titel.
-- `favorit` (optional): 1, 2, 3 … = Rangfolge innerhalb des Gerichts (keine Obergrenze). Die App zeigt 🥇 Favorit / 🥈 Platz 2 / 🥉 Platz 3 / Platz 4 …, sortiert danach und listet auf jeder Rezeptseite die anderen Rezepte desselben Gerichts.
+- `favorit` (optional): 1, 2, 3 … = Rangfolge innerhalb des Gerichts (keine Obergrenze). Die App zeigt 🥇 Favorit / 🥈 Platz 2 / 🥉 Platz 3 / Platz 4 …, sortiert danach und listet auf jeder Rezeptseite die anderen Rezepte desselben Gerichts. Über „Favoriten bearbeiten“ lassen sich Plätze in der App setzen, entfernen und umsortieren; gespeichert wird direkt im Repo mit einem GitHub-Zugangsschlüssel (fine-grained, nur dieses Repo, „Contents: Read and write“), der nur im Browser des Geräts liegt.
 - `docs/rubriken.json` enthält je Rezept `gericht` und `favorit`.
 - Untergruppe je Gericht: Haben 2 oder mehr Rezepte einer Gruppe dasselbe `gericht`, legt der Build automatisch eine Untergruppe mit dem Namen des Gerichts an (z. B. Drinks › Alkoholhaltig › Cocktails und Longdrinks › Mai Tai). `docs/rubriken.json` enthält die so ergänzte Gruppe.

@@ -31,28 +31,28 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "cl",
           "zutat": "Wodka"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Zitronensaft",
           "hinweis": "frisch gepresst"
         },
         {
-          "menge": 12.0,
+          "menge": 12,
           "einheit": "cl",
           "zutat": "Tomatensaft"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "Spritzer",
           "zutat": "Tabasco"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "Spritzer",
           "zutat": "Worcestershire-Sauce"
         },

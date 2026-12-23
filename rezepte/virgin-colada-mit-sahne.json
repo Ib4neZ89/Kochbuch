@@ -30,37 +30,37 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 8.0,
+          "menge": 8,
           "einheit": "cl",
           "zutat": "Ananassaft"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Orangensaft"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Maracujasaft"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Sahne"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Kokossirup"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Scheibe",
           "zutat": "Ananas"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Stück Cocktailfrüchte",
           "hinweis": "Kirsche"

@@ -31,13 +31,13 @@
           "zutat": "Limette"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "",
           "zutat": "Eis",
           "hinweis": "Würfel"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "EL",
           "zutat": "Zucker",
           "hinweis": "braun"

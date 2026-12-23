@@ -34,22 +34,22 @@
           "hinweis": "nach Belieben"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Cream of Coconut"
         },
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "cl",
           "zutat": "Orangensaft"
         },
         {
-          "menge": 8.0,
+          "menge": 8,
           "einheit": "cl",
           "zutat": "Ananassaft"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Scheibe",
           "zutat": "Ananas"
         }

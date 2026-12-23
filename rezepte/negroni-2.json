@@ -34,19 +34,19 @@
           "zutat": "Eiswürfel"
         },
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "cl",
           "zutat": "Gin",
           "hinweis": "London Dry Gin"
         },
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "cl",
           "zutat": "Vermouth",
           "hinweis": "sweet"
         },
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "cl",
           "zutat": "Campari"
         },

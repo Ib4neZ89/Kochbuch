@@ -28,30 +28,30 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Likör",
           "hinweis": "Southern Comfort Likör"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Zitronensaft"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Orangensaft",
           "hinweis": "100 % Frucht"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "cl",
           "zutat": "Sirup",
           "hinweis": "Rohrzuckersirup"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "EL",
           "zutat": "Eis",
           "hinweis": "Crushed Ice"
@@ -63,12 +63,12 @@
           "hinweis": "Scheibe"
         },
         {
-          "menge": 125.0,
+          "menge": 125,
           "einheit": "ml",
           "zutat": "Rohrzucker"
         },
         {
-          "menge": 125.0,
+          "menge": 125,
           "einheit": "ml",
           "zutat": "Wasser"
         }

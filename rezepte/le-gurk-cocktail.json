@@ -29,24 +29,24 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Gin"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Apfelsaft",
           "hinweis": "naturtrüb"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Zitronensaft",
           "hinweis": "frisch gepresst"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Holunderblütensirup"
         },

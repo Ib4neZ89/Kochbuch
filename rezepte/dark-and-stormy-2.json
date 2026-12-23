@@ -28,19 +28,19 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "cl",
           "zutat": "brauner Rum",
           "hinweis": "z. B. Goslings Black Seal Rum"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Limettensaft",
           "hinweis": "frisch gepresst"
         },
         {
-          "menge": 15.0,
+          "menge": 15,
           "einheit": "cl",
           "zutat": "Ginger Beer",
           "hinweis": "als Filler"

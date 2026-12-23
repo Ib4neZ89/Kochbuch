@@ -29,17 +29,17 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "Zweig",
           "zutat": "Minze"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Limette"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "EL",
           "zutat": "Rohrzucker"
         },

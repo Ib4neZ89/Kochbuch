@@ -29,12 +29,12 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "",
           "zutat": "Limette"
         },
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "TL",
           "zutat": "Rohrzucker"
         },
@@ -57,7 +57,7 @@
           "hinweis": "nach Belieben; frisch"
         },
         {
-          "menge": 50.0,
+          "menge": 50,
           "einheit": "g",
           "zutat": "Himbeeren",
           "hinweis": "frisch, für die Himbeer- Variante"

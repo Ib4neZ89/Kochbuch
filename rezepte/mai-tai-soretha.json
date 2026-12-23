@@ -29,58 +29,58 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "brauner Rum"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "weißer Rum"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Amaretto"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Cointreau"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Mandelsirup"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Rohrzuckersirup"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Limettensirup"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Limettensaft"
         },
         {
-          "menge": 200.0,
+          "menge": 200,
           "einheit": "ml",
           "zutat": "Saft",
           "hinweis": "Hohes C \"Mildes Frühstück\""
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Grenadine"
         },
         {
-          "menge": 8.0,
+          "menge": 8,
           "einheit": "",
           "zutat": "Eiswürfel"
         }
@@ -94,7 +94,7 @@
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mai Tai Soretha“ von Kosubek, chefkoch.de/rezepte/3878591590169701. Schritte in eigenen Worten.",
   "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 8,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3878591590169701/Mai-Tai-Soretha.html",

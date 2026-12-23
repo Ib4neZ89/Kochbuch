@@ -28,29 +28,29 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 5.0,
+          "menge": 5,
           "einheit": "cl",
           "zutat": "Whisky"
         },
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "cl",
           "zutat": "Zitronensaft"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Sirup",
           "hinweis": "Zuckersirup"
         },
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "",
           "zutat": "Eis",
           "hinweis": "Würfel"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Zitrone",
           "hinweis": "Scheibe oder Orangenscheibe"

@@ -27,17 +27,17 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 5.0,
+          "menge": 5,
           "einheit": "cl",
           "zutat": "Scotch Whisky"
         },
         {
-          "menge": 15.0,
+          "menge": 15,
           "einheit": "cl",
           "zutat": "Kokoswasser"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "cl",
           "zutat": "Limettensaft"
         }

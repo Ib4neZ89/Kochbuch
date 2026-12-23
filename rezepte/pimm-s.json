@@ -41,19 +41,19 @@
           "hinweis": "oder Ginger Ale"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Orange",
           "hinweis": "unbehandelte, gewaschene"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Zitrone",
           "hinweis": "unbehandelte, gewaschene"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Apfel",
           "hinweis": "gewaschener"

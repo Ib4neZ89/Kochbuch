@@ -28,23 +28,23 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "Würfel",
           "zutat": "Eis"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Läuterzucker",
           "hinweis": "Zuckersirup"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Gin"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Zitronensaft"
         },

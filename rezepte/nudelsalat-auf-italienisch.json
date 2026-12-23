@@ -30,8 +30,8 @@
   "naehrwerte": {
     "kcal": 789,
     "eiweiss": 33.7,
-    "fett": 50.0,
-    "kohlenhydrate": 51.0,
+    "fett": 50,
+    "kohlenhydrate": 51,
     "quelle": "laut Chefkoch, pro Portion"
   },
   "zutaten": [

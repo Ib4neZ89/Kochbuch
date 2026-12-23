@@ -28,27 +28,27 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 200.0,
+          "menge": 200,
           "einheit": "ml",
           "zutat": "Cola"
         },
         {
-          "menge": 100.0,
+          "menge": 100,
           "einheit": "ml",
           "zutat": "Whisky"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Stück Orange"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "",
           "zutat": "Minzeblätter"
         },
         {
-          "menge": 100.0,
+          "menge": 100,
           "einheit": "ml",
           "zutat": "Crushed Ice"
         }

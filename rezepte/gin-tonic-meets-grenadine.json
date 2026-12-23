@@ -29,13 +29,13 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Flasche",
           "zutat": "Tonic Water",
           "hinweis": "0,75 (Schweppes)"
         },
         {
-          "menge": 20.0,
+          "menge": 20,
           "einheit": "",
           "zutat": "Eiswürfel"
         },
@@ -46,7 +46,7 @@
           "hinweis": "hochwertiger (0,75 l Flasche)"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Fläschchen",
           "zutat": "Grenadine"
         }
@@ -60,7 +60,7 @@
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Gin Tonic meets Grenadine“ von Eisenhannes, chefkoch.de/rezepte/3144261468166977. Schritte in eigenen Worten.",
   "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 4,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3144261468166977/Gin-Tonic-meets-Grenadine.html",

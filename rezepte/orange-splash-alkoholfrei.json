@@ -28,23 +28,23 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "cl",
           "zutat": "Orangensaft"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Ananassaft"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Zitronensaft",
           "hinweis": "frisch gepresst"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Ginger Ale"
         },
@@ -55,12 +55,12 @@
           "hinweis": "nach Belieben; eiskalt, zum Auffüllen"
         },
         {
-          "menge": 7.0,
+          "menge": 7,
           "einheit": "",
           "zutat": "Eiswürfel"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Zitrone",
           "hinweis": "Scheibe"

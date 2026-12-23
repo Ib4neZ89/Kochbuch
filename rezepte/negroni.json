@@ -29,23 +29,23 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Gin"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Campari"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Wermut",
           "hinweis": "roter (Martini Rosso)"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Orange"
         },
@@ -64,7 +64,7 @@
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Negroni“ von Cocktailqueen, chefkoch.de/rezepte/2597481408003993. Schritte in eigenen Worten.",
   "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 2,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2597481408003993/Negroni.html",

@@ -30,19 +30,19 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Flasche",
           "zutat": "Rum",
           "hinweis": "weißer"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Flasche",
           "zutat": "Kokoslikör",
           "hinweis": "z. B. Batida de Coco"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Flasche",
           "zutat": "Sekt"
         },
@@ -52,7 +52,7 @@
           "zutat": "Orangensaft"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Dose",
           "zutat": "Ananas",
           "hinweis": "in Stücken"

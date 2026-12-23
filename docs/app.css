@@ -211,3 +211,23 @@ h1 .favbadge{font-size:13px}
 :root[data-theme=nacht] .kachel[aria-pressed=true],:root[data-theme=nacht] .kachel[aria-pressed=true] small{color:#1c1815}
 @media (prefers-color-scheme:dark){:root:not([data-theme]) .kachel[aria-pressed=true],:root:not([data-theme]) .kachel[aria-pressed=true] small,:root[data-theme=auto] .kachel[aria-pressed=true],:root[data-theme=auto] .kachel[aria-pressed=true] small{color:#1c1815}}
 :root[data-theme=nacht] .favbadge.f1{color:#1c1815}
+
+/* Favoriten bearbeiten */
+#favEdit{margin-top:8px}
+#favEditor{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+.favhilfe{font-size:13px;color:var(--mut,inherit);opacity:.85;margin:0 0 8px}
+.favliste{list-style:none;margin:0 0 10px;padding:0}
+.favliste li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:6px 0;border-bottom:1px solid var(--line)}
+.favliste li .t{flex:1 1 160px;min-width:0}
+.favliste li .k{display:flex;gap:4px;flex-wrap:wrap}
+.favliste .favbadge{margin-left:0}
+#favEditor h4{margin:10px 0 4px;font-size:14px}
+.favschluessel{display:flex;flex-direction:column;gap:4px;margin:8px 0}
+.favschluessel input{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card,#fff);color:inherit}
+.favschluessel small{font-size:12px;opacity:.85}
+.favknoepfe{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.favstatus{font-size:13px;margin:6px 0 0}
+#favEditor ol.favliste{counter-reset:none;padding-left:0}
+#favEditor ol.favliste li{padding-left:0;margin-bottom:0;min-height:0}
+#favEditor ol.favliste li::before{content:none;display:none}
+#favEditor .btn:disabled{opacity:.35;cursor:default}

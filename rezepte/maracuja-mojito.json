@@ -29,7 +29,7 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "Blätter",
           "zutat": "Minze"
         },
@@ -46,19 +46,19 @@
           "hinweis": "2 kleine Stücke davon"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "TL",
           "zutat": "Rohrzucker",
           "hinweis": "braun; gehäuft"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Rum",
           "hinweis": "weiß"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Maracuja",
           "hinweis": "reif"

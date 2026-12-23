@@ -30,12 +30,12 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 16.0,
+          "menge": 16,
           "einheit": "cl",
           "zutat": "Wodka"
         },
         {
-          "menge": 800.0,
+          "menge": 800,
           "einheit": "ml",
           "zutat": "Ginger Ale"
         },
@@ -45,13 +45,13 @@
           "zutat": "Salatgurke"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Stängel",
           "zutat": "Minze",
           "hinweis": "oder Zitronenmelisse"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Limette",
           "hinweis": "in Scheiben"

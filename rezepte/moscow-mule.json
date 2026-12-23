@@ -29,29 +29,29 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Wodka"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Limettensaft",
           "hinweis": "frisch gepresst"
         },
         {
-          "menge": 200.0,
+          "menge": 200,
           "einheit": "ml",
           "zutat": "Ginger Beer",
           "hinweis": "oder Ginger Ale"
         },
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "Scheibe",
           "zutat": "Gurke"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Zweig",
           "zutat": "Minze",
           "hinweis": "zum Garnieren"

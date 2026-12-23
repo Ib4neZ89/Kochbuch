@@ -35,24 +35,24 @@
           "hinweis": "mehrere Stängel"
         },
         {
-          "menge": 5.0,
+          "menge": 5,
           "einheit": "cl",
           "zutat": "Rum",
           "hinweis": "Havana Club, 3 jährig"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Limettensaft"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "TL",
           "zutat": "Rohrzucker",
           "hinweis": "braun; gehäuft"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "TL",
           "zutat": "Zuckersirup"
         },

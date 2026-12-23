@@ -28,12 +28,12 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "reife Mango"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Limette"
         },
@@ -43,7 +43,7 @@
           "zutat": "frische Minze"
         },
         {
-          "menge": 500.0,
+          "menge": 500,
           "einheit": "ml",
           "zutat": "Mineralwasser"
         },

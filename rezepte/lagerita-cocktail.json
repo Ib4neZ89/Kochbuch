@@ -31,7 +31,7 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "cl",
           "zutat": "Tequila",
           "hinweis": "weiß"
@@ -42,7 +42,7 @@
           "zutat": "Cointreau"
         },
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "cl",
           "zutat": "Limettensaft",
           "hinweis": "frisch gepresst"

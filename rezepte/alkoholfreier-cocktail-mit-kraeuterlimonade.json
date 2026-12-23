@@ -28,24 +28,24 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "",
           "zutat": "Limette",
           "hinweis": "den Saft davon"
         },
         {
-          "menge": 60.0,
+          "menge": 60,
           "einheit": "g",
           "zutat": "Rohrzucker"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Handvoll",
           "zutat": "Minze",
           "hinweis": "Blätter, frische"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Liter",
           "zutat": "Limonade",
           "hinweis": "Kräuterlimonade, z . B. Almdudler"

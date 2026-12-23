@@ -29,24 +29,24 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 300.0,
+          "menge": 300,
           "einheit": "ml",
           "zutat": "Tequila",
           "hinweis": "silber"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "",
           "zutat": "Orangen",
           "hinweis": "mittelgroß; filetiert, Saft aufgefangen"
         },
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "Spritzer",
           "zutat": "Grenadine"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "Liter",
           "zutat": "Orangensaft",
           "hinweis": "Direktsaft"
@@ -57,7 +57,7 @@
           "zutat": "Ananassaft"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Flasche",
           "zutat": "Sekt",
           "hinweis": "trockener"

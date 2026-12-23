@@ -27,18 +27,18 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Limette"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "EL",
           "zutat": "Rohrzucker",
           "hinweis": "brauner"
         },
         {
-          "menge": 5.0,
+          "menge": 5,
           "einheit": "cl",
           "zutat": "Ginger Ale"
         },

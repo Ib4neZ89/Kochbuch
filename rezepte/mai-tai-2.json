@@ -28,35 +28,35 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "cl",
           "zutat": "Rum",
           "hinweis": "Havana Club, 3 oder 7 Jahre"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Limette"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "cl",
           "zutat": "Limettensaft"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "cl",
           "zutat": "Sirup",
           "hinweis": "Zuckersirup"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "cl",
           "zutat": "Sirup",
           "hinweis": "Mandelsirup"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Cointreau"
         },

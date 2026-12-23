@@ -29,17 +29,17 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 24.0,
+          "menge": 24,
           "einheit": "cl",
           "zutat": "Cachaça"
         },
         {
-          "menge": 8.0,
+          "menge": 8,
           "einheit": "TL",
           "zutat": "brauner Zucker"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "",
           "zutat": "Limette"
         },

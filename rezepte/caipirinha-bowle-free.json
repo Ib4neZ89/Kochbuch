@@ -29,24 +29,24 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 10.0,
+          "menge": 10,
           "einheit": "",
           "zutat": "Limette",
           "hinweis": "unbehandelt, heiß gewaschen"
         },
         {
-          "menge": 80.0,
+          "menge": 80,
           "einheit": "g",
           "zutat": "Rohrzucker",
           "hinweis": "brauner"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Flasche",
           "zutat": "Ginger Ale"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Flasche",
           "zutat": "Mineralwasser"
         },

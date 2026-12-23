@@ -28,19 +28,19 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "",
           "zutat": "Limette",
           "hinweis": "geachtelt"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Sirup",
           "hinweis": "Limettensirup"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "cl",
           "zutat": "Cachaça"
         },
@@ -51,7 +51,7 @@
           "hinweis": "gecrusht"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "TL",
           "zutat": "brauner Zucker",
           "hinweis": "gehäuft"

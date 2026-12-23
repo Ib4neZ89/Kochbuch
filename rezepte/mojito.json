@@ -36,28 +36,28 @@
           "hinweis": "in 4 Stücke geschnitten"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Zweig",
           "zutat": "Pfefferminze"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "EL",
           "zutat": "Rohrzucker",
           "hinweis": "heller"
         },
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "cl",
           "zutat": "weißer Rum"
         },
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "",
           "zutat": "Eiswürfel"
         },
         {
-          "menge": 300.0,
+          "menge": 300,
           "einheit": "ml",
           "zutat": "Mineralwasser mit Kohlensäure"
         }

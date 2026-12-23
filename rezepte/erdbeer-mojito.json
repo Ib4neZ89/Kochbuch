@@ -29,12 +29,12 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "Handvoll",
           "zutat": "Erdbeeren"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "Blätter",
           "zutat": "Minze"
         },
@@ -44,19 +44,19 @@
           "zutat": "Limettensaft"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "TL",
           "zutat": "Zucker",
           "hinweis": "weißer"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "TL",
           "zutat": "Zucker",
           "hinweis": "braun"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "cl",
           "zutat": "Rum",
           "hinweis": "weißer (Bacardi)"
@@ -68,7 +68,7 @@
           "hinweis": "Crushed Ice"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Stängel",
           "zutat": "Minze"
         },
@@ -91,7 +91,7 @@
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Erdbeer-Mojito“, chefkoch.de/rezepte/2571551402648710. Schritte in eigenen Worten.",
   "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 10,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2571551402648710/Erdbeer-Mojito.html",

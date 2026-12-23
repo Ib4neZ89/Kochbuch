@@ -30,27 +30,27 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 400.0,
+          "menge": 400,
           "einheit": "g",
           "zutat": "Erdbeeren"
         },
         {
-          "menge": 100.0,
+          "menge": 100,
           "einheit": "ml",
           "zutat": "Tequila"
         },
         {
-          "menge": 60.0,
+          "menge": 60,
           "einheit": "ml",
           "zutat": "Orangenlikör"
         },
         {
-          "menge": 100.0,
+          "menge": 100,
           "einheit": "ml",
           "zutat": "Zitronensaft"
         },
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "",
           "zutat": "Eis",
           "hinweis": "Würfel"
@@ -68,7 +68,7 @@
           "hinweis": "etwas"
         },
         {
-          "menge": 4.0,
+          "menge": 4,
           "einheit": "",
           "zutat": "Erdbeeren",
           "hinweis": "oder"
@@ -88,7 +88,7 @@
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Strawberry - Margarita“ von Partymaus84, chefkoch.de/rezepte/1570731264589246. Schritte in eigenen Worten.",
   "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 4,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1570731264589246/Strawberry-Margarita.html",

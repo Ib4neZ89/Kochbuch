@@ -28,17 +28,17 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 120.0,
+          "menge": 120,
           "einheit": "ml",
           "zutat": "Cranberrysaft"
         },
         {
-          "menge": 30.0,
+          "menge": 30,
           "einheit": "ml",
           "zutat": "Limettensaft"
         },
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "TL",
           "zutat": "Agavendicksaft"
         },
@@ -53,7 +53,7 @@
           "zutat": "Eiswürfel"
         },
         {
-          "menge": 200.0,
+          "menge": 200,
           "einheit": "ml",
           "zutat": "alkoholfreier Bitter-Aperitiv",
           "hinweis": "z.B. Sanbitter"

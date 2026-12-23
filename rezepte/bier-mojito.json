@@ -31,25 +31,25 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Rum",
           "hinweis": "weiß"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Limettensaft",
           "hinweis": "oder Zitronensaft"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Likör",
           "hinweis": "Pfefferminz"
         },
         {
-          "menge": 2.0,
+          "menge": 2,
           "einheit": "cl",
           "zutat": "Sirup",
           "hinweis": "Holunderblüten"
@@ -66,7 +66,7 @@
           "zutat": "Minze"
         },
         {
-          "menge": 3.0,
+          "menge": 3,
           "einheit": "",
           "zutat": "Eiswürfel"
         }
@@ -83,7 +83,7 @@
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Bier-Mojito“ von Snuffocation, chefkoch.de/rezepte/2118491341297754. Schritte in eigenen Worten.",
   "chefkoch": {
-    "bewertung": 4.0,
+    "bewertung": 4,
     "stimmen": 2,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2118491341297754/Bier-Mojito.html",

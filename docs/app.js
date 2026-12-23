@@ -129,8 +129,96 @@ const favText = p => FAV_TEXT[p] || `Platz ${p}`;
 const favBadge = x => x.favorit && x.gerichtN > 1 ? ` <span class="favbadge f${x.favorit}">${favText(x.favorit)}</span>` : '';
 function gerichtListe(r) {
   if (!r.gericht || !(r.gerichtN > 1)) return '';
-  const l = daten.eintraege.filter(x => x.gericht === r.gericht && x.kapitel === r.kapitel).sort((a, b) => (a.favorit || 9) - (b.favorit || 9) || a.titel.localeCompare(b.titel, 'de'));
-  return `<section class="gerichte"><h3>Rezepte für „${esc(r.gericht)}“ (${l.length})</h3><ul>${l.map(x => `<li>${x.id === r.id ? `<b>${esc(x.titel)}</b> (dieses)` : `<a href="#${esc(x.id)}">${esc(x.titel)}</a>`}${x.favorit ? ` <span class="favbadge f${x.favorit}">${favText(x.favorit)}</span>` : ''}</li>`).join('')}</ul></section>`;
+  const l = daten.eintraege.filter(x => x.gericht === r.gericht && x.kapitel === r.kapitel).sort((a, b) => (a.favorit || 99) - (b.favorit || 99) || a.titel.localeCompare(b.titel, 'de'));
+  return `<section class="gerichte"><h3>Rezepte für „${esc(r.gericht)}“ (${l.length})</h3><ul>${l.map(x => `<li>${x.id === r.id ? `<b>${esc(x.titel)}</b> (dieses)` : `<a href="#${esc(x.id)}">${esc(x.titel)}</a>`}${x.favorit ? ` <span class="favbadge f${x.favorit}">${favText(x.favorit)}</span>` : ''}</li>`).join('')}</ul>
+  <button class="btn klein" id="favEdit">✎ Favoriten bearbeiten</button><div id="favEditor" hidden></div></section>`;
+}
+// ---------- Favoriten in der App bearbeiten, gespeichert direkt im Repo (Entscheidung Benutzer, 23.12.2026) ----------
+// Schreibt rezepte/<id>.json (Quelle) sowie docs/kochbuch.json und docs/rubriken.json (ausgelieferte Daten) in einem Commit.
+// Zugang: GitHub-Zugangsschlüssel (fine-grained, nur dieses Repo, Contents: Read and write), nur im Browser dieses Geräts gespeichert.
+const GH_REPO = 'Ib4neZ89/Kochbuch', GH_ZWEIG = 'main';
+async function gh(tok, pfad, opt = {}) {
+  const r = await fetch(`https://api.github.com/repos/${GH_REPO}${pfad}`, { ...opt, cache: 'no-store', headers: { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(opt.body ? { 'Content-Type': 'application/json' } : {}) } });
+  if (!r.ok) { const t = await r.text().catch(() => ''); const e = new Error(`GitHub ${r.status}${t ? ': ' + t.slice(0, 160) : ''}`); e.status = r.status; throw e; }
+  return r.json();
+}
+const b64Text = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, '')), c => c.charCodeAt(0)));
+async function favSpeichern(tok, aend, gericht) {
+  for (let versuch = 0; versuch < 3; versuch++) {
+    const ref = await gh(tok, `/git/ref/heads/${GH_ZWEIG}`), basis = ref.object.sha;
+    const com = await gh(tok, `/git/commits/${basis}`);
+    const baum = await gh(tok, `/git/trees/${com.tree.sha}?recursive=1`);
+    const lies = async pfad => { const t = baum.tree.find(x => x.path === pfad); if (!t) throw new Error(pfad + ' fehlt im Repo'); return JSON.parse(b64Text((await gh(tok, `/git/blobs/${t.sha}`)).content)); };
+    const dateien = [];
+    for (const [id, pl] of Object.entries(aend)) {
+      const pfad = `rezepte/${id}.json`, r = await lies(pfad);
+      if (pl) r.favorit = pl; else delete r.favorit;
+      dateien.push({ path: pfad, mode: '100644', type: 'blob', content: JSON.stringify(r, null, 2) + '\n' });
+    }
+    const kb = await lies('docs/kochbuch.json');
+    for (const x of kb.eintraege) if (x.id in aend) { if (aend[x.id]) x.favorit = aend[x.id]; else delete x.favorit; }
+    dateien.push({ path: 'docs/kochbuch.json', mode: '100644', type: 'blob', content: JSON.stringify(kb, null, 1) });
+    const rb = await lies('docs/rubriken.json');
+    for (const x of rb.zuordnung || []) if (x.id in aend) x.favorit = aend[x.id] || null;
+    dateien.push({ path: 'docs/rubriken.json', mode: '100644', type: 'blob', content: JSON.stringify(rb, null, 1) });
+    const neuBaum = await gh(tok, '/git/trees', { method: 'POST', body: JSON.stringify({ base_tree: com.tree.sha, tree: dateien }) });
+    const text = `Favoriten „${gericht}“ in der App geändert\n\n` + Object.entries(aend).map(([id, p]) => `${id}: ${p ? 'Platz ' + p : 'kein Favorit'}`).join('\n');
+    const neuCom = await gh(tok, '/git/commits', { method: 'POST', body: JSON.stringify({ message: text, tree: neuBaum.sha, parents: [basis] }) });
+    try { await gh(tok, `/git/refs/heads/${GH_ZWEIG}`, { method: 'PATCH', body: JSON.stringify({ sha: neuCom.sha, force: false }) }); return; }
+    catch (e) { if (e.status !== 422 || versuch === 2) throw e; }  // in der Zwischenzeit geändert: neu aufsetzen
+  }
+}
+const favAnwenden = aend => { for (const x of daten.eintraege) if (x.id in aend) { if (aend[x.id]) x.favorit = aend[x.id]; else delete x.favorit; } };
+// Bis GitHub Pages die neue Fassung ausliefert (etwa 1–2 Minuten), gelten die gespeicherten Änderungen aus dem Gerät
+function favOffenAnwenden() {
+  const offen = lsGet('favOffen', {}), rest = {};
+  for (const [id, p] of Object.entries(offen)) { const x = daten.eintraege.find(e => e.id === id); if (x && (x.favorit || null) !== p) rest[id] = p; }
+  favAnwenden(rest); lsSet('favOffen', rest);
+}
+function favEditorBinden(r, neu) {
+  const knopf = document.getElementById('favEdit'); if (!knopf) return;
+  knopf.onclick = () => {
+    const box = document.getElementById('favEditor'); box.hidden = false; knopf.hidden = true;
+    const l = daten.eintraege.filter(x => x.gericht === r.gericht && x.kapitel === r.kapitel);
+    const titel = Object.fromEntries(l.map(x => [x.id, x.titel + (x.id === r.id ? ' (dieses)' : '')]));
+    const rang = l.filter(x => x.favorit).sort((a, b) => a.favorit - b.favorit).map(x => x.id);
+    const andere = () => l.filter(x => !rang.includes(x.id)).sort((a, b) => a.titel.localeCompare(b.titel, 'de')).map(x => x.id);
+    const mal = (meldung = '') => {
+      const tok = lsGet('ghToken', '');
+      box.innerHTML = `<p class="favhilfe">Die Reihenfolge ist die Platzierung. ▲▼ verschiebt, „Entfernen“ nimmt den Platz weg, „Als Platz …“ macht ein Rezept zum Favoriten.</p>
+      ${rang.length ? `<ol class="favliste">${rang.map((id, i) => `<li><span class="favbadge f${i + 1}">${esc(favText(i + 1))}</span><span class="t">${esc(titel[id])}</span><span class="k"><button class="btn klein" data-a="hoch" data-id="${esc(id)}" ${i ? '' : 'disabled'} aria-label="nach oben">▲</button><button class="btn klein" data-a="runter" data-id="${esc(id)}" ${i < rang.length - 1 ? '' : 'disabled'} aria-label="nach unten">▼</button><button class="btn klein" data-a="weg" data-id="${esc(id)}">Entfernen</button></span></li>`).join('')}</ol>` : '<p class="favhilfe">Noch kein Favorit.</p>'}
+      ${andere().length ? `<h4>Ohne Platz</h4><ul class="favliste">${andere().map(id => `<li><span class="t">${esc(titel[id])}</span><span class="k"><button class="btn klein" data-a="dazu" data-id="${esc(id)}">Als Platz ${rang.length + 1}</button></span></li>`).join('')}</ul>` : ''}
+      ${tok ? '' : `<div class="favschluessel"><label for="ghTok">GitHub-Zugangsschlüssel</label><input id="ghTok" type="password" autocomplete="off" placeholder="github_pat_…"><small>Einmal je Gerät nötig, damit die App im Repo speichern darf. Anlegen auf <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com › Fine-grained tokens</a>: nur Repository „Kochbuch“, Berechtigung „Contents: Read and write“. Der Schlüssel bleibt nur in diesem Browser.</small></div>`}
+      <div class="favknoepfe"><button class="btn haupt" id="favSpeichern">Speichern</button><button class="btn" id="favAbbruch">Abbrechen</button>${tok ? '<button class="linkbtn" id="favTokWeg">Schlüssel auf diesem Gerät löschen</button>' : ''}</div><p class="favstatus" id="favStatus" role="status">${esc(meldung)}</p>`;
+      box.querySelectorAll('[data-a]').forEach(k => k.onclick = () => {
+        const id = k.dataset.id, i = rang.indexOf(id), a = k.dataset.a;
+        if (a === 'hoch') [rang[i - 1], rang[i]] = [rang[i], rang[i - 1]];
+        if (a === 'runter') [rang[i + 1], rang[i]] = [rang[i], rang[i + 1]];
+        if (a === 'weg') rang.splice(i, 1);
+        if (a === 'dazu') rang.push(id);
+        mal();
+      });
+      document.getElementById('favAbbruch').onclick = () => neu();
+      const weg = document.getElementById('favTokWeg'); if (weg) weg.onclick = () => { lsSet('ghToken', ''); mal('Schlüssel gelöscht.'); };
+      document.getElementById('favSpeichern').onclick = async () => {
+        const aend = {};
+        for (const x of l) { const p = rang.indexOf(x.id) + 1 || null; if ((x.favorit || null) !== p) aend[x.id] = p; }
+        if (!Object.keys(aend).length) return neu();
+        const feld = document.getElementById('ghTok'); if (feld && feld.value.trim()) lsSet('ghToken', feld.value.trim());
+        const tok2 = lsGet('ghToken', ''); if (!tok2) return mal('Bitte zuerst den GitHub-Zugangsschlüssel eintragen.');
+        const st = document.getElementById('favStatus'); st.textContent = 'Speichere im Repo …'; box.querySelectorAll('button,input').forEach(k => k.disabled = true);
+        try {
+          await favSpeichern(tok2, aend, r.gericht);
+          favAnwenden(aend); lsSet('favOffen', { ...lsGet('favOffen', {}), ...aend });
+          neu(); const s2 = document.querySelector('.gerichte'); if (s2) s2.insertAdjacentHTML('beforeend', '<p class="favstatus">✓ Im Repo gespeichert. Auf anderen Geräten erscheint die Änderung nach ein bis zwei Minuten.</p>');
+        } catch (e) {
+          if (e.status === 401 || e.status === 403 || e.status === 404) { lsSet('ghToken', ''); mal('Der Schlüssel wurde abgelehnt (keine Berechtigung oder abgelaufen). Bitte einen neuen eintragen.'); }
+          else mal('Speichern fehlgeschlagen: ' + e.message);
+        }
+      };
+    };
+    mal();
+  };
 }
 // Gewählter Pfad in der Gruppenleiste (Kapitel › Gruppe › Untergruppe); wirkt als Filter (Anweisung Benutzer, 22.12.2026)
 let gpfad = [];
@@ -283,6 +371,7 @@ function rezept(r) {
     document.getElementById('minus').onclick = () => { if (port > 1) { port--; lsSet('port-' + r.id, port); zeichne(); } };
     document.getElementById('plus').onclick = () => { port++; lsSet('port-' + r.id, port); zeichne(); };
     document.getElementById('kochen').onclick = () => kochmodus(r, f);
+    favEditorBinden(r, zeichne);
     const hero = app.querySelector('.hero');
     fotoUrl(r.id).then(u => {
       if (u) { hero.style.backgroundImage = `url("${u}")`; hero.classList.add('hat'); hero.querySelector('span').textContent = 'Eigenes Foto ändern'; document.getElementById('fotoWeg').hidden = false; document.getElementById('nachweis').innerHTML = '<p class="bildnachweis">Eigenes Foto, nur auf diesem Gerät gespeichert</p>'; }
@@ -388,7 +477,7 @@ if (themeWahl) { themeWahl.innerHTML = Object.entries(THEMES).map(([k, v]) => `<
 themeSetzen(lsGet('theme', 'auto'));
 
 window.addEventListener('hashchange', route);
-fetch('kochbuch.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { daten = d; zaehleEinkauf(); route(); })
+fetch('kochbuch.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { daten = d; favOffenAnwenden(); zaehleEinkauf(); route(); })
   .catch(() => { app.innerHTML = '<p class="leer">Das Kochbuch konnte nicht geladen werden. Seite neu laden.</p>'; });
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 }

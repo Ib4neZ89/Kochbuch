@@ -28,18 +28,18 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 45.0,
+          "menge": 45,
           "einheit": "ml",
           "zutat": "Tequila",
           "hinweis": "weißer"
         },
         {
-          "menge": 15.0,
+          "menge": 15,
           "einheit": "ml",
           "zutat": "Triple Sec"
         },
         {
-          "menge": 125.0,
+          "menge": 125,
           "einheit": "ml",
           "zutat": "Mangosaft"
         },
@@ -71,7 +71,7 @@
   ],
   "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mango-Margarita on the Rocks“ von Watzfrau, chefkoch.de/rezepte/3669851552702121. Schritte in eigenen Worten.",
   "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 5,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3669851552702121/Mango-Margarita-on-the-Rocks.html",

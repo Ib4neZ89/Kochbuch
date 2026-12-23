@@ -610,7 +610,7 @@
    "allergene": [],
    "naehrwerte": {
     "kcal": 134,
-    "eiweiss": 1.0,
+    "eiweiss": 1,
     "fett": 0.3,
     "kohlenhydrate": 29.3,
     "quelle": "laut Chefkoch, pro Glas"
@@ -710,24 +710,24 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "",
        "zutat": "Limette",
        "hinweis": "den Saft davon"
       },
       {
-       "menge": 60.0,
+       "menge": 60,
        "einheit": "g",
        "zutat": "Rohrzucker"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Handvoll",
        "zutat": "Minze",
        "hinweis": "Blätter, frische"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Liter",
        "zutat": "Limonade",
        "hinweis": "Kräuterlimonade, z . B. Almdudler"
@@ -795,19 +795,19 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "EL",
        "zutat": "Ingwer",
        "hinweis": "frischer, ca. 3-4 cm großes Stück"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Zitrone",
        "hinweis": "oder Limette oder eine halbe Orange"
       },
       {
-       "menge": 220.0,
+       "menge": 220,
        "einheit": "g",
        "zutat": "Rohrzucker",
        "hinweis": "oder Zucker"
@@ -1665,7 +1665,7 @@
    "naehrwerte": {
     "kcal": 501,
     "eiweiss": 10.3,
-    "fett": 33.0,
+    "fett": 33,
     "kohlenhydrate": 40.8,
     "quelle": "laut Chefkoch, pro Portion"
    },
@@ -2599,7 +2599,7 @@
        "zutat": "Wodka"
       },
       {
-       "menge": 9.0,
+       "menge": 9,
        "einheit": "cl",
        "zutat": "Cranberrysaft"
       },
@@ -2852,7 +2852,7 @@
     "kcal": 1110,
     "eiweiss": 16.8,
     "fett": 66.1,
-    "kohlenhydrate": 103.0,
+    "kohlenhydrate": 103,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "zutaten": [
@@ -3511,25 +3511,25 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Rum",
        "hinweis": "weiß"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Limettensaft",
        "hinweis": "oder Zitronensaft"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Likör",
        "hinweis": "Pfefferminz"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Sirup",
        "hinweis": "Holunderblüten"
@@ -3546,7 +3546,7 @@
        "zutat": "Minze"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "",
        "zutat": "Eiswürfel"
       }
@@ -3563,7 +3563,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Bier-Mojito“ von Snuffocation, chefkoch.de/rezepte/2118491341297754. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 4.0,
+    "bewertung": 4,
     "stimmen": 2,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2118491341297754/Bier-Mojito.html",
@@ -3740,28 +3740,28 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "cl",
        "zutat": "Wodka"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Zitronensaft",
        "hinweis": "frisch gepresst"
       },
       {
-       "menge": 12.0,
+       "menge": 12,
        "einheit": "cl",
        "zutat": "Tomatensaft"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "Spritzer",
        "zutat": "Tabasco"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "Spritzer",
        "zutat": "Worcestershire-Sauce"
       },
@@ -3836,12 +3836,12 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Wodka"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Tomatensaft"
       },
@@ -3852,32 +3852,32 @@
        "hinweis": "durchgeseiht"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Scheibe",
        "zutat": "Zitrone"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Prise",
        "zutat": "Salz"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Prise",
        "zutat": "Pfeffer"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Spritzer",
        "zutat": "Tabasco"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Spritzer",
        "zutat": "Worcestersauce"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Würfel",
        "zutat": "Eis"
       }
@@ -4068,12 +4068,12 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "cl",
        "zutat": "Bourbon"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "cl",
        "zutat": "Zitronensaft",
        "hinweis": "frisch gepresst"
@@ -4084,7 +4084,7 @@
        "zutat": "Rohrzuckersirup"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "",
        "zutat": "Erdbeeren",
        "hinweis": "groß"
@@ -4814,19 +4814,19 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Limette",
        "hinweis": "geachtelt"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Sirup",
        "hinweis": "Limettensirup"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Cachaça"
       },
@@ -4837,7 +4837,7 @@
        "hinweis": "gecrusht"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "TL",
        "zutat": "brauner Zucker",
        "hinweis": "gehäuft"
@@ -4902,17 +4902,17 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 24.0,
+       "menge": 24,
        "einheit": "cl",
        "zutat": "Cachaça"
       },
       {
-       "menge": 8.0,
+       "menge": 8,
        "einheit": "TL",
        "zutat": "brauner Zucker"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "",
        "zutat": "Limette"
       },
@@ -4982,17 +4982,17 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "",
        "zutat": "Limette"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "TL",
        "zutat": "brauner Zucker"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Bund",
        "zutat": "Minze",
        "hinweis": "frische"
@@ -5004,7 +5004,7 @@
        "hinweis": "nach Belieben"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "",
        "zutat": "Eiswürfel"
       }
@@ -5021,7 +5021,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Caipirinha alkoholfrei“ von LaraWagener, chefkoch.de/rezepte/3715621562341433. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 4,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3715621562341433/Caipirinha-alkoholfrei.html",
@@ -5073,13 +5073,13 @@
        "zutat": "Limette"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "",
        "zutat": "Eis",
        "hinweis": "Würfel"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "EL",
        "zutat": "Zucker",
        "hinweis": "braun"
@@ -5148,24 +5148,24 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 10.0,
+       "menge": 10,
        "einheit": "",
        "zutat": "Limette",
        "hinweis": "unbehandelt, heiß gewaschen"
       },
       {
-       "menge": 80.0,
+       "menge": 80,
        "einheit": "g",
        "zutat": "Rohrzucker",
        "hinweis": "brauner"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Flasche",
        "zutat": "Ginger Ale"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Flasche",
        "zutat": "Mineralwasser"
       },
@@ -5333,18 +5333,18 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Limette"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "EL",
        "zutat": "Rohrzucker",
        "hinweis": "brauner"
       },
       {
-       "menge": 5.0,
+       "menge": 5,
        "einheit": "cl",
        "zutat": "Ginger Ale"
       },
@@ -6622,17 +6622,17 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 120.0,
+       "menge": 120,
        "einheit": "ml",
        "zutat": "Cranberrysaft"
       },
       {
-       "menge": 30.0,
+       "menge": 30,
        "einheit": "ml",
        "zutat": "Limettensaft"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "TL",
        "zutat": "Agavendicksaft"
       },
@@ -6647,7 +6647,7 @@
        "zutat": "Eiswürfel"
       },
       {
-       "menge": 200.0,
+       "menge": 200,
        "einheit": "ml",
        "zutat": "alkoholfreier Bitter-Aperitiv",
        "hinweis": "z.B. Sanbitter"
@@ -7344,19 +7344,19 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "cl",
        "zutat": "brauner Rum",
        "hinweis": "z. B. Goslings Black Seal Rum"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Limettensaft",
        "hinweis": "frisch gepresst"
       },
       {
-       "menge": 15.0,
+       "menge": 15,
        "einheit": "cl",
        "zutat": "Ginger Beer",
        "hinweis": "als Filler"
@@ -7413,19 +7413,19 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 10.0,
+       "menge": 10,
        "einheit": "cl",
        "zutat": "Ginger Beer",
        "hinweis": "z. B. Spicy Ginger von T. Henry"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Rum",
        "hinweis": "dunkler"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "cl",
        "zutat": "Limettensaft"
       },
@@ -7610,7 +7610,7 @@
    "naehrwerte": {
     "kcal": 274,
     "eiweiss": 12.9,
-    "fett": 12.0,
+    "fett": 12,
     "kohlenhydrate": 24.3,
     "quelle": "laut Chefkoch, pro Portion"
    },
@@ -7876,7 +7876,7 @@
    "naehrwerte": {
     "kcal": 1813,
     "eiweiss": 56.4,
-    "fett": 6.0,
+    "fett": 6,
     "kohlenhydrate": 376.6,
     "quelle": "laut Chefkoch, pro Portion"
    },
@@ -8196,7 +8196,7 @@
    ],
    "naehrwerte": {
     "kcal": 476,
-    "eiweiss": 30.0,
+    "eiweiss": 30,
     "fett": 30.1,
     "kohlenhydrate": 21.4,
     "quelle": "laut Chefkoch, pro Portion"
@@ -8332,7 +8332,7 @@
     "kcal": 1012,
     "eiweiss": 52.5,
     "fett": 50.1,
-    "kohlenhydrate": 86.0,
+    "kohlenhydrate": 86,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "zutaten": [
@@ -8707,7 +8707,7 @@
    ],
    "naehrwerte": {
     "kcal": 503,
-    "eiweiss": 43.0,
+    "eiweiss": 43,
     "fett": 19.2,
     "kohlenhydrate": 10.4,
     "quelle": "laut Chefkoch, pro Portion"
@@ -8857,22 +8857,22 @@
        "hinweis": "einige"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "cl",
        "zutat": "Zitronensaft"
       },
       {
-       "menge": 7.0,
+       "menge": 7,
        "einheit": "cl",
        "zutat": "Orangensaft"
       },
       {
-       "menge": 7.0,
+       "menge": 7,
        "einheit": "cl",
        "zutat": "Mangosaft"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Blutorangensirup"
       }
@@ -8886,7 +8886,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Driver Sunrise“ von NatuerlichLecker, chefkoch.de/rezepte/3162401470724215. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 3,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3162401470724215/Driver-Sunrise.html",
@@ -10697,33 +10697,33 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Cointreau"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Zitronensaft"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Tequila",
        "hinweis": "weiß"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Erdbeersirup"
       },
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "",
        "zutat": "Erdbeeren"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Zitrone",
        "hinweis": "geviertelt"
@@ -10799,12 +10799,12 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "Handvoll",
        "zutat": "Erdbeeren"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "Blätter",
        "zutat": "Minze"
       },
@@ -10814,19 +10814,19 @@
        "zutat": "Limettensaft"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "TL",
        "zutat": "Zucker",
        "hinweis": "weißer"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "TL",
        "zutat": "Zucker",
        "hinweis": "braun"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "cl",
        "zutat": "Rum",
        "hinweis": "weißer (Bacardi)"
@@ -10838,7 +10838,7 @@
        "hinweis": "Crushed Ice"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Stängel",
        "zutat": "Minze"
       },
@@ -10861,7 +10861,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Erdbeer-Mojito“, chefkoch.de/rezepte/2571551402648710. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 10,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2571551402648710/Erdbeer-Mojito.html",
@@ -11108,7 +11108,7 @@
    "naehrwerte": {
     "kcal": 4760,
     "eiweiss": 16.3,
-    "fett": 9.0,
+    "fett": 9,
     "kohlenhydrate": 705.1,
     "quelle": "laut Chefkoch, für den ganzen Ansatz"
    },
@@ -13719,7 +13719,7 @@
    "schwierigkeit": "simpel",
    "naehrwerte": {
     "kcal": 777,
-    "eiweiss": 43.0,
+    "eiweiss": 43,
     "fett": 25.6,
     "kohlenhydrate": 92.6,
     "quelle": "laut Chefkoch, pro Portion"
@@ -13965,7 +13965,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Asiatisch – Wok und Pfanne – Vietnamesisches Gemüse): „Gebratenes Gemüse auf vietnamesische Art“ von jimbou, chefkoch.de/rezepte/4014671616880995. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 2,
     "stand": "23.12.2026",
     "url": "https://www.chefkoch.de/rezepte/4014671616880995/Gebratenes-Gemuese-auf-vietnamesische-Art.html",
@@ -15310,7 +15310,7 @@
     "kcal": 453,
     "eiweiss": 34.7,
     "fett": 19.5,
-    "kohlenhydrate": 27.0,
+    "kohlenhydrate": 27,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "zutaten": [
@@ -15448,23 +15448,23 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "Würfel",
        "zutat": "Eis"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Läuterzucker",
        "hinweis": "Zuckersirup"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Gin"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Zitronensaft"
       },
@@ -15531,18 +15531,18 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 5.0,
+       "menge": 5,
        "einheit": "cl",
        "zutat": "Gin"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "cl",
        "zutat": "Zitronensaft",
        "hinweis": "frisch gepresst"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Zucker",
        "hinweis": "Sirup"
@@ -15612,19 +15612,19 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "cl",
        "zutat": "Gin",
        "hinweis": "oder ein Dry Gin"
       },
       {
-       "menge": 12.0,
+       "menge": 12,
        "einheit": "cl",
        "zutat": "Tonic Water",
        "hinweis": "zum Aufgießen"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Zitronenscheibe",
        "hinweis": "als Garnitur"
@@ -15682,22 +15682,22 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Gin"
       },
       {
-       "menge": 8.0,
+       "menge": 8,
        "einheit": "cl",
        "zutat": "Tonic Water"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "Scheibe",
        "zutat": "Gurke"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "",
        "zutat": "Eiswürfel"
       }
@@ -15711,7 +15711,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Gin Tonic Gurke à la Julienne“ von philoup, chefkoch.de/rezepte/2685441421178423. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 4,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2685441421178423/Gin-Tonic-Gurke-a-la-Julienne.html",
@@ -15761,13 +15761,13 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Flasche",
        "zutat": "Tonic Water",
        "hinweis": "0,75 (Schweppes)"
       },
       {
-       "menge": 20.0,
+       "menge": 20,
        "einheit": "",
        "zutat": "Eiswürfel"
       },
@@ -15778,7 +15778,7 @@
        "hinweis": "hochwertiger (0,75 l Flasche)"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Fläschchen",
        "zutat": "Grenadine"
       }
@@ -15792,7 +15792,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Gin Tonic meets Grenadine“ von Eisenhannes, chefkoch.de/rezepte/3144261468166977. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 4,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3144261468166977/Gin-Tonic-meets-Grenadine.html",
@@ -15841,23 +15841,23 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 5.0,
+       "menge": 5,
        "einheit": "cl",
        "zutat": "Gin"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Limette"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Prise",
        "zutat": "Salz",
        "hinweis": "kleine Prise"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "Würfel",
        "zutat": "Eis"
       },
@@ -17804,7 +17804,7 @@
    ],
    "naehrwerte": {
     "kcal": 413,
-    "eiweiss": 22.0,
+    "eiweiss": 22,
     "fett": 25.2,
     "kohlenhydrate": 21.5,
     "quelle": "laut Chefkoch, pro Portion"
@@ -18649,7 +18649,7 @@
    ],
    "naehrwerte": {
     "kcal": 391,
-    "eiweiss": 26.0,
+    "eiweiss": 26,
     "fett": 27.3,
     "kohlenhydrate": 10.8,
     "quelle": "laut Chefkoch, pro Portion"
@@ -19487,8 +19487,8 @@
    "naehrwerte": {
     "kcal": 712,
     "eiweiss": 27.1,
-    "fett": 17.0,
-    "kohlenhydrate": 109.0,
+    "fett": 17,
+    "kohlenhydrate": 109,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "beschreibung": "Knusprig-zarte Hähnchenstücke in Stärke- und Eihülle mit Paprika, Ananas und sämiger süßsaurer Sauce, dazu Reis.",
@@ -19624,7 +19624,7 @@
    "naehrwerte": {
     "kcal": 636,
     "eiweiss": 55.9,
-    "fett": 32.0,
+    "fett": 32,
     "kohlenhydrate": 30.1,
     "quelle": "laut Chefkoch, pro Portion"
    },
@@ -19877,7 +19877,7 @@
    "allergene": [],
    "naehrwerte": {
     "kcal": 503,
-    "eiweiss": 49.0,
+    "eiweiss": 49,
     "fett": 29.5,
     "kohlenhydrate": 10.3,
     "quelle": "laut Chefkoch, pro Portion"
@@ -20409,17 +20409,17 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Limette"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "TL",
        "zutat": "Zucker"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Handvoll",
        "zutat": "Himbeeren",
        "hinweis": "TK"
@@ -20431,7 +20431,7 @@
        "hinweis": "nach Belieben; weißer"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "Zweig",
        "zutat": "Minze"
       },
@@ -20454,7 +20454,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Himbeer-Mojito“ von Caröchen, chefkoch.de/rezepte/2588431406280788. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 4.0,
+    "bewertung": 4,
     "stimmen": 20,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2588431406280788/Himbeer-Mojito.html",
@@ -21021,13 +21021,13 @@
        "zutat": "Limette"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "Spritzer",
        "zutat": "Limettensaft",
        "hinweis": "oder Limettensirup"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Maracujasaft"
       },
@@ -21043,7 +21043,7 @@
        "zutat": "Ginger Ale"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "TL",
        "zutat": "Rohrzucker"
       }
@@ -21106,18 +21106,18 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 500.0,
+       "menge": 500,
        "einheit": "ml",
        "zutat": "Maracujasaft",
        "hinweis": "oder ähnliche Säfte"
       },
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "",
        "zutat": "Limette"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "Liter",
        "zutat": "Ginger Ale"
       },
@@ -21185,7 +21185,7 @@
    "allergene": [],
    "naehrwerte": {
     "kcal": 244,
-    "eiweiss": 1.0,
+    "eiweiss": 1,
     "fett": 11.8,
     "kohlenhydrate": 32.2,
     "quelle": "laut Chefkoch, pro Glas"
@@ -21440,7 +21440,7 @@
    "naehrwerte": {
     "kcal": 796,
     "eiweiss": 26.3,
-    "fett": 35.0,
+    "fett": 35,
     "kohlenhydrate": 92.3,
     "quelle": "laut Chefkoch, pro Portion"
    },
@@ -26314,7 +26314,7 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "cl",
        "zutat": "Tequila",
        "hinweis": "weiß"
@@ -26325,7 +26325,7 @@
        "zutat": "Cointreau"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "cl",
        "zutat": "Limettensaft",
        "hinweis": "frisch gepresst"
@@ -26860,7 +26860,7 @@
    "naehrwerte": {
     "kcal": 1039,
     "eiweiss": 50.1,
-    "fett": 57.0,
+    "fett": 57,
     "kohlenhydrate": 78.8,
     "quelle": "laut Chefkoch, pro Portion"
    },
@@ -27052,24 +27052,24 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Gin"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Apfelsaft",
        "hinweis": "naturtrüb"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Zitronensaft",
        "hinweis": "frisch gepresst"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Holunderblütensirup"
       },
@@ -27418,33 +27418,33 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Rum",
        "hinweis": "weiß"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Wodka"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Gin"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "cl",
        "zutat": "Triple Sec"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "cl",
        "zutat": "Zitronensaft"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Orangensaft"
       },
@@ -27630,40 +27630,40 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Limette"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "TL",
        "zutat": "Rohrzucker"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Wodka",
        "hinweis": "z. B Absolut"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Rum",
        "hinweis": "weißer (z. B Havana Club)"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Tequila",
        "hinweis": "z. B Sierra Tequila"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Cointreau"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Orangensaft"
       },
@@ -27689,7 +27689,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Long Island Iced Tea“ von BobderBär, chefkoch.de/rezepte/2559691400623771. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 2,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2559691400623771/Long-Island-Iced-Tea.html",
@@ -27738,35 +27738,35 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "cl",
        "zutat": "Rum",
        "hinweis": "Havana Club, 3 oder 7 Jahre"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Limette"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "cl",
        "zutat": "Limettensaft"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "cl",
        "zutat": "Sirup",
        "hinweis": "Zuckersirup"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "cl",
        "zutat": "Sirup",
        "hinweis": "Mandelsirup"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Cointreau"
       },
@@ -27836,58 +27836,58 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "brauner Rum"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "weißer Rum"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Amaretto"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Cointreau"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Mandelsirup"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Rohrzuckersirup"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Limettensirup"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Limettensaft"
       },
       {
-       "menge": 200.0,
+       "menge": 200,
        "einheit": "ml",
        "zutat": "Saft",
        "hinweis": "Hohes C \"Mildes Frühstück\""
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Grenadine"
       },
       {
-       "menge": 8.0,
+       "menge": 8,
        "einheit": "",
        "zutat": "Eiswürfel"
       }
@@ -27901,7 +27901,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mai Tai Soretha“ von Kosubek, chefkoch.de/rezepte/3878591590169701. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 8,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3878591590169701/Mai-Tai-Soretha.html",
@@ -27960,7 +27960,7 @@
        "zutat": "Eiswürfel"
       },
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "cl",
        "zutat": "Rum",
        "hinweis": "braun"
@@ -27971,22 +27971,22 @@
        "zutat": "Cointreau"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Limettensaft"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "cl",
        "zutat": "Mandelsirup"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "cl",
        "zutat": "Zuckersirup"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Zweig",
        "zutat": "Minze"
       }
@@ -28281,18 +28281,18 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 45.0,
+       "menge": 45,
        "einheit": "ml",
        "zutat": "Tequila",
        "hinweis": "weißer"
       },
       {
-       "menge": 15.0,
+       "menge": 15,
        "einheit": "ml",
        "zutat": "Triple Sec"
       },
       {
-       "menge": 125.0,
+       "menge": 125,
        "einheit": "ml",
        "zutat": "Mangosaft"
       },
@@ -28324,7 +28324,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Mango-Margarita on the Rocks“ von Watzfrau, chefkoch.de/rezepte/3669851552702121. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 5,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/3669851552702121/Mango-Margarita-on-the-Rocks.html",
@@ -28373,12 +28373,12 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "reife Mango"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Limette"
       },
@@ -28388,7 +28388,7 @@
        "zutat": "frische Minze"
       },
       {
-       "menge": 500.0,
+       "menge": 500,
        "einheit": "ml",
        "zutat": "Mineralwasser"
       },
@@ -28546,7 +28546,7 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "Blätter",
        "zutat": "Minze"
       },
@@ -28563,19 +28563,19 @@
        "hinweis": "2 kleine Stücke davon"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "TL",
        "zutat": "Rohrzucker",
        "hinweis": "braun; gehäuft"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Rum",
        "hinweis": "weiß"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Maracuja",
        "hinweis": "reif"
@@ -29810,7 +29810,7 @@
     "kcal": 376,
     "eiweiss": 9.5,
     "fett": 16.9,
-    "kohlenhydrate": 45.0,
+    "kohlenhydrate": 45,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "zutaten": [
@@ -30052,24 +30052,24 @@
        "hinweis": "mehrere Stängel"
       },
       {
-       "menge": 5.0,
+       "menge": 5,
        "einheit": "cl",
        "zutat": "Rum",
        "hinweis": "Havana Club, 3 jährig"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Limettensaft"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "TL",
        "zutat": "Rohrzucker",
        "hinweis": "braun; gehäuft"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "TL",
        "zutat": "Zuckersirup"
       },
@@ -30152,28 +30152,28 @@
        "hinweis": "in 4 Stücke geschnitten"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Zweig",
        "zutat": "Pfefferminze"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "EL",
        "zutat": "Rohrzucker",
        "hinweis": "heller"
       },
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "cl",
        "zutat": "weißer Rum"
       },
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "",
        "zutat": "Eiswürfel"
       },
       {
-       "menge": 300.0,
+       "menge": 300,
        "einheit": "ml",
        "zutat": "Mineralwasser mit Kohlensäure"
       }
@@ -30241,12 +30241,12 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 16.0,
+       "menge": 16,
        "einheit": "cl",
        "zutat": "Wodka"
       },
       {
-       "menge": 800.0,
+       "menge": 800,
        "einheit": "ml",
        "zutat": "Ginger Ale"
       },
@@ -30256,13 +30256,13 @@
        "zutat": "Salatgurke"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Stängel",
        "zutat": "Minze",
        "hinweis": "oder Zitronenmelisse"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Limette",
        "hinweis": "in Scheiben"
@@ -30338,29 +30338,29 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Wodka"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Limettensaft",
        "hinweis": "frisch gepresst"
       },
       {
-       "menge": 200.0,
+       "menge": 200,
        "einheit": "ml",
        "zutat": "Ginger Beer",
        "hinweis": "oder Ginger Ale"
       },
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "Scheibe",
        "zutat": "Gurke"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Zweig",
        "zutat": "Minze",
        "hinweis": "zum Garnieren"
@@ -30434,17 +30434,17 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "Zweig",
        "zutat": "Minze"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Limette"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "EL",
        "zutat": "Rohrzucker"
       },
@@ -30844,19 +30844,19 @@
        "zutat": "Eiswürfel"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "cl",
        "zutat": "Gin",
        "hinweis": "London Dry Gin"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "cl",
        "zutat": "Vermouth",
        "hinweis": "sweet"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "cl",
        "zutat": "Campari"
       },
@@ -30925,23 +30925,23 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Gin"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Campari"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Wermut",
        "hinweis": "roter (Martini Rosso)"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Orange"
       },
@@ -30960,7 +30960,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Negroni“ von Cocktailqueen, chefkoch.de/rezepte/2597481408003993. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 2,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2597481408003993/Negroni.html",
@@ -31006,7 +31006,7 @@
    "naehrwerte": {
     "kcal": 782,
     "eiweiss": 48.7,
-    "fett": 19.0,
+    "fett": 19,
     "kohlenhydrate": 101.8,
     "quelle": "laut Chefkoch, pro Portion"
    },
@@ -31439,8 +31439,8 @@
    "naehrwerte": {
     "kcal": 789,
     "eiweiss": 33.7,
-    "fett": 50.0,
-    "kohlenhydrate": 51.0,
+    "fett": 50,
+    "kohlenhydrate": 51,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "zutaten": [
@@ -31749,8 +31749,8 @@
    ],
    "naehrwerte": {
     "kcal": 8774,
-    "eiweiss": 129.0,
-    "fett": 580.0,
+    "eiweiss": 129,
+    "fett": 580,
     "kohlenhydrate": 767.9,
     "quelle": "laut Chefkoch, pro Portion"
    },
@@ -31921,7 +31921,7 @@
    "naehrwerte": {
     "kcal": 4048,
     "eiweiss": 142.5,
-    "fett": 169.0,
+    "fett": 169,
     "kohlenhydrate": 467.8,
     "quelle": "laut Chefkoch, pro Portion"
    },
@@ -32079,7 +32079,7 @@
    ],
    "naehrwerte": {
     "kcal": 339,
-    "eiweiss": 30.0,
+    "eiweiss": 30,
     "fett": 20.1,
     "kohlenhydrate": 9.8,
     "quelle": "laut Chefkoch, pro Portion"
@@ -33281,23 +33281,23 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "cl",
        "zutat": "Orangensaft"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Ananassaft"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Zitronensaft",
        "hinweis": "frisch gepresst"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Ginger Ale"
       },
@@ -33308,12 +33308,12 @@
        "hinweis": "nach Belieben; eiskalt, zum Auffüllen"
       },
       {
-       "menge": 7.0,
+       "menge": 7,
        "einheit": "",
        "zutat": "Eiswürfel"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Zitrone",
        "hinweis": "Scheibe"
@@ -34245,7 +34245,7 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "cl",
        "zutat": "Tequila",
        "hinweis": "weiß"
@@ -34256,12 +34256,12 @@
        "zutat": "Limettensaft"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Flasche",
        "zutat": "Grapefruitlimonade"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Prise",
        "zutat": "Meersalz",
        "hinweis": "optional für einen Salzrand"
@@ -35204,7 +35204,7 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 5.0,
+       "menge": 5,
        "einheit": "cl",
        "zutat": "weißer Rum"
       },
@@ -36811,19 +36811,19 @@
        "hinweis": "oder Ginger Ale"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Orange",
        "hinweis": "unbehandelte, gewaschene"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Zitrone",
        "hinweis": "unbehandelte, gewaschene"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Apfel",
        "hinweis": "gewaschener"
@@ -36900,19 +36900,19 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Flasche",
        "zutat": "Rum",
        "hinweis": "weißer"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Flasche",
        "zutat": "Kokoslikör",
        "hinweis": "z. B. Batida de Coco"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Flasche",
        "zutat": "Sekt"
       },
@@ -36922,7 +36922,7 @@
        "zutat": "Orangensaft"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Dose",
        "zutat": "Ananas",
        "hinweis": "in Stücken"
@@ -36984,7 +36984,7 @@
    ],
    "naehrwerte": {
     "kcal": 331,
-    "eiweiss": 1.0,
+    "eiweiss": 1,
     "fett": 6.5,
     "kohlenhydrate": 25.6,
     "quelle": "laut Chefkoch, pro Glas"
@@ -37092,7 +37092,7 @@
     "kcal": 459,
     "eiweiss": 32.8,
     "fett": 31.5,
-    "kohlenhydrate": 11.0,
+    "kohlenhydrate": 11,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "zutaten": [
@@ -38952,7 +38952,7 @@
    "schwierigkeit": "pfiffig",
    "naehrwerte": {
     "kcal": 956,
-    "eiweiss": 103.0,
+    "eiweiss": 103,
     "fett": 30.2,
     "kohlenhydrate": 39.9,
     "quelle": "laut Chefkoch, pro Portion"
@@ -39266,7 +39266,7 @@
    "schwierigkeit": "normal",
    "naehrwerte": {
     "kcal": 659,
-    "eiweiss": 78.0,
+    "eiweiss": 78,
     "fett": 32.2,
     "kohlenhydrate": 7.9,
     "quelle": "laut Chefkoch, pro Portion"
@@ -40038,7 +40038,7 @@
     "kcal": 387,
     "eiweiss": 51.5,
     "fett": 17.2,
-    "kohlenhydrate": 3.0,
+    "kohlenhydrate": 3,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "zutaten": [
@@ -42169,8 +42169,8 @@
    "naehrwerte": {
     "kcal": 597,
     "eiweiss": 46.6,
-    "fett": 25.0,
-    "kohlenhydrate": 17.0,
+    "fett": 25,
+    "kohlenhydrate": 17,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "zutaten": [
@@ -42322,7 +42322,7 @@
    "naehrwerte": {
     "kcal": 520,
     "eiweiss": 49.1,
-    "fett": 35.0,
+    "fett": 35,
     "kohlenhydrate": 2.9,
     "quelle": "laut Chefkoch, pro Portion"
    },
@@ -42464,29 +42464,29 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 9.0,
+       "menge": 9,
        "einheit": "cl",
        "zutat": "Ananassaft"
       },
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "cl",
        "zutat": "Pfirsichsaft"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "cl",
        "zutat": "Sirup",
        "hinweis": "Preiselbeersirup"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "",
        "zutat": "Eis",
        "hinweis": "Würfel"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Scheibe",
        "zutat": "Ananas"
       }
@@ -42499,7 +42499,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „(Safer) Sex on the Beach“ von Pink_22, chefkoch.de/rezepte/1705391279276580. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 4.0,
+    "bewertung": 4,
     "stimmen": 4,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1705391279276580/Safer-Sex-on-the-Beach.html",
@@ -43766,8 +43766,8 @@
    ],
    "naehrwerte": {
     "kcal": 2031,
-    "eiweiss": 101.0,
-    "fett": 94.0,
+    "eiweiss": 101,
+    "fett": 94,
     "kohlenhydrate": 193.3,
     "quelle": "laut Chefkoch, pro Portion"
    },
@@ -46289,17 +46289,17 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 5.0,
+       "menge": 5,
        "einheit": "cl",
        "zutat": "Scotch Whisky"
       },
       {
-       "menge": 15.0,
+       "menge": 15,
        "einheit": "cl",
        "zutat": "Kokoswasser"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "cl",
        "zutat": "Limettensaft"
       }
@@ -46456,33 +46456,33 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Wodka"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Likör",
        "hinweis": "Peach Tree"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Zitronensaft"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "cl",
        "zutat": "Grenadine"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Orangensaft"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Ananassaft"
       }
@@ -46738,27 +46738,27 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 5.0,
+       "menge": 5,
        "einheit": "",
        "zutat": "Eiswürfel"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "cl",
        "zutat": "Limettensaft"
       },
       {
-       "menge": 8.0,
+       "menge": 8,
        "einheit": "cl",
        "zutat": "Orangensaft"
       },
       {
-       "menge": 10.0,
+       "menge": 10,
        "einheit": "cl",
        "zutat": "Pfirsichsaft"
       },
       {
-       "menge": 8.0,
+       "menge": 8,
        "einheit": "cl",
        "zutat": "Ananassaft"
       },
@@ -46786,7 +46786,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Sex On The Road“ von Hobbykoch_Lena, chefkoch.de/rezepte/2466331388526193. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 2,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/2466331388526193/Sex-On-The-Road.html",
@@ -47294,7 +47294,7 @@
        "zutat": "Orangensaft"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "EL",
        "zutat": "Sirup",
        "hinweis": "Himbeersirup"
@@ -47481,8 +47481,8 @@
    ],
    "naehrwerte": {
     "kcal": 261,
-    "eiweiss": 19.0,
-    "fett": 14.0,
+    "eiweiss": 19,
+    "fett": 14,
     "kohlenhydrate": 13.3,
     "quelle": "laut Chefkoch, pro Portion"
    },
@@ -47603,30 +47603,30 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Likör",
        "hinweis": "Southern Comfort Likör"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Zitronensaft"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Orangensaft",
        "hinweis": "100 % Frucht"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "cl",
        "zutat": "Sirup",
        "hinweis": "Rohrzuckersirup"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "EL",
        "zutat": "Eis",
        "hinweis": "Crushed Ice"
@@ -47638,12 +47638,12 @@
        "hinweis": "Scheibe"
       },
       {
-       "menge": 125.0,
+       "menge": 125,
        "einheit": "ml",
        "zutat": "Rohrzucker"
       },
       {
-       "menge": 125.0,
+       "menge": 125,
        "einheit": "ml",
        "zutat": "Wasser"
       }
@@ -48657,7 +48657,7 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 90.0,
+       "menge": 90,
        "einheit": "ml",
        "zutat": "Ananassaft"
       },
@@ -48667,7 +48667,7 @@
        "zutat": "Limettensaft"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "cl",
        "zutat": "Grenadine",
        "hinweis": "Sirup"
@@ -48739,7 +48739,7 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "cl",
        "zutat": "Bourbon"
       },
@@ -48944,27 +48944,27 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 400.0,
+       "menge": 400,
        "einheit": "g",
        "zutat": "Erdbeeren"
       },
       {
-       "menge": 100.0,
+       "menge": 100,
        "einheit": "ml",
        "zutat": "Tequila"
       },
       {
-       "menge": 60.0,
+       "menge": 60,
        "einheit": "ml",
        "zutat": "Orangenlikör"
       },
       {
-       "menge": 100.0,
+       "menge": 100,
        "einheit": "ml",
        "zutat": "Zitronensaft"
       },
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "",
        "zutat": "Eis",
        "hinweis": "Würfel"
@@ -48982,7 +48982,7 @@
        "hinweis": "etwas"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "",
        "zutat": "Erdbeeren",
        "hinweis": "oder"
@@ -49002,7 +49002,7 @@
    ],
    "quelle": "Chefkoch-Sammlung des Benutzers (Drinks): „Strawberry - Margarita“ von Partymaus84, chefkoch.de/rezepte/1570731264589246. Schritte in eigenen Worten.",
    "chefkoch": {
-    "bewertung": 5.0,
+    "bewertung": 5,
     "stimmen": 4,
     "stand": "22.12.2026",
     "url": "https://www.chefkoch.de/rezepte/1570731264589246/Strawberry-Margarita.html",
@@ -49340,12 +49340,12 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "cl",
        "zutat": "Bourbon"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "cl",
        "zutat": "Gin"
       },
@@ -49355,12 +49355,12 @@
        "zutat": "Limettensaft"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "Spritzer",
        "zutat": "Angostura"
       },
       {
-       "menge": 15.0,
+       "menge": 15,
        "einheit": "cl",
        "zutat": "Ginger Beer",
        "hinweis": "als Filler"
@@ -50185,24 +50185,24 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 300.0,
+       "menge": 300,
        "einheit": "ml",
        "zutat": "Tequila",
        "hinweis": "silber"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "",
        "zutat": "Orangen",
        "hinweis": "mittelgroß; filetiert, Saft aufgefangen"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "Spritzer",
        "zutat": "Grenadine"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "Liter",
        "zutat": "Orangensaft",
        "hinweis": "Direktsaft"
@@ -50213,7 +50213,7 @@
        "zutat": "Ananassaft"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Flasche",
        "zutat": "Sekt",
        "hinweis": "trockener"
@@ -50362,7 +50362,7 @@
     "kcal": 606,
     "eiweiss": 37.4,
     "fett": 20.5,
-    "kohlenhydrate": 67.0,
+    "kohlenhydrate": 67,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "zutaten": [
@@ -51709,7 +51709,7 @@
     "kcal": 350,
     "eiweiss": 30.5,
     "fett": 7.5,
-    "kohlenhydrate": 39.0,
+    "kohlenhydrate": 39,
     "quelle": "laut Chefkoch, pro Portion"
    },
    "beschreibung": "Veganes Curry mit gewürzten Sojaschnetzeln in cremiger Kokossauce, angelehnt an das indische Chicken Korma. Mit Reis und Naan ein sättigendes Hauptgericht.",
@@ -52032,7 +52032,7 @@
    ],
    "naehrwerte": {
     "kcal": 449,
-    "eiweiss": 25.0,
+    "eiweiss": 25,
     "fett": 20.1,
     "kohlenhydrate": 41.4,
     "quelle": "laut Chefkoch, pro Portion"
@@ -53220,37 +53220,37 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 8.0,
+       "menge": 8,
        "einheit": "cl",
        "zutat": "Ananassaft"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Orangensaft"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Maracujasaft"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Sahne"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Kokossirup"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Scheibe",
        "zutat": "Ananas"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Stück Cocktailfrüchte",
        "hinweis": "Kirsche"
@@ -53325,22 +53325,22 @@
        "hinweis": "nach Belieben"
       },
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Cream of Coconut"
       },
       {
-       "menge": 6.0,
+       "menge": 6,
        "einheit": "cl",
        "zutat": "Orangensaft"
       },
       {
-       "menge": 8.0,
+       "menge": 8,
        "einheit": "cl",
        "zutat": "Ananassaft"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Scheibe",
        "zutat": "Ananas"
       }
@@ -53404,12 +53404,12 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "",
        "zutat": "Limette"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "TL",
        "zutat": "Rohrzucker"
       },
@@ -53432,7 +53432,7 @@
        "hinweis": "nach Belieben; frisch"
       },
       {
-       "menge": 50.0,
+       "menge": 50,
        "einheit": "g",
        "zutat": "Himbeeren",
        "hinweis": "frisch, für die Himbeer- Variante"
@@ -53727,27 +53727,27 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 200.0,
+       "menge": 200,
        "einheit": "ml",
        "zutat": "Cola"
       },
       {
-       "menge": 100.0,
+       "menge": 100,
        "einheit": "ml",
        "zutat": "Whisky"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Stück Orange"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "",
        "zutat": "Minzeblätter"
       },
       {
-       "menge": 100.0,
+       "menge": 100,
        "einheit": "ml",
        "zutat": "Crushed Ice"
       }
@@ -53810,29 +53810,29 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 5.0,
+       "menge": 5,
        "einheit": "cl",
        "zutat": "Whisky"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "cl",
        "zutat": "Zitronensaft"
       },
       {
-       "menge": 2.0,
+       "menge": 2,
        "einheit": "cl",
        "zutat": "Sirup",
        "hinweis": "Zuckersirup"
       },
       {
-       "menge": 3.0,
+       "menge": 3,
        "einheit": "",
        "zutat": "Eis",
        "hinweis": "Würfel"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Zitrone",
        "hinweis": "Scheibe oder Orangenscheibe"
@@ -53895,7 +53895,7 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 5.0,
+       "menge": 5,
        "einheit": "cl",
        "zutat": "Scotch Whisky"
       },
@@ -53906,7 +53906,7 @@
        "hinweis": "zum Aufgießen"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Schnitz",
        "zutat": "Zitrone",
        "hinweis": "als Garnitur"
@@ -54502,23 +54502,23 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 4.0,
+       "menge": 4,
        "einheit": "cl",
        "zutat": "Wodka"
       },
       {
-       "menge": 12.0,
+       "menge": 12,
        "einheit": "cl",
        "zutat": "Saft",
        "hinweis": "Cranberrysaft"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "Schuss",
        "zutat": "Limettensaft"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Limette",
        "hinweis": "Scheibe"
@@ -54586,7 +54586,7 @@
      "gruppe": "",
      "items": [
       {
-       "menge": 5.0,
+       "menge": 5,
        "einheit": "cl",
        "zutat": "Wodka"
       },
@@ -54597,7 +54597,7 @@
        "hinweis": "zum Aufgießen"
       },
       {
-       "menge": 1.0,
+       "menge": 1,
        "einheit": "",
        "zutat": "Zitronenscheibe",
        "hinweis": "als Garnitur"

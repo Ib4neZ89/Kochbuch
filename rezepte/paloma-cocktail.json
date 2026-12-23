@@ -28,7 +28,7 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 6.0,
+          "menge": 6,
           "einheit": "cl",
           "zutat": "Tequila",
           "hinweis": "weiß"
@@ -39,12 +39,12 @@
           "zutat": "Limettensaft"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Flasche",
           "zutat": "Grapefruitlimonade"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "Prise",
           "zutat": "Meersalz",
           "hinweis": "optional für einen Salzrand"

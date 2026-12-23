@@ -28,7 +28,7 @@
       "gruppe": "",
       "items": [
         {
-          "menge": 90.0,
+          "menge": 90,
           "einheit": "ml",
           "zutat": "Ananassaft"
         },
@@ -38,7 +38,7 @@
           "zutat": "Limettensaft"
         },
         {
-          "menge": 1.0,
+          "menge": 1,
           "einheit": "cl",
           "zutat": "Grenadine",
           "hinweis": "Sirup"
